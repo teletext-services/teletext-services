@@ -3,28 +3,28 @@ PN,56400
 SC,0000
 PS,8208
 CT,15,T
-OL,0,       BSWR RLPC   Sa, 28.11.26G01:24:23
+OL,0,       BSWR RLPC   Sa, 28.11.26G17:22:04
 OL,1,Tppppppppp`ppppppppppppppppppppppppppppp
-OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  Sa 01:10 
+OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  Sa 17:10 
 OL,3,T#########"#############################
 OL,4,CAnkunftGvon        Plan Cerw. GTerminal
 OL,5, ---------------------------------------
-OL,6,FLH  401 New York   05:15C04:48     F1 A
-OL,7, 4Y  133 Windhuk    05:20C05:05     G1 C
-OL,8,F4Y  205 Marrakesch 05:20            1 B
-OL,9, LH  423 Boston     05:20C04:56     G1 A
-OL,10,FLH  595 P.Harcourt 05:25C05:15     F1 B
-OL,11, LH  573 Johannesbg 05:30C05:39     G1 A
-OL,12,FLH  585 Kairo      05:30C05:07     F1 A
-OL,13, NH  203 Tokio      05:30C05:35     G1 B
-OL,14,FLH  571 Kapstadt   05:35C05:42     F1 A
-OL,15, LH 3601 K|ln Hbf   05:36            1  
-OL,16,FDE 2291 Kapstadt   05:45C05:37     F1 B
-OL,17, DE 3867 La Romana  05:45C05:06     G1 B
-OL,18,FET  706 Addis Abeb 05:45C05:39     F1 C
-OL,19, MU  219 Shanghai   05:45C05:18     G3 J
-OL,20,FDE 2017 New York   05:55C05:35     F1 B
-OL,21, DE 2403 Toronto    05:55C05:55     G1 B
+OL,6,FLH 3521 Dus Hbf    15:39C15:39 gel.F1 T
+OL,7, LH 3621 Dortmund   15:49C15:49 gel.G1 T
+OL,8,FLH 3655 M}nster    15:49C15:49 gel.F1 T
+OL,9, LH 1113 Madrid     15:50C17:04 gel.G1 A
+OL,10,FLH 3553 Basel Bad  16:08C16:08 gel.F1 T
+OL,11, EN  293 Turin      16:15Cim Anflug G1 A
+OL,12,FLH 1417 Bukarest   16:15C16:53 gel.F1 A
+OL,13, LH 3465 N}rnberg   16:15C16:15 gel.G1  
+OL,14,FLH 3589 Dortmund   16:19C16:19 gel.F1 T
+OL,15, 4Y  619 Lyon       16:30C18:04     G1 B
+OL,16,FAT  810 Casablanca 16:35C16:59 gel.F3 J
+OL,17, LH 3523 Dus Hbf    16:39            1 T
+OL,18,FBJ  236 Monastir   16:40C16:51 gel.F3 J
+OL,19, LH 3623 Dortmund   16:49            1 T
+OL,20,FLH 3657 Hamburg    16:49            1 T
+OL,21, TP  572 Lissabon   16:55C16:56 gel.G1 A
 OL,23,D]G< 560       ohne Gew{hr         565 >
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100

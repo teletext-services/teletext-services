@@ -1,29 +1,55 @@
 DE,ORFSPORT 758
-PN,75800
-SC,0000
-PS,8208
+PN,75801
+SC,0001
+PS,C200
 CT,15,T
-OL,0,       G758CORF SPORT+G27.11.26 22:50:06
+OL,0,       G758CORF SPORT+G28.11.26 22:32:50
 OL,1,A]G                             Fu~ball 
-OL,2,A]GSPORT  ]    A  U21-EM-Qualifikation \
-OL,3,Q#########G                             
-OL,4,FGruppe I, Endstand                     
-OL,5,  1. Belgien *G   8  5 2 1 13:2  17     
-OL,6,  2. D{nemark     8  4 3 1 15:6  15     
-OL,7,  3.C\sterreich   8  4 2 2 15:9  14     
-OL,8,  4. Wales        8  2 0 6  7:28  6     
-OL,9,  5. Belarus      8  1 1 6  7:12  4     
-OL,11,Ffix bei der EM dabei:GESP, POR, FRA,   
-OL,12, ENG, ITA, GER, NOR, CRO, BEL, POL      
-OL,13,FGastgeber (16.6.-3.7.2027):GALB, SRB   
-OL,15,FPlay-off der Gruppenzweiten, R}ckspiele
-OL,16,CDienstagF                            * 
-OL,17,FTSCHECHIEN    - T}rkei     1:1G     1:0
-OL,18,FNIEDERLANDE   - D{nemark   2:3G     3:0
-OL,19,FIrland        - FINNLAND   2:2 n.V.G0:1
-OL,20,CMontag    F                            
-OL,21,FGRIECHENLAND  - Island     1:1 n.V.G1:1
-OL,22,F                           5:4 i.E.    
-OL,23,Q,,,,,,,,,,,,,G* EM-TicketQ,F* Hinspiel 
+OL,2,A]GSPORT  ]AU21-EM in Albanien/Serbien \
+OL,3,Q#########G                        1/2  
+OL,4,FGruppe A in Belgrad und Leskovac (SRB) 
+OL,6, Serbien      - Polen        16.6.,21.00
+OL,7, England      - Frankreich   16.6.,21.00
+OL,8, Serbien      - England      19.6.,18.00
+OL,9, Polen        - Frankreich   19.6.,21.00
+OL,10, Serbien      - Frankreich   22.6.,18.00
+OL,11, Polen        - England      22.6.,18.00
+OL,12,FTabelle:GENG 0 - FRA 0 - POL 0 - SRB 0 
+OL,14,FGruppe B in Tirana und Elbasan (ALB)   
+OL,16, Italien      - Finnland     16.6.,21.00
+OL,17, Albanien     - Spanien      16.6.,21.00
+OL,18, Albanien     - Italien      19.6.,21.00
+OL,19, Spanien      - Finnland     19.6.,21.00
+OL,20, Spanien      - Italien      22.6.,21.00
+OL,21, Albanien     - Finnland     22.6.,21.00
+OL,22,FTabelle:GESP 0 - ITA 0 - FIN 0 - ALB 0 
+OL,23,Q,,,,,,,,,,,,,,,FTop 2 im Viertelfinale 
+OL,24,A]bersicht  BSport   CFernsehen  FWetter
+FL,100,200,300,600,0,100
+PN,75802
+SC,0002
+PS,C200
+CT,15,T
+OL,0,       G758CORF SPORT+G28.11.26 22:32:50
+OL,1,A]G                             Fu~ball 
+OL,2,A]GSPORT  ]AU21-EM in Albanien/Serbien \
+OL,3,Q#########G                        2/2  
+OL,4,FGruppe C in B.Topola und Loznica (SRB) 
+OL,6, Griechenland - Kroatien     17.6.,18.00
+OL,7, Tschechien   - Portugal     17.6.,21.00
+OL,8, Portugal     - Kroatien     20.6.,18.00
+OL,9, Tschechien   - Griechenland 20.6.,21.00
+OL,10, Kroatien     - Tschechien   23.6.,18.00
+OL,11, Portugal     - Griechenland 23.6.,18.00
+OL,12,FTabelle:GPOR 0 - CRO 0 - GRE 0 - CZE 0 
+OL,14,FGruppe D in Shkodra und Tirana (ALB)   
+OL,16, Norwegen     - Belgien      17.6.,18.00
+OL,17, Deutschland  - Niederlande  17.6.,21.00
+OL,18, Belgien      - Niederlande  20.6.,18.00
+OL,19, Norwegen     - Deutschland  20.6.,21.00
+OL,20, Niederlande  - Norwegen     23.6.,21.00
+OL,21, Belgien      - Deutschland  23.6.,21.00
+OL,22,FTabelle:GGER 0 - NED 0 - NOR 0 - BEL 0 
+OL,23,Q,,,,,,,,,,,,,,,FTop 2 im Viertelfinale 
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100

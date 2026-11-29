@@ -3,17 +3,16 @@ PN,85701
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G857FNDR TEXT GFr 27.11.B21:44:19
+OL,0,       G857FNDR TEXT GSo 29.11.B01:10:45
 OL,1, ]T  5                                  
 OL,2, ]Tthi,0<d                              
 OL,3, ]T5kjp%7iD RUGBY                       
 OL,4,F]T  %D     1. Bundesliga               
-OL,10,BSamstag, 28. November                  
-OL,11, Heidelb. RK    - M}nchen RFCB    14.00 
-OL,12, SC Neuenheim   - Berliner RCB    14.00 
-OL,14, Hannover 78    - RC LuxembourgB  14.00 
-OL,15, SC Frankfurt   - Germania ListB  14.00 
-OL,17, Handschuhsheim - RG HeidelbergB  14.00 
+OL,11,BSamstag, 28. November                  
+OL,12, Berliner RC    - SC Neuenheim    abges 
+OL,13, Hannover 78    - RC Luxembourg   abges 
+OL,15, Heidelb. RK    - M}nchen RFC     43:39 
+OL,16, Handschuhsheim - RG Heidelberg   12:63 
 OL,23,B]D810<                       TABELLE >>
 OL,24,AInhalt BSport CFernsehen FWetter G(1/3)
 FL,101,200,300,650,0,100
@@ -21,21 +20,21 @@ PN,85702
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G857FNDR TEXT GFr 27.11.B21:44:19
+OL,0,       G857FNDR TEXT GSo 29.11.B01:10:45
 OL,1, ]T  5                                  
 OL,2, ]Tthi,0<d                              
 OL,3, ]T5kjp%7iD RUGBY                       
 OL,4,F]T  %D     1. Bundesliga               
 OL,9,F 1.SC Frankfurt       8    461:114   38
-OL,10,F 2.RG Heidelberg      8    308:132   32
+OL,10,F 2.RG Heidelberg      9    371:144   37
 OL,11,F 3.Germania List      8    298:229   30
 OL,12,F 4.SC Neuenheim       7    296:92    27
 OL,13,F 5.DSV Hannover 78    7    252:174   26
-OL,14,F 6.M}nchen RFC        8    193:331   12
-OL,15,F 7.Handschuhsheim     7    143:288   11
-OL,16,F 8.RC Luxembourg      7    172:267    9
-OL,17,C 9.Berliner RC        8    149:410    9
-OL,18, 10.Heidelb. RK        8    124:359    7
+OL,14,F 6.M}nchen RFC        9    232:374   14
+OL,15,F 7.Heidelb. RK        9    167:398   12
+OL,16,F 8.Handschuhsheim     8    155:351   11
+OL,17,C 9.RC Luxembourg      7    172:267    9
+OL,18, 10.Berliner RC        8    149:410    9
 OL,23,B]D810<                      VORSCHAU >>
 OL,24,AInhalt BSport CFernsehen FWetter G(2/3)
 FL,101,200,300,650,0,100
@@ -43,17 +42,19 @@ PN,85703
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G857FNDR TEXT GFr 27.11.B21:44:19
+OL,0,       G857FNDR TEXT GSo 29.11.B01:10:45
 OL,1, ]T  5                                  
 OL,2, ]Tthi,0<d                              
 OL,3, ]T5kjp%7iD RUGBY                       
 OL,4,F]T  %D     1. Bundesliga               
-OL,10,BSamstag, 13. M{rz                      
-OL,11, RC Luxembourg  - M}nchen RFCB    13.30 
-OL,12, Hannover 78    - Berliner RCB    14.00 
-OL,14, SC Frankfurt   - Heidelb. RKB    14.00 
-OL,15, Handschuhsheim - Germania ListB  14.00 
-OL,17, SC Neuenheim   - RG HeidelbergB  16.00 
+OL,8,BSamstag, 6. M{rz                       
+OL,9, SC Frankfurt   - Germania ListB  14.00 
+OL,11,BSamstag, 13. M{rz                      
+OL,12, RC Luxembourg  - M}nchen RFCB    13.30 
+OL,13, Hannover 78    - Berliner RCB    14.00 
+OL,15, SC Frankfurt   - Heidelb. RKB    14.00 
+OL,16, Handschuhsheim - Germania ListB  14.00 
+OL,18, SC Neuenheim   - RG HeidelbergB  16.00 
 OL,23,B]D810<                    ERGEBNISSE >>
 OL,24,AInhalt BSport CFernsehen FWetter G(3/3)
 FL,101,200,300,650,0,100

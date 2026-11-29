@@ -3,24 +3,24 @@ PN,68001
 SC,0001
 PS,C100
 CT,15,T
-OL,0,       G680 YLE TEKSTI-TV 28.03.01:55:32
-OL,1,G]AITALIAN SERIE B       B]D25.11.  1/3 
+OL,0,       G680 YLE TEKSTI-TV 28.03.20:27:45
+OL,1,G]AITALIAN SERIE B       B]D28.11.  1/4 
 OL,2,K                                       
-OL,3, Cremonese     - Avellino     B0-1 (0-0)
-OL,4,                FRusso        77        
-OL,5,K                                       
-OL,6, Mantova       - S.S. Arezzo  B3-0 (1-0)
-OL,7,FSpinacce     11                        
-OL,8,FKouda      rp67                        
-OL,9,FBragantini   76                        
-OL,10,K                                       
-OL,11, Padova        - Sampdoria    B1-2 (1-1)
-OL,12,FGiunti       29FMezzotero    19        
-OL,13,                FMezzotero    84        
-OL,14,K                                       
-OL,15, Pisa          - Modena       B1-1 (0-0)
-OL,16,FMarras       47FBianco       64        
-OL,17,K                                       
+OL,3, Ascoli        - Entella      B2-0 (1-0)
+OL,4,FD'Uffizi     33GCorona    erp90+2      
+OL,5,FBrunori    rp84                        
+OL,6,K                                       
+OL,7, Carrarese     - Juve Stabia  B3-1 (0-0)
+OL,8,FBaldi      om47FDi Nardo     62        
+OL,9,FBraun|der    55ABattistell # 90+1      
+OL,10,FParlanti     58ABellich    # 90+5      
+OL,11,K                                       
+OL,12, Empoli        - Verona       B2-2 (1-1)
+OL,13,FBandinelli   16FMosquera     23        
+OL,14,FSaporiti   rp57FMosquera     83        
+OL,15,K                                       
+OL,16, LR Vicenza    - Cesena       B1-1 (0-1)
+OL,17,FCorazza      67FVecchia      30        
 OL,18,K                                       
 OL,19,K                                       
 OL,20,K                                       
@@ -33,29 +33,29 @@ PN,68002
 SC,0002
 PS,C100
 CT,15,T
-OL,0,       G680 YLE TEKSTI-TV 28.03.01:55:32
-OL,1,G]AITALIAN SERIE B       B]D        2/3 
+OL,0,       G680 YLE TEKSTI-TV 28.03.20:27:45
+OL,1,G]AITALIAN SERIE B       B]D28.11.  2/4 
 OL,2,K                                       
-OL,3,BPalermo         13  9  3  1  30-17   30
-OL,4,BModena          13  8  3  2  23-11   27
-OL,5,FAvellino        13  6  4  3  21-12   22
-OL,6,FMantova         13  6  4  3  19-15   22
-OL,7,FAscoli          13  5  6  2  20-14   21
-OL,8,FCesena          13  5  6  2  19-15   21
-OL,9,FPisa            13  5  5  3  22-18   20
-OL,10,FBenevento       13  5  4  4  21-14   19
-OL,11,GSudtirol        13  4  6  3  15-16   18
-OL,12,GSampdoria       13  5  2  6  16-20   17
-OL,13,GVerona          13  4  4  5  20-17   16
-OL,14,GPadova          13  4  4  5  14-16   16
-OL,15,GCarrarese       13  5  1  7  11-14   16
-OL,16,GCremonese       13  4  3  6  14-14   15
-OL,17,GEntella         13  3  4  6  13-16   13
-OL,18,BJuve Stabia     13  4  4  5  13-16   12
-OL,19,BCatanzaro       13  3  3  7  17-25   12
-OL,20,FS.S. Arezzo     13  3  3  7  10-24   12
-OL,21,FLR Vicenza      13  2  4  7  16-27   10
-OL,22,FEmpoli          13  2  3  8  12-25    9
+OL,3,Bklo 20.30                              
+OL,4,K                                       
+OL,5, Palermo       - Benevento    F3-0 (3-0)
+OL,6,FJohnsen      09                        
+OL,7,BPohjanpalo   28                        
+OL,8,FVavassori    40                        
+OL,9,K                                       
+OL,10,K                                       
+OL,11,K                                       
+OL,12,K                                       
+OL,13,K                                       
+OL,14,K                                       
+OL,15,K                                       
+OL,16,K                                       
+OL,17,K                                       
+OL,18,K                                       
+OL,19,K                                       
+OL,20,K                                       
+OL,21,K                                       
+OL,22,K                                       
 OL,23,K                                       
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
@@ -63,29 +63,59 @@ PN,68003
 SC,0003
 PS,C100
 CT,15,T
-OL,0,       G680 YLE TEKSTI-TV 28.03.01:55:32
-OL,1,G]AITALIAN SERIE B       B]D        3/3 
+OL,0,       G680 YLE TEKSTI-TV 28.03.20:27:45
+OL,1,G]AITALIAN SERIE B       B]D        3/4 
 OL,2,K                                       
-OL,3,B28.11.                                 
-OL,4, Ascoli        - Entella      F16.00    
-OL,5, Carrarese     - Juve Stabia  F16.00    
-OL,6, Empoli        - Verona       F16.00    
-OL,7, LR Vicenza    - Cesena       F18.15    
-OL,8, Palermo       - Benevento    F20.30    
-OL,9,K                                       
-OL,10,B29.11.                                 
-OL,11, Modena        - Padova       F16.00    
-OL,12, Sudtirol      - Mantova      F16.00    
-OL,13, Sampdoria     - Cremonese    F18.15    
-OL,14, S.S. Arezzo   - Pisa         F20.30    
-OL,15,K                                       
-OL,16,B30.11.                                 
-OL,17, Catanzaro     - Avellino     F21.30    
-OL,18,K                                       
-OL,19,B04.12.                                 
-OL,20, Pisa          - Sampdoria    F21.30    
+OL,3,BPalermo         13  9  3  1  30-17   30
+OL,4,BModena          13  8  3  2  23-11   27
+OL,5,FAscoli          14  6  6  2  22-14   24
+OL,6,FAvellino        13  6  4  3  21-12   22
+OL,7,FCesena          14  5  7  2  20-16   22
+OL,8,FMantova         13  6  4  3  19-15   22
+OL,9,FPisa            13  5  5  3  22-18   20
+OL,10,FBenevento       13  5  4  4  21-14   19
+OL,11,GCarrarese       14  6  1  7  14-15   19
+OL,12,GSudtirol        13  4  6  3  15-16   18
+OL,13,GVerona          14  4  5  5  22-19   17
+OL,14,GSampdoria       13  5  2  6  16-20   17
+OL,15,GPadova          13  4  4  5  14-16   16
+OL,16,GCremonese       13  4  3  6  14-14   15
+OL,17,GEntella         14  3  4  7  13-18   13
+OL,18,BJuve Stabia     14  4  4  6  14-19   12
+OL,19,BCatanzaro       13  3  3  7  17-25   12
+OL,20,FS.S. Arezzo     13  3  3  7  10-24   12
+OL,21,FLR Vicenza      14  2  5  7  17-28   11
+OL,22,FEmpoli          14  2  4  8  14-27   10
+OL,23,K                                       
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,68004
+SC,0004
+PS,C100
+CT,15,T
+OL,0,       G680 YLE TEKSTI-TV 28.03.20:27:45
+OL,1,G]AITALIAN SERIE B       B]D        4/4 
+OL,2,K                                       
+OL,3,B29.11.                                 
+OL,4, Modena        - Padova       F16.00    
+OL,5, Sudtirol      - Mantova      F16.00    
+OL,6, Sampdoria     - Cremonese    F18.15    
+OL,7, S.S. Arezzo   - Pisa         F20.30    
+OL,8,K                                       
+OL,9,B30.11.                                 
+OL,10, Catanzaro     - Avellino     F21.30    
+OL,11,K                                       
+OL,12,B04.12.                                 
+OL,13, Pisa          - Sampdoria    F21.30    
+OL,14,K                                       
+OL,15,B05.12.                                 
+OL,16, Cesena        - Carrarese    F16.00    
+OL,17, Mantova       - Ascoli       F16.00    
+OL,18, Modena        - S.S. Arezzo  F16.00    
+OL,19, Padova        - LR Vicenza   F18.15    
+OL,20, Juve Stabia   - Benevento    F20.30    
 OL,21,K                                       
-OL,22,B05.12.                                 
-OL,23, Cesena        - Carrarese    F16.00    
+OL,22,B06.12.                                 
+OL,23, Avellino      - Sudtirol     F16.00    
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100

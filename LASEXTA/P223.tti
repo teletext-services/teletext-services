@@ -3,21 +3,21 @@ PN,22301
 SC,0001
 PS,C280
 CT,15,T
-OL,0,      BLA SEXTA 223Cjue 26 nov  04:18:32
+OL,0,      BLA SEXTA 223Cs[b 28 nov  08:18:02
 OL,1, ]              DFUTBOL                 
 OL,2,D]         MCLIGA ITALIANA         A1/2 
 OL,4,W#######################################
-OL,5,D]GJornada 12         C]   D21-11-2026  
-OL,6,CLazio        - Lecce        B3-0       
-OL,7, Como         - Cagliari     B2-0       
-OL,8,CParma        - AS Roma      B1-5       
-OL,9, Napoli       - Torino       B1-0       
-OL,10,CJuventus     - Venezia      B4-0       
-OL,11, Sassuolo     - Genoa        B0-2       
-OL,12,CBologna      - Udinese      B1-1       
-OL,13, AC Milan     - Frosinone    B5-1       
-OL,14,CAtalanta     - Inter        B4-4       
-OL,15, Monza        - Fiorentina   B3-0       
+OL,5,D]GJornada 13         C]   D27-11-2026  
+OL,6,CVenezia      - Bologna      B0-0       
+OL,7, Frosinone    - Parma        S.15:00    
+OL,8,CTorino       - Lazio        S.18:00    
+OL,9, Inter        - Genoa        S.20:45    
+OL,10,CUdinese      - Fiorentina   D.12:30    
+OL,11, Sassuolo     - Napoli       D.15:00    
+OL,12,CAS Roma      - Monza        D.18:00    
+OL,13, Como         - Juventus     D.20:45    
+OL,14,CLecce        - Atalanta     L.18:30    
+OL,15, Cagliari     - AC Milan     L.20:45    
 OL,20,F1o Parte  ADescanso  E2o Parte  BFinal 
 OL,24,AEL TIEMPO BMENU TVCLOTERIASFMARCADORES 
 FL,330,800,301,200,0,100
@@ -25,7 +25,7 @@ PN,22302
 SC,0002
 PS,C280
 CT,15,T
-OL,0,      BLA SEXTA 223Cjue 26 nov  04:18:32
+OL,0,      BLA SEXTA 223Cs[b 28 nov  08:18:02
 OL,1, ]@FUTBOL  DITALIA  @CLASIFICACION A2/2 
 OL,2,D]               GPT J  G  E  P GF GC   
 OL,3, F1o Lazio         32 12 10 2  0  28 9  
@@ -35,8 +35,8 @@ OL,6, F4o AC Milan      27 12 8  3  1  28 14
 OL,7, B5o Como          26 12 8  2  2  20 10 
 OL,8, B6o Juventus      21 12 6  3  3  19 12 
 OL,9, C7o Frosinone     20 12 6  2  4  25 20 
-OL,10,  8o Napoli        18 12 5  3  4  19 14 
-OL,11, C9o Bologna       18 12 5  3  4  17 15 
+OL,10,  8o Bologna       19 13 5  4  4  17 15 
+OL,11, C9o Napoli        18 12 5  3  4  19 14 
 OL,12, 10o Genoa         16 12 5  1  6  13 16 
 OL,13,C11o Cagliari      16 12 5  1  6  10 17 
 OL,14, 12o Atalanta      15 12 4  3  5  21 24 
@@ -46,7 +46,7 @@ OL,17,C15o Lecce         10 12 3  1  8  12 25
 OL,18, 16o Fiorentina    9  12 2  3  7  17 28 
 OL,19,C17o Parma         8  12 2  2  8  10 22 
 OL,20,A18o Sassuolo      8  12 2  2  8  16 31 
-OL,21,A19o Udinese       6  12 1  3  8  13 26 
-OL,22,A20o Venezia       6  12 2  0  10 8  25 
+OL,21,A19o Venezia       7  13 2  1  10 8  25 
+OL,22,A20o Udinese       6  12 1  3  8  13 26 
 OL,24,AEL TIEMPO BMENU TVCLOTERIASFMARCADORES 
 FL,330,800,301,200,0,100

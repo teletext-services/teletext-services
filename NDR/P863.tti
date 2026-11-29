@@ -3,23 +3,23 @@ PN,86301
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G863FNDR TEXT GFr 27.11.B21:43:55
+OL,0,       G863FNDR TEXT GSo 29.11.B01:20:57
 OL,1, ]T  5                                  
 OL,2, ]Tthi,0<d                              
 OL,3, ]T5kjp%7iD HOCKEY                      
 OL,4,F]T  %D     1. Bundesliga Damen         
 OL,6,C1. Spieltag                            
 OL,8,BSamstag, 28. November                  
-OL,9, Alster Hamburg - HH Polo ClubB   12.00 
-OL,10, Harvestehude   - Braunschweig     -:-  
-OL,12, UHC Hamburg    - Gro~flottbek     -:-  
+OL,9, Alster Hamburg - HH Polo Club      5:2 
+OL,10, UHC Hamburg    - Gro~flottbek      5:2 
+OL,12, Harvestehude   - Braunschweig      6:1 
 OL,14,CHalle                                  
-OL,16,C1.Alster Hamburg          0    0:0    0
-OL,17,C  Harvestehuder THC       0    0:0    0
-OL,18,F  Gro~flottbeker THGC     0    0:0    0
-OL,19,F  Eintr. Braunschweig     0    0:0    0
-OL,20,F  Uhlenhorster HC         0    0:0    0
-OL,21,F  Hamburger Polo Club     0    0:0    0
+OL,16,C1.Harvestehuder THC       1    6:1    3
+OL,17,C2.Alster Hamburg          1    5:2    3
+OL,18,F  Uhlenhorster HC         1    5:2    3
+OL,19,F4.Gro~flottbeker THGC     1    2:5    0
+OL,20,F  Hamburger Polo Club     1    2:5    0
+OL,21,F6.Eintr. Braunschweig     1    1:6    0
 OL,23,B]D810<      2. BUNDESLIGA DAMEN NORD >>
 OL,24,AInhalt BSport CFernsehen FWetter G(1/2)
 FL,101,200,300,650,0,100
@@ -27,23 +27,22 @@ PN,86302
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G863FNDR TEXT GFr 27.11.B21:43:55
+OL,0,       G863FNDR TEXT GSo 29.11.B01:20:57
 OL,1, ]T  5                                  
 OL,2, ]Tthi,0<d                              
 OL,3, ]T5kjp%7iD HOCKEY                      
 OL,4,F]T  %D     2. Bundesliga Damen Nord    
-OL,6,C1. Spieltag                            
-OL,8,BSamstag, 28. November                  
-OL,9, Klipper THC  - Hannover 78         -:- 
-OL,10, Horn Hamm    - Bremer HC           -:- 
-OL,12, DHC Hannover - TG Heimfeld         -:- 
-OL,14,CHalle                                  
-OL,16,C1.DHC Hannover        0      0:0      0
-OL,17,F  Klipper THC         0      0:0      0
-OL,18,F  TG Heimfeld         0      0:0      0
-OL,19,F  Hannover 78         0      0:0      0
-OL,20,F  Bremer HC           0      0:0      0
-OL,21,   THC Horn Hamm       0      0:0      0
+OL,7,C1. Spieltag                            
+OL,9,BSamstag, 28. November                  
+OL,10, Klipper THC - Hannover 78         11:1 
+OL,11, Horn Hamm   - Bremer HC            4:3 
+OL,13,CHalle                                  
+OL,15,C1.Klipper THC        1      11:1      3
+OL,16,F2.THC Horn Hamm      1       4:3      3
+OL,17,F3.DHC Hannover       0       0:0      0
+OL,18,F  TG Heimfeld        0       0:0      0
+OL,19,F5.Bremer HC          1       3:4      0
+OL,20, 6.Hannover 78        1       1:11     0
 OL,23,B]D810<           1. BUNDESLIGA DAMEN >>
 OL,24,AInhalt BSport CFernsehen FWetter G(2/2)
 FL,101,200,300,650,0,100

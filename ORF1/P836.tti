@@ -3,140 +3,139 @@ PN,83601
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G836FORF1   GFr 27.11.26 22:21:16
+OL,0,       G836FORF1   GSo 29.11.26 00:37:04
 OL,1,A]G                   Wien Hauptbahnhof 
 OL,2,A]G\BB  ]A                     Ankunft \
 OL,3,Q#######G                          1/5  
 OL,4,C  Zug   Plan Akt. von                  
-OL,5,RJX  132B2107A2257GTrieste Centrale     
-OL,6,RJX19961B2132A2252GBregenz Bahnhof      
-OL,7,RJX  261B2132A2252GM}nchen Hbf          
-OL,8,RJX  266B2220A2230GBudapest-Keleti      
-OL,9,RJX  169B2232A2327GSargans              
-OL,10,IC   559B2236B2236GGraz Hbf             
-OL,11,EC  1219B2247A2312GM}nchen Hbf          
-OL,12,IC  1244B2248B2248GFlughafen Wien Bahnho
-OL,13,RJ   259B2249A2259GPraha hl.n.          
-OL,14,IC   841B2303B2303GWels Hbf             
-OL,15,RJX  530B2307B2307GVillach Hbf          
-OL,16,EN 40406B2316A2336GM}nchen Hbf          
-OL,17,EN 40416B2316A2336GM}nchen Hbf          
-OL,18,IC   406B2316A2336GM}nchen Hbf          
-OL,19,IC   416B2316A2336GM}nchen Hbf          
-OL,20,RJ   650B2317B2317GFlughafen Wien Bahnho
-OL,21,EC   462B2320A2330GBudapest-Keleti      
-OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 22:19h 
+OL,5,RJX  367B 035B 035GSargans              
+OL,6,IC   651B 036A 151GGraz Hbf             
+OL,7,BusSV700B 045A 055GGramatneusiedl Bahnho
+OL,8,BusSV700B 049B 049GGramatneusiedl Bahnho
+OL,9,BusSV700B 305F ** GWien D|rfelstra~e (Ei
+OL,10,RJ   263B 320B 320GSalzburg Hbf         
+OL,11,EN 40407B 525F ** GWarszawa Wschodnia   
+OL,12,EN 40417B 525F ** GPrzemysl Glowny      
+OL,13,IC   407B 525B 525GWarszawa Wschodnia   
+OL,14,IC   417B 525F ** GPrzemysl Glowny      
+OL,15,RJ   821B 535F ** GWels Hbf             
+OL,16,EC   106B 554F ** GWien Westbahnhof     
+OL,17,IC   847B 603F ** GLinz/Donau Hbf       
+OL,18,EN 40467B 632B 632GZ}rich HB            
+OL,19,EC   463B 632F ** GSalzburg Hbf         
+OL,21,F** Derzeit keine Versp{tungen gemeldet 
+OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 00:35h 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
 PN,83602
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G836FORF1   GFr 27.11.26 22:21:16
+OL,0,       G836FORF1   GSo 29.11.26 00:37:04
 OL,1,A]G                       Wien Meidling 
 OL,2,A]G\BB  ]A                     Ankunft \
 OL,3,Q#######G                          2/5  
 OL,4,C  Zug   Plan Akt. von                  
-OL,5,RJX  132B2100A2250GTrieste Centrale     
-OL,6,RJX19961B2125A2245GBregenz Bahnhof      
-OL,7,RJX  261B2125A2245GM}nchen Hbf          
-OL,8,RJX  169B2225A2325GSargans              
-OL,9,IC   559B2229B2229GGraz Hbf             
-OL,10,IC   850B2229B2229GWien Hbf (Bahnsteige 
-OL,11,RJX  768B2233B2233GFlughafen Wien Bahnho
-OL,12,BusSV910B2235B2235GWien H}tteldorf Bahnh
-OL,13,EC  1219B2240A2305GM}nchen Hbf          
-OL,14,IC   841B2256B2256GWels Hbf             
-OL,15,RJX  530B2300B2300GVillach Hbf          
-OL,16,RJ   259B2302A2312GPraha hl.n.          
-OL,17,BusSV910B2305F ** GWien H}tteldorf Bahnh
-OL,18,EN 40406B2309A2329GM}nchen Hbf          
-OL,19,EN 40416B2309A2329GM}nchen Hbf          
+OL,5,IC   651B 029A 149GGraz Hbf             
+OL,6,BusSV910B 035B 035GWien H}tteldorf Bahnh
+OL,7,BusSV910B 105F ** GWien H}tteldorf Bahnh
+OL,8,BusSV910B 135F ** GWien H}tteldorf Bahnh
+OL,9,BusSV910B 205F ** GWien H}tteldorf Bahnh
+OL,10,BusSV910B 235F ** GWien H}tteldorf Bahnh
+OL,11,BusSV910B 305F ** GWien H}tteldorf Bahnh
+OL,12,RJ   263B 313B 313GSalzburg Hbf         
+OL,13,BusSV910B 335F ** GWien H}tteldorf Bahnh
+OL,14,BusSV910B 405F ** GWien H}tteldorf Bahnh
+OL,15,BusSV910B 435F ** GWien H}tteldorf Bahnh
+OL,16,IC   848B 502F ** GWien Hbf (Bahnsteige 
+OL,17,BusSV910B 507F ** GWien H}tteldorf Bahnh
+OL,18,RJ   821B 528F ** GWels Hbf             
+OL,19,IC   558B 529F ** GWien Hbf (Bahnsteige 
 OL,21,F** Derzeit keine Versp{tungen gemeldet 
-OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 22:19h 
+OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 00:35h 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
 PN,83603
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G836FORF1   GFr 27.11.26 22:21:16
+OL,0,       G836FORF1   GSo 29.11.26 00:37:05
 OL,1,A]G                      Flughafen Wien 
 OL,2,A]G\BB  ]A                     Ankunft \
 OL,3,Q#######G                          3/5  
 OL,4,C  Zug   Plan Akt. von                  
-OL,5,IC   749B2227B2227GSalzburg Hbf         
-OL,6,RJX19959B2257B2257GWien Hbf (Bahnsteige 
-OL,7,RJ   821B 557F ** GWels Hbf             
-OL,8,IC   847B 627F ** GLinz/Donau Hbf       
-OL,9,RJ   563B 657F ** GWien Hbf (Bahnsteige 
-OL,10,IC  1249B 727F ** GWien Hbf (Bahnsteige 
-OL,11,RJX  769B 757F ** GSalzburg Hbf         
-OL,12,IC   541B 827F ** GV|cklabruck Bahnhof  
-OL,13,RJ   655B 857F ** GVillach Hbf          
-OL,14,IC   543B 927F ** GSalzburg Hbf         
-OL,15,RJX19969B 957F ** GInnsbruck Hbf        
-OL,16,IC   545B1027F ** GSalzburg Hbf         
-OL,17,RJ   657B1057F ** GKlagenfurt Hbf       
-OL,18,IC   547B1127F ** GSalzburg Hbf         
-OL,19,RJX19981B1157F ** GInnsbruck Hbf        
+OL,5,RJ   821B 557F ** GWels Hbf             
+OL,6,IC   847B 627F ** GLinz/Donau Hbf       
+OL,7,RJ   563B 657F ** GWien Hbf (Bahnsteige 
+OL,8,IC  1249B 727F ** GWien Hbf (Bahnsteige 
+OL,9,RJX  769B 757F ** GSalzburg Hbf         
+OL,10,IC   541B 827F ** GV|cklabruck Bahnhof  
+OL,11,RJ   655B 857F ** GVillach Hbf          
+OL,12,IC   543B 927F ** GSalzburg Hbf         
+OL,13,RJX19969B 957F ** GInnsbruck Hbf        
+OL,14,IC   545B1027F ** GSalzburg Hbf         
+OL,15,RJ   657B1057F ** GKlagenfurt Hbf       
+OL,16,IC   547B1127F ** GSalzburg Hbf         
+OL,17,RJX19981B1157F ** GInnsbruck Hbf        
+OL,18,IC   549B1227F ** GWels Hbf             
+OL,19,RJ   659B1257F ** GSalzburg Hbf         
 OL,21,F** Derzeit keine Versp{tungen gemeldet 
-OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 22:19h 
+OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 00:35h 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
 PN,83604
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       G836FORF1   GFr 27.11.26 22:21:16
+OL,0,       G836FORF1   GSo 29.11.26 00:37:05
 OL,1,A]G                            Graz HBF 
 OL,2,A]G\BB  ]A                     Ankunft \
 OL,3,Q#######G                          4/5  
 OL,4,C  Zug   Plan Akt. von                  
-OL,5,EC   207B2219A2249GKrakow Glowny        
-OL,6,IR   876B2233B2233GMaribor              
-OL,7,BusSV530B2236B2236GGleisdorf Bahnhof (Vo
-OL,8,NJ 40233B2241B2241GWien Hbf (Bahnsteige 
-OL,9,IC   891B2257A2317GSalzburg Hbf         
-OL,10,RJ   852B2300A2325GFlughafen Wien Bahnho
-OL,11,BusSV530B2305B2305GGleisdorf Bahnhof (Vo
-OL,12,IR   801B2315B2315GLinz/Donau Hbf       
-OL,13,IR   676B2333B2333GMaribor              
-OL,14,BusSV530B2336F ** GGleisdorf Bahnhof (Vo
-OL,15,RJ   653B2357B2357GVillach Hbf          
-OL,16,RJ   652B 000A 010GWien Hbf (Bahnsteige 
-OL,17,IR   613B 016B 016GInnsbruck Hbf        
-OL,18,IC   850B 100B 100GWien Hbf (Bahnsteige 
-OL,19,RJ   650B 200B 200GWien Hbf (Bahnsteige 
+OL,5,IC   850B 100B 100GWien Hbf (Bahnsteige 
+OL,6,RJ   650B 200B 200GFlughafen Wien Bahnho
+OL,7,RJ   655B 557F ** GVillach Hbf          
+OL,8,NJ 40294B 606B 606GRoma Tiburtina       
+OL,9,IR   872B 633F ** GMaribor              
+OL,10,RJX  254B 638F ** GVillach Hbf          
+OL,11,RJ   855B 657F ** GVillach Hbf          
+OL,12,IR   672B 733F ** GMaribor              
+OL,13,EN 40237B 735B 735GStuttgart Hbf        
+OL,14,EN 40465B 735B 735GZ}rich HB            
+OL,15,RJX  630B 738F ** GVillach Hbf          
+OL,16,RJ   657B 757F ** GKlagenfurt Hbf       
+OL,17,IC   558B 800F ** GWien Hbf (Bahnsteige 
+OL,18,IR   617B 815F ** GSchladming Bahnhof   
+OL,19,IR   687B 815F ** GKlagenfurt Hbf       
 OL,21,F** Derzeit keine Versp{tungen gemeldet 
-OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 22:19h 
+OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 00:35h 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
 PN,83605
 SC,0005
 PS,C200
 CT,15,T
-OL,0,       G836FORF1   GFr 27.11.26 22:21:16
+OL,0,       G836FORF1   GSo 29.11.26 00:37:05
 OL,1,A]G                      Klagenfurt HBF 
 OL,2,A]G\BB  ]A                     Ankunft \
 OL,3,Q#######G                          5/5  
 OL,4,C  Zug   Plan Akt. von                  
-OL,5,IC   891B2200A2230GSalzburg Hbf         
-OL,6,IR   686B2249B2249GGraz Hbf             
-OL,7,NJ   464B2253B2253GGraz Hbf             
-OL,8,RJ   654B2257B2257GWien Hbf (Bahnsteige 
-OL,9,RJ   653B2300B2300GVillach Hbf          
-OL,10,NJ 40233B2334B2334GWien Hbf (Bahnsteige 
-OL,11,RJ   852B 002A 017GFlughafen Wien Bahnho
-OL,12,RJ   652B 057B 057GWien Hbf (Bahnsteige 
-OL,13,RJ   215B 106A 151GM}nchen Hbf          
-OL,14,RJ   655B 456F ** GVillach Hbf          
-OL,15,NJ 40294B 513B 513GRoma Tiburtina       
-OL,16,IR   882B 549F ** GFriesach in Ktn Bahnh
-OL,17,RJX  254B 554F ** GVillach Hbf          
-OL,18,IC   890B 557F ** GGraz Hbf             
-OL,19,RJ   855B 600F ** GVillach Hbf          
+OL,5,RJ   652B 057B 057GWien Hbf (Bahnsteige 
+OL,6,RJ   215B 106B 106GM}nchen Hbf          
+OL,7,RJ   655B 456F ** GVillach Hbf          
+OL,8,NJ 40294B 513B 513GRoma Tiburtina       
+OL,9,IR   882B 549F ** GFriesach in Ktn Bahnh
+OL,10,RJX  254B 554F ** GVillach Hbf          
+OL,11,RJ   855B 600F ** GVillach Hbf          
+OL,12,IR   682B 649F ** GFriesach in Ktn Bahnh
+OL,13,RJX  630B 654F ** GVillach Hbf          
+OL,14,ICE  210B 657F ** GGraz Hbf             
+OL,15,NJ   465B 704B 704GZ}rich HB            
+OL,16,IR   880B 749F ** GBruck/Mur Bahnhof    
+OL,17,RJX  638B 754F ** GVillach Hbf          
+OL,18,RJ   758B 757F ** GGraz Hbf             
+OL,19,RJ   857B 800F ** GLienz in Osttirol Bah
 OL,21,F** Derzeit keine Versp{tungen gemeldet 
-OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 22:19h 
+OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 00:35h 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100

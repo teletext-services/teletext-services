@@ -3,63 +3,66 @@ PN,10501
 SC,0001
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GFr 27 Nov F20:22:09
+OL,0,         GFORUM64   GSa 28 Nov F05:09:01
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,2,EFable64 - C64 Expansion PCB mit fpga   
-OL,3,Eund usb gevibed                        
-OL,5,CAntwort:  BSnoopy                      
-OL,6,CComments: B8                           
-OL,7,F                                       
-OL,8,FEs gibt auch f}r den MEGA65 einen      
-OL,9,FC64-Core , der SuperCPU im Angebot hat.
-OL,11,F( )                                    
-OL,13,CErster Beitrag:                        
-OL,15,GHi,                                    
-OL,17,Ghab mit Claude Fable (daher Fable64,   
-OL,18,Gwollte das schon immer machen, habs    
-OL,19,Gdamals Software Defined Cartridge      
-OL,20,Ggenannt) eine Expansion PCB mit fpga   
-OL,21,Gund usb Anbindung erstellen lassen.    
-OL,23,GPlatine war in <2h geprompted, (ging   
+OL,2,EProjektvorstellung SIDKick pico        
+OL,4,CAntwort:  BLipti                       
+OL,5,CComments: B359                         
+OL,6,F                                       
+OL,7,FIch nutze Version 0.31b mit dem        
+OL,8,FSKpico2350DAC in einem C64CU (und      
+OL,9,Fentsprechender                         
+OL,10,FSKpico-Firmware-Variante). Beim        
+OL,11,FWonderland 14 Demo habe ich den        
+OL,12,Fmerkw}rdigen Effekt, dass der Sound auf
+OL,13,FDisk 1 direkt beim Wechsel zum         
+OL,14,Frotes-Auto-f{hrt-auf-Stra~e-Teil       
+OL,16,CErster Beitrag:                        
+OL,18,GSIDKick pico ("SKpico") Vorstellung    
+OL,20,GDer SKpico ist ein SID                 
+OL,21,G6581/8580-Ersatz, im Prinzip aus einer 
+OL,22,GLaune und als Abk|mmling des "gro~en   
+OL,23,GSIDKick" entstanden, und soll ein      
 OL,24,D]FForum64.de RSS feed            (1/3) 
 FL,0,0,0,0,0,100
 PN,10502
 SC,0002
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GFr 27 Nov F20:22:09
+OL,0,         GFORUM64   GSa 28 Nov F05:09:01
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,3,Gsich mit 2 mal den 5 Stunden 5.2 fable 
-OL,4,GTockenlimit aus) und war auch gleich   
-OL,5,Gbestellt, hatte schon bange ob sie     
-OL,6,G}berhaupt geht, aber ging einfach auf  
-OL,7,GAnhieb komplett irre....               
-OL,9,Gkleiner Prompt Auszug der mich zum     
-OL,10,GLachen brachte, verwies ihm dann auf   
-OL,11,Geine C64 Expansion Karte auf Github was
-OL,12,Gich schon mal als Vorlage verwendet    
-OL,13,Ggehabt hab: Mechanik: Zungenbreite     
-OL,14,G(57,8 mm), Fingerl{nge und die Lage von
-OL,15,GPin 1 habe ich aus dem Ged{chtnis      
-OL,16,Gangesetzt. Bitte gegen eine echte      
-OL,17,GCartridge messen.                      
-OL,19,GPCB mit allen Daten und Software ist   
-OL,20,Gverf}gbar unter:                       
-OL,21,Ghttps://gitlab.sandbox64.at/xeniter/fab
-OL,22,Gle64                                   
+OL,3,Gg}nstiger aber m|glichst vollwertiger  
+OL,4,GErsatz sein.                           
+OL,6,GIn der urspr}nglichen Form besteht ein 
+OL,7,Gaufgebauter SKpico aus einem           
+OL,8,GInterface-PCB und einem Raspberry Pi   
+OL,9,GPico (oder Clone). Diese sollte mit    
+OL,10,Gm|glichst wenig Komponenten auskommen, 
+OL,11,Glediglich 2 ICs und ein paar           
+OL,12,G0805-Kleinteile. Die reinen            
+OL,13,GMaterialkosten (inkl. Pi Pico) liegen  
+OL,14,Gvielleicht bei der H{lfte dessen, was  
+OL,15,Gf}r einen SwinSID nano aufgerufen      
+OL,16,Gwird...                                
+OL,18,GDie Emulation selbst basiert auf einem 
+OL,19,Gleicht erweitertem reSID 0.16 und die  
+OL,20,GFeature-Liste sieht derzeit so aus:    
+OL,22,GDual 6581 und/oder 8580 Emulation, oder
+OL,23,G6581/8580- plus FM-Emulation Adressen  
 OL,24,D]FForum64.de RSS feed            (2/3) 
 FL,0,0,0,0,0,100
 PN,10503
 SC,0003
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GFr 27 Nov F20:22:09
+OL,0,         GFORUM64   GSa 28 Nov F05:09:01
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,3,GKann kompletten Bus mitschneiden oder  
-OL,4,Gauch im Bus eingreifen, jetzt br{uchte 
-OL,5,Gman noch coole Ideen hat auch 2 pmod   
-OL,6,Gf}r Erweiterungen, hab ich noch nicht  
-OL,7,Ggetestetn sollte aber gehen, k|nnte man
-OL,8,Gtaster,                                
+OL,3,Gf}r den 2. SID: $d400, $d420, $d500,   
+OL,4,G$d420 + $d500 gleichzeitig, $de00 oder 
+OL,5,G$df00 (auf dem C128 ist $d500 nicht    
+OL,6,Gm|glich), andere Adresse }ber externes 
+OL,7,GChip-Select Signal (z.B. auf einem U64 
+OL,8,Goder C64 Ultimate) optional:           
+OL,9,GErweiterungen f}r                      
 OL,24,D]FForum64.de RSS feed            (3/3) 
 FL,0,0,0,0,0,100

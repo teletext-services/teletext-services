@@ -3,26 +3,23 @@ PN,83201
 SC,0001
 PS,C280
 CT,15,T
-OL,0,      BANTENA 3 832Cjue 26 nov  20:35:38
-OL,1,M]DlaSexta   Viernes, 27 de noviembre   
-OL,3,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  G1/2
-OL,4, 06:00 GALERIA DEL COLECCIONISTA        
-OL,5,       (TELEVENTA)BTP ST                
-OL,6,F06:45 PAZY: QUE TE RECUERDEN COMO HAS  
-OL,7,      FVIVIDO (TELEVENTA)BTP ST         
-OL,8, 07:00 ARUSER$S PREVIO (OTROS)B+7 ST    
-OL,9,F09:00 ARUSER$S (OTROS)B+16 ST          
-OL,10, 11:00 AL ROJO VIVO (INFORMATIVO)B+16 ST
-OL,11,F14:20 LASEXTA NOTICIAS 1a EDICION      
-OL,12,      F(INFORMATIVO)BST                 
-OL,13, 15:10 LASEXTA DEPORTES (INFORMATIVO)BST
-OL,14,F15:20 LASEXTA METEO (INFORMATIVO)BST   
-OL,15, 15:30 ZAPEANDO (HUMOR)B+16 ST          
-OL,16,F17:00 MAS VALE TARDEB+16 ST            
-OL,17, 20:00 LASEXTA NOTICIAS 2a EDICION      
+OL,0,      BANTENA 3 832Cdom 29 nov  00:32:28
+OL,1,M]DlaSexta   Domingo, 29 de noviembre   
+OL,3,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  G1/3
+OL,6, 06:00 PAZY: QUE TE RECUERDEN COMO HAS  
+OL,7,       VIVIDO (TELEVENTA)BTP ST         
+OL,8,F06:10 EQUIPO DE INVESTIGACION          
+OL,9,      F(INVESTIGACION)B+12 ST ADF...C843
+OL,10, 06:30 EQUIPO DE INVESTIGACION          
+OL,11,       (INVESTIGACION)B+7 ST ADG....C844
+OL,12,F07:30 EQUIPO DE INVESTIGACION          
+OL,13,      F(INVESTIGACION)B+12 STF......C849
+OL,14, 08:30 ARUSER$S WEEKEND (OTROS)B+16 ST  
+OL,15,F10:45 EQUIPO DE INVESTIGACION          
+OL,16,      F(INVESTIGACION)B+7 ST AD         
+OL,17, 12:15 ESPECIAL LASEXTA NOTICIAS        
 OL,18,       (INFORMATIVO)BST                 
-OL,19,F21:00 LAS CLAVES DE XPLICAB+16 ST      
-OL,21,T,,,,,,,,,,,,,,,,,,,,,,,,G21:30 -> 832/2
+OL,21,T,,,,,,,,,,,,,,,,,,,,,,,,G14:00 -> 832/2
 OL,22,T
 OL,23,T
 OL,24,AMANANABSUBTI HOYCPROGRAMACIONFQUE PONEN
@@ -31,25 +28,46 @@ PN,83202
 SC,0002
 PS,C280
 CT,15,T
-OL,0,      BANTENA 3 832Cjue 26 nov  20:35:38
-OL,1,M]DlaSexta   Viernes, 27 de noviembre   
-OL,3,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  G2/2
-OL,4, 21:30 ESPECIAL LASEXTA XPLICA : CIERRE 
-OL,5,       DE CAMPANAB+16 ST                
-OL,6,F02:00 EQUIPO DE INVESTIGACION          
-OL,7,      F(INVESTIGACION)B+7 ST AD         
-OL,8, 02:30 EQUIPO DE INVESTIGACION          
-OL,9,       (INVESTIGACION)B+7 ST AD         
-OL,10,F03:00 LA CASA DE JUEGO DE POKERSTARS   
-OL,11,      F(JUEGO ONLINE)B+18 ST            
-OL,12, 03:40 MEGA CASINO LIVE EXPERIENCE      
-OL,13,       (JUEGO ONLINE)B+18 ST            
-OL,14,F04:00 SPORTIUM GAME SHOW (JUEGO ONLINE)
-OL,15,      B+18                              
-OL,16, 04:45 PAZY: QUE TE RECUERDEN COMO HAS  
-OL,17,       VIVIDO (TELEVENTA)BTP ST         
-OL,18,F05:00 GALERIA DEL COLECCIONISTA        
-OL,19,      F(TELEVENTA)BTP ST                
+OL,0,      BANTENA 3 832Cdom 29 nov  00:32:28
+OL,1,M]DlaSexta   Domingo, 29 de noviembre   
+OL,3,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  G2/3
+OL,6, 14:00 LASEXTA NOTICIAS FIN DE SEMANA   
+OL,7,       (INFORMATIVO)BST                 
+OL,8,F15:05 LASEXTA DEPORTES (INFORMATIVO)BST
+OL,9, 15:15 LASEXTA METEO (INFORMATIVO)BST   
+OL,10,F15:30 LA ROCA (MAGAZINE)B+12 ST        
+OL,11, 18:20 ESPECIAL ARV: OBJETIVO MONCLOA   
+OL,12,       PREVIO (INFORMATIVO)B+16 ST      
+OL,13,F21:20 ESPECIAL ARV: OBJETIVO MONCLOA   
+OL,14,      F(INFORMATIVO)B+16 ST             
+OL,15, 23:40 ESPECIAL ARV: OBJETIVO MONCLOA EL
+OL,16,       ANALISIS (INFORMATIVO)B+16 ST    
+OL,17,F01:30 EQUIPO DE INVESTIGACION          
+OL,18,      F(INVESTIGACION)B+16 ST AD        
+OL,21,T,,,,,,,,,,,,,,,,,,,,,,,,G02:00 -> 832/3
+OL,22,T
+OL,23,T
+OL,24,AMANANABSUBTI HOYCPROGRAMACIONFQUE PONEN
+FL,803,886,800,895,0,100
+PN,83203
+SC,0003
+PS,C280
+CT,15,T
+OL,0,      BANTENA 3 832Cdom 29 nov  00:32:29
+OL,1,M]DlaSexta   Lunes, 30 de noviembre     
+OL,3,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  G3/3
+OL,6, 02:00 EQUIPO DE INVESTIGACION          
+OL,7,       (INVESTIGACION)B+16 ST AD        
+OL,8,F02:30 LA CASA DE JUEGO DE POKERSTARS   
+OL,9,      F(JUEGO ONLINE)B+18 ST            
+OL,10, 03:10 MEGA CASINO LIVE EXPERIENCE      
+OL,11,       (JUEGO ONLINE)B+18 ST            
+OL,12,F03:30 SPORTIUM GAME SHOW (JUEGO ONLINE)
+OL,13,      B+18                              
+OL,14, 04:10 PAZY: QUE TE RECUERDEN COMO HAS  
+OL,15,       VIVIDO (TELEVENTA)BTP ST         
+OL,16,F04:30 GALERIA DEL COLECCIONISTA        
+OL,17,      F(TELEVENTA)BTP ST                
 OL,21,T,,,,,,,,,,,,,,,,,,,,,,,,G06:00 -> 833  
 OL,22,T
 OL,23,T

@@ -3,22 +3,23 @@ PN,21300
 SC,0000
 PS,8208
 CT,15,T
-OL,0,       G213FORF1   GFr 27.11.26 22:10:01
+OL,0,       G213FORF1   GSa 28.11.26 08:00:32
 OL,1,A]G                             Fu~ball 
 OL,2,A]GSPORT  ]A  ADMIRAL 2.Liga, 14.Runde \
 OL,3,Q#########G                             
-OL,4,CFreitag, 20.30h                        
-OL,5,FInnsbruck     - Vienna       A0:0F(0:0)
-OL,6, F(live in ORF Sport+)                  
-OL,8,CSamstag                                
-OL,9,GVoitsberg     - Young VioletsG15.30h   
-OL,10,GAdmira        - Liefering    G15.30h   
-OL,11,GBregenz       - A.Salzburg   G15.30h   
-OL,12,GAmstetten     - St.P|lten    G15.30h   
-OL,13,GRapid II      - Kapfenberg   G15.30h   
-OL,14,GBW Linz       - Sturm II     G17.30h   
-OL,16,CSonntag                                
-OL,17,GWels          - FAC Wien     G10.30h   
+OL,4,CSamstag, 15.30h                        
+OL,5,FVoitsberg     - Young VioletsF-:- (-:-)
+OL,6,FAdmira        - Liefering    F-:- (-:-)
+OL,7,FBregenz       - A.Salzburg   F-:- (-:-)
+OL,8,FAmstetten     - St.P|lten    F-:- (-:-)
+OL,9,FRapid II      - Kapfenberg   F-:- (-:-)
+OL,10,C17.30h                                 
+OL,11,FBW Linz       - Sturm II     F-:- (-:-)
+OL,13,CSonntag                                
+OL,14,GWels          - FAC Wien     G10.30h   
+OL,16,CFreitag                                
+OL,17,FInnsbruck     - Vienna       F0:1 (0:0)
+OL,18, Soukouna 85.                           
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100

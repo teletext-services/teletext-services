@@ -3,95 +3,105 @@ PN,73501
 SC,0001
 PS,C300
 CT,8,T
-OL,0,       G735  RSI LA 1  27.11.26 23:01:41
-OL,1,A]GRSI   ]@LA2       SABATO 28 novembre 
+OL,0,       G735  RSI LA 1  28.11.26 21:56:06
+OL,1,A]GRSI   ]@LA2     DOMENICA 29 novembre 
 OL,2,G                                   1/4 
 OL,3, G05:00  GTG Notte                      
-OL,4, F05:20  FMeteoCST                      
-OL,5, G05:35  GCalcio: Conference League CST 
-OL,6,         G2026/2027                     
-OL,7,         GAjax - Thun                   
-OL,8, F07:15  FA tutto hockey                
-OL,9, G07:35  GLa Storia del RegionaleCST    
-OL,10, F08:05  FLa Storia del RegionaleCST    
-OL,11, G08:30  GLa Storia del RegionaleCST    
-OL,12, F09:00  FCaccia al ladroCSTCI/II       
-OL,13, G10:45  GMotomondiale 2026CSTCI/II     
-OL,14,         GGran Premio di Valencia       
-OL,15, F11:45  FMercati d'EuropaCST           
-OL,16,         FPalermo - Ballar|             
-OL,17, G12:40  GMotomondiale 2026CSTCI/II     
-OL,18,         GGran Premio di Valencia       
-OL,19, F13:05  FBiathlon: Coppa del  CSTCI/II 
-OL,20,         FMondo 2026/2027               
-OL,21,         FStaffetta mista singola       
+OL,4, F05:10  FMeteoCST                      
+OL,5, G05:15  GIl QuotidianoCST              
+OL,6, F05:25  Fneo.CST                       
+OL,7, G05:50  GCalcio: Super League 2026/CST 
+OL,8,         G2027                          
+OL,9,         GServette - Losanna            
+OL,10, F07:10  FA tutto hockey                
+OL,11, G07:20  GLa Storia del RegionaleCST    
+OL,12, F07:50  FLa Storia del RegionaleCST    
+OL,13, G08:20  GLa Storia del RegionaleCST    
+OL,14, F08:45  FAutomobilismo: Formula UnoCST 
+OL,15,         F2026                          
+OL,16,         FGran Premio del Qatar         
+OL,17, G09:55  GSci di fondo: Coppa  CSTCI/II 
+OL,18,         Gdel Mondo 2026/2027           
+OL,19,         G20km maschile partenza in     
+OL,20,         Gmassa                         
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
 PN,73502
 SC,0002
 PS,C300
 CT,8,T
-OL,0,       G735  RSI LA 1  27.11.26 23:01:41
-OL,1,A]GRSI   ]@LA2       SABATO 28 novembre 
+OL,0,       G735  RSI LA 1  28.11.26 21:56:06
+OL,1,A]GRSI   ]@LA2     DOMENICA 29 novembre 
 OL,2,G                                   2/4 
-OL,3, G13:50  GMotomondiale 2026CSTCI/II     
-OL,4,         GGran Premio di Valencia       
-OL,5, F14:30  FIl prima e dopo sport         
-OL,6, G14:55  GMotomondiale 2026CSTCI/II     
-OL,7,         GGran Premio di Valencia       
-OL,8, F15:30  FSci alpino: Coppa delCSTCI/II 
-OL,9,         FMondo 2026/2027               
-OL,10,         FSlalom gigante femminile      
-OL,11, G16:30  GMotomondiale 2026             
-OL,12,         GGran Premio di Valencia       
-OL,13, F17:05  FBiathlon: Coppa del Mondo CST 
-OL,14,         F2026/2027                     
-OL,15,         FStaffetta mista               
-OL,16, G18:25  GSci alpino: Coppa delCSTCI/II 
-OL,17,         GMondo 2026/2027               
-OL,18,         GSlalom gigante femminile      
-OL,19, F19:25  FIl prima e dopo sport         
+OL,3, F10:55  FMotomondiale 2026CSTCI/II     
+OL,4,         FGran Premio di Valencia       
+OL,5, G11:50  GSci di fondo: Coppa  CSTCI/II 
+OL,6,         Gdel Mondo 2026/2027           
+OL,7,         G20km femminile partenza in    
+OL,8,         Gmassa                         
+OL,9, F12:10  FMotomondiale 2026CSTCI/II     
+OL,10,         FGran Premio di Valencia       
+OL,11, G13:05  GSci di fondo: Coppa del   CST 
+OL,12,         GMondo 2026/2027               
+OL,13,         G20km femminile partenza in    
+OL,14,         Gmassa                         
+OL,15, F13:50  FMotomondiale 2026CSTCI/II     
+OL,16,         FGran Premio di Valencia       
+OL,17, G15:15  GGocce di vitaCST              
+OL,18, F16:10  FCalcio: La partita            
+OL,19,         FLucerna - Lugano              
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
 PN,73503
 SC,0003
 PS,C300
 CT,8,T
-OL,0,       G735  RSI LA 1  27.11.26 23:01:41
-OL,1,A]GRSI   ]@LA2       SABATO 28 novembre 
+OL,0,       G735  RSI LA 1  28.11.26 21:56:06
+OL,1,A]GRSI   ]@LA2     DOMENICA 29 novembre 
 OL,2,G                                   3/4 
-OL,3, G19:40  GSci alpino: Coppa delCSTCI/II 
+OL,3, G16:25  GSci alpino: Coppa delCSTCI/II 
 OL,4,         GMondo 2026/2027               
-OL,5,         GSuper G maschile              
-OL,6, F21:05  FCalcio: Super League CSTCI/II 
-OL,7,         F2026/2027                     
-OL,8,         FServette - Losanna            
-OL,9, G22:30  GSportsera                     
-OL,10, F23:00  FA tutto hockey                
-OL,11, G23:20  GAutomobilismo: Formula Uno    
-OL,12,         G2026                          
-OL,13,         GGran Premio del Qatar         
-OL,14, F00:30  FMinisguardCST                 
-OL,15, G00:40  GSportsera                     
-OL,16, F01:10  FA tutto hockey                
-OL,17, G01:20  GMotomondiale 2026CST          
-OL,18,         GGran Premio di Valencia       
-OL,19, F01:50  FMotomondiale 2026CST          
-OL,20,         FGran Premio di Valencia       
+OL,5,         GSlalom femminile              
+OL,6, F16:55  FAutomobilismo:       CSTCI/II 
+OL,7,         FFormula Uno 2026              
+OL,8,         FGran Premio del Qatar         
+OL,9, G19:00  GLa domenica sportivaCST       
+OL,10,         GPrima parte                   
+OL,11, F19:25  FSci alpino: Coppa delCSTCI/II 
+OL,12,         FMondo 2026/2027               
+OL,13,         FSlalom femminile              
+OL,14, G20:25  GLa domenica sportivaCST       
+OL,15,         GSeconda parte                 
+OL,16, F20:55  FSci alpino: Coppa delCSTCI/II 
+OL,17,         FMondo 2026/2027               
+OL,18,         FSlalom gigante maschile       
+OL,19, G22:00  GA tutto hockey                
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
 PN,73504
 SC,0004
 PS,C300
 CT,8,T
-OL,0,       G735  RSI LA 1  27.11.26 23:01:41
-OL,1,A]GRSI   ]@LA2       SABATO 28 novembre 
+OL,0,       G735  RSI LA 1  28.11.26 21:56:06
+OL,1,A]GRSI   ]@LA2     DOMENICA 29 novembre 
 OL,2,G                                   4/4 
-OL,3, G02:45  GSci alpino: Coppa del     CST 
-OL,4,         GMondo 2026/2027               
-OL,5,         GSuper G maschile              
-OL,6, F04:10  FBiathlon: Coppa del Mondo CST 
-OL,7,         F2026/2027                     
-OL,8,         FStaffetta mista singola       
+OL,3, F22:10  FBasket: Pre Qualificazioni    
+OL,4,         FEuropei 2029                  
+OL,5,         FGran Bretagna - Svizzera      
+OL,6, G23:55  GA tutto hockey                
+OL,7, F00:15  FLa domenica sportivaCST       
+OL,8,         FPrima parte                   
+OL,9, G00:35  GLa domenica sportivaCST       
+OL,10,         GSeconda parte                 
+OL,11, F00:55  FAutomobilismo: Formula UnoCST 
+OL,12,         F2026                          
+OL,13,         FGran Premio del Qatar         
+OL,14, G03:05  GMotomondiale 2026CST          
+OL,15,         GGran Premio di Valencia       
+OL,16, F04:05  FSci alpino: Coppa del     CST 
+OL,17,         FMondo 2026/2027               
+OL,18,         FSlalom gigante maschile       
+OL,19, G04:40  GTG Notte                      
+OL,20, F04:50  FMeteoCST                      
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100

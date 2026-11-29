@@ -3,23 +3,24 @@ PN,21901
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G219FORF1   GFr 27.11.26 22:10:14
+OL,0,       G219FORF1   GSa 28.11.26 08:10:06
 OL,1,A]G                             Fu~ball 
 OL,2,A]GSPORT  ]A      Frankreich, 12.Runde \
 OL,3,Q#########G                        1/2  
-OL,4,CFreitag, 20.45h                        
-OL,5,FBrest         - Paris FC     A1:0F(1:0)
-OL,6, Zogbe 21.                              
-OL,8,CSamstag                                
-OL,9,GAngers        - Lens         G17.15h   
-OL,10,GParis SG      - Lorient      G20.45h   
-OL,11,GLe Mans       - Lille        G20.45h   
-OL,12,GNizza         - Troyes       G20.45h   
-OL,13,GLe Havre      - Strasbourg   G20.45h   
-OL,15,CSonntag                                
-OL,16,GAuxerre       - Marseille    G15.00h   
-OL,17,GToulouse      - Rennes       G17.15h   
-OL,18,GLyon          - Monaco       G20.45h   
+OL,4,CSamstag, 17.15h                        
+OL,5,FAngers        - Lens         F-:- (-:-)
+OL,6,C20.45h                                 
+OL,7,FParis SG      - Lorient      F-:- (-:-)
+OL,8,FLe Mans       - Lille        F-:- (-:-)
+OL,9,FNizza         - Troyes       F-:- (-:-)
+OL,10,FLe Havre      - Strasbourg   F-:- (-:-)
+OL,12,CSonntag                                
+OL,13,GAuxerre       - Marseille    G15.00h   
+OL,14,GToulouse      - Rennes       G17.15h   
+OL,15,GLyon          - Monaco       G20.45h   
+OL,17,CFreitag                                
+OL,18,FBrest         - Paris FC     F1:0 (1:0)
+OL,19, Zogbe 21.                              
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -27,9 +28,9 @@ PN,21902
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G219FORF1   GFr 27.11.26 22:10:14
+OL,0,       G219FORF1   GSa 28.11.26 08:10:06
 OL,1,A]G                             Fu~ball 
-OL,2,A]GSPORT  ]ELIVE! AFrankreich, Tabelle \
+OL,2,A]GSPORT  ]A      AFrankreich, Tabelle \
 OL,3,Q#########G                        2/2  
 OL,4,G 1 Paris SG        11  8  2  1 25:12 26
 OL,5,G 2 Paris FC        12  7  2  3 21:11 23

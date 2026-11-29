@@ -1,13 +1,46 @@
 DE,WDR-TEXT 648
-PN,64800
-SC,0000
-PS,8208
+PN,64801
+SC,0001
+PS,C200
 CT,15,T
-OL,0,     G648 WDR Text GSa 28.11.26 03:46:44
+OL,0,     G648 WDR Text GSa 28.11.26 19:36:45
 OL,1,]D]        G]               @]    CSPORT
 OL,2,]D]GWDR     ]DLive-Ticker    ]          
 OL,3,]T5D     Fu~ball: 2. Bundesliga/M  
-OL,5,CHertha BSC : Karlsruhe             -:- 
+OL,5,CHertha BSC : Karlsruhe        4:0 (1:0)
+OL,7,CTore:                                  
+OL,8, 1:0 Brekalo (41.) 2:0 Gr nning (50.)   
+OL,9, 3:0 Gr nning (57.) 4:0 Brekalo (64.)   
+OL,11,CStrafen:                               
+OL,12,S|GHeliton (29.) S|GCiveja (38.)        
+OL,13,S|GBergh (61.) S|GEichinger (89.)       
+OL,15,CZuschauer: G55.369                     
+OL,17,CSR: GKonrad Viktor Moritz Oldhafer     
 OL,23,]D600 < ]bersicht      Live-Ticker > 649
-OL,24,A]G- 647B]G+ 649  \                     
+OL,24,A]G- 647B]G+ 649  \               G(1/2)
+FL,647,649,0,0,0,100
+PN,64802
+SC,0002
+PS,C200
+CT,15,T
+OL,0,     G648 WDR Text GSa 28.11.26 19:36:45
+OL,1,]D]        G]               @]    CSPORT
+OL,2,]D]GWDR     ]DLive-Ticker    ]          
+OL,3,]T5D     Fu~ball: 2. Bundesliga/M  
+OL,5,CHertha BSC : Karlsruhe        4:0 (1:0)
+OL,7,CAustellungen:                          
+OL,9,CHertha BSC                             
+OL,10, Gersbeck Pedersen (75. Zeefuik) Kolbe  
+OL,11, Gechter Eitschberger Sessa             
+OL,12, Seguin (82. Klemens) Brekalo           
+OL,13,  orsteinsson (67. Telib)               
+OL,14, Adewumi (67. Alfa-Ruprecht)            
+OL,15, Gr nning (67. Nilsson)                 
+OL,16,CKarlsruhe                              
+OL,17, Bernat Tremoulet (4. Heliton) Franke   
+OL,18, Scholl Ofli (61. Bergh) V{{n{nen       
+OL,19, Pinto Pedrosa Civeja (61. Eichinger)   
+OL,20, Wiethaup (61. Zor) Wanitzek Fukuda     
+OL,23,]D600 < ]bersicht      Live-Ticker > 649
+OL,24,A]G- 647B]G+ 649  \               G(2/2)
 FL,647,649,0,0,0,100

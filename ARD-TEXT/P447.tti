@@ -1,31 +1,61 @@
 DE,ARD-TEXT 447
-PN,44700
-SC,0000
-PS,8208
+PN,44701
+SC,0001
+PS,C200
 CT,15,T
-OL,0,      BARD-TEXT 447CFre 27 Nov  19:37:20
+OL,0,      BARD-TEXT 447CSam 28 Nov  14:14:42
 OL,1,VppppppppTpppppppppppppppppppppppppppppp
-OL,2,VD]GFEinschaltquoten 26.11.2026 
+OL,2,VD]GFEinschaltquoten 27.11.2026 
 OL,3,V########T##############################
 OL,4,CNachmittag                    Mio.   % 
 OL,5,G                                       
-OL,6,F13:01GTagesschau             0,38  6,5 
-OL,7,F14:00GTagesschau             0,46  7,3 
-OL,8,F14:10GRote Rosen             0,53  7,7 
-OL,9,F15:00GTagesschau             0,56  7,8 
-OL,10,F15:10GSturm der Liebe        0,66  8,3 
-OL,11,F16:14GSportschau:                      
-OL,12,G      Biathlon-Weltcup       1,74 16,8 
-OL,13,F18:00GWer wei~ denn sowas?   2,77 19,3 
-OL,14,F18:50GIn aller Freundschaft -          
-OL,15,G      Die jungen [rzte       1,85 10,5 
-OL,16,F19:45GWissen vor acht -                
-OL,17,G      Mensch                 1,28  6,9 
-OL,18,F19:50GWetter vor acht        1,35  7,1 
-OL,19,F19:55GWirtschaft vor acht    1,81  9,2 
+OL,6,F14:23GSportschau                       
+OL,7,G      Langlauf-Weltcup:                
+OL,8,G      10 km Intervall Herren 0,74  9,7 
+OL,9,F14:30GEiskunstlauf Grand               
+OL,10,G      Prix: Kurzrogramme der           
+OL,11,G      Paare und der Frauen   0,77  9,6 
+OL,12,F14:58GTagesschau             0,86 10,1 
+OL,13,F15:03GBob-Weltcup: Monobob   0,86  9,9 
+OL,14,F15:15GSkeleton-Weltcup                 
+OL,15,G      1. und 2.Lauf M{nner   0,97 11,1 
+OL,16,F15:30GWeltcup nordische Kombi-         
+OL,17,G      nation:Springen M{nner 1,07 11,9 
+OL,18,F15:36GWeltcup nordische Kombi-         
+OL,19,G      nation: 7,5 km Lauf    1,10 12,1 
 OL,20,G                                       
 OL,21,GAGF/GfK; Marktstandard Bewegtbild      
 OL,22,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,23,F440G<<                      Abend >F448
+OL,23,F440G<<           1/2             mehr >
+OL,24,AStartseite   BSport    CWetter   FB|rse
+FL,100,200,171,710,0,100
+PN,44702
+SC,0002
+PS,C200
+CT,15,T
+OL,0,      BARD-TEXT 447CSam 28 Nov  14:14:42
+OL,1,VppppppppTpppppppppppppppppppppppppppppp
+OL,2,VD]GFEinschaltquoten 27.11.2026 
+OL,3,V########T##############################
+OL,4,CNachmittag                    Mio.   % 
+OL,5,G                                       
+OL,6,F16:00GTagesschau             1,30 13,9 
+OL,7,F16:15GSportschau                       
+OL,8,G      Biathlon-Weltcup:                
+OL,9,G      15 km Einzel Frauen    2,21 20,2 
+OL,10,F18:00GWer wei~ denn sowas?   2,83 19,7 
+OL,11,F18:50GQuizduell-Olymp        2,06 12,3 
+OL,12,F19:45GSportschau vor acht    1,60  8,8 
+OL,13,F19:50GWetter vor acht        1,88 10,2 
+OL,14,F19:55GWirtschaft vor acht    2,22 11,7 
+OL,15,G                                       
+OL,16,G                                       
+OL,17,G                                       
+OL,18,G                                       
+OL,19,G                                       
+OL,20,G                                       
+OL,21,GAGF/GfK; Marktstandard Bewegtbild      
+OL,22,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,23,F440G<<           2/2        Abend >F448
 OL,24,AStartseite   BSport    CWetter   FB|rse
 FL,100,200,171,710,0,100

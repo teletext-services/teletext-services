@@ -3,67 +3,36 @@ PN,11301
 SC,0001
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GFr 27 Nov F20:22:50
+OL,0,         GFORUM64   GSa 28 Nov F05:21:35
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,2,ESourceCode TopDesk128 (Disassembly)    
-OL,4,CAntwort:  Bdarkvision                  
-OL,5,CComments: B52                          
+OL,2,EBallerspiel Tutorial                   
+OL,4,CAntwort:  BivettaB                     
+OL,5,CComments: B11                          
 OL,6,F                                       
 OL,7,F( )                                    
-OL,9,FDu must Dich damit nbicht weiter       
-OL,10,Fbesch{ftigen, wie gesagt hatte ich da  
-OL,11,Fauch mit dem originalen TD128          
-OL,12,F"Wechselprobleme"... das Untersuche ich
-OL,13,Fwenn ich mit der Code-Abspaltung durch 
-OL,14,Fbin. War damals schon so das man       
-OL,15,FTD-Ordner und NativeDir nicht mischen  
-OL,17,CErster Beitrag:                        
-OL,19,GWork in progress... disassemblierter   
-OL,20,GSourceCode zu TopDesk128.              
-OL,22,GWarum?                                 
-OL,24,D]FForum64.de RSS feed            (1/3) 
+OL,9,FJa sicher , aber ob die qualit{t stimmt
+OL,10,Fwird man sehen ? Oder 100 x eine Kopie 
+OL,11,Feines Klassikers usw...                
+OL,13,CErster Beitrag:                        
+OL,15,GC64 Ballerspiel Entwicklungs Kurs      
+OL,17,GWie man ein vertikales Ballerspiel mit 
+OL,18,GScrolling, Score, Spritemultiplexer ,  
+OL,19,GSprites, Animationen, Sound usw..      
+OL,21,GSchritt f}r Schritt baut.              
+OL,23,GOscar 64 C Compiler n|tig.             
+OL,24,D]FForum64.de RSS feed            (1/2) 
 FL,0,0,0,0,0,100
 PN,11302
 SC,0002
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GFr 27 Nov F20:22:50
+OL,0,         GFORUM64   GSa 28 Nov F05:21:35
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,3,GMegaPatch wird aktuell ohne DeskTop    
-OL,4,Ginstalliert.                           
-OL,6,GF}r MegaPatch64 k|nnte DTopDesk64      
-OL,7,Gverwendet werden, f}r MegaPatch128     
-OL,8,Gexistiert aktuell aber keine Option, da
-OL,9,Gdie aktuell verwendete Patch-Version   
-OL,10,Gvon TopDesk128 zu viele Fehler enth{lt.
-OL,12,GDas PDF ist ein erster Zwischenstand,  
-OL,13,Gdas Ergebnis ist noch offen (Fix f}r   
-OL,14,GTD128 oder DT128). Basis ist           
-OL,15,GTopDesk128de von hier . Sollte eine    
-OL,16,Gsp{tere Version besser geeignet sein,  
-OL,17,Gkann ich das problemlos korrigieren.   
-OL,19,GAktuell erstellt der SourceCode f}r    
-OL,20,GMegaAssembler5 eine 1:1-Kopie von      
-OL,21,GTopDesk128 281221.                     
-OL,23,GOhne einen C128 kann ich nicht alle    
-OL,24,D]FForum64.de RSS feed            (2/3) 
-FL,0,0,0,0,0,100
-PN,11303
-SC,0003
-PS,C200
-CT,15,T
-OL,0,         GFORUM64   GFr 27 Nov F20:22:50
-OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,3,GFehler oder Funktionen testen. Sollte  
-OL,4,Gich das Projekt fortsetzen, dann nur   
-OL,5,Gmit der Mithilfe der Community.        
-OL,7,GEinige Fehler kann ich aktuell unter   
-OL,8,GVICE simulieren , aber ohne C128+SD2IEC
-OL,9,Gbleiben die Fehler eine Vermutung. (z. 
-OL,10,GB. Crash nach Wechsel von DiskImage und
-OL,11,GDateiCopy bei mehr als zwei Dateien    
-OL,12,G...)                                   
-OL,14,GAndere Fehler (aus TopDesk64) hatte ich
-OL,15,Gja hier schon                          
-OL,24,D]FForum64.de RSS feed            (3/3) 
+OL,3,Gim Path muss ein Eintrag auf den Oscar 
+OL,4,GOrdner gemacht werden. Und zwar auf den
+OL,5,GOrdner in dem BIN und Include Ordner   
+OL,6,Gliegen !!! Nicht auf die Oscar.exe (!) 
+OL,8,GDer Rest steht im PDF und die einzelnen
+OL,9,GLektionen sind als .c Datei abgelegt.  
+OL,24,D]FForum64.de RSS feed            (2/2) 
 FL,0,0,0,0,0,100

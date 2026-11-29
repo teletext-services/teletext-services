@@ -1,13 +1,45 @@
 DE,WDR-TEXT 660
-PN,66000
-SC,0000
-PS,8208
+PN,66001
+SC,0001
+PS,C200
 CT,15,T
-OL,0,     G660 WDR Text GSa 28.11.26 03:47:08
+OL,0,     G660 WDR Text GSa 28.11.26 19:55:38
 OL,1,]D]        G]               @]    CSPORT
 OL,2,]D]GWDR     ]DLive-Ticker    ]          
 OL,3,]T5D     Fu~ball: 3. Liga          
-OL,5,CPr. M}nster : Verl                 -:- 
+OL,5,CPr. M}nster : Verl            0:0 (0:0)
+OL,7,CTore:                                  
+OL,9,CStrafen:                               
+OL,10,S|GOtto (4.) S|GHigl (7.)               
+OL,11,S|GKijewski (77.)                       
+OL,13,CZuschauer: G12.771                     
+OL,15,CSR: GLeonidas Exuzidis                 
 OL,23,]D600 < ]bersicht      Live-Ticker > 661
-OL,24,A]G- 659B]G+ 661  \                     
+OL,24,A]G- 659B]G+ 661  \               G(1/2)
+FL,659,661,0,0,0,100
+PN,66002
+SC,0002
+PS,C200
+CT,15,T
+OL,0,     G660 WDR Text GSa 28.11.26 19:55:38
+OL,1,]D]        G]               @]    CSPORT
+OL,2,]D]GWDR     ]DLive-Ticker    ]          
+OL,3,]T5D     Fu~ball: 3. Liga          
+OL,5,CPr. M}nster : Verl            0:0 (0:0)
+OL,7,CAustellungen:                          
+OL,9,CPr. M}nster                            
+OL,10, Harsman Koulis Zeller Paetow           
+OL,11, Bolay (60. Schulz) Maier R|sch         
+OL,12, Adeh (60. Varelmann)                   
+OL,13, Demirhan (71. Johansson)               
+OL,14, Higl (83. Schulz)                      
+OL,15, Makridis (71. Ndikom)                  
+OL,16,CVerl                                   
+OL,17, Schlieck Kijewski Seidel Lehmann       
+OL,18, Berner Waidner                         
+OL,19, Farouk (90. Yalc nkaya) Otto           
+OL,20, Rabihic (90. F ti) Heike (85. Japaur)  
+OL,21, Leipold (78. Kaube)                    
+OL,23,]D600 < ]bersicht      Live-Ticker > 661
+OL,24,A]G- 659B]G+ 661  \               G(2/2)
 FL,659,661,0,0,0,100

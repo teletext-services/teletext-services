@@ -1,13 +1,61 @@
 DE,WDR-TEXT 662
-PN,66200
-SC,0000
-PS,8208
+PN,66201
+SC,0001
+PS,C200
 CT,15,T
-OL,0,     G662 WDR Text GSa 28.11.26 03:47:12
+OL,0,     G662 WDR Text GSa 28.11.26 19:59:06
 OL,1,]D]        G]               @]    CSPORT
 OL,2,]D]GWDR     ]DLive-Ticker    ]          
 OL,3,]T5D     Fu~ball: 3. Liga          
-OL,5,CSV Waldhof : VfB II                -:- 
+OL,5,CSV Waldhof : VfB II           1:1 (1:0)
+OL,7,CTore:                                  
+OL,8, 1:0 Boyd (32.) 1:1 van der Leij (73.)  
+OL,10,CStrafen:                               
+OL,11,S|GMalanga (28.) S|GMasanka Bungi (29.) 
+OL,12,S|GBoyd (45.) S|GThill (70.)            
+OL,13,S|Q|GThill (75.) S|GRui Mota (75.)      
+OL,14,S|GBujupi (77.) S|GR|lke (82.)          
+OL,15,S|Gvan der Leij (85.)                   
+OL,17,CZuschauer: G8.090                      
+OL,19,CSR: GFranziska Wildfeuer               
 OL,23,]D600 < ]bersicht      Live-Ticker > 663
-OL,24,A]G- 661B]G+ 663  \                     
+OL,24,A]G- 661B]G+ 663  \               G(1/3)
+FL,661,663,0,0,0,100
+PN,66202
+SC,0002
+PS,C200
+CT,15,T
+OL,0,     G662 WDR Text GSa 28.11.26 19:59:06
+OL,1,]D]        G]               @]    CSPORT
+OL,2,]D]GWDR     ]DLive-Ticker    ]          
+OL,3,]T5D     Fu~ball: 3. Liga          
+OL,5,CSV Waldhof : VfB II           1:1 (1:0)
+OL,7,CAustellungen:                          
+OL,9,CSV Waldhof                             
+OL,10, Nijhuis Okeke                          
+OL,11, Kammerknecht (81. Sechelmann) Polte    
+OL,12, Kl}nter Thalhammer Rieckmann Thill     
+OL,13, Bierschenk (81. Masca)                 
+OL,14, Goncalo Greg rio (56. Keumo)           
+OL,15, Boyd (66. Ulbricht)                    
+OL,16,CVfB II                                 
+OL,17, von der Felsen                         
+OL,18, Masanka Bungi (46. Herwerth)           
+OL,19, Zagadou (66. Yigit) Groi~              
+OL,20, Janji  (46. Bujupi) Stange Sessa       
+OL,21, Sauer (46. Diehl) Malanga (76. R|lke)  
+OL,23,]D600 < ]bersicht      Live-Ticker > 663
+OL,24,A]G- 661B]G+ 663  \               G(2/3)
+FL,661,663,0,0,0,100
+PN,66203
+SC,0003
+PS,C200
+CT,15,T
+OL,0,     G662 WDR Text GSa 28.11.26 19:59:06
+OL,1,]D]        G]               @]    CSPORT
+OL,2,]D]GWDR     ]DLive-Ticker    ]          
+OL,3,]T5D     Fu~ball: 3. Liga          
+OL,5, Penna van der Leij                     
+OL,23,]D600 < ]bersicht      Live-Ticker > 663
+OL,24,A]G- 661B]G+ 663  \               G(3/3)
 FL,661,663,0,0,0,100

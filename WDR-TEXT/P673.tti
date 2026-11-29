@@ -1,13 +1,48 @@
 DE,WDR-TEXT 673
-PN,67300
-SC,0000
-PS,8208
+PN,67301
+SC,0001
+PS,C200
 CT,15,T
-OL,0,     G673 WDR Text GSa 28.11.26 03:47:10
+OL,0,     G673 WDR Text GSa 28.11.26 20:16:29
 OL,1,]D]        G]               @]    CSPORT
 OL,2,]D]GWDR     ]DSpezial-Ticker ]          
 OL,3,]T5D     Fu~ball Live-Ticker       
-OL,5,CW}rzburg : D}sseldorf              -:- 
+OL,5,CW}rzburg : D}sseldorf         3:2 (2:1)
+OL,7,CTore:                                  
+OL,8, 1:0 Kiefersauer (17.)                  
+OL,9, 1:1 Gerezgiher (25.) 2:1 Omore (37.)   
+OL,10, 3:1 Kraus (51.) 3:2 Wekesser (90.)     
+OL,12,CStrafen:                               
+OL,13,S|GMuteba (47.) S|GBouchama (56.)       
+OL,14,S|GEmbaye (60.) S|GHendrix (67.)        
+OL,16,CSR: GTimon Oliver Schulz               
+OL,22,CW}rzburg : D}sseldorf         3:2 (2:1)
 OL,23,]D600 < ]bersicht              weiter >>
-OL,24,A]G- 672B]G+ 674  \                     
+OL,24,A]G- 672B]G+ 674  \               G(1/2)
+FL,672,674,0,0,0,100
+PN,67302
+SC,0002
+PS,C200
+CT,15,T
+OL,0,     G673 WDR Text GSa 28.11.26 20:16:29
+OL,1,]D]        G]               @]    CSPORT
+OL,2,]D]GWDR     ]DSpezial-Ticker ]          
+OL,3,]T5D     Fu~ball Live-Ticker       
+OL,6,CAustellungen:                          
+OL,8,CW}rzburg                               
+OL,9, Rajkova i  Abrangao Breunig H{gele     
+OL,10, Omore Embaye (75. Ochs)                
+OL,11, Kiefersauer (87. Kastanaras)           
+OL,12, Kraus (75. Meisel)                     
+OL,13, Franji  (90. De Medina)                
+OL,14, Muteba (75. Hemmerich) Bonga           
+OL,15,CD}sseldorf                             
+OL,16, Rie~ Risch (58. Wekesser) Oberdorf     
+OL,17, Bornschein van der Sloot               
+OL,18, Hendrix (83. Arden)                    
+OL,19, M}ller (58. Schleusener)               
+OL,20, Eixler (69. Slimani) Bouchama          
+OL,21, Gerezgiher Hottmann                    
+OL,23,]D600 < ]bersicht              weiter >>
+OL,24,A]G- 672B]G+ 674  \               G(2/2)
 FL,672,674,0,0,0,100

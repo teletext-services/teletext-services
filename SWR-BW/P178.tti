@@ -3,28 +3,25 @@ PN,17801
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   Sa, 28.11.26G00:45:10
+OL,0,       BSWR BW C   Sa, 28.11.26G07:04:48
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GFEINSTAUB BW (PM10) P5      
 OL,3,T#########"######################"######
-OL,4, F                 28.11.2026 00:00 Uhr 
+OL,4, F                 28.11.2026 06:00 Uhr 
 OL,5,                                 7 Tage 
 OL,6, Station/Tag         25.  26.  27.  Max 
 OL,7, ---------------------------------------
-OL,8,FAalen               --   --   --   36  
-OL,9,   28                                   
-OL,10, Baden-Baden         --   --   --    21 
-OL,11,FBernhausen          --   --   --   30  
-OL,12,   24                                   
-OL,13, Biberach            --   --   --   23  
-OL,14,   22                                   
-OL,15,FEggenstein          --   --   --   23  
-OL,16,   23                                   
-OL,17, Friedrichshafen     --   --   --   21  
-OL,18,   27                                   
-OL,19,FFreiburg            --   --   --   30  
-OL,20,   25                                   
-OL,21, Heidelberg          --   --   --   24  
+OL,8,FAalen               27   27   36    36 
+OL,9, Baden-Baden         --   --   --    24 
+OL,10,FBernhausen          21   24   30    30 
+OL,11, Biberach            13   22   23    23 
+OL,12,FEggenstein          12   23   23    23 
+OL,13, Friedrichshafen     15   27   21    27 
+OL,14,FFreiburg            18   25   30    30 
+OL,15, Heidelberg          17   28   24    28 
+OL,16,FG{rtringen          12   17   21    21 
+OL,17, Heilbronn           14   24   24    24 
+OL,18,FKA-Nordwest         13   24   24    24 
 OL,22,D]GTagesmittel Mikrogr./Kubikmeter Luft 
 OL,23,D]      Gohne Gew{hr / LUBW Karlsruhe >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
@@ -33,28 +30,24 @@ PN,17802
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   Sa, 28.11.26G00:45:10
+OL,0,       BSWR BW C   Sa, 28.11.26G07:04:48
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GFEINSTAUB BW (PM10) P5      
 OL,3,T#########"######################"######
-OL,4, F                 28.11.2026 00:00 Uhr 
+OL,4, F                 28.11.2026 06:00 Uhr 
 OL,5,                                 7 Tage 
 OL,6, Station/Tag         25.  26.  27.  Max 
 OL,7, ---------------------------------------
-OL,8,FKonstanz            --   --   --   22  
-OL,9,   28                                   
-OL,10, Kehl                --   --   --   27  
-OL,11,   25                                   
-OL,12,FLudwigsburg         --   --   --   27  
-OL,13,   25                                   
-OL,14, Mannheim-Nord       --   --   --   21  
-OL,15,   21                                   
-OL,16,FNeuenburg           --   --   --   33  
-OL,17,   25                                   
-OL,18, Pforzheim           --   --   --   27  
-OL,19,   26                                   
-OL,20,FReutlingen          --   --   --   32  
-OL,21,   24                                   
+OL,8,FKonstanz            17   28   22    28 
+OL,9, Kehl                16   25   27    27 
+OL,10,FLudwigsburg         15   25   27    27 
+OL,11, Mannheim-Nord       12   21   21    21 
+OL,12,FNeuenburg           18   25   33    33 
+OL,13, Pforzheim           20   26   27    27 
+OL,14,FReutlingen          21   24   32    32 
+OL,15, Schw{bisch Hall     14   23   24    24 
+OL,16,FSchw{bische Alb     14   20   23    23 
+OL,17, Stuttgart-Bad Can   15   23   28    28 
 OL,22,D]GTagesmittel Mikrogr./Kubikmeter Luft 
 OL,23,D]      Gohne Gew{hr / LUBW Karlsruhe >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
@@ -63,16 +56,20 @@ PN,17803
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   Sa, 28.11.26G00:45:10
+OL,0,       BSWR BW C   Sa, 28.11.26G07:04:48
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GFEINSTAUB BW (PM10) P5      
 OL,3,T#########"######################"######
-OL,4, Schw{bisch Hall     --   --   --   24  
-OL,5,   23                                   
-OL,6,FSchw{bische Alb     --   --   --   23  
-OL,7,   20                                   
-OL,8, Stuttgart-Bad Can   --   --   --   28  
-OL,9,   23                                   
+OL,4, F                 28.11.2026 06:00 Uhr 
+OL,5,                                 7 Tage 
+OL,6, Station/Tag         25.  26.  27.  Max 
+OL,7, ---------------------------------------
+OL,8,FSchwarzwald-S}d      3   16   15    16 
+OL,9, Tauberbischofsh.    17   19   20    20 
+OL,10,FUlm                 16   27   29    29 
+OL,11, Villingen-Schwen.   20   23   23    23 
+OL,12,FWeil am Rhein       18   27   29    29 
+OL,13, Wiesloch            11   23   21    23 
 OL,22,D]GTagesmittel Mikrogr./Kubikmeter Luft 
 OL,23,D]      Gohne Gew{hr / LUBW Karlsruhe >>
 OL,24,A]berblick  BNachrichten CWetter  FSport

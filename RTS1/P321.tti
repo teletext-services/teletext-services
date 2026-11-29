@@ -3,46 +3,76 @@ PN,32101
 SC,0001
 PS,C080
 CT,8,T
-OL,0,       G321  RTS 1     27.11.26 23:26:41
-OL,1,C]@HOCKEY           G]@27.11.26 22:40GBO
+OL,0,       G321  RTS 1     28.11.26 10:54:17
+OL,1,C]@HOCKEY           G]@28.11.26 05:36GBO
 OL,2,A                                       
-OL,3,                                    1/2 
+OL,3,                                    1/3 
 OL,4,CHOCKEY: NHL, les r#sultats             
 OL,5,GBoston Bruins  - Toronto Leafs     G1-3
 OL,6,GN.J. Devils    - Calgary Flames    G5-3
 OL,7,GNashville Preds- Utah Mammoth   BtbG5-6
 OL,8,GSt.Louis Blues - Dallas Stars      G5-3
-OL,9,GColumbus B.J.  - Detroit Red W.  C27.11
-OL,10,GPhil. Flyers   - Vancouver Can.  C27.11
-OL,11,GTampa Bay L.   - Ottawa Sens     C27.11
-OL,12,GWashington C.  - Florida Panth.  C27.11
-OL,13,GAnaheim Ducks  - L.A. Kings      C27.11
-OL,14,GMinnesota Wild - Colorado Avs    C27.11
-OL,15,GSan Jose Sharks- Vegas Gold.     C27.11
-OL,16,GChicago Blackh.- N.Y. Rangers    C27.11
-OL,17,GN.Y. Islanders - Winnipeg Jets   C28.11
-OL,18,GBuffalo Sabres - Pittsburgh P.   C28.11
-OL,19,GEdmonton Oil.  - Seattle Kraken  C28.11
+OL,9,GColumbus B.J.  - Detroit Red W.    G0-2
+OL,10,GPhil. Flyers   - Vancouver Can.    G5-2
+OL,11,GTampa Bay L.   - Ottawa Sens       G2-6
+OL,12,GWashington C.  - Florida Panth.    G2-3
+OL,13,GAnaheim Ducks  - L.A. Kings        G3-5
+OL,14,GMinnesota Wild - Colorado Avs   BtbG3-4
+OL,15,GSan Jose Sharks- Vegas Gold.       G4-1
+OL,16,GChicago Blackh.- N.Y. Rangers      G2-1
+OL,17,GN.Y. Islanders - Winnipeg Jets     G1-3
+OL,18,GBuffalo Sabres - Pittsburgh P.     G3-6
+OL,19,GEdmonton Oil.  - Seattle Kraken    G2-4
 OL,24,AIndex    BSport     CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
 PN,32102
 SC,0002
 PS,C080
 CT,8,T
-OL,0,       G321  RTS 1     27.11.26 23:26:41
-OL,1,C]@HOCKEY           G]@27.11.26 22:47GBO
+OL,0,       G321  RTS 1     28.11.26 10:54:17
+OL,1,C]@HOCKEY           G]@28.11.26 00:54GBO
 OL,2,A                                       
-OL,3,CHOCKEY: NHL, les Suisses           2/2 
+OL,3,CHOCKEY: NHL, les Suisses           2/3 
+OL,4,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 OL,5,GN.J. Devils    - Calgary Flames    G5-3
 OL,6,BHischier/N: 18'46 (+1), 1 assist.      
 OL,7,BMeier/N: 16'37 (+3), 1 but, 1 assist.  
 OL,8,BSiegenthaler/N: 19'24 (+2).            
+OL,9,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 OL,10,GNashville Preds- Utah Mammoth   BtbG5-6
 OL,11,BJosi/N: 23'56 (-1), 1 but.             
+OL,12,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 OL,13,GSt.Louis Blues - Dallas Stars      G5-3
 OL,14,BSuter/S: 15'26 (0).                    
 OL,15,BBichsel/D: bless#.                     
-OL,22,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@J   J
-OL,23,A                                       
+OL,16,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+OL,17,GTampa Bay L.   - Ottawa Sens       G2-6
+OL,18,BMoser/T: 20'07 (0).                    
+OL,19,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+OL,20,GWashington C.  - Florida Panth.    G2-3
+OL,21,BSchmid/F: rempla~ant.                  
+OL,22,GAnaheim Ducks  - L.A. Kings        G3-5
+OL,23,BFiala/L: 14'59 (+1), 2 assists.        
+OL,24,AIndex    BSport     CMeteo    FTV&Radio
+FL,101,180,500,700,0,100
+PN,32103
+SC,0003
+PS,C080
+CT,8,T
+OL,0,       G321  RTS 1     28.11.26 10:54:17
+OL,1,C]@HOCKEY           G]@28.11.26 07:33GBO
+OL,2,A                                       
+OL,3,                                    3/3 
+OL,4,CHOCKEY: NHL, les Suisses /2       J   J
+OL,5,B                                       
+OL,6,GN.Y. Islanders - Winnipeg Jets     G1-3
+OL,7,BNiederreiter/W: surnum#raire.          
+OL,8,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ 
+OL,18,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+OL,19,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+OL,20,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+OL,21,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+OL,22,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+OL,23,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 OL,24,AIndex    BSport     CMeteo    FTV&Radio
 FL,101,180,500,700,0,100

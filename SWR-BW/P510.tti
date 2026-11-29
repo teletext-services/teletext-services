@@ -1,14 +1,43 @@
 DE,SWR-BW 510
-PN,51000
-SC,0000
-PS,8208
+PN,51001
+SC,0001
+PS,C200
 CT,15,T
-OL,0,       BSWR BW C   Sa, 28.11.26G00:56:09
+OL,0,       BSWR BW C   Sa, 28.11.26G15:55:47
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GVERKEHRSINFORMATION P5      
 OL,3,T#########"######################"######
-OL,4,            Autobahnen A8 ff.           
-OL,12, FZur Zeit liegen keine Meldungen vor.  
-OL,23,D]GStand:28.11. 00:54   ]bersicht 501 >>
+OL,4,          Autobahn A8,A81,A861          
+OL,6,CA8FStuttgart Richtung M}nchen          
+OL,7, zwischen Wendlingen und Kirchheim      
+OL,8, Teck-West liegengebliebenes Fahrzeug   
+OL,9, auf dem Standstreifen, Polizei ist vor 
+OL,10, Ort                                    
+OL,12,CA81FSingen Richtung Stuttgart          
+OL,13, zwischen Sindelfingen-Ost und Kreuz    
+OL,14, Stuttgart Unfall, 4 km Stau,           
+OL,15, Zeitverlust von bis zu 20 Minuten      
+OL,17,CA81FSchaffhausen Richtung Singen       
+OL,18, zwischen Gottmadingen und Hilzingen    
+OL,19, Unfallaufnahme auf dem rechten         
+OL,20, Fahrstreifen und dem Standstreifen     
+OL,23,D]GStand:28.11. 15:54   ]bersicht 501 >>
+OL,24,A]berblick  BNachrichten CWetter  FSport
+FL,101,112,151,200,0,100
+PN,51002
+SC,0002
+PS,C200
+CT,15,T
+OL,0,       BSWR BW C   Sa, 28.11.26G15:55:47
+OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
+OL,2,D]GSWR >>P5GVERKEHRSINFORMATION P5      
+OL,3,T#########"######################"######
+OL,4,          Autobahn A8,A81,A861          
+OL,6,CA861FDreieck Hochrhein Richtung        
+OL,7,FGrenz}bergang Rheinfelden              
+OL,8, zwischen Rheinfelden-Mitte und         
+OL,9, Grenz}bergang Rheinfelden 1 km Stau    
+OL,10, f}r LKW auf dem rechten Fahrstreifen   
+OL,23,D]GStand:28.11. 15:54   ]bersicht 501 >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100

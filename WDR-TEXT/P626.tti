@@ -1,13 +1,43 @@
 DE,WDR-TEXT 626
-PN,62600
-SC,0000
-PS,8208
+PN,62601
+SC,0001
+PS,C200
 CT,15,T
-OL,0,     G626 WDR Text GSa 28.11.26 03:45:26
+OL,0,     G626 WDR Text GSa 28.11.26 19:01:15
 OL,1,]D]        G]               @]    CSPORT
 OL,2,]D]GWDR     ]DLive-Ticker    ]          
 OL,3,]T5D     Fu~ball: Bundesliga/M     
-OL,5,CHamburg : FC Bayern                -:- 
+OL,5,CHamburg : FC Bayern           0:0 (0:0)
+OL,7,CTore:                                  
+OL,9,CStrafen:                               
+OL,10,Q|GKimmich (44.) S|GM ller Wolfe (45.)  
+OL,11,S|GEl Ouahdi (55.) S|GJatta (77.)       
+OL,13,CZuschauer: G57.100                     
+OL,15,CSR: GBastian Dankert                   
 OL,23,]D600 < ]bersicht      Live-Ticker > 627
-OL,24,A]G- 625B]G+ 627  \                     
+OL,24,A]G- 625B]G+ 627  \               G(1/2)
+FL,625,627,0,0,0,100
+PN,62602
+SC,0002
+PS,C200
+CT,15,T
+OL,0,     G626 WDR Text GSa 28.11.26 19:01:15
+OL,1,]D]        G]               @]    CSPORT
+OL,2,]D]GWDR     ]DLive-Ticker    ]          
+OL,3,]T5D     Fu~ball: Bundesliga/M     
+OL,5,CHamburg : FC Bayern           0:0 (0:0)
+OL,7,CAustellungen:                          
+OL,9,CHamburg                                
+OL,10, Heuer Fernandes Omari Vu kovi          
+OL,11, Bornauw Lemke (65. F bio Vieira)       
+OL,12, Adeline El Ouahdi (65. Jatta)          
+OL,13, M ller Wolfe                           
+OL,14, R ssing-Lelesiit (65. Stange) Gr nb k  
+OL,15, Daka (76. Moffi)                       
+OL,16,CFC Bayern                              
+OL,17, Urbig Stani i  Tah Kim Boey Bischof    
+OL,18, Kimmich Ndiaye (46. D az) Pavlovi      
+OL,19, Karl (52. Laimer) Codjo-Evora          
+OL,23,]D600 < ]bersicht      Live-Ticker > 627
+OL,24,A]G- 625B]G+ 627  \               G(2/2)
 FL,625,627,0,0,0,100

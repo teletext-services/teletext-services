@@ -3,26 +3,26 @@ PN,70501
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       BNOS-TT  705Cvri 27 nov  21:50:19
+OL,0,       BNOS-TT  705Czat 28 nov  21:07:18
 OL,1,D]                 Fweerrapport   F 1/5 
-OL,2,R]MDW E E R  L       NEDERLAND 21:30 uur
+OL,2,R]MDW E E R  L       NEDERLAND 20:50 uur
 OL,3,B]                                      
 OL,4,T#############BTemp FWind   BZicht FDruk
 OL,5,F                       m/s          hPa
 OL,6,BTerschelling                           
-OL,7,Fdroog         B -1 F ZO  5 B>10km F1029
+OL,7,Fdroog         B  1 F ZO  9 B>10km F1024
 OL,8,F                                       
 OL,9,BLeeuwarden                             
-OL,10,Fsluierwolken  B -1 F ZO  4 B>10km F1029
+OL,10,Fgeheel bewolktB  1 F ZO  7 B>10km F1024
 OL,12,BEelde                                  
-OL,13,Fsluierwolken  B -2 FOZO  3 B>10km F1030
+OL,13,Fgeheel bewolktB  1 F ZO  6 B>10km F1026
 OL,14,F                                       
 OL,15,BDen Helder                             
-OL,16,Fsluierwolken  B -1 F ZO  3 B>10km F1029
+OL,16,Fgeheel bewolktB  2 FZZO  7 B>10km F1023
 OL,18,BLelystad                               
-OL,19,Fsluierwolken  B -2 FOZO  2 B>10km F1029
+OL,19,Fgeheel bewolktB  1 F ZO  5 B>10km F1025
 OL,21,BSchiphol                               
-OL,22,Fsluierwolken  B -2 FOZO  4 B>10km F1028
+OL,22,Fgeheel bewolktB  1 F ZO  7 B>10km F1024
 OL,23,T,,,,,,,,,,,Bwww.weerplaza.nlT,,,,,,,,,,
 OL,24,Anieuws Bbinnenland Cbuitenland Fsport  
 FL,101,102,103,601,0,100
@@ -30,26 +30,26 @@ PN,70502
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       BNOS-TT  705Cvri 27 nov  21:50:03
+OL,0,       BNOS-TT  705Czat 28 nov  21:07:04
 OL,1,D]                 Fweerrapport   F 2/5 
-OL,2,R]MDW E E R  L       NEDERLAND 21:30 uur
+OL,2,R]MDW E E R  L       NEDERLAND 20:50 uur
 OL,3,B]                                      
 OL,4,T#############BTemp FWind   BZicht FDruk
 OL,5,F                       m/s          hPa
 OL,6,BEnschede                               
-OL,7,Fsluierwolken  B -3 F  O  2 B>10km F1030
+OL,7,Fgeheel bewolktB  1 FOZO  3 B>10km F1027
 OL,8,F                                       
 OL,9,BDe Bilt                                
-OL,10,Fsluierwolken  B -4 FOZO  2 B>10km F1028
+OL,10,Fgeheel bewolktB  1 F ZO  4 B>10km F1025
 OL,12,BRotterdam                              
-OL,13,Fsluierwolken  B -2 F  O  3 B>10km F1028
+OL,13,Fgeheel bewolktB  2 F ZO  5 B>10km F1023
 OL,14,F                                       
 OL,15,BEindhoven                              
-OL,16,Fonbewolkt     B -3 FOZO  2 B>10km F1028
+OL,16,Fgeheel bewolktB  1 F ZO  4 B>10km F1025
 OL,18,BVlissingen                             
-OL,19,Fsluierwolken  B  1 FOZO  8 B>10km F1027
+OL,19,Fgeheel bewolktB  3 FZZO  8 B>10km F1023
 OL,21,BMaastricht                             
-OL,22,Fonbewolkt     B -3 FOZO  3 B>10km F1028
+OL,22,Fgeheel bewolktB -1 FOZO  2 B>10km F1025
 OL,23,T,,,,,,,,,,,Bwww.weerplaza.nlT,,,,,,,,,,
 OL,24,Anieuws Bbinnenland Cbuitenland Fsport  
 FL,101,102,103,601,0,100
@@ -57,25 +57,25 @@ PN,70503
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       BNOS-TT  705Cvri 27 nov  21:50:18
+OL,0,       BNOS-TT  705Czat 28 nov  21:06:58
 OL,1,D]                 Fweerrapport   F 3/5 
 OL,2,R]MDW E E R  L      NEDERLAND 19:00 uur 
 OL,3,B]                                      
 OL,4,T#################CTemperatuur  Neerslag
 OL,5,F                F Max  B  Min          
-OL,6,F                C27/11  C27/11         
-OL,7,BTerschelling   F  1,0  B -2,6  F 0,0 mm
-OL,8,BLeeuwarden     F  1,3  B -7,2  F 0,0 mm
-OL,9,BEelde          F  1,5  B -8,0  F 0,0 mm
-OL,10,BDen Helder     F  1,2  B -2,3  F 0,0 mm
-OL,11,BLelystad       F  1,0  B -6,6  F 0,0 mm
-OL,12,BSchiphol       F  1,1  B -4,6  F 0,0 mm
-OL,13,BEnschede       F  1,3  B -8,1  F 0,0 mm
-OL,14,BDe Bilt        F  1,0  B -5,4  F 0,0 mm
-OL,15,BRotterdam      F  1,0  B -6,6  F 0,0 mm
-OL,16,BEindhoven      F  1,9  B -6,9  F 0,0 mm
-OL,17,BVlissingen     F  2,4  B -1,5  F 0,0 mm
-OL,18,BMaastricht     F  1,2  B -7,2  F 0,0 mm
+OL,6,F                C28/11  C28/11         
+OL,7,BTerschelling   F  0,9  B -2,1  F 0,0 mm
+OL,8,BLeeuwarden     F  1,1  B -2,7  F 0,0 mm
+OL,9,BEelde          F  0,9  B -3,6  F 0,0 mm
+OL,10,BDen Helder     F  1,6  B -1,7  F 0,0 mm
+OL,11,BLelystad       F  2,2  B -3,2  F 0,0 mm
+OL,12,BSchiphol       F  2,0  B -3,2  F 0,0 mm
+OL,13,BEnschede       F  2,4  B -5,3  F 0,0 mm
+OL,14,BDe Bilt        F  2,0  B -5,8  F 0,0 mm
+OL,15,BRotterdam      F  2,3  B -4,8  F 0,0 mm
+OL,16,BEindhoven      F  3,2  B -5,6  F 0,0 mm
+OL,17,BVlissingen     F  3,2  B  0,1  F 0,0 mm
+OL,18,BMaastricht     F  2,9  B -5,4  F 0,0 mm
 OL,19,B                                       
 OL,20,CMaximum temperatuur 07 - 19 uur        
 OL,21,CMinimum temperatuur 19 - 07 uur        
@@ -87,28 +87,28 @@ PN,70504
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       BNOS-TT  705Cvri 27 nov  21:50:12
+OL,0,       BNOS-TT  705Czat 28 nov  21:07:08
 OL,1,D]                 Fweerrapport   F 4/5 
 OL,2,R]MDW E E R  L     EUROPA 19:00 Ned.Tijd
 OL,3,B]                                      
 OL,4,T##################################BTemp
-OL,5,BAthene...........C Fhalf bewolkt  B 16 
-OL,6,BBarcelona........C Fonbewolkt     B 11 
-OL,7,BBerlijn..........C Fgeheel bewolktB -1 
-OL,8,BIstanbul.........C Fhalf bewolkt  B 16 
-OL,9,BLas Palmas.......C Fzwaar bewolkt B 20 
-OL,10,BLissabon.........C Flicht bewolkt B 16 
-OL,11,BLonden...........C Fnevel         B  5 
-OL,12,BMadrid...........C Fonbewolkt     B  9 
-OL,13,BMarseille........C Fdroog         B  8 
-OL,14,BMilaan...........C Fhalf bewolkt  B  9 
-OL,15,BMoskou...........C Fsneeuwbui     B -2 
+OL,5,BAthene...........C Fzwaar bewolkt B 17 
+OL,6,BBarcelona........C Fzwaar bewolkt B 15 
+OL,7,BBerlijn..........C Flicht bewolkt B -2 
+OL,8,BIstanbul.........C Fzwaar bewolkt B 14 
+OL,9,BLas Palmas.......C Fregen         B 19 
+OL,10,BLissabon.........C Fnevel         B 14 
+OL,11,BLonden...........C Fregen         B 10 
+OL,12,BMadrid...........C Fnevel         B  7 
+OL,13,BMarseille........C Fdroog         B  7 
+OL,14,BMilaan...........C Fonbewolkt     B  4 
+OL,15,BMoskou...........C Fgeheel bewolktB -3 
 OL,16,BPalma de MallorcaC Flicht bewolkt B 11 
-OL,17,BParijs...........C Flicht bewolkt B  1 
-OL,18,BPraag............C Fnevel         B -2 
-OL,19,BRome.............C Flicht bewolkt B 12 
+OL,17,BParijs...........C Flicht bewolkt B  2 
+OL,18,BPraag............C Fzwaar bewolkt B -3 
+OL,19,BRome.............C Fonbewolkt     B  8 
 OL,20,BStockholm........C Fdroog         B -1 
-OL,21,BWarschau.........C Fzwaar bewolkt B  0 
+OL,21,BWarschau.........C Fzwaar bewolkt B -3 
 OL,22,BWenen............C Fgeheel bewolktB -1 
 OL,23,T,,,,,,,,,,,Bwww.weerplaza.nlT,,,,,,,,,,
 OL,24,Anieuws Bbinnenland Cbuitenland Fsport  
@@ -117,25 +117,25 @@ PN,70505
 SC,0005
 PS,C200
 CT,15,T
-OL,0,       BNOS-TT  705Cvri 27 nov  21:50:19
+OL,0,       BNOS-TT  705Czat 28 nov  21:07:18
 OL,1,D]                 Fweerrapport   F 5/5 
 OL,2,R]MDW E E R  L     WERELD 19:00 Ned.Tijd
 OL,3,B]                                      
 OL,4,T##################################BTemp
-OL,5,BBangkok..........C Fhalf bewolkt  B 28 
-OL,6,BBuenos Aires.....C Flicht bewolkt B 31 
-OL,7,BChicago..........C Fgeheel bewolktB  6 
-OL,8,BCuracao..........C Fhalf bewolkt  B 30 
-OL,9,BJohannesburg.....C Fheiig         B 22 
-OL,10,BLos Angeles......C Fzwaar bewolkt B 25 
-OL,11,BNew York.........C Fzwaar bewolkt B 12 
-OL,12,BPeking...........C Fdroog         B  4 
-OL,13,BPerth............C Fdroog         B 17 
-OL,14,BSydney...........C Fgeheel bewolktB 22 
-OL,15,BTel Aviv.........C Flicht bewolkt B 20 
-OL,16,BTokyo............C Fregenbui      B 10 
-OL,17,BToronto..........C Fregen         B  4 
-OL,18,BVancouver........C Fgeheel bewolktB  9 
+OL,5,BBangkok..........C Fhalf bewolkt  B 26 
+OL,6,BBuenos Aires.....C Flicht bewolkt B 33 
+OL,7,BChicago..........C Flicht bewolkt B 11 
+OL,8,BCuracao..........C Flicht bewolkt B 32 
+OL,9,BJohannesburg.....C Fheiig         B 21 
+OL,10,BLos Angeles......C Fgeheel bewolktB 19 
+OL,11,BNew York.........C Fzwaar bewolkt B 11 
+OL,12,BPeking...........C Fdroog         B -1 
+OL,13,BPerth............C Fdroog         B 21 
+OL,14,BSydney...........C Fdroog         B 20 
+OL,15,BTel Aviv.........C Fzwaar bewolkt B 21 
+OL,16,BTokyo............C Fzwaar bewolkt B 12 
+OL,17,BToronto..........C Fzwaar bewolkt B  9 
+OL,18,BVancouver........C Fzwaar bewolkt B  9 
 OL,19,B                 C F              B   @
 OL,20,B                 C F              B   @
 OL,21,B                                       

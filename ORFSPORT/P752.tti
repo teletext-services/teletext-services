@@ -3,25 +3,25 @@ PN,75201
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G752CORF SPORT+G27.11.26 22:49:34
+OL,0,       G752CORF SPORT+G28.11.26 22:23:16
 OL,1,A]G                             Fu~ball 
 OL,2,A]GSPORT  ]A       England 2, 18.Runde \
 OL,3,Q#########G                        1/3  
-OL,4,CFreitag, 21.00h                        
-OL,5,FSouthampton   - MiddlesbroughA2:0F(0:0)
-OL,7,CSamstag                                
-OL,8,GLincoln       - WolverhamptonG13.30h   
-OL,9,GPreston       - Norwich      G13.30h   
-OL,10,GBlackburn     - Charlton     G13.30h   
-OL,11,GWest Ham      - Stoke        G16.00h   
-OL,12,GBirmingham    - Bolton       G16.00h   
-OL,13,GWest Brom     - Bristol City G16.00h   
-OL,14,GQ.P.Rangers   - Sheffield U. G16.00h   
-OL,15,GWrexham       - Portsmouth   G16.00h   
-OL,16,GMillwall      - Burnley      G16.00h   
-OL,17,GDerby         - Watford      G16.00h   
-OL,19,CSonntag                                
-OL,20,GSwansea       - Cardiff      G13.00h   
+OL,4,CSamstag                                
+OL,5,FLincoln       - WolverhamptonF0:0      
+OL,6,FWest Brom     - Bristol City F1:0 (0:0)
+OL,7,FWest Ham      - Stoke        F1:0 (0:0)
+OL,8,FBirmingham    - Bolton       F2:4 (1:1)
+OL,9,FQ.P.Rangers   - Sheffield U. F1:1 (0:1)
+OL,10,FBlackburn     - Charlton     F1:0 (0:0)
+OL,11,FPreston       - Norwich      F1:1 (0:0)
+OL,12,FWrexham       - Portsmouth   F1:0 (1:0)
+OL,13,FMillwall      - Burnley      F0:1 (0:0)
+OL,14,FDerby         - Watford      F0:0      
+OL,16,CSonntag                                
+OL,17,GSwansea       - Cardiff      G13.00h   
+OL,19,CFreitag                                
+OL,20,FSouthampton   - MiddlesbroughF2:0 (0:0)
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
@@ -29,29 +29,29 @@ PN,75202
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G752CORF SPORT+G27.11.26 22:49:34
+OL,0,       G752CORF SPORT+G28.11.26 22:23:16
 OL,1,A]G                             Fu~ball 
-OL,2,A]GSPORT  ]ELIVE!  AEngland 2, Tabelle \
+OL,2,A]GSPORT  ]A       AEngland 2, Tabelle \
 OL,3,Q#########G                        2/3  
 OL,4,G 1 Middlesbrough   18 10  5  3 34:22 35
-OL,5,G 2 Stoke City      17 11  2  4 27:19 35
-OL,6,F 3 Wolverhampton   17 10  4  3 31:19 34
-OL,7,F 4 Birmingham City 17  9  5  3 30:15 32
-OL,8,F 5 West Bromwich   17  9  5  3 28:18 32
+OL,5,G 2 Wolverhampton   18 10  5  3 31:19 35
+OL,6,F 3 West Bromwich   18 10  5  3 29:18 35
+OL,7,F 4 Stoke City      18 11  2  5 27:20 35
+OL,8,F 5 Birmingham City 18  9  5  4 32:19 32
 OL,9,F 6 Southampton(-4) 18 10  5  3 34:16 31
-OL,10,F 7 Q.P.Rangers     17  7  7  3 26:19 28
-OL,11,F 8 Swansea City    17  8  3  6 25:22 27
-OL,12,G 9 Sheffield U.    17  7  5  5 26:20 26
-OL,13,G10 Portsmouth FC   17  7  5  5 22:19 26
-OL,14,G11 Norwich City    17  8  1  8 35:26 25
-OL,15,G12 Blackburn Rov.  17  7  4  6 25:25 25
-OL,16,G13 West Ham United 17  6  6  5 38:25 24
-OL,17,G14 Wrexham AFC     17  5  7  5 20:21 22
-OL,18,G15 Charlton Athl.  17  5  5  7 18:25 20
-OL,19,G16 Bristol City    17  5  4  8 17:27 19
-OL,20,G17 Cardiff City    17  4  6  7 28:33 18
-OL,21,G18 Millwall FC     17  5  3  9 24:30 18
-OL,22,G19 Bolton Wand.    17  5  3  9 22:33 18
+OL,10,F 7 Q.P.Rangers     18  7  8  3 27:20 29
+OL,11,F 8 Blackburn Rov.  18  8  4  6 26:25 28
+OL,12,G 9 West Ham United 18  7  6  5 39:25 27
+OL,13,G10 Sheffield U.    18  7  6  5 27:21 27
+OL,14,G11 Swansea City    17  8  3  6 25:22 27
+OL,15,G12 Norwich City    18  8  2  8 36:27 26
+OL,16,G13 Portsmouth FC   18  7  5  6 22:20 26
+OL,17,G14 Wrexham AFC     18  6  7  5 21:21 25
+OL,18,G15 Bolton Wand.    18  6  3  9 26:35 21
+OL,19,G16 Charlton Athl.  18  5  5  8 18:26 20
+OL,20,G17 Bristol City    18  5  4  9 17:28 19
+OL,21,G18 Cardiff City    17  4  6  7 28:33 18
+OL,22,G19 Millwall FC     18  5  3 10 24:31 18
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
@@ -59,15 +59,15 @@ PN,75203
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G752CORF SPORT+G27.11.26 22:49:34
+OL,0,       G752CORF SPORT+G28.11.26 22:23:16
 OL,1,A]G                             Fu~ball 
-OL,2,A]GSPORT  ]ELIVE!  AEngland 2, Tabelle \
+OL,2,A]GSPORT  ]A       AEngland 2, Tabelle \
 OL,3,Q#########G                        3/3  
-OL,4,G20 Watford FC      17  4  3 10 13:28 15
-OL,5,G21 Lincoln City    17  4  3 10 15:31 15
-OL,6,F22 Preston N.E.    17  3  3 11 18:31 12
-OL,7,F23 Burnley FC      17  1  8  8 24:35 11
-OL,8,F24 Derby County    17  2  4 11 14:35 10
+OL,4,G20 Watford FC      18  4  4 10 13:28 16
+OL,5,G21 Lincoln City    18  4  4 10 15:31 16
+OL,6,F22 Burnley FC      18  2  8  8 25:35 14
+OL,7,F23 Preston N.E.    18  3  4 11 19:32 13
+OL,8,F24 Derby County    18  2  5 11 14:35 11
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100

@@ -1,16 +1,42 @@
 DE,WDR-TEXT 287
-PN,28700
-SC,0000
-PS,8208
+PN,28701
+SC,0001
+PS,C200
 CT,15,T
-OL,0,     G287 WDR Text GSa 28.11.26 03:38:11
+OL,0,     G287 WDR Text GSa 28.11.26 09:58:49
 OL,1,]D]        G]               @]CAKTUELLES
 OL,2,]D]GWDR     ]DSPORT          ]          
 OL,3,]T5D     Fu~ball: 3. Liga          
 OL,4,C15.Spieltag                            
-OL,6,CFreitag, 27.November                   
-OL,7, Hansa Rostock - TSV Havelse . 2:0 (1:0)
-OL,8,C1:0 Kopacz (23.), 2:0 Voglsammer (56.) 
+OL,6,CSamstag, 28.November          14.00 Uhr
+OL,7, Kick.W}rzburg - F.D}sseldorf  -:- (-:-)
+OL,8,CTore:                                  
+OL,10, Preu~.M}nster - SC Verl ..... -:- (-:-)
+OL,11,CTore:                                  
+OL,13, RW Essen - Hoffenheim II .... -:- (-:-)
+OL,14,CTore:                                  
+OL,16, SVW Mannheim - Stuttgart II . -:- (-:-)
+OL,17,CTore:                                  
+OL,19, Saarbr}cken - Alem.Aachen ... -:- (-:-)
+OL,20,CTore:                                  
 OL,23,]D200 < Sport        weitere Meldungen >
-OL,24,A]G- 286B]G+ 288  \                     
+OL,24,A]G- 286B]G+ 288  \               G(1/2)
+FL,286,288,0,0,0,100
+PN,28702
+SC,0002
+PS,C200
+CT,15,T
+OL,0,     G287 WDR Text GSa 28.11.26 09:58:49
+OL,1,]D]        G]               @]CAKTUELLES
+OL,2,]D]GWDR     ]DSPORT          ]          
+OL,3,]T5D     Fu~ball: 3. Liga          
+OL,4,C15.Spieltag                            
+OL,6,CSamstag, 28.November          16.30 Uhr
+OL,8, S.Gro~aspach - MSV Duisburg . -:- (-:-)
+OL,9,CTore:                                  
+OL,12,CFreitag, 27.November                   
+OL,14, Hansa Rostock - TSV Havelse . 2:0 (1:0)
+OL,15,C1:0 Kopacz (23.), 2:0 Voglsammer (56.) 
+OL,23,]D200 < Sport        weitere Meldungen >
+OL,24,A]G- 286B]G+ 288  \               G(2/2)
 FL,286,288,0,0,0,100

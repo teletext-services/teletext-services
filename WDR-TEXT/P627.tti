@@ -1,13 +1,47 @@
 DE,WDR-TEXT 627
-PN,62700
-SC,0000
-PS,8208
+PN,62701
+SC,0001
+PS,C200
 CT,15,T
-OL,0,     G627 WDR Text GSa 28.11.26 03:45:28
+OL,0,     G627 WDR Text GSa 28.11.26 19:02:49
 OL,1,]D]        G]               @]    CSPORT
 OL,2,]D]GWDR     ]DLive-Ticker    ]          
 OL,3,]T5D     Fu~ball: Bundesliga/M     
-OL,5,CK|ln : Elversberg                  -:- 
+OL,5,CK|ln : Elversberg             5:0 (3:0)
+OL,7,CTore:                                  
+OL,8, 1:0 B}lter (8.) 2:0 El Mala (16.)      
+OL,9, 3:0 B}lter (39.) 4:0 B}lter (63.)      
+OL,10, 5:0 El Mala (68.)                      
+OL,12,CStrafen:                               
+OL,13,S|GMaina (64.) S|GRohr (68.)            
+OL,15,CZuschauer: G50.000                     
+OL,17,CSR: GS|ren Storks                      
 OL,23,]D600 < ]bersicht      Live-Ticker > 628
-OL,24,A]G- 626B]G+ 628  \                     
+OL,24,A]G- 626B]G+ 628  \               G(1/2)
+FL,626,628,0,0,0,100
+PN,62702
+SC,0002
+PS,C200
+CT,15,T
+OL,0,     G627 WDR Text GSa 28.11.26 19:02:49
+OL,1,]D]        G]               @]    CSPORT
+OL,2,]D]GWDR     ]DLive-Ticker    ]          
+OL,3,]T5D     Fu~ball: Bundesliga/M     
+OL,5,CK|ln : Elversberg             5:0 (3:0)
+OL,7,CAustellungen:                          
+OL,9,CK|ln                                   
+OL,10, Schw{be Krau~ (78. Lochoshvili)        
+OL,11, Simpson-Pusey Schmied Sosa             
+OL,12, Okon-Engstler Sebulonsen (73. Ache)    
+OL,13, Moore (65. J hannesson) Maina          
+OL,14, El Mala (78. Heskey)                   
+OL,15, B}lter (73. Thielmann)                 
+OL,16,CElversberg                             
+OL,17, Kristof G}nther (89. Adam) Rohr        
+OL,18, Pinckert Gyamerah (60. Conde) Por ba   
+OL,19, Keidel (69. Schmahl)                   
+OL,20, Krattenmacher (60. Campbell)           
+OL,21, Onyeka (69. Sirch) Petkov Mokwa        
+OL,23,]D600 < ]bersicht      Live-Ticker > 628
+OL,24,A]G- 626B]G+ 628  \               G(2/2)
 FL,626,628,0,0,0,100

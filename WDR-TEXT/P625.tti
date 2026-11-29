@@ -1,13 +1,46 @@
 DE,WDR-TEXT 625
-PN,62500
-SC,0000
-PS,8208
+PN,62501
+SC,0001
+PS,C200
 CT,15,T
-OL,0,     G625 WDR Text GSa 28.11.26 03:45:58
+OL,0,     G625 WDR Text GSa 28.11.26 18:59:56
 OL,1,]D]        G]               @]    CSPORT
 OL,2,]D]GWDR     ]DLive-Ticker    ]          
 OL,3,]T5D     Fu~ball: Bundesliga/M     
-OL,5,CMainz : Union Berlin               -:- 
+OL,5,CMainz : Union Berlin          2:1 (0:1)
+OL,7,CTore:                                  
+OL,8, 0:1 Haberer (37.) 1:1 Tietz (85.)      
+OL,9, 2:1 Caci (90.)                         
+OL,11,CStrafen:                               
+OL,12,S|GCaci (39.) S|GK|nigsd|rffer (45.)    
+OL,13,S|GR nnow (65.)                         
+OL,15,CZuschauer: G32.600                     
+OL,17,CSR: GTimo Gerach                       
 OL,23,]D600 < ]bersicht      Live-Ticker > 626
-OL,24,A]G- 624B]G+ 626  \                     
+OL,24,A]G- 624B]G+ 626  \               G(1/2)
+FL,624,626,0,0,0,100
+PN,62502
+SC,0002
+PS,C200
+CT,15,T
+OL,0,     G625 WDR Text GSa 28.11.26 18:59:56
+OL,1,]D]        G]               @]    CSPORT
+OL,2,]D]GWDR     ]DLive-Ticker    ]          
+OL,3,]T5D     Fu~ball: Bundesliga/M     
+OL,5,CMainz : Union Berlin          2:1 (0:1)
+OL,7,CAustellungen:                          
+OL,9,CMainz                                  
+OL,10, Zentner Potulski (45. da Costa)        
+OL,11, Gruber Posch Widmer (79. Nebel)        
+OL,12, Martel (66. Tietz) Sano Caci Amiri     
+OL,13, Becker (66. Hollerbach)                
+OL,14, K|nigsd|rffer (78. Lee)                
+OL,15,CUnion Berlin                           
+OL,16, R nnow K|hn Friedrich Querfeld         
+OL,17, Haberer (90. Ljubi i ) Sch{fer         
+OL,18, Aebischer Jeong (83. Skarke)           
+OL,19, Imeri (76. Kemlein)                    
+OL,20, Burke (76. Trimmel) Ili  (83. Gray)    
+OL,23,]D600 < ]bersicht      Live-Ticker > 626
+OL,24,A]G- 624B]G+ 626  \               G(2/2)
 FL,624,626,0,0,0,100

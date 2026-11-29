@@ -3,14 +3,14 @@ PN,89401
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       BNOS-TT  894Cvri 27 nov  21:54:06
+OL,0,       BNOS-TT  894Czon 29 nov  02:09:52
 OL,1,S OETBALQ,,,,,,,,,,,,,,,,,,,,,,,A 1/4 
 OL,2,S+,'A]C       vierde divisie A          
 OL,3,Q#######################################
 OL,4,G                                       
 OL,5,BZaterdag:                              
 OL,6,G                                       
-OL,7,CHoogland         B-CHuizen           B-
+OL,7,CHoogland         B2CHuizen           B2
 OL,8,CDVVA           BafgCARC            Bafg
 OL,9,CFC Uitgeest    BafgCSDV Barneveld  Bafg
 OL,10,CWV-HEDW        BafgCFC Aalsmeer    Bafg
@@ -33,9 +33,9 @@ PN,89402
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       BNOS-TT  894Cvri 27 nov  21:54:00
+OL,0,       BNOS-TT  894Czon 29 nov  02:09:52
 OL,1,S OETBALQ,,,,,,,,,,,,,,,,,,,,,,,A 2/4 
-OL,2,S+,'A]Cvierde divisie A,stand per 22/11 
+OL,2,S+,'A]Cvierde divisie A,stand per 28/11 
 OL,3,Q#######################################
 OL,4,G                                       
 OL,5,B 1.CSJC         B12  9  1  2  28  43-17
@@ -50,9 +50,9 @@ OL,13,B 9.CVictoria    B12  4  3  5  15  17-18
 OL,14,B10.CFC Aalsmeer B12  4  3  5  15  17-26
 OL,15,B11.CARC         B12  3  5  4  14  29-22
 OL,16,B12.CDEM         B12  3  4  5  13  20-21
-OL,17,B13.CHuizen      B12  2  5  5  11  15-21
+OL,17,B13.CHuizen      B13  2  6  5  12  17-23
 OL,18,B14.CDVVA        B12  2  5  5  11  12-24
-OL,19,B15.CHoogland    B12  2  2  8   8   9-31
+OL,19,B15.CHoogland    B13  2  3  8   9  11-33
 OL,20,B16.CKolping BoysB12  1  2  9   5   5-28
 OL,21,G                                       
 OL,22,B    + periodekampioen                  
@@ -63,20 +63,20 @@ PN,89403
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       BNOS-TT  894Cvri 27 nov  21:54:00
+OL,0,       BNOS-TT  894Czon 29 nov  02:09:52
 OL,1,S OETBALQ,,,,,,,,,,,,,,,,,,,,,,,A 3/4 
 OL,2,S+,'A]C       vierde divisie B          
 OL,3,Q#######################################
 OL,4,G                                       
 OL,5,BZaterdag:                              
 OL,6,G                                       
-OL,7,CSmitshoek        B-CXerxesDZB        B-
-OL,8,C's-Gravenzande   B-CValken'68        B-
-OL,9,CHeerjansdam      B-CWestlandia       B-
-OL,10,CASWH             B-CSpijkenisse      B-
-OL,11,CJodan Boys       B-CScheveningen     B-
-OL,12,CSC Feyenoord     B-CRKAVV            B-
-OL,13,CHBS              B-CCapelle          B-
+OL,7,CSmitshoek        B1CXerxesDZB        B2
+OL,8,C's-Gravenzande   B3CValken'68        B1
+OL,9,CJodan Boys       B2CScheveningen     B1
+OL,10,CHBS              B2CCapelle          B2
+OL,11,CHeerjansdam    BafgCWestlandia     Bafg
+OL,12,CASWH           BafgCSpijkenisse    Bafg
+OL,13,CSC Feyenoord   BafgCRKAVV          Bafg
 OL,14,G                                       
 OL,15,BZondag:                                
 OL,16,G                                       
@@ -93,25 +93,25 @@ PN,89404
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       BNOS-TT  894Cvri 27 nov  21:54:06
+OL,0,       BNOS-TT  894Czon 29 nov  02:09:52
 OL,1,S OETBALQ,,,,,,,,,,,,,,,,,,,,,,,A 4/4 
-OL,2,S+,'A]Cvierde divisie B,stand per 22/11 
+OL,2,S+,'A]Cvierde divisie B,stand per 28/11 
 OL,3,Q#######################################
 OL,4,G                                       
-OL,5,B 1.CValken'68B+ B12  8  3  1  27  24-14
-OL,6,B 2.CHeerjansdam B12  8  2  2  26  30-17
-OL,7,B 3.CJodan Boys  B12  8  1  3  25  29-20
-OL,8,B 4.CQuick       B12  6  5  1  23  28-18
-OL,9,B 5.Cs-Gravenz.  B12  6  3  3  21  22-10
-OL,10,B 6.CCapelle     B12  6  2  4  20  27-19
-OL,11,B 7.CXerxesDZB   B12  5  4  3  19  26-25
-OL,12,B 8.CSmitshoek   B12  5  1  6  16  26-21
+OL,5,B 1.CJodan Boys  B13  9  1  3  28  31-21
+OL,6,B 2.CValken'68B+ B13  8  3  2  27  25-17
+OL,7,B 3.CHeerjansdam B12  8  2  2  26  30-17
+OL,8,B 4.Cs-Gravenz.  B13  7  3  3  24  25-11
+OL,9,B 5.CQuick       B12  6  5  1  23  28-18
+OL,10,B 6.CXerxesDZB   B13  6  4  3  22  28-26
+OL,11,B 7.CCapelle     B13  6  3  4  21  29-21
+OL,12,B 8.CSmitshoek   B13  5  1  7  16  27-23
 OL,13,B 9.CWestlandia  B12  3  6  3  15  17-18
-OL,14,B10.CHBS         B12  4  2  6  14  19-22
+OL,14,B10.CHBS         B13  4  3  6  15  21-24
 OL,15,B11.CHVV         B12  4  2  6  14  14-18
 OL,16,B12.CASWH        B12  3  3  6  12  18-26
-OL,17,B13.CScheveningenB12  2  3  7   9  17-28
-OL,18,B14.CSC FeyenoordB12  2  3  7   9  14-27
+OL,17,B13.CSC FeyenoordB12  2  3  7   9  14-27
+OL,18,B14.CScheveningenB13  2  3  8   9  18-30
 OL,19,B15.CSpijkenisse B12  2  2  8   8  15-29
 OL,20,B16.CRKAVV       B12  1  4  7   7  11-25
 OL,21,G                                       

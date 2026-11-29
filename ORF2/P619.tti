@@ -3,23 +3,23 @@ PN,61901
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G619FORF2   GFr 27.11.26 22:33:35
+OL,0,       G619FORF2   GSa 28.11.26 18:49:53
 OL,1,A]G                           Statistik 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########G                       1/3  
 OL,4,C               Tmax  Tmin  Niederschlag
 OL,5,C              in `C in `C  in mm  in mm
-OL,6,C              (12h) (24h)  (24h)  (12h)
-OL,7,GWien/H. Warte   1,1  -0,6    0,4    0,0
-OL,8,FEisenstadt      1,3   0,0    0,0    0,0
-OL,9,GSt. P|lten      0,4  -1,5    0,4    0,0
-OL,11,FLinz            0,7  -0,7    1,1    0,0
-OL,12,GSalzburg        2,0  -2,3    0,6    0,0
-OL,13,FInnsbruck/Un.   2,4  -2,8    0,5    0,0
-OL,15,GBregenz         2,4   0,2    0,0    0,0
-OL,16,FGraz/Stra~ga.   1,5  -0,1    0,5    0,0
-OL,17,GKlagenfurt/H.   2,3   0,0    3,0    0,0
-OL,20,F              Geosphere Austria  19:00h
+OL,6,C              (24h) (12h)  (24h)  (12h)
+OL,7,GWien/H. Warte   1,1  -0,4    0,0    0,0
+OL,8,FEisenstadt      1,3  -0,1    0,0    0,0
+OL,9,GSt. P|lten      0,4  -1,3    0,0    0,0
+OL,11,FLinz            0,7  -0,5    0,0    0,0
+OL,12,GSalzburg        2,0  -0,9    0,0    0,0
+OL,13,FInnsbruck/Un.   2,4  -1,8    0,0    0,0
+OL,15,GBregenz         2,4  -3,0    0,0    0,0
+OL,16,FGraz/Stra~ga.   1,5  -1,5    0,0    0,0
+OL,17,GKlagenfurt/H.   2,3  -0,8    0,0    0,0
+OL,20,F              Geosphere Austria  07:00h
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -27,11 +27,11 @@ PN,61902
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G619FORF2   GFr 27.11.26 22:33:35
+OL,0,       G619FORF2   GSa 28.11.26 18:49:53
 OL,1,A]G                           Statistik 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########G                       2/3  
-OL,4,FH|chst-Temperaturen 12h                
+OL,4,FH|chst-Temperaturen 24h                
 OL,5,GLeoben (STM 547m) ............    4,7`C
 OL,6,GKapfenberg-Flugfeld (STM 514m)    3,4`C
 OL,7,GZeltweg (STM 677m) ...........    3,3`C
@@ -39,15 +39,15 @@ OL,8,GBruck/Mur (STM 485m) .........    3,1`C
 OL,9,GMillstatt (KAE 719m) .........    3,1`C
 OL,10,GMurau (STM 813m) .............    2,8`C
 OL,11,GReichenau/Rax (NOE 485m) .....    2,8`C
-OL,13,FTiefst-Temperaturen 24h                
-OL,14,GHolzgau (TIR 1110m) ..........  -13,2`C
-OL,15,GTannheim (TIR 1101m) .........  -11,6`C
-OL,16,GSchoppernau (VBG 850m) .......   -9,9`C
-OL,17,GGaschurn (VBG 975m) ..........   -9,8`C
-OL,18,GBrand (VBG 1040m) ............   -9,5`C
-OL,19,GNeustift (TIR 993m) ..........   -9,0`C
-OL,20,GSt. Michael/Lungau (SBG 1094m)   -8,6`C
-OL,21,F              Geosphere Austria  19:00h
+OL,13,FTiefst-Temperaturen 12h                
+OL,14,GSt. Michael/Lungau (SBG 1094m)  -15,0`C
+OL,15,GTannheim (TIR 1101m) .........  -14,9`C
+OL,16,GTamsweg (SBG 1022m) ..........  -12,8`C
+OL,17,GMariapfarr (SBG 1153m) .......  -12,3`C
+OL,18,GHolzgau (TIR 1110m) ..........  -12,0`C
+OL,19,GSchoppernau (VBG 850m) .......  -11,0`C
+OL,20,GUmhausen (TIR 1029m) .........  -10,9`C
+OL,21,F              Geosphere Austria  07:00h
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -55,27 +55,27 @@ PN,61903
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G619FORF2   GFr 27.11.26 22:33:35
+OL,0,       G619FORF2   GSa 28.11.26 18:49:53
 OL,1,A]G                           Statistik 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########G                       3/3  
 OL,4,FNiederschlag 24h                       
-OL,5,GMillstatt (KAE 719m) .........   4,9 mm
-OL,6,GLoibl/Tunnel (KAE 1096m) .....   4,5 mm
-OL,7,GFeldkirchen in K{r. (KAE 551m)   4,4 mm
-OL,8,GRaabs/Thaya (NOE 451m) .......   3,6 mm
-OL,9,GK|tschach-Mauthen (KAE 706m) .   3,6 mm
-OL,10,GSchwarzau im Freiw. (NOE 788m)   3,4 mm
-OL,11,GKlagenfurt (Automa. (KAE 452m)   3,2 mm
+OL,5,GBad Gastein (SBG 1089m) ......   1,8 mm
+OL,6,GSchmittenh|he (SBG 1953m) ....   1,2 mm
+OL,7,GMariazell/St. Seba. (STM 867m)   1,0 mm
+OL,8,GSeefeld (TIR 1182m) ..........   0,9 mm
+OL,9,GKanzelh|he (KAE 1526m) .......   0,9 mm
+OL,10,GLech/Arlberg (VBG 1445m) .....   0,7 mm
+OL,11,GLaterns/Gapfohlal. (VBG 1550m)   0,6 mm
 OL,13,FWindspitzen 24h                        
-OL,14,GHohe Wand/Hochkoge. (NOE 939m)  60 km/h
-OL,15,GEisenstadt/Nordost (BGL 192m)   51 km/h
-OL,16,GMariapfarr (SBG 1153m) .......  51 km/h
-OL,17,GReichenau/Rax (NOE 485m) .....  49 km/h
-OL,18,GLeiser Berge (NOE 458m) ......  44 km/h
-OL,19,GWiener Neustadt/Fl. (NOE 288m)  42 km/h
-OL,20,GPodersdorf (BGL 116m) ........  39 km/h
-OL,21,F              Geosphere Austria  19:00h
+OL,14,GFischbach (STM 1050m) ........  60 km/h
+OL,15,GReichenau/Rax (NOE 485m) .....  57 km/h
+OL,16,GHohe Wand/Hochkoge. (NOE 939m)  55 km/h
+OL,17,GRechnitz (BGL 309m) ..........  52 km/h
+OL,18,GEisenstadt/Nordost (BGL 192m)   49 km/h
+OL,19,GNeudorf/Landsee (BGL 429m) ...  47 km/h
+OL,20,GMattersburg (BGL 287m) .......  45 km/h
+OL,21,F              Geosphere Austria  07:00h
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100

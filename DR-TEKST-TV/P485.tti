@@ -3,29 +3,29 @@ PN,48501
 SC,0001
 PS,C100
 CT,15,T
-OL,0,       GDR   S485  fre 27 nov   20:13:02
+OL,0,       GDR   S485  lor 28 nov   15:13:05
 OL,1,D]G                                     
 OL,2,D]G        BILLUND   INDENRIGS/UDENRIGS 
 OL,3,D]G        LUFTHAVN              AFGANG 
 OL,4,T#######################################
 OL,5,CTID  FORV FLY    TIL          BEMARK   
-OL,6,   -------  2026-11-27  -------         
-OL,7, 2000 2015 LO468  Warsaw        Closed  
-OL,8, 2050      BA823  London LHR    Boarding
-OL,9, 2115      SK1288 Copenhagen            
-OL,10,   -------  2026-11-28  -------         
-OL,11, 0600      KL1290 Amsterdam             
-OL,12, 0615      SK1280 Copenhagen            
-OL,13, 0630      CAT743 Gran Canaria          
-OL,14, 0635      LH843  Frankfurt             
-OL,15, 0650      CAT711 Gran Canaria          
-OL,16, 0705      AF1765 Paris CDG             
-OL,17, 0715      DK1218 Gran Canaria          
-OL,18, 0830      JTD501 Tenerife              
-OL,19, 0830      RC7180 Gran Canaria          
-OL,20, 0830      W43212 Bukarest OTP          
-OL,21, 0925      W62320 Budapest              
-OL,22, 1030      LH837  Frankfurt             
+OL,6,   -------  2026-11-28  -------         
+OL,7, 1515      W45192 Tirana        Closed  
+OL,8, 1540      SK1286 Copenhagen    Gate Ope
+OL,9, 1905      KL1300 Amsterdam             
+OL,10, 2125      D85085 Malaga                
+OL,11,   -------  2026-11-29  -------         
+OL,12, 0600      KL1290 Amsterdam             
+OL,13, 0615      SK1280 Copenhagen            
+OL,14, 0700      CAT607 Sharm el Sheik        
+OL,15, 0800      RC7184 Hurghada              
+OL,16, 0825      BT148  Riga                  
+OL,17, 0830      JTD517 Gran Canaria          
+OL,18, 0830      W43212 Bukarest OTP          
+OL,19, 1020      KL1292 Amsterdam             
+OL,20, 1030      LH837  Frankfurt             
+OL,21, 1035      CAT741 Tenerife              
+OL,22, 1045      SK1282 Copenhagen            
 OL,23, ]A486@ANKOMST     P5A480@FLY       1/2 
 OL,24,  ANyheder    BSport    CTV    FVejret  
 FL,110,200,300,400,0,100
@@ -33,24 +33,29 @@ PN,48502
 SC,0002
 PS,C100
 CT,15,T
-OL,0,       GDR   S485  fre 27 nov   20:12:32
+OL,0,       GDR   S485  lor 28 nov   15:12:35
 OL,1,D]G                                     
 OL,2,D]G        BILLUND   INDENRIGS/UDENRIGS 
 OL,3,D]G        LUFTHAVN              AFGANG 
 OL,4,T#######################################
 OL,5,CTID  FORV FLY    TIL          BEMARK   
-OL,6, 1030      KL1292 Amsterdam             
-OL,7, 1055      SK1282 Copenhagen            
-OL,8, 1215      KL1294 Amsterdam             
-OL,9, 1240      D83534 London LGW            
-OL,10, 1300      BA821  London LHR            
-OL,11, 1430      KL1296 Amsterdam             
-OL,12, 1505      AF1265 Paris CDG             
-OL,13, 1515      W45192 Tirana                
-OL,14, 1540      SK1286 Copenhagen            
-OL,15, 1905      KL1300 Amsterdam             
-OL,16, 2125      D85085 Malaga                
-OL,22, ]                                      
+OL,6, 1055      D85381 Alicante              
+OL,7, 1215      KL1294 Amsterdam             
+OL,8, 1305      BA821  London LHR            
+OL,9, 1430      KL1296 Amsterdam             
+OL,10, 1505      AF1265 Paris CDG             
+OL,11, 1525      DY999  Oslo                  
+OL,12, 1540      SK1286 Copenhagen            
+OL,13, 1610      WF283  Bergen                
+OL,14, 1615      KL1298 Amsterdam             
+OL,15, 1735      W61778 Gdansk                
+OL,16, 1805      D83534 London LGW            
+OL,17, 1900      LH841  Frankfurt             
+OL,18, 1905      KL1300 Amsterdam     Cancelle
+OL,19, 2000      LO468  Warsaw                
+OL,20, 2050      BA823  London LHR            
+OL,21, 2115      SK1288 Copenhagen            
+OL,22, 2145      SK1902 Oslo                  
 OL,23, ]A486@ANKOMST     P5A480@FLY       2/2 
 OL,24,  ANyheder    BSport    CTV    FVejret  
 FL,110,200,300,400,0,100

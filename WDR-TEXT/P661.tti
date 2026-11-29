@@ -1,13 +1,55 @@
 DE,WDR-TEXT 661
-PN,66100
-SC,0000
-PS,8208
+PN,66101
+SC,0001
+PS,C200
 CT,15,T
-OL,0,     G661 WDR Text GSa 28.11.26 03:46:38
+OL,0,     G661 WDR Text GSa 28.11.26 19:57:13
 OL,1,]D]        G]               @]    CSPORT
 OL,2,]D]GWDR     ]DLive-Ticker    ]          
 OL,3,]T5D     Fu~ball: 3. Liga          
-OL,5,CRW Essen : Hoffenheim II           -:- 
+OL,5,CRW Essen : Hoffenheim II      2:0 (1:0)
+OL,7,CTore:                                  
+OL,8, 1:0 Sietan (20.) 2:0 Hofmann (67.)     
+OL,10,CStrafen:                               
+OL,12,CSR: GMichael N{ther                    
 OL,23,]D600 < ]bersicht      Live-Ticker > 662
-OL,24,A]G- 660B]G+ 662  \                     
+OL,24,A]G- 660B]G+ 662  \               G(1/3)
+FL,660,662,0,0,0,100
+PN,66102
+SC,0002
+PS,C200
+CT,15,T
+OL,0,     G661 WDR Text GSa 28.11.26 19:57:13
+OL,1,]D]        G]               @]    CSPORT
+OL,2,]D]GWDR     ]DLive-Ticker    ]          
+OL,3,]T5D     Fu~ball: 3. Liga          
+OL,5,CRW Essen : Hoffenheim II      2:0 (1:0)
+OL,7,CAustellungen:                          
+OL,9,CRW Essen                               
+OL,10, Golz Bouebari R os-Alonso H}ning       
+OL,11, Hofmann (87. Kostka) Reisig Sietan     
+OL,12, Brumme (77. Obuz)                      
+OL,13, B{tzner (77. Dardari)                  
+OL,14, Abiama (89. Menzel)                    
+OL,15, Poto nik (46. Pesch)                   
+OL,16,CHoffenheim II                          
+OL,17, Petersson Theuer Dulic Ndong Penda     
+OL,18, Moore Engelns (70.    ek)              
+OL,19, Da deviren (82. M}ller)                
+OL,20, Zor (70. Wagenbach) Poller             
+OL,21, Makanda (62. Hencke)                   
+OL,23,]D600 < ]bersicht      Live-Ticker > 662
+OL,24,A]G- 660B]G+ 662  \               G(2/3)
+FL,660,662,0,0,0,100
+PN,66103
+SC,0003
+PS,C200
+CT,15,T
+OL,0,     G661 WDR Text GSa 28.11.26 19:57:13
+OL,1,]D]        G]               @]    CSPORT
+OL,2,]D]GWDR     ]DLive-Ticker    ]          
+OL,3,]T5D     Fu~ball: 3. Liga          
+OL,5, Fields (82. Opoku)                     
+OL,23,]D600 < ]bersicht      Live-Ticker > 662
+OL,24,A]G- 660B]G+ 662  \               G(3/3)
 FL,660,662,0,0,0,100

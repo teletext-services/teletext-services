@@ -3,23 +3,24 @@ PN,43201
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:06
+OL,0,       G432FORF2   GSa 28.11.26 13:51:12
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                       1/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                       1/26  
 OL,4,CBaustellen-Autobahnen                  
 OL,6,FA1, West-AB:                           
 OL,7,G* FR Deutschland, zw. Haag u. St.      
 OL,8,G  Valentin, Verkehr wird }ber die      
-OL,9,G  Gegenfahrbahn geleitet bis 04.12.26  
-OL,11,FA2, S}d-AB:                            
-OL,12,G* in beiden FR, zw. Gleisdorf-West u.  
-OL,13,G  Gleisdorf-S}d, Einengung bis 04.12.26
-OL,14,G* FR Italien, am Kn. Graz-West,        
-OL,15,G  Einengung bis 01.12.26               
-OL,16,G* FR Wien, zw. Modriach u. Packsattel, 
-OL,17,G  Verkehr wird }ber die Gegenfahrbahn  
-OL,18,G  geleitet bis 28.03.27                
+OL,9,G  Gegenfahrbahn geleitet bis 03.12.26  
+OL,10,G* FR Wien, am Kn. Salzburg, von der A10
+OL,11,G  kommend, Einengung bis 31.03.27      
+OL,12,G* FR Wien, bei Salzburg-Nord, Einengung
+OL,13,G  bis 31.03.27                         
+OL,14,G* FR Wien, am Kn. Linz, Einengung bis  
+OL,15,G  31.01.27                             
+OL,17,FA2, S}d-AB:                            
+OL,18,G* in beiden FR, zw. Friedberg-Pinggau  
+OL,19,G  u. Pinkafeld, Einengung bis 04.12.226
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -27,24 +28,26 @@ PN,43202
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:06
+OL,0,       G432FORF2   GSa 28.11.26 13:51:12
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                       2/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                       2/26  
 OL,4,CBaustellen-Autobahnen (Forts.)         
-OL,6,FA4, Ost-AB:                            
-OL,7,G* in beiden FR, zw. Kn. Schwechat u.   
-OL,8,G  Simmeringer Haide, Einengung bis     
-OL,9,G  14.12.26                             
-OL,10,G* FR Ungarn, im Bereich Flughafen      
-OL,11,G  Wien-Schwechat, Einengung bis        
-OL,12,G  14.12.26                             
-OL,14,FA7, M}hlkreis-AB:                      
-OL,15,G* FR Freistadt, auf der Auffahrt Wiener
-OL,16,G  Str.,  Sperre bis 16.05.27           
-OL,18,FA8, Innkreis-AB:                       
-OL,19,G* FR Voralpenkreuz, zw. Wels u.        
-OL,20,G  Voralpenkreuz, Sperre bis 01.07.27   
+OL,6,FA2, S}d-AB:                            
+OL,7,G* in beiden FR, zw. Gleisdorf-West u.  
+OL,8,G  Gleisdorf-S}d, Einengung bis 04.12.26
+OL,9,G* FR Italien, am Kn. Graz-West,        
+OL,10,G  Einengung bis 01.12.26               
+OL,11,G* FR Wien, zw. Modriach u. Packsattel, 
+OL,12,G  Verkehr wird }ber die Gegenfahrbahn  
+OL,13,G  geleitet bis 28.03.27                
+OL,14,G* FR Wien, auf der Auffahrt            
+OL,15,G  Friedberg-Pinggau, Einengung bis     
+OL,16,G  01.01.27                             
+OL,18,FA4, Ost-AB:                            
+OL,19,G* in beiden FR, zw. Kn. Schwechat u.   
+OL,20,G  Simmeringer Haide, Einengung bis     
+OL,21,G  14.12.26                             
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -52,26 +55,24 @@ PN,43203
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:06
+OL,0,       G432FORF2   GSa 28.11.26 13:51:12
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                       3/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                       3/26  
 OL,4,CBaustellen-Autobahnen (Forts.)         
-OL,6,FA9, Pyhrn-AB:                          
-OL,7,G* in beiden FR, am Kn. St. Michael,    
-OL,8,G  Einengung bis 18.03.27               
-OL,9,G* FR Graz, bei Ardning-Admont, ein     
-OL,10,G  Fahrstreifen gesperrt bis 04.12.26   
-OL,11,G  18:00 Uhr                            
-OL,13,FA10, Tauern-AB:                        
-OL,14,G* in beiden FR, bei St. Michael im     
-OL,15,G  Lungau, Einengung bis 10.03.27       
-OL,16,G* FR Salzburg, zw. Pa~ Lueg u. Werfen, 
-OL,17,G  Einengung bis 03.12.26               
-OL,18,G* FR Villach, bei Lammertal-H}ttau,    
-OL,19,G  Einengung bis 07.12.26               
-OL,20,G* FR Salzburg, bei Spittal-Ost,        
-OL,21,G  Einengung bis 27.11.26               
+OL,6,FA4, Ost-AB:                            
+OL,7,G* FR Ungarn, im Bereich Flughafen      
+OL,8,G  Wien-Schwechat, Einengung bis        
+OL,9,G  14.12.26                             
+OL,11,FA7, M}hlkreis-AB:                      
+OL,12,G* in beiden FR, zw. Kn. LInz u.        
+OL,13,G  Salzburger Str. / Neue Welt,         
+OL,14,G  Einengung bis 31.01.27               
+OL,15,G* FR Freistadt, am Kn. Linz auf der    
+OL,16,G  Auffahrt von der A1, Einengung bis   
+OL,17,G  31.01.27                             
+OL,18,G* FR Freistadt, auf der Auffahrt Wiener
+OL,19,G  Str.,  Sperre bis 16.05.27           
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -79,25 +80,25 @@ PN,43204
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:06
+OL,0,       G432FORF2   GSa 28.11.26 13:51:12
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                       4/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                       4/26  
 OL,4,CBaustellen-Autobahnen (Forts.)         
-OL,6,FA10, Tauern-AB:                        
-OL,7,G* FR Salzburg, bei Gm}nd-Maltatal,     
-OL,8,G  Einengung bis 24.09.27               
-OL,10,FA11, Karawanken-AB:                    
-OL,11,G* in beiden FR, bei St. Jakob /        
-OL,12,G  Rosental, Einengung bis 23.09.27     
-OL,14,FA12, Inntal-AB:                        
-OL,15,G* in beiden FR, bei Kramsach,          
-OL,16,G  Gegenverkehrsbereich bis 28.05.27    
-OL,17,G* in beiden FR, bei M|tz - Reutte,     
-OL,18,G  Gegenverkehrsbereich bis 11.12.26    
-OL,20,FA12, Zubringer Flie~:                  
-OL,21,G* in beiden FR, zw. Kn. Oberinntal u.  
-OL,22,G  Flie~, Sperre bis 07.12.26           
+OL,6,FA8, Innkreis-AB:                       
+OL,7,G* FR Voralpenkreuz, zw. Wels u.        
+OL,8,G  Voralpenkreuz, Sperre bis 01.07.27   
+OL,10,FA9, Pyhrn-AB:                          
+OL,11,G* in beiden FR, am Kn. St. Michael,    
+OL,12,G  Einengung bis 18.03.27               
+OL,13,G* FR Graz, bei Ardning-Admont, ein     
+OL,14,G  Fahrstreifen gesperrt bis 04.12.26   
+OL,15,G  18:00 Uhr                            
+OL,17,FA10, Tauern-AB:                        
+OL,18,G* in beiden FR, bei St. Michael im     
+OL,19,G  Lungau, Einengung bis 10.03.27       
+OL,20,G* FR Salzburg, zw. Pa~ Lueg u. Werfen, 
+OL,21,G  Einengung bis 03.12.26               
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -105,26 +106,24 @@ PN,43205
 SC,0005
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:06
+OL,0,       G432FORF2   GSa 28.11.26 13:51:12
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                       5/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                       5/26  
 OL,4,CBaustellen-Autobahnen (Forts.)         
-OL,6,FA13, Brenner-AB:                       
-OL,7,G* in beiden FR, bei Innsbruck-S}d,     
-OL,8,G  Gegenverkehrsbereich bis 25.06.27    
-OL,9,G* in beiden FR, zw. N|sslach u.        
-OL,10,G  Brennerpass, vor der Luegbr}cke,     
-OL,11,G  Einengung bis 31.12.28               
-OL,12,G* FR Italien, bei Matrei-Steinach,     
-OL,13,G  Einengung bis 31.01.28               
-OL,14,G* FR Innsbruck, bei Innsbruck-Bergisel,
-OL,15,G  Einengung zw. 22 u. 5 Uhr bis        
-OL,16,G  04.12.26                             
-OL,18,FA14, Rheintal/Walgau-AB:               
-OL,19,G* in beiden FR, zw. G|tzis - Koblach u.
-OL,20,G  Klaus - Koblach, Einengung bis       
-OL,21,G  14.12.26                             
+OL,6,FA10, Tauern-AB:                        
+OL,7,G* FR Villach, bei Lammertal-H}ttau,    
+OL,8,G  Einengung bis 07.12.26               
+OL,9,G* FR Salzburg, bei Gm}nd-Maltatal,     
+OL,10,G  Einengung bis 24.09.27               
+OL,12,FA11, Karawanken-AB:                    
+OL,13,G* in beiden FR, bei St. Jakob /        
+OL,14,G  Rosental, Einengung bis 23.09.27     
+OL,16,FA12, Inntal-AB:                        
+OL,17,G* in beiden FR, bei Kramsach,          
+OL,18,G  Gegenverkehrsbereich bis 28.05.27    
+OL,19,G* in beiden FR, bei M|tz - Reutte,     
+OL,20,G  Gegenverkehrsbereich bis 11.12.26    
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -132,24 +131,25 @@ PN,43206
 SC,0006
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:06
+OL,0,       G432FORF2   GSa 28.11.26 13:51:13
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                       6/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                       6/26  
 OL,4,CBaustellen-Autobahnen (Forts.)         
-OL,6,FA14, Rheintal/Walgau-AB:               
-OL,7,G* in beiden FR, bei Feldkirch-Frastanz,
-OL,8,G  Einengung bis 18.12.26               
-OL,10,FA23, S}dostt.:                         
-OL,11,G* in beiden FR, Auf- u. Abfahrtsrampe  
-OL,12,G  G}rtel - Landstr. Hauptstr.,         
-OL,13,G  Einengung zw. 22 u. 5 Uhr bis        
-OL,14,G  19.12.26                             
-OL,16,FA25, Welser-AB:                        
-OL,17,G* FR Wels, zw. Wei~kirchen /           
-OL,18,G  Marchtrenk-Ost u. Wels-Ost /         
-OL,19,G  Marchtrenk-West, Einengung bis       
-OL,20,G  10.09.27                             
+OL,6,FA12, Zubringer Flie~:                  
+OL,7,G* in beiden FR, zw. Kn. Oberinntal u.  
+OL,8,G  Flie~, Sperre bis 07.12.26           
+OL,10,FA13, Brenner-AB:                       
+OL,11,G* in beiden FR, bei Innsbruck-S}d,     
+OL,12,G  Gegenverkehrsbereich bis 25.06.27    
+OL,13,G* in beiden FR, zw. N|sslach u.        
+OL,14,G  Brennerpass, vor der Luegbr}cke,     
+OL,15,G  Einengung bis 31.12.28               
+OL,16,G* FR Italien, bei Matrei-Steinach,     
+OL,17,G  Einengung bis 31.01.28               
+OL,18,G* FR Innsbruck, bei Innsbruck-Bergisel,
+OL,19,G  Einengung zw. 22 u. 5 Uhr bis        
+OL,20,G  04.12.26                             
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -157,24 +157,22 @@ PN,43207
 SC,0007
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:06
+OL,0,       G432FORF2   GSa 28.11.26 13:51:13
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                       7/25  
-OL,4,CBaustellen-Schnellstra~en              
-OL,6,FS4, Mattersburger SStr.:               
-OL,7,G* FR Wiener Neustadt, zw. Mattersburg  
-OL,8,G  u. Wiener Neustadt-Ost, Einengung bis
-OL,9,G  30.09.27                             
-OL,11,FS6, Semmering SStr.:                   
-OL,12,G* FR Semmering, Auffahrtsrampe         
-OL,13,G  M}rzzuschlag-West, Sperre bis        
-OL,14,G  05.09.27 18:00 Uhr                   
-OL,16,FS31, Burgenland SStr.:                 
-OL,17,G* FR Oberpullendorf, zw.               
-OL,18,G  Weppersdorf-St. Martin u.            
-OL,19,G  Oberpullendorf S}d, Einengung bis    
-OL,20,G  28.05.27                             
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                       7/26  
+OL,4,CBaustellen-Autobahnen (Forts.)         
+OL,6,FA14, Rheintal/Walgau-AB:               
+OL,7,G* in beiden FR, zw. G|tzis - Koblach u.
+OL,8,G  Klaus - Koblach, Einengung bis       
+OL,9,G  14.12.26                             
+OL,10,G* in beiden FR, bei Feldkirch-Frastanz,
+OL,11,G  Einengung bis 18.12.26               
+OL,13,FA23, S}dostt.:                         
+OL,14,G* in beiden FR, Auf- u. Abfahrtsrampe  
+OL,15,G  G}rtel - Landstr. Hauptstr.,         
+OL,16,G  Einengung zw. 22 u. 5 Uhr bis        
+OL,17,G  19.12.26                             
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -182,24 +180,25 @@ PN,43208
 SC,0008
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:07
+OL,0,       G432FORF2   GSa 28.11.26 13:51:13
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                       8/25  
-OL,4,CBaustellen-Bundesstra~en               
-OL,6,FB3, Donau Stra~e:                      
-OL,7,G* FR Linz, Auffahrtsrampe Donaubr}cke  
-OL,8,G  Mauthausen, Einengung bis 31.03.27   
-OL,10,FB10, Budapester Stra~e:                
-OL,11,G* in beiden FR, zw. Parndorf u. A4 -   
-OL,12,G  Nickelsdorf, wechselseitige          
-OL,13,G  Anhaltungen bis 30.11.26             
-OL,15,FB28, Puchenstubener Stra~e:            
-OL,16,G* in beiden FR, zw. Gaming u.          
-OL,17,G  Puchenstuben, Einengung bis 27.11.26 
-OL,19,FB33, Aggsteiner Stra~e:                
-OL,20,G* in beiden FR, zw. Donaubr}cke Mautern
-OL,21,G  u. F|rlhof, Sperre bis 30.06.28      
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                       8/26  
+OL,4,CBaustellen-Autobahnen (Forts.)         
+OL,6,FA25, Welser-AB:                        
+OL,7,G* FR Wels, zw. Wei~kirchen /           
+OL,8,G  Marchtrenk-Ost u. Wels-Ost /         
+OL,9,G  Marchtrenk-West, Einengung bis       
+OL,10,G  10.09.27                             
+OL,12,CBaustellen-Schnellstra~en              
+OL,14,FS4, Mattersburger SStr.:               
+OL,15,G* FR Wiener Neustadt, zw. Mattersburg  
+OL,16,G  u. Wiener Neustadt-Ost, Einengung bis
+OL,17,G  30.09.27                             
+OL,19,FS6, Semmering SStr.:                   
+OL,20,G* FR Semmering, Auffahrtsrampe         
+OL,21,G  M}rzzuschlag-West, Sperre bis        
+OL,22,G  05.09.27 18:00 Uhr                   
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -207,22 +206,24 @@ PN,43209
 SC,0009
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:07
+OL,0,       G432FORF2   GSa 28.11.26 13:51:13
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                       9/25  
-OL,4,CBaustellen-Bundesstra~en (Forts.)      
-OL,6,FB34, Kamptal Stra~e:                   
-OL,7,G* in beiden FR, zw in Gars am Kamp,    
-OL,8,G  Einengung bis 04.12.26               
-OL,10,FB50, Burgenlandstra~e:                 
-OL,11,G* in beiden FR, auf H|he Kreuzung nach 
-OL,12,G  Eggendorf, ge{nderte Verkehrsf}hrung 
-OL,13,G  im Baustellenbereich bis 30.11.26    
-OL,15,FB51, Neusiedler Stra~e:                
-OL,16,G* in beiden FR, zw. L205 u. Wallern im 
-OL,17,G  Burgenland, wechselseitige           
-OL,18,G  Anhaltungen bis 30.11.26             
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                       9/26  
+OL,4,CBaustellen-Schnellstra~en (Forts.)     
+OL,6,FS31, Burgenland SStr.:                 
+OL,7,G* FR Oberpullendorf, zw.               
+OL,8,G  Weppersdorf-St. Martin u.            
+OL,9,G  Oberpullendorf S}d, Einengung bis    
+OL,10,G  28.05.27                             
+OL,12,CBaustellen-Bundesstra~en               
+OL,14,FB3, Donau Stra~e:                      
+OL,15,G* FR Linz, Auffahrtsrampe Donaubr}cke  
+OL,16,G  Mauthausen, Einengung bis 31.03.27   
+OL,18,FB10, Budapester Stra~e:                
+OL,19,G* in beiden FR, zw. Parndorf u. A4 -   
+OL,20,G  Nickelsdorf, wechselseitige          
+OL,21,G  Anhaltungen bis 30.11.26             
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -230,10 +231,36 @@ PN,43210
 SC,0010
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:07
+OL,0,       G432FORF2   GSa 28.11.26 13:51:13
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                      10/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                      10/26  
+OL,4,CBaustellen-Bundesstra~en (Forts.)      
+OL,6,FB33, Aggsteiner Stra~e:                
+OL,7,G* in beiden FR, zw. Donaubr}cke Mautern
+OL,8,G  u. F|rlhof, Sperre bis 30.06.28      
+OL,10,FB34, Kamptal Stra~e:                   
+OL,11,G* in beiden FR, zw in Gars am Kamp,    
+OL,12,G  Einengung bis 04.12.26               
+OL,14,FB50, Burgenlandstra~e:                 
+OL,15,G* in beiden FR, auf H|he Kreuzung nach 
+OL,16,G  Eggendorf, ge{nderte Verkehrsf}hrung 
+OL,17,G  im Baustellenbereich bis 30.11.26    
+OL,19,FB51, Neusiedler Stra~e:                
+OL,20,G* in beiden FR, zw. L205 u. Wallern im 
+OL,21,G  Burgenland, wechselseitige           
+OL,22,G  Anhaltungen bis 30.11.26             
+OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
+OL,24,A]bersicht BSchlagzeilen CSport  FWetter
+FL,100,111,200,600,0,100
+PN,43211
+SC,0011
+PS,C200
+CT,15,T
+OL,0,       G432FORF2   GSa 28.11.26 13:51:13
+OL,1,A]G                Sperren + Baustellen 
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                      11/26  
 OL,4,CBaustellen-Bundesstra~en (Forts.)      
 OL,6,FB65, Gleisdorfer Stra~e:               
 OL,7,G* in beiden FR, zw. Gleisdorf Mitte u. 
@@ -249,52 +276,28 @@ OL,18,G  30.11.26
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
-PN,43211
-SC,0011
+PN,43212
+SC,0012
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:07
+OL,0,       G432FORF2   GSa 28.11.26 13:51:13
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                      11/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                      12/26  
 OL,4,CBaustellen-Bundesstra~en (Forts.)      
 OL,6,FB88, Kleinkirchheimer Stra~e:          
 OL,7,G* in beiden FR, zw. Bad Kleinkirchheim 
 OL,8,G  u. Patergassen, Einengung bis        
 OL,9,G  30.11.26                             
-OL,11,FB93, Gurktal Stra~e:                   
-OL,12,G* in beiden FR,  in Albeck, bei L65,   
-OL,13,G  Einengung bis 27.11.26               
-OL,15,FB99, Katschberg Stra~e:                
-OL,16,G* in beiden FR, zw. Lieserbr}cke u.    
-OL,17,G  Spittal an der Drau, Sperre bis      
-OL,18,G  30.11.26                             
-OL,19,G* in beiden FR, zw. Obertauern u.      
-OL,20,G  Tweng, Einengung bis 30.11.26        
-OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
-OL,24,A]bersicht BSchlagzeilen CSport  FWetter
-FL,100,111,200,600,0,100
-PN,43212
-SC,0012
-PS,C200
-CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:07
-OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                      12/25  
-OL,4,CBaustellen-Bundesstra~en (Forts.)      
-OL,6,FB105, Mallnitzer Stra~e:               
-OL,7,G* in beiden FR,  zw. Obervellach u.    
-OL,8,G  Mallnitz, Einengung bis 15.12.26     
-OL,10,FB111, Gailtalstra~e:                   
-OL,11,G* in beiden FR, zw. Untertilliach u.   
-OL,12,G  Obertilliach, wechselseitige         
-OL,13,G  Anhaltungen bis 30.11.26             
-OL,15,FB120, Scharnsteiner Stra~e:            
-OL,16,G* in beiden FR, zw. st. St. Konrad u.  
-OL,17,G  Baumgarten, Kreuzung B120b,          
-OL,18,G  wechselseitige Anhaltungen bis       
-OL,19,G  11.12.26                             
+OL,11,FB99, Katschberg Stra~e:                
+OL,12,G* in beiden FR, zw. Lieserbr}cke u.    
+OL,13,G  Spittal an der Drau, Sperre bis      
+OL,14,G  30.11.26                             
+OL,15,G* in beiden FR, zw. Obertauern u.      
+OL,16,G  Tweng, Einengung bis 30.11.26        
+OL,18,FB105, Mallnitzer Stra~e:               
+OL,19,G* in beiden FR,  zw. Obervellach u.    
+OL,20,G  Mallnitz, Einengung bis 15.12.26     
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -302,23 +305,24 @@ PN,43213
 SC,0013
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:07
+OL,0,       G432FORF2   GSa 28.11.26 13:51:13
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                      13/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                      13/26  
 OL,4,CBaustellen-Bundesstra~en (Forts.)      
-OL,6,FB123, Mauthausener Stra~e:             
-OL,7,G* in beiden FR, im Bereich Donaubr}cke 
-OL,8,G  Mauthausen, ge{nderte Verkehrsf}hrung
-OL,9,G  im Baustellenbereich bis 31.03.27    
-OL,11,FB125, Prager Stra~e:                   
-OL,12,G* in beiden FR, in Neumarkt im         
-OL,13,G  M}hlkreis, ge{nderte Verkehrsf}hrung 
-OL,14,G  im Baustellenbereich bis 18.12.26    
-OL,16,FB126, Leonfeldener Stra~e:             
-OL,17,G* in beiden FR in Linz, zw.            
-OL,18,G  M}hlbachstr. u. Nummer 319, Einengung
-OL,19,G  bis 31.12.26                         
+OL,6,FB111, Gailtalstra~e:                   
+OL,7,G* in beiden FR, zw. Untertilliach u.   
+OL,8,G  Obertilliach, wechselseitige         
+OL,9,G  Anhaltungen bis 30.11.26             
+OL,11,FB120, Scharnsteiner Stra~e:            
+OL,12,G* in beiden FR, zw. st. St. Konrad u.  
+OL,13,G  Baumgarten, Kreuzung B120b,          
+OL,14,G  wechselseitige Anhaltungen bis       
+OL,15,G  11.12.26                             
+OL,17,FB123, Mauthausener Stra~e:             
+OL,18,G* in beiden FR, im Bereich Donaubr}cke 
+OL,19,G  Mauthausen, ge{nderte Verkehrsf}hrung
+OL,20,G  im Baustellenbereich bis 31.03.27    
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -326,22 +330,22 @@ PN,43214
 SC,0014
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:07
+OL,0,       G432FORF2   GSa 28.11.26 13:51:13
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                      14/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                      14/26  
 OL,4,CBaustellen-Bundesstra~en (Forts.)      
-OL,6,FB129, Eferdinger Stra~e:               
-OL,7,G* in beiden FR, in Alkoven, Einengung  
-OL,8,G  bis 19.03.27                         
-OL,10,FB131, Aschacher Stra~e:                
-OL,11,G* in beiden FR, in Walding,            
-OL,12,G  wechselseitige Anhaltungen bis       
-OL,13,G  30.05.27                             
-OL,15,FB133, Theninger Stra~e:                
-OL,16,G* in beiden FR, in Alkoven,            
-OL,17,G  wechselseitige Anhaltungen bis       
-OL,18,G  04.12.26                             
+OL,6,FB125, Prager Stra~e:                   
+OL,7,G* in beiden FR, in Neumarkt im         
+OL,8,G  M}hlkreis, ge{nderte Verkehrsf}hrung 
+OL,9,G  im Baustellenbereich bis 18.12.26    
+OL,11,FB126, Leonfeldener Stra~e:             
+OL,12,G* in beiden FR in Linz, zw.            
+OL,13,G  M}hlbachstr. u. Nummer 319, Einengung
+OL,14,G  bis 31.12.26                         
+OL,16,FB129, Eferdinger Stra~e:               
+OL,17,G* in beiden FR, in Alkoven, Einengung  
+OL,18,G  bis 19.03.27                         
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -349,23 +353,23 @@ PN,43215
 SC,0015
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:07
+OL,0,       G432FORF2   GSa 28.11.26 13:51:13
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                      15/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                      15/26  
 OL,4,CBaustellen-Bundesstra~en (Forts.)      
-OL,6,FB134, Wallerner Stra~e:                
-OL,7,G* in beiden FR, in St. Marienkirchen an
-OL,8,G  der Polsenz, wechselseitige          
-OL,9,G  Anhaltungen bis 30.11.26             
-OL,11,FB135, Gallspacher Stra~e:              
-OL,12,G* iin beiden FR, in Oberndorf bei      
-OL,13,G  Schwanenstadt, Einengung von Mo bis  
-OL,14,G  FR zw. 6.30 Uhr bis 16.30 Uhr bis    
-OL,15,G  11.12.26                             
-OL,17,FB139, Kremstalstra~e:                  
-OL,18,G* in beiden FR,  in Linz, zw. KM 2,8 u.
-OL,19,G  Km 1,8, Einengung bis 31.03.27       
+OL,6,FB131, Aschacher Stra~e:                
+OL,7,G* in beiden FR, in Walding,            
+OL,8,G  wechselseitige Anhaltungen bis       
+OL,9,G  30.05.27                             
+OL,11,FB133, Theninger Stra~e:                
+OL,12,G* in beiden FR, in Alkoven,            
+OL,13,G  wechselseitige Anhaltungen bis       
+OL,14,G  04.12.26                             
+OL,16,FB134, Wallerner Stra~e:                
+OL,17,G* in beiden FR, in St. Marienkirchen an
+OL,18,G  der Polsenz, wechselseitige          
+OL,19,G  Anhaltungen bis 30.11.26             
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -373,22 +377,23 @@ PN,43216
 SC,0016
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:07
+OL,0,       G432FORF2   GSa 28.11.26 13:51:13
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                      16/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                      16/26  
 OL,4,CBaustellen-Bundesstra~en (Forts.)      
-OL,6,FB143, Hausruck Stra~e:                 
-OL,7,G* in beiden FR, in Ungenach, Einengung 
-OL,8,G  Mo bis Fr zw. 6.30 Uhr u. 16.15 Uhr  
-OL,9,G  bis 11.12.26                         
-OL,11,FB151, Attersee Stra~e:                 
-OL,12,G* in beiden FR, in Loibichl,           
-OL,13,G  wechselseitige Anhaltungen bis       
-OL,14,G  11.12.26                             
-OL,16,FB152, Seeleiten Stra~e:                
-OL,17,G* in beiden FR, in Weyregg, Einengung  
-OL,18,G  bis 01.12.26                         
+OL,6,FB135, Gallspacher Stra~e:              
+OL,7,G* iin beiden FR, in Oberndorf bei      
+OL,8,G  Schwanenstadt, Einengung von Mo bis  
+OL,9,G  FR zw. 6.30 Uhr bis 16.30 Uhr bis    
+OL,10,G  11.12.26                             
+OL,12,FB139, Kremstalstra~e:                  
+OL,13,G* in beiden FR,  in Linz, zw. KM 2,8 u.
+OL,14,G  Km 1,8, Einengung bis 31.03.27       
+OL,16,FB143, Hausruck Stra~e:                 
+OL,17,G* in beiden FR, in Ungenach, Einengung 
+OL,18,G  Mo bis Fr zw. 6.30 Uhr u. 16.15 Uhr  
+OL,19,G  bis 11.12.26                         
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -396,23 +401,22 @@ PN,43217
 SC,0017
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:07
+OL,0,       G432FORF2   GSa 28.11.26 13:51:13
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                      17/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                      17/26  
 OL,4,CBaustellen-Bundesstra~en (Forts.)      
-OL,6,FB154, Mondsee Stra~e:                  
-OL,7,G* beide FR, iin  St. Lorenz,           
+OL,6,FB151, Attersee Stra~e:                 
+OL,7,G* in beiden FR, in Loibichl,           
 OL,8,G  wechselseitige Anhaltungen bis       
-OL,9,G  18.12.26                             
-OL,11,FB156, Lamprechtshausener Stra~e:       
-OL,12,G* in beiden FR, zw. Arnsdorf u.        
-OL,13,G  Lamprechtshausen, wechselseitige     
-OL,14,G  Anhaltungen bis 18.12.26             
-OL,16,FB158, Wolfgangsee Stra~e:              
-OL,17,G* in beiden FRbei Bad Ischl,           
-OL,18,G  provisorische Ampelanlagen bis       
-OL,19,G  11.12.26                             
+OL,9,G  11.12.26                             
+OL,11,FB152, Seeleiten Stra~e:                
+OL,12,G* in beiden FR, in Weyregg, Einengung  
+OL,13,G  bis 01.12.26                         
+OL,15,FB154, Mondsee Stra~e:                  
+OL,16,G* beide FR, iin  St. Lorenz,           
+OL,17,G  wechselseitige Anhaltungen bis       
+OL,18,G  18.12.26                             
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -420,25 +424,22 @@ PN,43218
 SC,0018
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:07
+OL,0,       G432FORF2   GSa 28.11.26 13:51:13
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                      18/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                      18/26  
 OL,4,CBaustellen-Bundesstra~en (Forts.)      
-OL,6,FB160, Berchtesgadner Stra~e:           
-OL,7,G* in beiden FR, in Gr|dig, Einengung   
-OL,8,G  bis 18.12.26                         
-OL,10,FB163, Wagrainer Stra~e:                
-OL,11,G* inb beide FR, in St. Johann im       
-OL,12,G  Pongau, WechselFRsfahrbahn in Betrieb
-OL,13,G  bis 04.12.26                         
-OL,15,FB167, Gasteiner Stra~e:                
-OL,16,G* in beiden FR, zw. Klammtunnel u.     
-OL,17,G  Lend, Einengung bis 30.11.26         
-OL,19,FB171, Tiroler Stra~e:                  
-OL,20,G* in beiden FR, in L389 - Pill,        
-OL,21,G  wechselseitige Anhaltungen bis       
-OL,22,G  04.12.2026                           
+OL,6,FB156, Lamprechtshausener Stra~e:       
+OL,7,G* in beiden FR, zw. Arnsdorf u.        
+OL,8,G  Lamprechtshausen, wechselseitige     
+OL,9,G  Anhaltungen bis 18.12.26             
+OL,11,FB158, Wolfgangsee Stra~e:              
+OL,12,G* in beiden FRbei Bad Ischl,           
+OL,13,G  provisorische Ampelanlagen bis       
+OL,14,G  11.12.26                             
+OL,16,FB160, Berchtesgadner Stra~e:           
+OL,17,G* in beiden FR, in Gr|dig, Einengung   
+OL,18,G  bis 18.12.26                         
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -446,10 +447,33 @@ PN,43219
 SC,0019
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:07
+OL,0,       G432FORF2   GSa 28.11.26 13:51:13
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                      19/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                      19/26  
+OL,4,CBaustellen-Bundesstra~en (Forts.)      
+OL,6,FB163, Wagrainer Stra~e:                
+OL,7,G* inb beide FR, in St. Johann im       
+OL,8,G  Pongau, WechselFRsfahrbahn in Betrieb
+OL,9,G  bis 04.12.26                         
+OL,11,FB167, Gasteiner Stra~e:                
+OL,12,G* in beiden FR, zw. Klammtunnel u.     
+OL,13,G  Lend, Einengung bis 30.11.26         
+OL,15,FB171, Tiroler Stra~e:                  
+OL,16,G* in beiden FR, in L389 - Pill,        
+OL,17,G  wechselseitige Anhaltungen bis       
+OL,18,G  04.12.2026                           
+OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
+OL,24,A]bersicht BSchlagzeilen CSport  FWetter
+FL,100,111,200,600,0,100
+PN,43220
+SC,0020
+PS,C200
+CT,15,T
+OL,0,       G432FORF2   GSa 28.11.26 13:51:14
+OL,1,A]G                Sperren + Baustellen 
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                      20/26  
 OL,4,CBaustellen-Bundesstra~en (Forts.)      
 OL,6,FB176, K|ssener Stra~e:                 
 OL,7,G* in beiden FR, bei Gasteig,           
@@ -468,14 +492,14 @@ OL,21,G  23.12.26
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
-PN,43220
-SC,0020
+PN,43221
+SC,0021
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:07
+OL,0,       G432FORF2   GSa 28.11.26 13:51:14
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                      20/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                      21/26  
 OL,4,CBaustellen-Bundesstra~en (Forts.)      
 OL,6,FB211, Rohrauer Stra~e:                 
 OL,7,G* in beiden FR, auf H|he Anschlu~stelle
@@ -493,55 +517,28 @@ OL,20,G  Stras~e, Sperre bis 15.06.27
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
-PN,43221
-SC,0021
-PS,C200
-CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:07
-OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                      21/25  
-OL,4,CBaustellen-Landesstra~en               
-OL,6,FStaller Sattel:                        
-OL,7,G* zw. Erlsbach u. Passh|he, Sperre bis 
-OL,8,G  unbestimmt                           
-OL,10,FL190, Vorarlberger Stra~e:             
-OL,11,G* in beiden FR,  in Bludenz, zw.       
-OL,12,G  Fohrenburgerstr. u. Am Tobel,        
-OL,13,G  provisorische Ampelanlagen bis       
-OL,14,G  27.11.26                             
-OL,16,FL193, Faschinastra~e:                  
-OL,17,G* in beiden FR, zw. Sonntag u.         
-OL,18,G  Fontanella, Einengung bis 30.11.26   
-OL,20,FL704, S|lkpass Landesstra~e:           
-OL,21,G* zw. Gr|bming u. Murau, Wintersperre  
-OL,22,G  bis unbestimmt                       
-OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
-OL,24,A]bersicht BSchlagzeilen CSport  FWetter
-FL,100,111,200,600,0,100
 PN,43222
 SC,0022
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:08
+OL,0,       G432FORF2   GSa 28.11.26 13:51:14
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                      22/25  
-OL,4,CBaustellen-Sonstige Stra~en            
-OL,6,FGro~glockner Hochalpenstra~e:          
-OL,7,G* zw. Heiligenblut u. Fusch,           
-OL,8,G  Wintersperre bis unbestimmt          
-OL,10,FNockalmstra~e:                         
-OL,11,G* in beiden FR, zw. Innerkrems u. Ebene
-OL,12,G  Reichenau, Sperre bis unbestimmt     
-OL,14,FP2, Silvretta-Hochalpenstra~e:         
-OL,15,G* in beiden FR, zw. Bielerh|he u.      
-OL,16,G  Mautstelle Partenen, Sperre bis 2030 
-OL,18,FP3, Timmelsjoch-Hochalpenstra~e:       
-OL,19,G* in beiden FR, zw. Mautstelle         
-OL,20,G  Timmelsjoch Hochalpenstr. u.         
-OL,21,G  Timmelsjoch, Wintersperre bis        
-OL,22,G  unbestimmt                           
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                      22/26  
+OL,4,CBaustellen-Landesstra~en               
+OL,6,FStaller Sattel:                        
+OL,7,G* zw. Erlsbach u. Passh|he, Sperre bis 
+OL,8,G  unbestimmt                           
+OL,10,FL193, Faschinastra~e:                  
+OL,11,G* in beiden FR, zw. Sonntag u.         
+OL,12,G  Fontanella, Einengung bis 30.11.26   
+OL,14,FL704, S|lkpass Landesstra~e:           
+OL,15,G* zw. Gr|bming u. Murau, Wintersperre  
+OL,16,G  bis unbestimmt                       
+OL,18,CBaustellen-Sonstige Stra~en            
+OL,20,FGro~glockner Hochalpenstra~e:          
+OL,21,G* zw. Heiligenblut u. Fusch,           
+OL,22,G  Wintersperre bis unbestimmt          
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -549,10 +546,33 @@ PN,43223
 SC,0023
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:08
+OL,0,       G432FORF2   GSa 28.11.26 13:51:14
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                      23/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                      23/26  
+OL,4,CBaustellen-Sonstige Stra~en (Forts.)   
+OL,6,FNockalmstra~e:                         
+OL,7,G* in beiden FR, zw. Innerkrems u. Ebene
+OL,8,G  Reichenau, Sperre bis unbestimmt     
+OL,10,FP2, Silvretta-Hochalpenstra~e:         
+OL,11,G* in beiden FR, zw. Bielerh|he u.      
+OL,12,G  Mautstelle Partenen, Sperre bis 2030 
+OL,14,FP3, Timmelsjoch-Hochalpenstra~e:       
+OL,15,G* in beiden FR, zw. Mautstelle         
+OL,16,G  Timmelsjoch Hochalpenstr. u.         
+OL,17,G  Timmelsjoch, Wintersperre bis        
+OL,18,G  unbestimmt                           
+OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
+OL,24,A]bersicht BSchlagzeilen CSport  FWetter
+FL,100,111,200,600,0,100
+PN,43224
+SC,0024
+PS,C200
+CT,15,T
+OL,0,       G432FORF2   GSa 28.11.26 13:51:14
+OL,1,A]G                Sperren + Baustellen 
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                      24/26  
 OL,4,CBaustellen-Sonstige Stra~en (Forts.)   
 OL,6,FKitzb}hler Horn Panormastra~e:         
 OL,7,G* in beiden FR, zw. KItzb}hel u.       
@@ -570,14 +590,14 @@ OL,21,G  H}tte, Wintersperre bis unbestimmt
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
-PN,43224
-SC,0024
+PN,43225
+SC,0025
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:08
+OL,0,       G432FORF2   GSa 28.11.26 13:51:14
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                      24/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                      25/26  
 OL,4,CBaustellen-Sonstige Stra~en (Forts.)   
 OL,6,FTschiernock Panoramastra~e:            
 OL,7,G* zw. Seeboden u. Sommeregger Alm,     
@@ -594,14 +614,14 @@ OL,20,G  bis unbestimmt
 OL,23,Q,,,,,,,,,,,,,,,,GARB\-Info-Dienst Wien 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
-PN,43225
-SC,0025
+PN,43226
+SC,0026
 PS,C200
 CT,15,T
-OL,0,       G432FORF2   GFr 27.11.26 22:32:08
+OL,0,       G432FORF2   GSa 28.11.26 13:51:14
 OL,1,A]G                Sperren + Baustellen 
-OL,2,A]GMOTOR  ]A              Stand 27.11. \
-OL,3,Q#########G                      25/25  
+OL,2,A]GMOTOR  ]A              Stand 28.11. \
+OL,3,Q#########G                      26/26  
 OL,4,CBaustellen-Sonstige Stra~en (Forts.)   
 OL,6,FSchlegeis Alpenstra~e:                 
 OL,7,G* ab Mayerhofen, Wintersperre bis      

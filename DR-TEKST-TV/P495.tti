@@ -3,29 +3,29 @@ PN,49501
 SC,0001
 PS,C100
 CT,15,T
-OL,0,       GDR   S495  fre 27 nov   20:15:01
+OL,0,       GDR   S495  lor 28 nov   15:15:06
 OL,1,D]G                                     
 OL,2,D]G        AALBORG   INDENRIGS/UDENRIGS 
 OL,3,D]G        LUFTHAVN              AFGANG 
 OL,4,T#######################################
 OL,5,CTID  FORV FLY    TIL           BEMARK  
 OL,6,   -------  2026-11-28  -------         
-OL,7, 0600      KL1282 Amsterdam             
-OL,8, 0620      SK1228 Kobenhavn             
-OL,9, 0845      D83083 Kobenhavn             
-OL,10, 0915      JTD465 Gran Canaria          
-OL,11, 0950      SK1208 Kobenhavn             
-OL,12, 1020      KL1284 Amsterdam             
-OL,13, 1045      D83087 Kobenhavn             
-OL,14, 1115      D85079 Malaga                
-OL,15, 1420      KL1286 Amsterdam             
-OL,16, 1435      SK1214 Kobenhavn             
-OL,17, 1810      KL1288 Amsterdam             
-OL,18, 1900      SK1204 Kobenhavn             
-OL,19,   -------  2026-11-29  -------         
-OL,20, 0600      KL1282 Amsterdam             
-OL,21, 0620      SK1228 Kobenhavn             
-OL,22, 0750      D83542 London/Gatwick        
+OL,7, 1810      KL1288 Amsterdam             
+OL,8, 1900      SK1204 Kobenhavn             
+OL,9,   -------  2026-11-29  -------         
+OL,10, 0600      KL1282 Amsterdam             
+OL,11, 0620      SK1228 Kobenhavn             
+OL,12, 0750      D83542 London/Gatwick        
+OL,13, 0800      DK1094 Tenerife              
+OL,14, 0920      JTD467 Tenerife              
+OL,15, 0955      D83085 Kobenhavn             
+OL,16, 1000      SK1208 Kobenhavn             
+OL,17, 1020      KL1284 Amsterdam             
+OL,18, 1350      D83087 Kobenhavn             
+OL,19, 1420      KL1286 Amsterdam             
+OL,20, 1435      SK1214 Kobenhavn             
+OL,21, 1540      SK1920 Oslo                  
+OL,22, 1630      D83089 Kobenhavn             
 OL,23, ]A496@ANKOMST     P5A480@FLY       1/3 
 OL,24,  ANyheder    BSport    CTV    FVejret  
 FL,110,200,300,400,0,100
@@ -33,29 +33,29 @@ PN,49502
 SC,0002
 PS,C100
 CT,15,T
-OL,0,       GDR   S495  fre 27 nov   20:14:31
+OL,0,       GDR   S495  lor 28 nov   15:14:35
 OL,1,D]G                                     
 OL,2,D]G        AALBORG   INDENRIGS/UDENRIGS 
 OL,3,D]G        LUFTHAVN              AFGANG 
 OL,4,T#######################################
 OL,5,CTID  FORV FLY    TIL           BEMARK  
-OL,6, 0600      KL1282 Amsterdam             
-OL,7, 0615      D83079 Kobenhavn             
-OL,8, 0620      SK1228 Kobenhavn             
-OL,9, 0700      SK1202 Kobenhavn             
-OL,10, 0720      D83081 Kobenhavn             
-OL,11, 0815      SK1206 Kobenhavn             
-OL,12, 0815      JTD469 Fuerteventura         
-OL,13, 0840      D83083 Kobenhavn             
-OL,14, 0845      DK1086 Gran Canaria          
-OL,15, 1020      KL1284 Amsterdam             
-OL,16, 1040      SK1208 Kobenhavn             
-OL,17, 1155      D83087 Kobenhavn             
-OL,18, 1420      KL1286 Amsterdam             
-OL,19, 1435      SK1214 Kobenhavn             
-OL,20, 1520      D83089 Kobenhavn             
-OL,21, 1745      D83091 Kobenhavn             
-OL,22, 1810      KL1288 Amsterdam             
+OL,6, 1155      D83087 Kobenhavn             
+OL,7, 1420      KL1286 Amsterdam             
+OL,8, 1435      SK1214 Kobenhavn             
+OL,9, 1520      D83089 Kobenhavn             
+OL,10, 1745      D83091 Kobenhavn             
+OL,11, 1810      KL1288 Amsterdam             
+OL,12, 1850      SK1204 Kobenhavn             
+OL,13,   -------  2026-12-01  -------         
+OL,14, 0600      KL1282 Amsterdam             
+OL,15, 0615      D83079 Kobenhavn             
+OL,16, 0620      SK1228 Kobenhavn             
+OL,17, 0700      SK1202 Kobenhavn             
+OL,18, 0720      D83081 Kobenhavn             
+OL,19, 0815      SK1206 Kobenhavn             
+OL,20, 0840      D83083 Kobenhavn             
+OL,21, 1020      KL1284 Amsterdam             
+OL,22, 1040      SK1208 Kobenhavn             
 OL,23, ]A496@ANKOMST     P5A480@FLY       3/3 
 OL,24,  ANyheder    BSport    CTV    FVejret  
 FL,110,200,300,400,0,100
