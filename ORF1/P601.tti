@@ -3,20 +3,20 @@ PN,60101
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G601FORF1   GSo 29.11.26 06:18:59
+OL,0,       G601FORF1   GSo 29.11.26 16:17:54
 OL,1,A]G                    Werte \sterreich 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########G                       1/3  
-OL,4,FWien/H. WarteC06h Gstark bew|lktF -3,1`
-OL,5,FEisenstadt   C06h G       wolkigF -1,5`
-OL,6,FSt. P|lten   C06h Gstark bew|lktF -4,5`
-OL,8,FLinz         C06h Gstark bew|lktF -3,0`
-OL,9,FSalzburg     C06h Gstark bew|lktF -6,3`
-OL,10,FInnsbruck/Un.C06h G       wolkigF -7,5`
-OL,12,FBregenz      C06h Gstark bew|lktF -3,8`
-OL,13,FGraz/Stra~ga.C06h G       wolkigF  0,3`
-OL,14,FKlagenfurt/H.C06h G       wolkigF -0,1`
-OL,21,F              Geosphere Austria  06:00h
+OL,4,FWien/H. WarteC16h G       wolkigF  0,8`
+OL,5,FEisenstadt   C16h G       wolkigF  0,4`
+OL,6,FSt. P|lten   C16h G    wolkenlosF  0,6`
+OL,8,FLinz         C16h Gstark bew|lktF -0,7`
+OL,9,FSalzburg     C16h Gstark bew|lktF -0,9`
+OL,10,FInnsbruck/Un.C16h G       wolkigF -0,3`
+OL,12,FBregenz      C16h Gstark bew|lktF  1,3`
+OL,13,FGraz/Stra~ga.C16h G       wolkigF  1,0`
+OL,14,FKlagenfurt/H.C16h G       wolkigF  1,7`
+OL,21,F              Geosphere Austria  16:00h
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -24,27 +24,27 @@ PN,60102
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G601FORF1   GSo 29.11.26 06:19:00
+OL,0,       G601FORF1   GSo 29.11.26 16:17:55
 OL,1,A]G                    Werte \sterreich 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########G                       2/3  
 OL,4,FH|chst-Temperaturen letzte Stunde      
-OL,5,GHahnenkamm/Ehrenb. (TIR 1760m).   2,9`C
-OL,6,GLoferer Alm (SBG 1626m) .......   2,2`C
-OL,7,GFeuerkogel (OOE 1618m) ........   1,0`C
-OL,8,GLaterns/Gapfohlal. (VBG 1550m).   0,9`C
-OL,9,GP|rtschach (KAE 453m) .........   0,6`C
-OL,10,GGraz Universit{t (STM 377m) ...   0,6`C
-OL,11,GGraz Heinrichstras. (STM 366m).   0,6`C
+OL,5,GWindischgarsten (OOE 611m) ....   5,8`C
+OL,6,GMooslandl (STM 470m) ..........   5,4`C
+OL,7,GLaterns/Gapfohlal. (VBG 1550m).   5,3`C
+OL,8,GLoferer Alm (SBG 1626m) .......   3,8`C
+OL,9,GBad Aussee (STM 742m) .........   3,7`C
+OL,10,GSt.Aegyd am Neuwal. (NOE 679m).   3,6`C
+OL,11,GFeuerkogel (OOE 1618m) ........   3,2`C
 OL,13,FTiefst-Temperaturen letzte Stunde      
-OL,14,GZell am See (SBG 763m) ........ -12,1`C
-OL,15,GRauris (SBG 935m) ............. -11,7`C
-OL,16,GTannheim (TIR 1101m) .......... -11,3`C
-OL,17,GKirchdorf (TIR 637m) .......... -11,1`C
-OL,18,GK|ssen (TIR 589m) ............. -10,3`C
-OL,19,GS|ll (TIR 697m) ............... -10,2`C
-OL,20,GInnsbruck (Automat) (TIR 584m). -10,2`C
-OL,21,F              Geosphere Austria  06:00h
+OL,14,GSaalbach (SBG 974m) ...........  -6,0`C
+OL,15,GAllentsteig (NOE 606m) ........  -4,7`C
+OL,16,GWolfsegg am Hausru. (OOE 619m).  -4,6`C
+OL,17,GFrankenmarkt (OOE 571m) .......  -4,6`C
+OL,18,GSeefeld (TIR 1182m) ...........  -4,3`C
+OL,19,GJauerling Gipfel (NOE 959m) ...  -4,2`C
+OL,20,GVirgen (TIR 1198m) ............  -4,2`C
+OL,21,F              Geosphere Austria  16:00h
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -52,19 +52,23 @@ PN,60103
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G601FORF1   GSo 29.11.26 06:19:00
+OL,0,       G601FORF1   GSo 29.11.26 16:17:55
 OL,1,A]G                    Werte \sterreich 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########G                       3/3  
-OL,4,FWindspitzen letzte Stunde              
-OL,5,GEnns (OOE 297m) ............... 49 km/h
-OL,6,GMariazell/St. Seba. (STM 867m). 37 km/h
-OL,7,GSchwarzau im Freiw. (NOE 788m). 37 km/h
-OL,8,GReichersberg (OOE 353m) ....... 36 km/h
-OL,9,GGallspach (OOE 426m) .......... 36 km/h
-OL,10,GHochfilzen (TIR 960m) ......... 34 km/h
-OL,11,GAmstetten (NOE 270m) .......... 33 km/h
-OL,21,F              Geosphere Austria  06:00h
+OL,4,FNiederschlag letzte Stunde             
+OL,5,GMillstatt (KAE 719m) ..........  0,1 mm
+OL,6,GAchenkirch (TIR 930m) .........  0,1 mm
+OL,7,GBad Ischl (OOE 511m) ..........  0,1 mm
+OL,9,FWindspitzen letzte Stunde              
+OL,10,GMariazell/St. Seba. (STM 867m). 47 km/h
+OL,11,GWindischgarsten (OOE 611m) .... 47 km/h
+OL,12,GRottenmann (STM 718m) ......... 40 km/h
+OL,13,GSt.Aegyd am Neuwal. (NOE 679m). 40 km/h
+OL,14,GKlausen-Leopoldsdo. (NOE 400m). 39 km/h
+OL,15,GLeiser Berge (NOE 458m) ....... 39 km/h
+OL,16,GLangenlebarn (NOE 177m) ....... 38 km/h
+OL,21,F              Geosphere Austria  16:00h
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100

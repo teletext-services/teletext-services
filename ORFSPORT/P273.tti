@@ -3,10 +3,36 @@ PN,27301
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G273CORF SPORT+G29.11.26 06:47:51
+OL,0,       G273CORF SPORT+G29.11.26 16:47:57
 OL,1,A]G               Nordische Kombination 
 OL,2,A]GSPORT  ]A                    Herren \
 OL,3,Q#########G                        1/3  
+OL,4,FWeltcup in Ruka, Sonntag               
+OL,6,FMassenstart, Endstand (10km + 1 Sprung)
+OL,7,  1. Jens Luraas Oftebro  NOR 145,3    1
+OL,8,F 2. Stefan Rettenegger   AUT 144,1    8
+OL,9,  3. Julian Schmid        GER 141,6    7
+OL,10,  4. Vinzenz Geiger       GER 138,3    5
+OL,11,  5. Einar Luraas Oftebro NOR 137,3    4
+OL,12,  6. Richard Stenzel      GER 133,4   17
+OL,13,F 7. Thomas Rettenegger   AUT 128,8   19
+OL,14,F 8. Johannes Lamparter   AUT 121,8   11
+OL,15,Fweiters                                
+OL,16, 15. Martin Fritz         AUT 108,0   20
+OL,17, 16. Andreas Gfrerer      AUT 107,7   18
+OL,18, 25. Fabio Obermeyr       AUT  81,6    2
+OL,20,F       * Platzierung im Langlauf       
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,24,A]bersicht  BSport   CFernsehen  FWetter
+FL,100,200,300,600,0,100
+PN,27302
+SC,0002
+PS,C200
+CT,15,T
+OL,0,       G273CORF SPORT+G29.11.26 16:47:57
+OL,1,A]G               Nordische Kombination 
+OL,2,A]GSPORT  ]A                    Herren \
+OL,3,Q#########G                        2/3  
 OL,4,FWeltcup in Ruka, Samstag               
 OL,6,FEndstand (1 SprungF+ 10 km)           *
 OL,7,F 1. Stefan Rettenegger   AUT 24:09,1  1
@@ -25,54 +51,28 @@ OL,20,F       * Platzierung im Springen
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
-PN,27302
-SC,0002
-PS,C200
-CT,15,T
-OL,0,       G273CORF SPORT+G29.11.26 06:47:51
-OL,1,A]G               Nordische Kombination 
-OL,2,A]GSPORT  ]A                    Herren \
-OL,3,Q#########G                        2/3  
-OL,4,FWeltcup in Ruka, Freitag               
-OL,6,FCompact, 1 Sprung + 7,5 km            *
-OL,7,  1. Einar Luraas Oftebro NOR 17:23,8  5
-OL,8,  2. Jens Luraas Oftebro  NOR   + 1,5  4
-OL,9,  3. Kasper Flatla        NOR     4,8  1
-OL,10,  4. Vinzenz Geiger       GER     7,0  7
-OL,11,F 5. Stefan Rettenegger   AUT    10,4  6
-OL,12,  6. Kristjan Ilves       EST    13,9  3
-OL,13,F 7. Johannes Lamparter   AUT    26,2  9
-OL,14,Fweiters                                
-OL,15, 15. Thomas Rettenegger   AUT    44,1  2
-OL,16, 16. Martin Fritz         AUT    44,6 13
-OL,17, 19. Andreas Gfrerer      AUT    53,0 11
-OL,18, 22. Fabio Obermeyr       AUT  1:11,6 39
-OL,20,F    * Platzierung nach dem Springen    
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,A]bersicht  BSport   CFernsehen  FWetter
-FL,100,200,300,600,0,100
 PN,27303
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G273CORF SPORT+G29.11.26 06:47:51
+OL,0,       G273CORF SPORT+G29.11.26 16:47:57
 OL,1,A]G               Nordische Kombination 
 OL,2,A]GSPORT  ]A                    Herren \
 OL,3,Q#########G                        3/3  
 OL,4,FWeltcup                                
-OL,6,FHerren, nach 2 von 25 Bewerben         
-OL,7,  1. Jens Luraas Oftebro      NOR   180 
-OL,8,F 2. Stefan Rettenegger       AUT   160 
-OL,9,  3. Einar Luraas Oftebro     NOR   146 
-OL,10,  4. Kasper Flatla            NOR   132 
-OL,11,  5. Kristjan Ilves           EST   125 
-OL,12,  6. David Mach               GER   118 
+OL,6,FHerren, nach 3 von 25 Bewerben         
+OL,7,  1. Jens Luraas Oftebro      NOR   280 
+OL,8,F 2. Stefan Rettenegger       AUT   250 
+OL,9,  3. Einar Luraas Oftebro     NOR   206 
+OL,10,  4. Kasper Flatla            NOR   178 
+OL,11,  5. Vinzenz Geiger           GER   172 
+OL,12,  6. Kristjan Ilves           EST   168 
 OL,13,Fweiters                                
-OL,14,  8. Johannes Lamparter       AUT   101 
-OL,15, 10. Thomas Rettenegger       AUT    87 
-OL,16, 16. Martin Fritz             AUT    64 
-OL,17, 17. Andreas Gfrerer          AUT    60 
-OL,18, 20. Fabio Obermeyr           AUT    39 
+OL,14,  8. Johannes Lamparter       AUT   150 
+OL,15, 10. Thomas Rettenegger       AUT   139 
+OL,16, 14. Martin Fritz             AUT    96 
+OL,17, 16. Andreas Gfrerer          AUT    90 
+OL,18, 26. Fabio Obermeyr           AUT    55 
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100

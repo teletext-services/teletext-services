@@ -3,188 +3,188 @@ PN,19201
 SC,0001
 PS,C100
 CT,15,T
-OL,0,        C192BMTVA    G2026.11.29. C05:18
+OL,0,        C192BMTVA    G2026.11.29. C15:18
 OL,1,A]        GBUDAPEST AIRPORT ZRT.        
 OL,2,A]   GK|zponti telefonszam: 296-9696    
 OL,3,A]MGFERIHEGY 2A  Indulas/Departure B>>> 
 OL,5,CJARAT    HOVA            MIKOR VALTOZAS
-OL,6, AF1695   Paris CDG       06:00         
-OL,7,FDL8359   Paris CDG       06:00         
-OL,8, SK9719   Paris CDG       06:00         
-OL,9,FKQ3801   Paris CDG       06:00         
-OL,10, MU1890   Paris CDG       06:00         
-OL,11,FWS5086   Paris CDG       06:00         
-OL,12, LX2253   Zurich          06:15         
-OL,13,FKL1362   Amsterdam       06:30         
-OL,14, DL9293   Amsterdam       06:30         
-OL,15,FSK6733   Amsterdam       06:30         
-OL,16, GA9253   Amsterdam       06:30         
-OL,17,FLH1341   Frankfurt       06:40         
+OL,6, AF1695   Paris CDG       06:00B]D06:15 
+OL,7,FDL8359   Paris CDG       06:00B]D06:15 
+OL,8, SK9719   Paris CDG       06:00B]D06:15 
+OL,9,FKQ3801   Paris CDG       06:00B]D06:15 
+OL,10, MU1890   Paris CDG       06:00B]D06:15 
+OL,11,FWS5086   Paris CDG       06:00B]D06:15 
+OL,12, LX2253   Zurich          06:15B]D06:36 
+OL,13,FKL1362   Amsterdam       06:30B]D06:47 
+OL,14, DL9293   Amsterdam       06:30B]D06:47 
+OL,15,FSK6733   Amsterdam       06:30B]D06:47 
+OL,16, GA9253   Amsterdam       06:30B]D06:47 
+OL,17,FLH1341   Frankfurt       06:40B]D07:08 
 OL,19,B]DFelszallt/Departed A]GK`sik/Delayed  
-OL,21,  http://www.bud.hu   FAdat ideje:04:16 
+OL,21,  http://www.bud.hu   FAdat ideje:14:16 
 OL,22,D]CMai indulas 2B .................. 193
 FL,101,175,200,300,0,100
 PN,19202
 SC,0002
 PS,C100
 CT,15,T
-OL,0,        C192BMTVA    G2026.11.29. C05:18
+OL,0,        C192BMTVA    G2026.11.29. C15:18
 OL,1,A]        GBUDAPEST AIRPORT ZRT.        
 OL,2,A]   GK|zponti telefonszam: 296-9696    
 OL,3,A]MGFERIHEGY 2A  Indulas/Departure B>>> 
 OL,5,CJARAT    HOVA            MIKOR VALTOZAS
-OL,6, AC9023   Frankfurt       06:40         
-OL,7,FCX6706   Frankfurt       06:40         
-OL,8, NH5466   Frankfurt       06:40         
-OL,9,FSN7148   Frankfurt       06:40         
-OL,10, SQ2141   Frankfurt       06:40         
-OL,11,FTP7505   Frankfurt       06:40         
-OL,12, UA9023   Frankfurt       06:40         
-OL,13,FLH1683   Munich          07:50         
-OL,14, AC9055   Munich          07:50         
-OL,15,FEY3763   Munich          07:50         
-OL,16, NH5862   Munich          07:50         
-OL,17,FTP7977   Munich          07:50         
+OL,6, AC9023   Frankfurt       06:40B]D07:08 
+OL,7,FCX6706   Frankfurt       06:40B]D07:08 
+OL,8, NH5466   Frankfurt       06:40B]D07:08 
+OL,9,FSN7148   Frankfurt       06:40B]D07:08 
+OL,10, SQ2141   Frankfurt       06:40B]D07:08 
+OL,11,FTP7505   Frankfurt       06:40B]D07:08 
+OL,12, UA9023   Frankfurt       06:40B]D07:08 
+OL,13,FLH1683   Munich          07:50B]D08:00 
+OL,14, AC9055   Munich          07:50B]D08:00 
+OL,15,FEY3763   Munich          07:50B]D08:00 
+OL,16, NH5862   Munich          07:50B]D08:00 
+OL,17,FTP7977   Munich          07:50B]D08:00 
 OL,19,B]DFelszallt/Departed A]GK`sik/Delayed  
-OL,21,  http://www.bud.hu   FAdat ideje:04:16 
+OL,21,  http://www.bud.hu   FAdat ideje:14:16 
 OL,22,D]CMai indulas 2B .................. 193
 FL,101,175,200,300,0,100
 PN,19203
 SC,0003
 PS,C100
 CT,15,T
-OL,0,        C192BMTVA    G2026.11.29. C05:18
+OL,0,        C192BMTVA    G2026.11.29. C15:18
 OL,1,A]        GBUDAPEST AIRPORT ZRT.        
 OL,2,A]   GK|zponti telefonszam: 296-9696    
 OL,3,A]MGFERIHEGY 2A  Indulas/Departure B>>> 
 OL,5,CJARAT    HOVA            MIKOR VALTOZAS
-OL,6, UA8824   Munich          07:50         
-OL,7,FOS640    Vienna          07:50         
-OL,8, AC6197   Vienna          07:50         
-OL,9,FLG1780   Vienna          07:50         
-OL,10, NH6312   Vienna          07:50         
-OL,11,FTP8706   Vienna          07:50         
-OL,12, UA9824   Vienna          07:50         
-OL,13,FTK1036   Istanbul IST    09:10         
-OL,14, TG9165   Istanbul IST    09:10         
-OL,15,FLX2251   Zurich          09:40         
-OL,16, AC6831   Zurich          09:40         
-OL,17,FTP8199   Zurich          09:40         
+OL,6, UA8824   Munich          07:50B]D08:00 
+OL,7,FOS640    Vienna          07:50B]D08:05 
+OL,8, AC6197   Vienna          07:50B]D08:05 
+OL,9,FLG1780   Vienna          07:50B]D08:05 
+OL,10, NH6312   Vienna          07:50B]D08:05 
+OL,11,FTP8706   Vienna          07:50B]D08:05 
+OL,12, UA9824   Vienna          07:50B]D08:05 
+OL,13,FTK1036   Istanbul IST    09:10B]D09:24 
+OL,14, TG9165   Istanbul IST    09:10B]D09:24 
+OL,15,FLX2251   Zurich          09:40B]D09:48 
+OL,16, AC6831   Zurich          09:40B]D09:48 
+OL,17,FTP8199   Zurich          09:40B]D09:48 
 OL,19,B]DFelszallt/Departed A]GK`sik/Delayed  
-OL,21,  http://www.bud.hu   FAdat ideje:04:16 
+OL,21,  http://www.bud.hu   FAdat ideje:14:16 
 OL,22,D]CMai indulas 2B .................. 193
 FL,101,175,200,300,0,100
 PN,19204
 SC,0004
 PS,C100
 CT,15,T
-OL,0,        C192BMTVA    G2026.11.29. C05:18
+OL,0,        C192BMTVA    G2026.11.29. C15:18
 OL,1,A]        GBUDAPEST AIRPORT ZRT.        
 OL,2,A]   GK|zponti telefonszam: 296-9696    
 OL,3,A]MGFERIHEGY 2A  Indulas/Departure B>>> 
 OL,5,CJARAT    HOVA            MIKOR VALTOZAS
-OL,6, UA9795   Zurich          09:40         
-OL,7,FLH1333   Frankfurt       10:00         
-OL,8, AC9039   Frankfurt       10:00         
-OL,9,FSN7140   Frankfurt       10:00         
-OL,10, TG7667   Frankfurt       10:00         
-OL,11,FTP7507   Frankfurt       10:00         
-OL,12, UA9065   Frankfurt       10:00         
-OL,13,FSK780    Copenhagen      10:25         
-OL,14, IB870    Madrid MAD      11:10         
-OL,15,FAA8834   Madrid MAD      11:10         
-OL,16, VY5508   Madrid MAD      11:10         
-OL,17,FFM870    Shanghai PVG    11:30         
+OL,6, UA9795   Zurich          09:40B]D09:48 
+OL,7,FLH1333   Frankfurt       10:00B]D10:06 
+OL,8, AC9039   Frankfurt       10:00B]D10:06 
+OL,9,FSN7140   Frankfurt       10:00B]D10:06 
+OL,10, TG7667   Frankfurt       10:00B]D10:06 
+OL,11,FTP7507   Frankfurt       10:00B]D10:06 
+OL,12, UA9065   Frankfurt       10:00B]D10:06 
+OL,13,FSK780    Copenhagen      10:25B]D10:20 
+OL,14, IB870    Madrid MAD      11:10B]D11:25 
+OL,15,FAA8834   Madrid MAD      11:10B]D11:25 
+OL,16, VY5508   Madrid MAD      11:10B]D11:25 
+OL,17,FFM870    Shanghai PVG    11:30B]D11:39 
 OL,19,B]DFelszallt/Departed A]GK`sik/Delayed  
-OL,21,  http://www.bud.hu   FAdat ideje:04:16 
+OL,21,  http://www.bud.hu   FAdat ideje:14:16 
 OL,22,D]CMai indulas 2B .................. 193
 FL,101,175,200,300,0,100
 PN,19205
 SC,0005
 PS,C100
 CT,15,T
-OL,0,        C192BMTVA    G2026.11.29. C05:18
+OL,0,        C192BMTVA    G2026.11.29. C15:18
 OL,1,A]        GBUDAPEST AIRPORT ZRT.        
 OL,2,A]   GK|zponti telefonszam: 296-9696    
 OL,3,A]MGFERIHEGY 2A  Indulas/Departure B>>> 
 OL,5,CJARAT    HOVA            MIKOR VALTOZAS
-OL,6, MU8640   Shanghai PVG    11:30         
-OL,7,FLH1335   Frankfurt       11:40         
-OL,8, UA9221   Frankfurt       11:40         
-OL,9,FSN7142   Frankfurt       11:40         
-OL,10, KL1364   Amsterdam       12:25         
-OL,11,FAF1395   Paris CDG       12:40         
-OL,12, DL8454   Paris CDG       12:40         
-OL,13,FUU8395   Paris CDG       12:40         
-OL,14, SK9720   Paris CDG       12:40         
-OL,15,FMU1888   Paris CDG       12:40         
-OL,16, LO536    Warsaw WAW      12:55         
-OL,17,FKL1368   Amsterdam       13:25         
+OL,6, MU8640   Shanghai PVG    11:30B]D11:39 
+OL,7,FLH1335   Frankfurt       11:40B]D11:42 
+OL,8, UA9221   Frankfurt       11:40B]D11:42 
+OL,9,FSN7142   Frankfurt       11:40B]D11:42 
+OL,10, KL1364   Amsterdam       12:25B]D12:34 
+OL,11,FAF1395   Paris CDG       12:40B]D12:53 
+OL,12, DL8454   Paris CDG       12:40B]D12:53 
+OL,13,FUU8395   Paris CDG       12:40B]D12:53 
+OL,14, SK9720   Paris CDG       12:40B]D12:53 
+OL,15,FMU1888   Paris CDG       12:40B]D12:53 
+OL,16, LO536    Warsaw WAW      12:55B]D12:59 
+OL,17,FKL1368   Amsterdam       13:25B]D13:34 
 OL,19,B]DFelszallt/Departed A]GK`sik/Delayed  
-OL,21,  http://www.bud.hu   FAdat ideje:04:16 
+OL,21,  http://www.bud.hu   FAdat ideje:14:16 
 OL,22,D]CMai indulas 2B .................. 193
 FL,101,175,200,300,0,100
 PN,19206
 SC,0006
 PS,C100
 CT,15,T
-OL,0,        C192BMTVA    G2026.11.29. C05:18
+OL,0,        C192BMTVA    G2026.11.29. C15:18
 OL,1,A]        GBUDAPEST AIRPORT ZRT.        
 OL,2,A]   GK|zponti telefonszam: 296-9696    
 OL,3,A]MGFERIHEGY 2A  Indulas/Departure B>>> 
 OL,5,CJARAT    HOVA            MIKOR VALTOZAS
-OL,6, DL9488   Amsterdam       13:25         
-OL,7,FMU1856   Amsterdam       13:25         
-OL,8, SK6735   Amsterdam       13:25         
-OL,9,FGA9519   Amsterdam       13:25         
-OL,10, LH1677   Munich          13:30         
-OL,11,FAC9133   Munich          13:30         
-OL,12, TP7979   Munich          13:30         
-OL,13,FUA9037   Munich          13:30         
-OL,14, TK1034   Istanbul IST    13:55         
-OL,15,FTG9163   Istanbul IST    13:55         
-OL,16, RJ3737   Istanbul IST    13:55         
-OL,17,FLH1337   Frankfurt       14:25         
+OL,6, DL9488   Amsterdam       13:25B]D13:34 
+OL,7,FMU1856   Amsterdam       13:25B]D13:34 
+OL,8, SK6735   Amsterdam       13:25B]D13:34 
+OL,9,FGA9519   Amsterdam       13:25B]D13:34 
+OL,10, LH1677   Munich          13:30B]D14:04 
+OL,11,FAC9133   Munich          13:30B]D14:04 
+OL,12, TP7979   Munich          13:30B]D14:04 
+OL,13,FUA9037   Munich          13:30B]D14:04 
+OL,14, TK1034   Istanbul IST    13:55B]D14:11 
+OL,15,FTG9163   Istanbul IST    13:55B]D14:11 
+OL,16, RJ3737   Istanbul IST    13:55B]D14:11 
+OL,17,FLH1337   Frankfurt       14:25B]D14:34 
 OL,19,B]DFelszallt/Departed A]GK`sik/Delayed  
-OL,21,  http://www.bud.hu   FAdat ideje:04:16 
+OL,21,  http://www.bud.hu   FAdat ideje:14:16 
 OL,22,D]CMai indulas 2B .................. 193
 FL,101,175,200,300,0,100
 PN,19207
 SC,0007
 PS,C100
 CT,15,T
-OL,0,        C192BMTVA    G2026.11.29. C05:18
+OL,0,        C192BMTVA    G2026.11.29. C15:18
 OL,1,A]        GBUDAPEST AIRPORT ZRT.        
 OL,2,A]   GK|zponti telefonszam: 296-9696    
 OL,3,A]MGFERIHEGY 2A  Indulas/Departure B>>> 
 OL,5,CJARAT    HOVA            MIKOR VALTOZAS
-OL,6, AC9664   Frankfurt       14:25         
-OL,7,FEY3764   Frankfurt       14:25         
-OL,8, NH5468   Frankfurt       14:25         
-OL,9,FSN7144   Frankfurt       14:25         
-OL,10, TP7511   Frankfurt       14:25         
-OL,11,FUA9537   Frankfurt       14:25         
-OL,12, VF110    Istanbul SAW    14:35         
+OL,6, AC9664   Frankfurt       14:25B]D14:34 
+OL,7,FEY3764   Frankfurt       14:25B]D14:34 
+OL,8, NH5468   Frankfurt       14:25B]D14:34 
+OL,9,FSN7144   Frankfurt       14:25B]D14:34 
+OL,10, TP7511   Frankfurt       14:25B]D14:34 
+OL,11,FUA9537   Frankfurt       14:25B]D14:34 
+OL,12, VF110    Istanbul SAW    14:35B]D14:48 
 OL,13,FBZ441    Tel Aviv TLV    14:35         
-OL,14, OS634    Vienna          14:55         
-OL,15,FLG1786   Vienna          14:55         
-OL,16, TP8704   Vienna          14:55         
-OL,17,FLX2255   Zurich          14:55         
+OL,14, OS634    Vienna          14:55B]D15:00 
+OL,15,FLG1786   Vienna          14:55B]D15:00 
+OL,16, TP8704   Vienna          14:55B]D15:00 
+OL,17,FLX2255   Zurich          14:55B]D15:04 
 OL,19,B]DFelszallt/Departed A]GK`sik/Delayed  
-OL,21,  http://www.bud.hu   FAdat ideje:04:16 
+OL,21,  http://www.bud.hu   FAdat ideje:14:16 
 OL,22,D]CMai indulas 2B .................. 193
 FL,101,175,200,300,0,100
 PN,19208
 SC,0008
 PS,C100
 CT,15,T
-OL,0,        C192BMTVA    G2026.11.29. C05:18
+OL,0,        C192BMTVA    G2026.11.29. C15:18
 OL,1,A]        GBUDAPEST AIRPORT ZRT.        
 OL,2,A]   GK|zponti telefonszam: 296-9696    
 OL,3,A]MGFERIHEGY 2A  Indulas/Departure B>>> 
 OL,5,CJARAT    HOVA            MIKOR VALTOZAS
-OL,6, TP8197   Zurich          14:55         
-OL,7,FPC332    Istanbul SAW    15:10         
+OL,6, TP8197   Zurich          14:55B]D15:04 
+OL,7,FPC332    Istanbul SAW    15:10A]G16:10 
 OL,8, EW7781   Hamburg         15:55         
 OL,9,FMS752    Cairo           16:00         
 OL,10, SM8752   Cairo           16:00         
@@ -196,14 +196,14 @@ OL,15,FSK6739   Amsterdam       17:05
 OL,16, GA9239   Amsterdam       17:05         
 OL,17,FLH1679   Munich          17:10         
 OL,19,B]DFelszallt/Departed A]GK`sik/Delayed  
-OL,21,  http://www.bud.hu   FAdat ideje:04:16 
+OL,21,  http://www.bud.hu   FAdat ideje:14:16 
 OL,22,D]CMai indulas 2B .................. 193
 FL,101,175,200,300,0,100
 PN,19209
 SC,0009
 PS,C100
 CT,15,T
-OL,0,        C192BMTVA    G2026.11.29. C05:18
+OL,0,        C192BMTVA    G2026.11.29. C15:18
 OL,1,A]        GBUDAPEST AIRPORT ZRT.        
 OL,2,A]   GK|zponti telefonszam: 296-9696    
 OL,3,A]MGFERIHEGY 2A  Indulas/Departure B>>> 
@@ -221,14 +221,14 @@ OL,15,FLH1339   Frankfurt       18:35
 OL,16, ET1554   Frankfurt       18:35         
 OL,17,FSN7146   Frankfurt       18:35         
 OL,19,B]DFelszallt/Departed A]GK`sik/Delayed  
-OL,21,  http://www.bud.hu   FAdat ideje:04:16 
+OL,21,  http://www.bud.hu   FAdat ideje:14:16 
 OL,22,D]CMai indulas 2B .................. 193
 FL,101,175,200,300,0,100
 PN,19210
 SC,0010
 PS,C100
 CT,15,T
-OL,0,        C192BMTVA    G2026.11.29. C05:18
+OL,0,        C192BMTVA    G2026.11.29. C15:18
 OL,1,A]        GBUDAPEST AIRPORT ZRT.        
 OL,2,A]   GK|zponti telefonszam: 296-9696    
 OL,3,A]MGFERIHEGY 2A  Indulas/Departure B>>> 
@@ -246,6 +246,6 @@ OL,15,FLO532    Warsaw WAW      20:20
 OL,16, EW9785   Dusseldorf DUS  20:25         
 OL,17,FFZ1406   Dubai DXB       22:20         
 OL,19,B]DFelszallt/Departed A]GK`sik/Delayed  
-OL,21,  http://www.bud.hu   FAdat ideje:04:16 
+OL,21,  http://www.bud.hu   FAdat ideje:14:16 
 OL,22,D]CMai indulas 2B .................. 193
 FL,101,175,200,300,0,100

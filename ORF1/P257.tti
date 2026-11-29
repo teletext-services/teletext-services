@@ -3,29 +3,27 @@ PN,25701
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G257FORF1   GSo 29.11.26 06:11:28
+OL,0,       G257FORF1   GSo 29.11.26 16:10:58
 OL,1,A]G                           Eishockey 
 OL,2,A]GSPORT  ]A                       NHL \
 OL,3,Q#########G                        1/4  
-OL,4,CFreitag                                
-OL,5,FNashville     - Utah         5:6 OT    
-OL,6, Biber (U): NHL-Deb}t, 9:33 min Eiszeit 
-OL,7,FColumbus      - Detroit      0:2       
-OL,8, Kasper (D) mit 13:37 min Eiszeit       
-OL,9,FPhiladelphia  - Vancouver    5:2       
-OL,10, Rossi (V) mit 23:00 min Eiszeit        
-OL,11,FBoston        - Toronto      1:3       
-OL,12, New Jersey    - Calgary      5:3       
-OL,13,FSt.Louis      - Dallas       5:3       
-OL,14, Tampa Bay     - Ottawa       2:6       
-OL,15,FWashington    - Florida      2:3       
-OL,16, Anaheim       - Los Angeles  3:5       
-OL,17,FMinnesota     - Colorado     3:4 n.P.  
-OL,18, San Jose      - Vegas        4:1       
-OL,19,FChicago       - N.Y.Rangers  2:1       
-OL,20, N.Y.Islanders - Winnipeg     1:3       
-OL,21,FBuffalo       - Pittsburgh   3:6       
-OL,22, Edmonton      - Seattle      2:4       
+OL,4,CSamstag                                
+OL,5,FDetroit      - Nashville      2:3      
+OL,6, Kasper (D) mit 13:15 min Eiszeit       
+OL,7,FDallas       - Utah           7:4      
+OL,8, Biber (U) mit 16:40 min Eiszeit        
+OL,9,FVegas        - Montreal       6:2      
+OL,10, Reinbacher (M) mit 18:16 min Eiszeit   
+OL,12,FFlorida      - Tampa Bay      1:2      
+OL,13, Carolina     - Ottawa         3:2      
+OL,14,FNew Jersey   - Winnipeg       2:1      
+OL,15, N.Y.Rangers  - Calgary        1:0      
+OL,16,FPittsburgh   - Toronto        3:2 OT   
+OL,17, St.Louis     - Washington     1:4      
+OL,18,FPhiladelphia - N.Y.Islanders  1:2      
+OL,19, Colorado     - San Jose       6:3      
+OL,20,FLos Angeles  - Anaheim        5:4      
+OL,21, Seattle      - Edmonton       2:3 OT   
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -33,27 +31,20 @@ PN,25702
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G257FORF1   GSo 29.11.26 06:11:28
+OL,0,       G257FORF1   GSo 29.11.26 16:10:58
 OL,1,A]G                           Eishockey 
 OL,2,A]GSPORT  ]A                       NHL \
 OL,3,Q#########G                        2/4  
-OL,4,CSamstag                                
-OL,5, Vegas        - Montreal                
-OL,6, Florida      - Tampa Bay               
-OL,7, Carolina     - Ottawa                  
-OL,8, Detroit      - Nashville               
-OL,9, New Jersey   - Winnipeg                
-OL,10, N.Y.Rangers  - Calgary                 
-OL,11, Pittsburgh   - Toronto                 
-OL,12, St.Louis     - Washington              
-OL,13, Philadelphia - N.Y.Islanders           
-OL,14, Dallas       - Utah                    
-OL,15, Colorado     - San Jose                
-OL,16, Los Angeles  - Anaheim                 
-OL,17, Seattle      - Edmonton                
-OL,19,CSonntag                                
-OL,20, Chicago      - Minnesota               
-OL,21, Boston       - Vancouver               
+OL,4,CSonntag                                
+OL,5, Chicago     - Minnesota                
+OL,6, Boston      - Vancouver                
+OL,8,CMontag                                 
+OL,9, Nashville   - Ottawa                   
+OL,10, N.Y.Rangers - Carolina                 
+OL,11, Pittsburgh  - Columbus                 
+OL,12, Toronto     - Philadelphia             
+OL,13, Winnipeg    - Chicago                  
+OL,14, Utah        - Montreal                 
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -61,28 +52,28 @@ PN,25703
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G257FORF1   GSo 29.11.26 06:11:28
+OL,0,       G257FORF1   GSo 29.11.26 16:10:58
 OL,1,A]G                           Eishockey 
 OL,2,A]GSPORT  ]A   NHL, Eastern Conference \
 OL,3,Q#########G                        3/4  
 OL,4,FAtlantic Division       Sp  S  N OT Pkt
-OL,5,G Ottawa SenatorsF      G27 17  7  3  37
-OL,6,  Florida PanthersF     G26 15  8  3  33
-OL,7,  Tampa Bay LightningF  G25 15  8  2  32
-OL,8,G Montreal CanadiensF   G26 14  8  4  32
+OL,5,G Ottawa SenatorsF      G28 17  8  3  37
+OL,6,  Tampa Bay LightningF  G26 16  8  2  34
+OL,7,  Florida PanthersF     G27 15  9  3  33
+OL,8,G Montreal CanadiensF   G27 14  9  4  32
 OL,9,  Boston Bruins          25 15  9  1  31
 OL,10,G Buffalo Sabres         26 11 11  4  26
-OL,11,G Detroit Red Wings      25 10 12  3  23
-OL,12,  Toronto Maple Leafs   G27 10 14  3  23
+OL,11,  Toronto Maple Leafs   G28 10 14  4  24
+OL,12,G Detroit Red Wings      26 10 13  3  23
 OL,14,FMetropolitan Division                  
-OL,15,  Carolina Hurricanes    25 19  3  3  41
-OL,16,  New Jersey Devils      26 18  8  0  36
-OL,17,  New York Islanders     25 12  8  5  29
-OL,18,  New York Rangers  G    25 13 11  1  27
-OL,19,  Philadelphia Flyers    28 10 12  6  26
-OL,20,  Washington CapitalsG   23 11 12  0  22
-OL,21,  Columbus Blue Jackets  24  9 14  1  19
-OL,22,  Pittsburgh Penguins    25  8 15  2  18
+OL,15,  Carolina Hurricanes    26 20  3  3  43
+OL,16,  New Jersey Devils      27 19  8  0  38
+OL,17,  New York Islanders     26 13  8  5  31
+OL,18,  New York Rangers  G    26 14 11  1  29
+OL,19,  Philadelphia Flyers    29 10 13  6  26
+OL,20,  Washington CapitalsG   24 12 12  0  24
+OL,21,  Pittsburgh Penguins    26  9 15  2  20
+OL,22,  Columbus Blue Jackets  24  9 14  1  19
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -90,27 +81,27 @@ PN,25704
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       G257FORF1   GSo 29.11.26 06:11:29
+OL,0,       G257FORF1   GSo 29.11.26 16:10:58
 OL,1,A]G                           Eishockey 
 OL,2,A]GSPORT  ]A   NHL, Western Conference \
 OL,3,Q#########G                        4/4  
 OL,4,FCentral Division        Sp  S  N OT Pkt
 OL,5,  Minnesota WildF       G28 18  4  6  42
-OL,6,  Colorado AvalancheF   G25 15  7  3  33
-OL,7,G Nashville Predators    25 13  6  6  32
-OL,8,  Dallas StarsF F       G25 15  8  2  32
-OL,9,  Winnipeg JetsF F      G27 14  9  4  32
-OL,10,  St.Louis BluesF       G26 14  9  3  31
-OL,11,  Utah Mammoth           27 14 10  3  31
+OL,6,  Colorado AvalancheF   G26 16  7  3  35
+OL,7,G Nashville Predators    26 14  6  6  34
+OL,8,  Dallas StarsF F       G26 16  8  2  34
+OL,9,  Winnipeg JetsF F      G28 14 10  4  32
+OL,10,  St.Louis BluesF       G27 14 10  3  31
+OL,11,  Utah Mammoth           28 14 11  3  31
 OL,12,G Chicago Blackhawks     26 10 14  2  22
 OL,14,FPacific Division                       
-OL,15,  Edmonton Oilers       G28 17  7  4  38
-OL,16,  Vegas Golden Knights  G27 15  7  5  35
-OL,17,  San Jose Sharks        28 12 14  2  26
-OL,18,  Seattle Kraken         23 12 10  1  25
-OL,19,  Anaheim Ducks          27 12 14  1  25
-OL,20,  Calgary Flames         27 11 14  2  24
-OL,21,  Los Angeles KingsF    G23  9 12  2  20
+OL,15,  Edmonton Oilers       G29 18  7  4  40
+OL,16,  Vegas Golden Knights  G28 16  7  5  37
+OL,17,  Seattle Kraken         24 12 10  2  26
+OL,18,  San Jose Sharks        29 12 15  2  26
+OL,19,  Anaheim Ducks          28 12 15  1  25
+OL,20,  Calgary Flames         28 11 15  2  24
+OL,21,  Los Angeles KingsF    G24 10 12  2  22
 OL,22,  Vancouver Canucks      28  6 21  1  13
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter

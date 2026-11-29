@@ -3,7 +3,7 @@ PN,12101
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G09:11:12
+OL,0,       BSWR RLPC   So, 29.11.26G19:10:40
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GSWR AKTUELL RLP     P5      
 OL,3,T#########"######################"######
@@ -18,13 +18,12 @@ OL,12, W{hrend manche Kommunen an einzelnen
 OL,13, Samstagen den gesamten Stadtbusverkehr 
 OL,14, gratis anbieten, setzen andere auf     
 OL,15, kostenlose Park-and-Ride-Verbindungen. 
-OL,16, Auch ein verkaufsoffener Adventssonntag
-OL,17, d}rfte zum vorweihnachtlichen          
-OL,18, Einkaufsbummel einladen. Ein Blick auf 
-OL,19, eine Auswahl von St{dten:              
-OL,20, Shopping und Shuttle in Trier          
-OL,21, Kostenlos unterwegs im Norden          
-OL,22, Gratis-Busse in Kaiserslautern         
+OL,16, Ein Blick auf eine Auswahl von St{dten:
+OL,17, Shopping und Shuttle in Trier          
+OL,18, Kostenlos unterwegs im Norden          
+OL,19, Gratis-Busse in Kaiserslautern         
+OL,20, \PNV und Parken in der Pfalz           
+OL,21, Adventsshopping in Mainz und Ingelheim 
 OL,23,D]G                     ]bersicht 112 >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -32,27 +31,28 @@ PN,12102
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G09:11:12
+OL,0,       BSWR RLPC   So, 29.11.26G19:10:40
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GSWR AKTUELL RLP     P5      
 OL,3,T#########"######################"######
-OL,4,FGratisbusse im Advent                  
-OL,6, \PNV und Parken in der Pfalz           
-OL,7, Adventsshopping in Mainz und Ingelheim 
-OL,9,BTrier: Gratis-Shuttle und              
-OL,10,Bverkaufsoffener Sonntag                
-OL,11, InBTrierGwird das Angebot der Stadt    
-OL,12, zufolge sogar auf f}nf Tage            
-OL,13, ausgeweitet: An den vier               
-OL,14, Adventssamstagen sowie am              
-OL,15, verkaufsoffenen Sonntag am 29. November
-OL,16, fahren kostenlose Shuttle-Busse vom    
-OL,17, Messepark in den Moselauen in die      
-OL,18, Innenstadt. An den Samstagen verkehren 
-OL,19, sie im Zw|lf-Minuten-Takt zwischen     
-OL,20, 10:15 Uhr und 20:11 Uhr. Am            
-OL,21, verkaufsoffenen Sonntag beginnt der    
-OL,22, Shuttle-Service um 11:51 Uhr. Die      
+OL,4,BTrier: Gratis-Shuttle                  
+OL,5, InBTrierGwird das Angebot der Stadt    
+OL,6, zufolge sogar auf f}nf Tage            
+OL,7, ausgeweitet: An den vier               
+OL,8, Adventssamstagen fahren kostenlose     
+OL,9, Shuttle-Busse vom Messepark in den     
+OL,10, Moselauen in die Innenstadt. An den    
+OL,11, Samstagen verkehren sie im             
+OL,12, Zw|lf-Minuten-Takt zwischen 10:15 Uhr  
+OL,13, und 20:11 Uhr. Die Gesch{fte d}rfen an 
+OL,14, diesem Tag von 13:00 bis 18:00 Uhr     
+OL,15, |ffnen. Wer an den Adventssamstagen    
+OL,16, lieber regul{re Stadtbusse nutzt, kann 
+OL,17, diese bei bargeldloser Zahlung }ber das
+OL,18, Verfahren Trever & Smart f}r einen     
+OL,19, Euro pro Fahrt nutzen.                 
+OL,21,BKoblenz: Kostenlos zum Shopping        
+OL,22, InBKoblenzGk|nnten Besucher an den vier
 OL,23,D]G                     ]bersicht 112 >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -60,27 +60,27 @@ PN,12103
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G09:11:12
+OL,0,       BSWR RLPC   So, 29.11.26G19:10:40
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GSWR AKTUELL RLP     P5      
 OL,3,T#########"######################"######
 OL,4,FGratisbusse im Advent                  
-OL,6, Gesch{fte d}rfen an diesem Tag von     
-OL,7, 13:00 bis 18:00 Uhr |ffnen. Wer an den 
-OL,8, Adventssamstagen lieber regul{re       
-OL,9, Stadtbusse nutzt, kann diese bei       
-OL,10, bargeldloser Zahlung }ber das Verfahren
-OL,11, Trever & Smart f}r einen Euro pro      
-OL,12, Fahrt nutzen.                          
-OL,14,BKoblenz, Neuwied und Montabaur:        
-OL,15,BKostenlos zum Shopping                 
-OL,16, InBKoblenzGk|nnten Besucher an den vier
-OL,17, Adventssonntagen kostenlos mit dem     
-OL,18, |ffentlichen Nahverkehr zum            
-OL,19, Weihnachtsmarkt fahren, teilte ein     
-OL,20, Stadtsprecher mit. Der Verkehrsverbund 
-OL,21, Rhein-Mosel (VRM) bietet die An- und   
-OL,22, Abreise }ber sein Angebot VRMsmart an  
+OL,6, Adventssonntagen kostenlos mit dem     
+OL,7, |ffentlichen Nahverkehr zum            
+OL,8, Weihnachtsmarkt fahren, teilte ein     
+OL,9, Stadtsprecher mit. Der Verkehrsverbund 
+OL,10, Rhein-Mosel (VRM) bietet die An- und   
+OL,11, Abreise }ber sein Angebot VRMsmart an  
+OL,12, und erkl{rt auf seiner Webseite, wie   
+OL,13, das konkret }ber die App funktioniert. 
+OL,14, Zus{tzliche Verg}nstigungen beim Parken
+OL,15, oder Rabattaktionen gibt es nach       
+OL,16, Angaben der Stadtverwaltung dagegen    
+OL,17, nicht.                                 
+OL,19,BKaiserslautern: Gratis-Busse und       
+OL,20,BPark-and-Ride                          
+OL,21, InBKaiserslauternGsind an allen vier   
+OL,22, Adventssamstagen s{mtliche Buslinien im
 OL,23,D]G                     ]bersicht 112 >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -88,28 +88,27 @@ PN,12104
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G09:11:12
+OL,0,       BSWR RLPC   So, 29.11.26G19:10:40
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GSWR AKTUELL RLP     P5      
 OL,3,T#########"######################"######
 OL,4,FGratisbusse im Advent                  
-OL,6, und erkl{rt auf seiner Webseite, wie   
-OL,7, das konkret }ber die App funktioniert. 
-OL,8, Zus{tzliche Verg}nstigungen beim Parken
-OL,9, oder Rabattaktionen gibt es nach       
-OL,10, Angaben der Stadtverwaltung dagegen    
-OL,11, nicht.                                 
-OL,12, InBNeuwiedG|ffnen am 29. November die  
-OL,13, Gesch{fte zum verkaufsoffenen Sonntag. 
-OL,14, Der Termin f{llt mit dem Knuspermarkt  
-OL,15, zusammen.                              
-OL,16, InBMontabaurG|ffnen an diesem Tag      
-OL,17, ebenfalls die Gesch{fte und das Outlet.
-OL,18, Der verkaufsoffene Sonntag wird mit der
-OL,19, Veranstaltungsreihe Weihnachtszauber   
-OL,20, verbunden. F}r Kinder ist dort unter   
-OL,21, anderem eine Wichtel-Rallye            
-OL,22, angek}ndigt.                           
+OL,6, Stadtgebiet kostenlos nutzbar.         
+OL,7, Ausgenommen sind die Nachtbusse.       
+OL,8, Dar}ber hinaus gibt es eine            
+OL,9, Park-and-Ride-Aktion: Wer auf dem      
+OL,10, Messeplatz ein Tagesticket f}r einen   
+OL,11, Euro l|st, kann mit bis zu f}nf        
+OL,12, Personen kostenlos mit der Buslinie 101
+OL,13, in die Innenstadt und zur}ckfahren.    
+OL,15,BLandau und Speyer: Kostenlose Busse    
+OL,16,Bund Gratisparkpl{tze                   
+OL,17, InBLandauGverbindet die Stadt          
+OL,18, kostenlose Busfahrten mit              
+OL,19, Gratisparkpl{tzen. An den vier         
+OL,20, Adventssamstagen k|nnen Fahrg{ste die  
+OL,21, Stadtbusse und die VRNflexline         
+OL,22, innerhalb des Stadtgebiets ohne Ticket 
 OL,23,D]G                     ]bersicht 112 >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -117,28 +116,28 @@ PN,12105
 SC,0005
 PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G09:11:12
+OL,0,       BSWR RLPC   So, 29.11.26G19:10:40
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GSWR AKTUELL RLP     P5      
 OL,3,T#########"######################"######
-OL,4,BKaiserslautern: Gratis-Busse und       
-OL,5,BPark-and-Ride                          
-OL,6, InBKaiserslauternGsind an allen vier   
-OL,7, Adventssamstagen s{mtliche Buslinien im
-OL,8, Stadtgebiet kostenlos nutzbar.         
-OL,9, Ausgenommen sind die Nachtbusse.       
-OL,10, Dar}ber hinaus gibt es eine            
-OL,11, Park-and-Ride-Aktion: Wer auf dem      
-OL,12, Messeplatz ein Tagesticket f}r einen   
-OL,13, Euro l|st, kann mit bis zu f}nf        
-OL,14, Personen kostenlos mit der Buslinie 101
-OL,15, in die Innenstadt und zur}ckfahren. Am 
-OL,16, 29. November ist dort zudem ein        
-OL,17, verkaufsoffener Sonntag von 13 bis 18  
-OL,18, Uhr geplant.                           
-OL,20,BLandau und Speyer: Kostenlose Busse    
-OL,21,Bund Gratisparkpl{tze                   
-OL,22, InBLandauGverbindet die Stadt          
+OL,4,FGratisbusse im Advent                  
+OL,6, nutzen. Wer mit dem Auto kommt, kann   
+OL,7, auf dem Alten Me~platz und dem         
+OL,8, Parkplatz an der Universit{t kostenlos 
+OL,9, parken. Auf den }brigen                
+OL,10, kostenpflichtigen Parkfl{chen gelten   
+OL,11, die regul{ren Geb}hren.                
+OL,12, Auch inBSpeyerGk|nnen Besucher an allen
+OL,13, vier Adventssamstagen kostenlos Bus    
+OL,14, fahren, wie die Stadt mitteilte. Auch  
+OL,15, am 5., 12. und 19. Dezember gilt das   
+OL,16, Angebot f}r s{mtliche Stadtbuslinien   
+OL,17, von 561 bis 569. Selbst Fahrten mit der
+OL,18, Linie 568 }ber die Stadtgrenze hinaus  
+OL,19, bis nach R|merberg sind an diesen Tagen
+OL,20, kostenfrei. Die Stadt wirbt damit f}r  
+OL,21, eine entspannte Anreise zum Weihnachts-
+OL,22, und Neujahrsmarkt ohne Parkplatzsorgen.
 OL,23,D]G                     ]bersicht 112 >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -146,28 +145,29 @@ PN,12106
 SC,0006
 PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G09:11:12
+OL,0,       BSWR RLPC   So, 29.11.26G19:10:40
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GSWR AKTUELL RLP     P5      
 OL,3,T#########"######################"######
-OL,4,FGratisbusse im Advent                  
-OL,6, kostenlose Busfahrten mit              
-OL,7, Gratisparkpl{tzen. An den vier         
-OL,8, Adventssamstagen k|nnen Fahrg{ste die  
-OL,9, Stadtbusse und die VRNflexline         
-OL,10, innerhalb des Stadtgebiets ohne Ticket 
-OL,11, nutzen. Wer mit dem Auto kommt, kann   
-OL,12, auf dem Alten Me~platz und dem         
-OL,13, Parkplatz an der Universit{t kostenlos 
-OL,14, parken. Auf den }brigen                
-OL,15, kostenpflichtigen Parkfl{chen gelten   
-OL,16, die regul{ren Geb}hren.                
-OL,17, Auch inBSpeyerGk|nnen Besucher an allen
-OL,18, vier Adventssamstagen kostenlos Bus    
-OL,19, fahren, wie die Stadt mitteilte. Am 28.
-OL,20, November sowie am 5., 12. und 19.      
-OL,21, Dezember gilt das Angebot f}r s{mtliche
-OL,22, Stadtbuslinien von 561 bis 569. Selbst 
+OL,4,BMainz und Ingelheim: Kostenloser \PNV  
+OL,5,Ban jedem ersten Samstag                
+OL,6, In einigen St{dten braucht es keine    
+OL,7, besonderen Adventsangebote, da es      
+OL,8, beispielsweise kostenlose Bus- und     
+OL,9, Bahnangebote das ganze Jahr }ber gibt. 
+OL,10, InBMainzGist an jedem ersten Samstag im
+OL,11, Monat der Nahverkehr im Stadtgebiet    
+OL,12, einschlie~lich Wackernheim und Zornheim
+OL,13, kostenlos. Das Angebot umfasst Busse   
+OL,14, und Stra~enbahnen. Einige H{ndler      
+OL,15, bieten ihren Kundinnen und Kunden      
+OL,16, au~erdem an, ihre Einkaufstaschen vor  
+OL,17, Ort zu lassen und sp{ter wieder        
+OL,18, abzuholen.                             
+OL,19, InBIngelheimGk|nnen Fahrg{ste an jedem 
+OL,20, Wochenende kostenlos den |ffentlichen  
+OL,21, Nahverkehr nutzen: Das Angebot gilt    
+OL,22, freitags ab 18:00 Uhr sowie samstags   
 OL,23,D]G                     ]bersicht 112 >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -175,72 +175,15 @@ PN,12107
 SC,0007
 PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G09:11:12
+OL,0,       BSWR RLPC   So, 29.11.26G19:10:40
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GSWR AKTUELL RLP     P5      
 OL,3,T#########"######################"######
 OL,4,FGratisbusse im Advent                  
-OL,6, Fahrten mit der Linie 568 }ber die     
-OL,7, Stadtgrenze hinaus bis nach R|merberg  
-OL,8, sind an diesen Tagen kostenfrei. Die   
-OL,9, Stadt wirbt damit f}r eine entspannte  
-OL,10, Anreise zum Weihnachts- und            
-OL,11, Neujahrsmarkt ohne Parkplatzsorgen.    
-OL,13,BMainz und Ingelheim: Kostenloser \PNV  
-OL,14,Ban jedem ersten Samstag                
-OL,15, In einigen St{dten braucht es keine    
-OL,16, besonderen Adventsangebote, da es      
-OL,17, beispielsweise kostenlose Bus- und     
-OL,18, Bahnangebote das ganze Jahr }ber gibt. 
-OL,19, InBMainzGist an jedem ersten Samstag im
-OL,20, Monat der Nahverkehr im Stadtgebiet    
-OL,21, einschlie~lich Wackernheim und Zornheim
-OL,22, kostenlos. Das Angebot umfasst Busse   
-OL,23,D]G                     ]bersicht 112 >>
-OL,24,A]berblick  BNachrichten CWetter  FSport
-FL,101,112,151,200,0,100
-PN,12108
-SC,0008
-PS,C200
-CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G09:11:12
-OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
-OL,2,D]GSWR >>P5GSWR AKTUELL RLP     P5      
-OL,3,T#########"######################"######
-OL,4,FGratisbusse im Advent                  
-OL,6, und Stra~enbahnen. Einige H{ndler      
-OL,7, bieten ihren Kundinnen und Kunden      
-OL,8, au~erdem an, ihre Einkaufstaschen vor  
-OL,9, Ort zu lassen und sp{ter wieder        
-OL,10, abzuholen.                             
-OL,11, InBIngelheimGk|nnen Fahrg{ste an jedem 
-OL,12, Wochenende kostenlos den |ffentlichen  
-OL,13, Nahverkehr nutzen: Das Angebot gilt    
-OL,14, freitags ab 18:00 Uhr sowie samstags   
-OL,15, und sonntags ganzt{gig. Auch von Montag
-OL,16, bis Donnerstag sind Fahrten ab 21:00   
-OL,17, Uhr gratis.                            
-OL,19,CAdventsshoppen am Sonntag in           
-OL,20,CRheinland-Pfalz                        
-OL,21, In diesem Jahr sind am 29. November    
-OL,22, verkaufsoffene Sonntage unter anderem  
-OL,23,D]G                     ]bersicht 112 >>
-OL,24,A]berblick  BNachrichten CWetter  FSport
-FL,101,112,151,200,0,100
-PN,12109
-SC,0009
-PS,C200
-CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G09:11:12
-OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
-OL,2,D]GSWR >>P5GSWR AKTUELL RLP     P5      
-OL,3,T#########"######################"######
-OL,4,FGratisbusse im Advent                  
-OL,6, inBTrier, Kaiserslautern, Neuwied und  
-OL,7,BMontabaurGgeplant. InBMainzGfindet     
-OL,8, dagegen kein weiterer verkaufsoffener  
-OL,9, Sonntag mehr statt.                    
-OL,10, F                Stand 27.11.2026 05:00
+OL,6, und sonntags ganzt{gig. Auch von Montag
+OL,7, bis Donnerstag sind Fahrten ab 21:00   
+OL,8, Uhr gratis.                            
+OL,9, F                Stand 29.11.2026 16:34
 OL,23,D]G                     ]bersicht 112 >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100

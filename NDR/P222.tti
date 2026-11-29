@@ -1,9 +1,25 @@
 DE,NDR 222
-PN,22200
-SC,0000
-PS,8208
+PN,22201
+SC,0001
+PS,C200
 CT,15,T
-OL,0,       G222FNDR TEXT GSo 29.11.B05:28:28
-OL,1,   Osnabr}ck-Hannover   0:1 (0:0)       
-OL,24,AInhalt    BSport   CFernsehen   FWetter
+OL,0,       G222FNDR TEXT GSo 29.11.B15:28:26
+OL,1,   Magdeburg-CottbusE   1:0G(1:0)       
+OL,24,AInhalt BSport CFernsehen FWetter G(1/3)
+FL,101,200,300,650,0,100
+PN,22202
+SC,0002
+PS,C200
+CT,15,T
+OL,0,       G222FNDR TEXT GSo 29.11.B15:28:27
+OL,1,   B'schweig-Wolfsburg  1:1 (0:0)       
+OL,24,AInhalt BSport CFernsehen FWetter G(2/3)
+FL,101,200,300,650,0,100
+PN,22203
+SC,0003
+PS,C200
+CT,15,T
+OL,0,       G222FNDR TEXT GSo 29.11.B15:28:27
+OL,1,   F}rth-Bielefeld            0:0       
+OL,24,AInhalt BSport CFernsehen FWetter G(3/3)
 FL,101,200,300,650,0,100

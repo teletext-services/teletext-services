@@ -3,31 +3,94 @@ PN,64501
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G09:01:46
+OL,0,       BSWR BW C   So, 29.11.26G19:01:46
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
 OL,3,T#########"######################"######
 OL,10,FWARNUNG vor FROST                      
-OL,11, G}ltig: So 05:15 bis So 11:00          
-OL,13,FStadt Koblenz                          
-OL,15, Es tritt leichter Frost zwischen -1 `C 
-OL,16, und -3 `C auf.                         
-OL,23,D]GQuelle:DWD  Stand:05:15  Hinweise 654
+OL,11, G}ltig: So 16:00 bis Mo 08:00          
+OL,13,FStadt Koblenz, Neuwied                 
+OL,15, Es tritt leichter Frost zwischen 0 `C  
+OL,16, und -2 `C auf.                         
+OL,23,D]GQuelle:DWD  Stand:12:32  Hinweise 654
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
 PN,64502
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G09:01:46
+OL,0,       BSWR BW C   So, 29.11.26G19:01:46
+OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
+OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
+OL,3,T#########"######################"######
+OL,11,FWARNUNG vor GL[TTE                     
+OL,12, G}ltig: Mo 00:00 bis Mo 09:00          
+OL,14,FStadt Koblenz, Neuwied                 
+OL,16, Es besteht Gl{ttegefahr.               
+OL,23,D]GQuelle:DWD  Stand:16:02  Hinweise 654
+OL,24,A]berblick  BNachrichten CWetter  FSport
+FL,101,112,151,200,0,100
+PN,64503
+SC,0003
+PS,C200
+CT,15,T
+OL,0,       BSWR BW C   So, 29.11.26G19:01:46
+OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
+OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
+OL,3,T#########"######################"######
+OL,10,CWARNUNG vor MARKANTER GL[TTE           
+OL,11, G}ltig: So 17:05 bis Mo 00:00          
+OL,13,FStadt Koblenz                          
+OL,15, Es besteht erh|hte Gl{ttegefahr durch  
+OL,16, gefrierenden Regen.                    
+OL,23,D]GQuelle:DWD  Stand:17:05  Hinweise 654
+OL,24,A]berblick  BNachrichten CWetter  FSport
+FL,101,112,151,200,0,100
+PN,64504
+SC,0004
+PS,C200
+CT,15,T
+OL,0,       BSWR BW C   So, 29.11.26G19:01:47
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
 OL,3,T#########"######################"######
 OL,10,FWARNUNG vor FROST                      
-OL,11, G}ltig: Sa 16:00 bis So 11:00          
-OL,13,FMayen-Koblenz, Neuwied                 
-OL,15, Es tritt leichter Frost zwischen -2 `C 
-OL,16, und -5 `C auf.                         
-OL,23,D]GQuelle:DWD  Stand:12:36  Hinweise 654
+OL,11, G}ltig: So 16:00 bis Mo 09:00          
+OL,13,FMayen-Koblenz                          
+OL,15, Es tritt leichter Frost zwischen 0 `C  
+OL,16, und -3 `C auf.                         
+OL,23,D]GQuelle:DWD  Stand:12:32  Hinweise 654
+OL,24,A]berblick  BNachrichten CWetter  FSport
+FL,101,112,151,200,0,100
+PN,64505
+SC,0005
+PS,C200
+CT,15,T
+OL,0,       BSWR BW C   So, 29.11.26G19:01:47
+OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
+OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
+OL,3,T#########"######################"######
+OL,10,CWARNUNG vor MARKANTER GL[TTE           
+OL,11, G}ltig: So 12:00 bis Mo 09:00          
+OL,13,FMayen-Koblenz                          
+OL,15, Es besteht erh|hte Gl{ttegefahr durch  
+OL,16, gefrierenden Regen.                    
+OL,23,D]GQuelle:DWD  Stand:16:02  Hinweise 654
+OL,24,A]berblick  BNachrichten CWetter  FSport
+FL,101,112,151,200,0,100
+PN,64506
+SC,0006
+PS,C200
+CT,15,T
+OL,0,       BSWR BW C   So, 29.11.26G19:01:47
+OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
+OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
+OL,3,T#########"######################"######
+OL,10,CWARNUNG vor MARKANTER GL[TTE           
+OL,11, G}ltig: So 15:00 bis Mo 00:00          
+OL,13,FNeuwied                                
+OL,15, Es besteht erh|hte Gl{ttegefahr durch  
+OL,16, gefrierenden Regen.                    
+OL,23,D]GQuelle:DWD  Stand:10:32  Hinweise 654
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100

@@ -3,67 +3,52 @@ PN,12001
 SC,0001
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GSo 29 Nov F04:22:38
+OL,0,         GFORUM64   GSo 29 Nov F14:22:11
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,2,EProjektvorstellung SIDKick pico        
-OL,4,CAntwort:  BFrenetic                    
-OL,5,CComments: B364                         
-OL,6,F                                       
-OL,7,F( )                                    
-OL,9,Fich m}sste jetzt mal in meinen Code    
-OL,10,Fschauen, aber ja, der 2. SID "schl{ft" 
-OL,11,Fbis er angesprochen wird. Warum das    
-OL,12,FDemo das tut, steht auf einem anderen  
-OL,13,FBlatt...                               
-OL,15,FPrinzipiell h{tte der OpAmp auf dem    
-OL,16,FSKpico 2 Kan{le, aber nur einer ist    
-OL,17,Fherausgef}hrt (auf                     
-OL,19,CErster Beitrag:                        
-OL,21,GSIDKick pico ("SKpico") Vorstellung    
-OL,23,GDer SKpico ist ein SID                 
-OL,24,D]FForum64.de RSS feed            (1/3) 
+OL,2,ERetrofans gut lesbare Bitmap-Fonts f}r 
+OL,3,Eallerlei Zwecke                        
+OL,5,CAntwort:  BKungPhoo                    
+OL,6,CComments: B47                          
+OL,7,F                                       
+OL,8,FGro~es S bei 6 Pixel H|he w}rde ich mit
+OL,9,Fschr{gem Mittelteil machen. Aber das   
+OL,10,Fkleine!?                               
+OL,12,CErster Beitrag:                        
+OL,14,GIch hatte 2018 einen Thread gestartet, 
+OL,15,Gum einen alternativen                  
+OL,16,GSystem-Zeichensatz f}r den C64 zu      
+OL,17,Gpr{sentieren (aktuelle Version: 2.3).  
+OL,18,GDer wurde positiv aufgenommen und wird 
+OL,19,Gin diversen Projekten verwendet und    
+OL,20,Gwahrscheinlich auch in vielen 64ern als
+OL,21,GChar-ROM eingesetzt. (ROMs und         
+OL,22,GUmschaltplatinen sind bei Bobbel       
+OL,23,Gerh{ltlich). Sp{ter habe ich diesen    
+OL,24,D]FForum64.de RSS feed            (1/2) 
 FL,0,0,0,0,0,100
 PN,12002
 SC,0002
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GSo 29 Nov F04:22:38
+OL,0,         GFORUM64   GSo 29 Nov F14:22:11
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,3,G6581/8580-Ersatz, im Prinzip aus einer 
-OL,4,GLaune und als Abk|mmling des "gro~en   
-OL,5,GSIDKick" entstanden, und soll ein      
-OL,6,Gg}nstiger aber m|glichst vollwertiger  
-OL,7,GErsatz sein.                           
-OL,9,GIn der urspr}nglichen Form besteht ein 
-OL,10,Gaufgebauter SKpico aus einem           
-OL,11,GInterface-PCB und einem Raspberry Pi   
-OL,12,GPico (oder Clone). Diese sollte mit    
-OL,13,Gm|glichst wenig Komponenten auskommen, 
-OL,14,Glediglich 2 ICs und ein paar           
-OL,15,G0805-Kleinteile. Die reinen            
-OL,16,GMaterialkosten (inkl. Pi Pico) liegen  
-OL,17,Gvielleicht bei der H{lfte dessen, was  
-OL,18,Gf}r einen SwinSID nano aufgerufen      
-OL,19,Gwird...                                
-OL,21,GDie Emulation selbst basiert auf einem 
-OL,22,Gleicht erweitertem reSID 0.16 und die  
-OL,23,GFeature-Liste sieht derzeit so aus:    
-OL,24,D]FForum64.de RSS feed            (2/3) 
-FL,0,0,0,0,0,100
-PN,12003
-SC,0003
-PS,C200
-CT,15,T
-OL,0,         GFORUM64   GSo 29 Nov F04:22:38
-OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,3,GDual 6581 und/oder 8580 Emulation, oder
-OL,4,G6581/8580- plus FM-Emulation Adressen  
-OL,5,Gf}r den 2. SID: $d400, $d420, $d500,   
-OL,6,G$d420 + $d500 gleichzeitig, $de00 oder 
-OL,7,G$df00 (auf dem C128 ist $d500 nicht    
-OL,8,Gm|glich), andere Adresse }ber externes 
-OL,9,GChip-Select Signal (z.B. auf einem U64 
-OL,10,Goder C64 Ultimate) optional:           
-OL,11,GErweiterungen f}r                      
-OL,24,D]FForum64.de RSS feed            (3/3) 
+OL,3,GSystemfont f}r andere Systeme und      
+OL,4,GProgramme angepasst.                   
+OL,6,GDer Font hat einige typische Merkmale: 
+OL,7,GIm Gegensatz zum C64-Zeichensatz haben 
+OL,8,Gdie Versalien (Gro~buchstaben) nur 6   
+OL,9,Gstatt 7 Pixel H|he. Das erh|ht bei     
+OL,10,Gfesten 8 Pixeln Zeilenabstand den      
+OL,11,GDurchschuss, also den Abstand zwischen 
+OL,12,Gden Zeilen. Allerdings hat man eben    
+OL,13,Gauch 1 Pixelzeile weniger f}r die      
+OL,14,Gjeweiligen Zeichenformen zur Verf}gung,
+OL,15,Gwas manchmal eine Herausforderung ist. 
+OL,16,GDas zweite wichtige Merkmal des Fonts  
+OL,17,Gist, dass die sog. x-H|he der          
+OL,18,GKleinbuchstaben einheitlich ist. Beim  
+OL,19,GC64-Font (der vom Atari geklaut wurde  
+OL,20,Gund deshalb nicht zu den Versalien     
+OL,21,Gpasst) ist das nicht der Fall. Zusammen
+OL,24,D]FForum64.de RSS feed            (2/2) 
 FL,0,0,0,0,0,100

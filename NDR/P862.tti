@@ -3,24 +3,22 @@ PN,86201
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G862FNDR TEXT GSo 29.11.B05:44:02
+OL,0,       G862FNDR TEXT GSo 29.11.B15:43:57
 OL,1, ]T  5                                  
 OL,2, ]Tthi,0<d                              
 OL,3, ]T5kjp%7iD HOCKEY                      
 OL,4,F]T  %D     1. Bundesliga               
-OL,5,C1. Spieltag                            
-OL,7,BFreitag, 27. November                  
-OL,8, Alster Hamburg  - HH Polo Club     7:7 
-OL,9, Harvestehude    - Klipper Hamburg 12:5 
-OL,11,BSamstag, 28. November                  
-OL,12, UHC Hamburg     - DTV Hannover     6:1 
-OL,14,CHalle                                  
-OL,16,C1.Harvestehude           1    12:5    3
-OL,17,C2.UHC Hamburg            1     6:1    3
-OL,18,F3.Hamburger Polo Club    1     7:7    1
-OL,19,F  Alster Hamburg         1     7:7    1
-OL,20,F5.DTV Hannover           1     1:6    0
-OL,21,F6.Klipper Hamburg        1     5:12   0
+OL,7,BSonntag, 29. November                  
+OL,8, DTV Hannover - Harvestehude       6:9  
+OL,9, HH Polo Club - Klipper Hamburg   10:1  
+OL,11, UHC Hamburg  - Alster HamburgB   16.00 
+OL,13,CHalle                                  
+OL,15,C1.Harvestehude           2    21:11   6
+OL,16,C2.Hamburger Polo Club    2    17:8    4
+OL,17,F3.UHC Hamburg            1     6:1    3
+OL,18,F4.Alster Hamburg         1     7:7    1
+OL,19,F5.DTV Hannover           2     7:15   0
+OL,20,F6.Klipper Hamburg        2     6:22   0
 OL,23,B]D810<            2. BUNDESLIGA NORD >>
 OL,24,AInhalt BSport CFernsehen FWetter G(1/2)
 FL,101,200,300,650,0,100
@@ -28,25 +26,23 @@ PN,86202
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G862FNDR TEXT GSo 29.11.B05:44:02
+OL,0,       G862FNDR TEXT GSo 29.11.B15:43:57
 OL,1, ]T  5                                  
 OL,2, ]Tthi,0<d                              
 OL,3, ]T5kjp%7iD HOCKEY                      
 OL,4,F]T  %D     2. Bundesliga Nord          
-OL,5,C1. Spieltag                            
-OL,7,BSamstag, 28. November                  
-OL,8, THK Rissen   - Bremer HC           7:7 
-OL,9, Sachsenwald  - Braunschweig        0:5 
-OL,10,ESportgerichtsentscheid!                
-OL,12, Gro~flottbek - DHC Hannover        8:2 
-OL,14,CHalle                                  
-OL,16,C1.Gro~flottbeker THGC     3   18:2    9
-OL,17,F2.THK Rissen              3   17:7    7
-OL,18,F  Bremer HC               3   17:7    7
-OL,19,F4.Braunschweiger THC      2   10:0    6
-OL,20,F5.DHC Hannover            3   12:8    6
-OL,21, 6.TTK Sachsenwald        10    0:50   0
-OL,22,ER}ckzug: TTK Sachsenwald               
+OL,6,BSonntag, 29. November                  
+OL,7, Braunschweig - THK Rissen          9:7 
+OL,8, Gro~flottbek - Sachsenwald         5:0 
+OL,10, Bremer HC    - DHC Hannover        -:- 
+OL,12,CHalle                                  
+OL,14,C1.Gro~flottbeker THGC     3   18:2    9
+OL,15,F2.Braunschweiger THC      3   19:7    9
+OL,16,F3.Bremer HC               3   17:7    7
+OL,17,F4.THK Rissen              4   24:16   7
+OL,18,F5.DHC Hannover            3   12:8    6
+OL,19, 6.TTK Sachsenwald        10    0:50   0
+OL,21,ER}ckzug: TTK Sachsenwald               
 OL,23,B]D810<                 1. BUNDESLIGA >>
 OL,24,AInhalt BSport CFernsehen FWetter G(2/2)
 FL,101,200,300,650,0,100

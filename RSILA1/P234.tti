@@ -3,7 +3,7 @@ PN,23401
 SC,0001
 PS,C300
 CT,8,T
-OL,0,       G234  RSI LA 1  29.11.26 06:55:46
+OL,0,       G234  RSI LA 1  29.11.26 16:55:46
 OL,1,C]@CALCIO           G]@28.11.26 23:10G.=
 OL,2,C                                       
 OL,3,                                    1/3 
@@ -28,23 +28,47 @@ PN,23402
 SC,0002
 PS,C300
 CT,8,T
-OL,0,       G234  RSI LA 1  29.11.26 06:55:46
-OL,1,C]@CALCIO           G]@24.11.26 13:00G.=
+OL,0,       G234  RSI LA 1  29.11.26 16:55:46
+OL,1,C]@CALCIO           G]@29.11.26 16:17G.=
 OL,2,C                                       
 OL,3,                                    2/3 
-OL,4,CUdinese     - Fiorentina CDO 12h30     
-OL,21,FStadio Friuli                          
+OL,4,CUdinese     - Fiorentina    C 1-0 (1-0)
+OL,5,G8'Lovric.                              
+OL,9,FUdinese:GOkoye;GAbankwah,GKabasele,G   
+OL,10,GSolet;GVojvodaG(61'Zanoli),GKarlstrom,G
+OL,11,GZarragaG(71'Bayo),GLovricG(89'Miller),G
+OL,12,GKamara;GZanioloG(89'Arizala),C         
+OL,13,CEkkelenkamp.                           
+OL,15,FFiorentina:GDe GeaG(45'Christensen);G  
+OL,16,GJim@nez,GDragusin,CRanieri,GMarioG     
+OL,17,G(46'Valdepenas Talavera);CN'Dour,G     
+OL,18,GBrescianiniG(46'Goncalves);GMastantuono
+OL,19,G(68'Beto),GFagioli,GNjie;GPellegrinoG  
+OL,20,G(80'Atta).                             
+OL,21,FStadio Friuli: 23630                   
+OL,22,GFederico La PennaG(ITA)                
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
 PN,23403
 SC,0003
 PS,C300
 CT,8,T
-OL,0,       G234  RSI LA 1  29.11.26 06:55:46
-OL,1,C]@CALCIO           G]@24.11.26 13:00G.=
+OL,0,       G234  RSI LA 1  29.11.26 16:55:46
+OL,1,C]@CALCIO           G]@29.11.26 16:53G.=
 OL,2,C                                       
 OL,3,                                    3/3 
-OL,4,CSassuolo    - Napoli     CDO 15h00     
+OL,4,CSassuolo    - Napoli        C 0-0      
+OL,9,FSassuolo:GMuric;GWalukiewicz,CIdzes,G  
+OL,10,GCaleta Car,GDoigG(65'Lipani);CMatic;G  
+OL,11,GThorstvedt,GSulemanaG(70'Bakola);G     
+OL,12,GBerardi,GBowieG(65'Esposito),GLauriente
+OL,13,G(80'Dominguez).                        
+OL,15,FNapoli:GMilinkovic-Savic;GSpinazzola,G 
+OL,16,GBeukema,GRrahmani,GOliveraG            
+OL,17,G(62'Favasuli);GGilmour;GZambo AnguissaG
+OL,18,G(77'Giovane),GMcTominay;GPolitanoC     
+OL,19,C(62'Neres),GHojlundG(83'Lucca),GLang.  
 OL,21,FMapei Stadium                          
+OL,22,GMarco GuidaG(ITA)                      
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100

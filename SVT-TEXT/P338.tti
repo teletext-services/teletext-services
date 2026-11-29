@@ -3,28 +3,28 @@ PN,33801
 SC,0001
 PS,C100
 CT,15,T
-OL,0,      GSVT Text 338  S|n 29 novC00:07:12
+OL,0,      GSVT Text 338  S|n 29 novC18:07:03
 OL,1,D]GFOTBOLL Italien, Serie A             
-OL,3,C22/11FJuventus    - Venezia       4-0  
-OL,4,      FSassuolo    - Genoa         0-2  
-OL,5,      FBologna     - Udinese       1-1  
-OL,6,      FMilan       - Frosinone     5-1  
-OL,7,      FAtalanta    - Inter         4-4  
-OL,8,C23/11FMonza       - Fiorentina    3-0  
-OL,9,C27/11FVenezia     - Bologna       0-0  
-OL,10,C28/11FFrosinone   - Parma         3-0  
-OL,11,      FTorino      - Lazio         1-2  
-OL,12,      FInter       - Genoa         4-0  
-OL,13,C29/11GUdinese     - Fiorentina         
-OL,14,      GSassuolo    - Napoli             
-OL,15,      GRoma        - Monza              
-OL,16,      GComo        - Juventus           
-OL,17,C30/11GLecce       - Atalanta           
-OL,18,      GCagliari    - Milan              
-OL,19,C4/12 GBologna     - Roma               
-OL,20,C5/12 GMonza       - Como               
-OL,21,      GFrosinone   - Inter              
-OL,22,      GNapoli      - Lecce              
+OL,3,C22/11FMilan       - Frosinone     5-1  
+OL,4,      FAtalanta    - Inter         4-4  
+OL,5,C23/11FMonza       - Fiorentina    3-0  
+OL,6,C27/11FVenezia     - Bologna       0-0  
+OL,7,C28/11FFrosinone   - Parma         3-0  
+OL,8,      FTorino      - Lazio         1-2  
+OL,9,      FInter       - Genoa         4-0  
+OL,10,C29/11FUdinese     - Fiorentina    1-0  
+OL,11,      FSassuolo    - Napoli        0-0  
+OL,12,      GRoma        - Monza              
+OL,13,      GComo        - Juventus           
+OL,14,C30/11GLecce       - Atalanta           
+OL,15,      GCagliari    - Milan              
+OL,16,C4/12 GBologna     - Roma               
+OL,17,C5/12 GMonza       - Como               
+OL,18,      GFrosinone   - Inter              
+OL,19,      GNapoli      - Lecce              
+OL,20,C6/12 GGenoa       - Torino             
+OL,21,      GLazio       - Atalanta           
+OL,22,      GJuventus    - Udinese            
 OL,23,D]G          Tabell f|ljer >>>          
 OL,24,ANyheter BSport CV{der FInneh}llG  (1/2)
 FL,100,300,400,700,0,100
@@ -32,7 +32,7 @@ PN,33802
 SC,0002
 PS,C100
 CT,15,T
-OL,0,      GSVT Text 338  S|n 29 novC00:07:12
+OL,0,      GSVT Text 338  S|n 29 novC18:07:03
 OL,1,D]GFOTBOLL Italien, Serie A             
 OL,3, B1 Lazio         13 11  2  0  30-10  35
 OL,4, G2 Inter         13 10  2  1  36-17  32
@@ -41,19 +41,19 @@ OL,6, G4 Milan         12  8  3  1  28-14  27
 OL,7, G5 Como          12  8  2  2  20-10  26
 OL,8, G6 Frosinone     13  7  2  4  28-20  23
 OL,9, G7 Juventus      12  6  3  3  19-12  21
-OL,10, G8 Bologna       13  5  4  4  17-15  19
-OL,11, G9 Napoli        12  5  3  4  19-14  18
+OL,10, G8 Napoli        13  5  4  4  19-14  19
+OL,11, G9 Bologna       13  5  4  4  17-15  19
 OL,12,G10 Genoa         13  5  1  7  13-20  16
 OL,13,G11 Cagliari      12  5  1  6  10-17  16
 OL,14,G12 Atalanta      12  4  3  5  21-24  15
 OL,15,G13 Torino        13  4  2  7  16-20  14
 OL,16,G14 Monza         12  3  1  8  20-25  10
 OL,17,G15 Lecce         12  3  1  8  12-25  10
-OL,18,G16 Fiorentina    12  2  3  7  17-28   9
-OL,19,G17 Sassuolo      12  2  2  8  16-31   8
-OL,20,F18 Parma         13  2  2  9  10-25   8
-OL,21,F19 Venezia       13  2  1 10   8-25   7
-OL,22,F20 Udinese       12  1  3  8  13-26   6
+OL,18,G16 Fiorentina    13  2  3  8  17-29   9
+OL,19,G17 Udinese       13  2  3  8  14-26   9
+OL,20,F18 Sassuolo      13  2  3  8  16-31   9
+OL,21,F19 Parma         13  2  2  9  10-25   8
+OL,22,F20 Venezia       13  2  1 10   8-25   7
 OL,23,D]G         Matcher f|ljer >>>          
 OL,24,ANyheter BSport CV{der FInneh}llG  (2/2)
 FL,100,300,400,700,0,100

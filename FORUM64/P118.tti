@@ -3,42 +3,43 @@ PN,11801
 SC,0001
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GSo 29 Nov F04:21:58
+OL,0,         GFORUM64   GSo 29 Nov F14:22:01
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,2,E80Terminal f}r C128, iOS und Android   
-OL,4,CAntwort:  BLukasSid                    
-OL,5,CComments: B0                           
+OL,2,EC#64 Emulator + Kickass IDE            
+OL,4,CAntwort:  BMacTee                      
+OL,5,CComments: B19                          
 OL,6,F                                       
-OL,7,FIch habe 80Terminal auf Schnelligkeit  
-OL,8,Fausgelegt. Es gibt bereits zahlreiche  
-OL,9,FProgramme, die ein Retro-Erlebnis      
-OL,10,Fbieten. Mein Ziel war ein Terminal f}r 
-OL,11,Fden C128, das sich genauso schnell und 
-OL,12,Freaktionsfreudig anf}hlt wie ein       
-OL,13,FTerminal auf einem modernen PC.        
-OL,15,FUm                                     
-OL,17,CErster Beitrag:                        
-OL,19,GIch habe 80Terminal auf Schnelligkeit  
-OL,20,Gausgelegt. Es gibt bereits zahlreiche  
-OL,21,GProgramme, die ein Retro-Erlebnis      
-OL,22,Gbieten. Mein Ziel war ein Terminal f}r 
-OL,23,Gden C128, das sich genauso schnell und 
+OL,7,FEin neues w|chentliches Update:        
+OL,9,FC #64 Development Suite 0.9.6          
+OL,11,FWichtige Neuerungen:                   
+OL,13,FNeue Startseite mit Neue Projekte      
+OL,14,Ferstellen/|ffnen, Repositories klonen, 
+OL,15,Fwenn kein Projekt ge|ffnet ist.        
+OL,16,FC#64-Optimierer und neue               
+OL,17,FSprachfeatures. Der erzeugte Code ist  
+OL,18,Fetwa 10                                
+OL,20,CErster Beitrag:                        
+OL,22,GHi,                                    
 OL,24,D]FForum64.de RSS feed            (1/2) 
 FL,0,0,0,0,0,100
 PN,11802
 SC,0002
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GSo 29 Nov F04:21:58
+OL,0,         GFORUM64   GSo 29 Nov F14:22:01
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,3,Greaktionsfreudig anf}hlt wie ein       
-OL,4,GTerminal auf einem modernen PC.        
-OL,6,GUm dies zu erreichen, habe ich drei    
-OL,7,GGer{te ausgew{hlt, die schnelle        
-OL,8,GNetzwerkverbindungen unterst}tzen: 1541
-OL,9,GUltimate II+, WiC64 und RR-Net / 64NIC+
-OL,11,GAuch kostenlos als App f}r iOS und     
-OL,12,GAndroid verf}gbar frohe Weihnachten!   
-OL,14,Ghttps://lukassoft.itch.io/80terminal   
+OL,3,Gich arbeite seit Mitte '22 an meinem   
+OL,4,Geigenen Emulator in C#. ]ber die Jahre 
+OL,5,Gist einiges dazu gekommen und im       
+OL,6,Gletzten Jahr hat sich einiges am look  
+OL,7,Gund den features getan.                
+OL,9,GGibt's da jemand den man daf}r         
+OL,10,Gbegeistern kann?                       
+OL,12,G- Der Emulator ist nicht cycle exakt. -
+OL,13,GDisk Dirve ist eine einfache 1541      
+OL,14,GImplementation KEIN Emulation, darum   
+OL,15,Ggibt's keine code execution und keine  
+OL,16,GFastloader (daf}r aber auto boost beim 
+OL,17,Gladen von Disk).                       
 OL,24,D]FForum64.de RSS feed            (2/2) 
 FL,0,0,0,0,0,100

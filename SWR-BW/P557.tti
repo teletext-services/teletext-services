@@ -3,18 +3,19 @@ PN,55701
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G08:58:36
+OL,0,       BSWR BW C   So, 29.11.26G18:59:06
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GAIRPORT SAARBR]CKEN P5      
 OL,3,T#########"######################"######
 OL,4,FFlug     aus         Plan Cerwartet    
 OL,5, ---------------------------------------
 OL,6,F----------------Sonntag----------------
-OL,7, XQ  126  ANTALYA     16:55             
-OL,8,FDX  126  BERLIN      20:30             
-OL,9, -----------------Montag----------------
-OL,10,FDX  122  BERLIN      10:30             
-OL,11, DX  126  BERLIN      20:30             
+OL,7, DX  126  BERLIN      20:30             
+OL,8,F-----------------Montag----------------
+OL,9, DX  122  BERLIN      10:30             
+OL,10,FDX  126  BERLIN      20:30             
+OL,11, ----------------Dienstag---------------
+OL,12,FDX  122  BERLIN      10:30             
 OL,23,D]G           ohne Gew{hr             > 
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -22,20 +23,18 @@ PN,55702
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G08:58:36
+OL,0,       BSWR BW C   So, 29.11.26G18:59:06
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GAIRPORT SAARBR]CKEN P5      
 OL,3,T#########"######################"######
 OL,4,FFlug     nach        Plan Cerwartet    
 OL,5, ---------------------------------------
-OL,6,F----------------Sonntag----------------
-OL,7, DX  125  BERLIN      16:40             
-OL,8,FXQ  127  ANTALYA     17:55             
-OL,9, -----------------Montag----------------
+OL,6,F-----------------Montag----------------
+OL,7, DX  121  BERLIN      06:30             
+OL,8,FDX  125  BERLIN      16:40             
+OL,9, ----------------Dienstag---------------
 OL,10,FDX  121  BERLIN      06:30             
 OL,11, DX  125  BERLIN      16:40             
-OL,12,F----------------Dienstag---------------
-OL,13, DX  121  BERLIN      06:30             
 OL,23,D]G           ohne Gew{hr             > 
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100

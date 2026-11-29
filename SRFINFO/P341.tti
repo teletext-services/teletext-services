@@ -1,47 +1,24 @@
 DE,SRFINFO 341
-PN,34101
-SC,0001
-PS,C200
-CT,8,T
-OL,0,       G341  SRF info  29.11.26 08:22:50
-OL,1,C]@SPORT            G]@28.11.26 20:39G  
-OL,3,                                    1/2 
+PN,34100
+SC,0000
+PS,8208
+CT,15,T
+OL,0,       G341  SRF info  29.11.26 18:22:53
+OL,1,C]@SPORT            G]@29.11.26 18:22G  
 OL,4,CF1: GP QAT, Doha (29.11.)              
-OL,6,CStartaufstellung (28.11.)              
-OL,7, C 1FRussell                            
-OL,8,    FMercedes      C 2FAntonelli        
-OL,9, C 3GNorris           FMercedes         
-OL,10,    GMcLaren       C 4GPiastri          
-OL,11, C 5FHadjar           GMcLaren          
-OL,12,    FRed Bull      C 6FVerstappen       
-OL,13, C 7GLeclerc          FRed Bull         
-OL,14,    GFerrari       C 8GLindblad         
-OL,15, C 9FHamilton         GRacing B.        
-OL,16,    FFerrari       C10FLawson           
-OL,17, C11GBearman          FRacing B.        
-OL,18,    GHaas          C12GGasly            
-OL,19, C13FBortoleto        GAlpine           
-OL,20,    FAudi          C14FColapinto        
-OL,21,                      FAlpine           
-OL,24,AKurz]bersicht  BSport  CMeteo FTV&Radio
-FL,101,180,500,700,0,100
-PN,34102
-SC,0002
-PS,C200
-CT,8,T
-OL,0,       G341  SRF info  29.11.26 08:22:50
-OL,1,C]@SPORT            G]@28.11.26 22:41G  
-OL,3,                                    2/2 
-OL,4,CF1: GP QAT, Doha (29.11.)              
-OL,6,CStartaufstellung (28.11.)              
-OL,7, C15FH}lkenberg                         
-OL,8,    FAudi          C16FSainz            
-OL,9, C17GAlbon            FWilliams         
-OL,10,    GWilliams      C18GCamara           
-OL,11, C19FAlonso           GHaas             
-OL,12,    FAston M.      C20FStroll           
-OL,13, C21GBottas           FAston M.         
-OL,14,    GCadillac      C22GPerez            
-OL,15,                      GCadillac         
+OL,6,CKlassement nach...                     
+OL,7,C52 Runden 57x5,419=308,611 km          
+OL,8,A---Safety-car---                       
+OL,9,G1.GAntonelli     ITA/Mercedes          
+OL,10,G2.GRussell       GBR/Mercedes          
+OL,11,G3.GPiastri       AUS/McLaren           
+OL,12,G4.GVerstappen    NED/Red Bull          
+OL,13,G5.GNorris        GBR/McLaren           
+OL,14,G6.GHamilton      GBR/Ferrari           
+OL,15,G7.GLeclerc       MON/Ferrari           
+OL,16,G8.GHadjar        FRA/Red Bull          
+OL,17,G9.GLawson        NZL/Racing B.         
+OL,18,G10GBortoleto     BRA/Audi              
+OL,20,COut:FLindbladGStrollFAlonso            
 OL,24,AKurz]bersicht  BSport  CMeteo FTV&Radio
 FL,101,180,500,700,0,100

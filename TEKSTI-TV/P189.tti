@@ -3,10 +3,10 @@ PN,18901
 SC,0001
 PS,C100
 CT,15,T
-OL,0,       G189 YLE TEKSTI-TV 29.03.09:45:51
+OL,0,       G189 YLE TEKSTI-TV 29.03.19:45:46
 OL,1,D]CNord Pool                      F 1/4 
-OL,2,D]GP|rssis{hk|          29.11. klo 10.40
-OL,3,BHinta nytF6,94 snt/kWhB(sis. ALV:n)    
+OL,2,D]GP|rssis{hk|          29.11. klo 20.40
+OL,3,BHinta nytF6,27 snt/kWhB(sis. ALV:n)    
 OL,4,CT{n{{nGklo 00-12 (hinta 15 min v{lein) 
 OL,5,G00F 10,98G03F  6,27G06F  5,70G09F  6,22
 OL,6,G  F  8,65G  F  6,17G  F  6,03G  F  6,27
@@ -33,10 +33,10 @@ PN,18902
 SC,0002
 PS,C100
 CT,15,T
-OL,0,       G189 YLE TEKSTI-TV 29.03.09:45:51
+OL,0,       G189 YLE TEKSTI-TV 29.03.19:45:46
 OL,1,D]CNord Pool                      F 2/4 
-OL,2,D]GP|rssis{hk|          29.11. klo 10.40
-OL,3,BHinta nytF6,94 snt/kWhB(sis. ALV:n)    
+OL,2,D]GP|rssis{hk|          29.11. klo 20.40
+OL,3,BHinta nytF6,27 snt/kWhB(sis. ALV:n)    
 OL,4,CT{n{{nGklo 12-24 (hinta 15min v{lein)  
 OL,5,G12F  6,96G15F  8,63G18F  8,33G21F  6,27
 OL,6,G  F  7,25G  F  8,71G  F  7,75G  F  6,27
@@ -63,26 +63,26 @@ PN,18903
 SC,0003
 PS,C100
 CT,15,T
-OL,0,       G189 YLE TEKSTI-TV 29.03.09:45:51
+OL,0,       G189 YLE TEKSTI-TV 29.03.19:45:46
 OL,1,D]CNord Pool                      F 3/4 
-OL,2,D]GP|rssis{hk|          29.11. klo 10.40
-OL,3,BHinta nytF6,94 snt/kWhB(sis. ALV:n)    
+OL,2,D]GP|rssis{hk|          29.11. klo 20.40
+OL,3,BHinta nytF6,27 snt/kWhB(sis. ALV:n)    
 OL,4,CHuomennaGklo 00-12 (hinta 15min v{lein)
-OL,5,G00F  6,27G03F   -  G06F   -  G09F   -  
-OL,6,G  F  6,08G  F   -  G  F   -  G  F   -  
-OL,7,G  F  5,25G  F   -  G  F   -  G  F   -  
-OL,8,G  F  5,01G  F   -  G  F   -  G  F   -  
-OL,9,G01F   -  G04F   -  G07F   -  G10F   -  
-OL,10,G  F   -  G  F   -  G  F   -  G  F   -  
-OL,11,G  F   -  G  F   -  G  F   -  G  F   -  
-OL,12,G  F   -  G  F   -  G  F   -  G  F   -  
-OL,13,G02F   -  G05F   -  G08F   -  G11F   -  
-OL,14,G  F   -  G  F   -  G  F   -  G  F   -  
-OL,15,G  F   -  G  F   -  G  F   -  G  F   -  
-OL,16,G  F   -  G  F   -  G  F   -  G  F   -  
+OL,5,G00F  6,27G03F  6,83G06F  6,28G09F 13,46
+OL,6,G  F  6,08G  F  6,49G  F  6,65G  F 18,82
+OL,7,G  F  5,25G  F  6,44G  F  7,98G  F 22,23
+OL,8,G  F  5,01G  F  6,28G  F  9,55G  F 23,93
+OL,9,G01F  7,98G04F  7,02G07F 10,87G10F 21,63
+OL,10,G  F  7,14G  F  6,64G  F 11,21G  F 20,23
+OL,11,G  F  6,34G  F  6,33G  F 11,47G  F 20,06
+OL,12,G  F  6,28G  F  6,28G  F 12,45G  F 18,82
+OL,13,G02F  6,85G05F  6,28G08F 18,82G11F 18,82
+OL,14,G  F  6,35G  F  6,28G  F 18,82G  F 18,82
+OL,15,G  F  6,28G  F  6,28G  F 17,75G  F 18,82
+OL,16,G  F  6,28G  F  6,28G  F 16,20G  F 18,82
 OL,17,K                                       
-OL,18,GHuomisen alin/ylinF          -  /   -  
-OL,19,GHuomisen keskihintaF                -  
+OL,18,GHuomisen alin/ylinF         5,01/27,97 
+OL,19,GHuomisen keskihintaF             14,52 
 OL,20,G3 edell. p{iv{n alin/ylinF  7,31/44,19 
 OL,21,G7  vrk:n keskihintaF             15,46 
 OL,22,G28 vrk:n keskihintaF             10,42 
@@ -93,26 +93,26 @@ PN,18904
 SC,0004
 PS,C100
 CT,15,T
-OL,0,       G189 YLE TEKSTI-TV 29.03.09:45:51
+OL,0,       G189 YLE TEKSTI-TV 29.03.19:45:46
 OL,1,D]CNord Pool                      F 4/4 
-OL,2,D]GP|rssis{hk|          29.11. klo 10.40
-OL,3,BHinta nytF6,94 snt/kWhB(sis. ALV:n)    
+OL,2,D]GP|rssis{hk|          29.11. klo 20.40
+OL,3,BHinta nytF6,27 snt/kWhB(sis. ALV:n)    
 OL,4,CHuomennaGklo 12-24 (hinta 15min v{lein)
-OL,5,G12F   -  G15F   -  G18F   -  G21F   -  
-OL,6,G  F   -  G  F   -  G  F   -  G  F   -  
-OL,7,G  F   -  G  F   -  G  F   -  G  F   -  
-OL,8,G  F   -  G  F   -  G  F   -  G  F   -  
-OL,9,G13F   -  G16F   -  G19F   -  G22F   -  
-OL,10,G  F   -  G  F   -  G  F   -  G  F   -  
-OL,11,G  F   -  G  F   -  G  F   -  G  F   -  
-OL,12,G  F   -  G  F   -  G  F   -  G  F   -  
-OL,13,G14F   -  G17F   -  G20F   -  G23F   -  
-OL,14,G  F   -  G  F   -  G  F   -  G  F   -  
-OL,15,G  F   -  G  F   -  G  F   -  G  F   -  
-OL,16,G  F   -  G  F   -  G  F   -  G  F   -  
+OL,5,G12F 18,82G15F 20,06G18F 18,74G21F 12,14
+OL,6,G  F 18,82G  F 21,94G  F 18,82G  F 11,51
+OL,7,G  F 18,83G  F 22,82G  F 19,02G  F 11,75
+OL,8,G  F 18,82G  F 27,07G  F 20,11G  F 12,39
+OL,9,G13F 20,06G16F 21,63G19F 17,28G22F  9,12
+OL,10,G  F 21,63G  F 24,17G  F 18,28G  F 10,30
+OL,11,G  F 21,19G  F 25,08G  F 18,82G  F 11,22
+OL,12,G  F 20,06G  F 27,97G  F 18,82G  F 10,84
+OL,13,G14F 20,06G17F 20,06G20F 14,29G23F 10,62
+OL,14,G  F 21,12G  F 21,63G  F 14,29G  F  9,68
+OL,15,G  F 22,07G  F 21,94G  F 14,29G  F  9,03
+OL,16,G  F 22,88G  F 24,09G  F 14,29G  F  9,18
 OL,17,K                                       
-OL,18,GHuomisen alin/ylinF          -  /   -  
-OL,19,GHuomisen keskihintaF                -  
+OL,18,GHuomisen alin/ylinF         5,01/27,97 
+OL,19,GHuomisen keskihintaF             14,52 
 OL,20,G3 edell. p{iv{n alin/ylinF  7,31/44,19 
 OL,21,G7  vrk:n keskihintaF             15,46 
 OL,22,G28 vrk:n keskihintaF             10,42 

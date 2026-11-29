@@ -3,7 +3,7 @@ PN,24901
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G08:48:33
+OL,0,       BSWR BW C   So, 29.11.26G18:48:34
 OL,1,Rppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,B]DSWR >>P5DFUSSBALL            P5      
 OL,3,R#########"######################"######
@@ -17,7 +17,7 @@ OL,14, FSV Waiblingen  - SV Allmersbach  C4:2
 OL,15, Heimerdingen    - FV L|chgau      C0:0 
 OL,16, SV Leonberg/E.  - TV Oeffingen    C2:1 
 OL,17,FSonntag, 29. November                  
-OL,18, VfR Heilbronn   - S.U. NeckarsulmF14:30
+OL,18, VfR Heilbronn   - S.U. Neckarsulm C1:2 
 OL,23,B]D ]bersicht 220             Tabelle >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -25,7 +25,7 @@ PN,24902
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G08:48:33
+OL,0,       BSWR BW C   So, 29.11.26G18:48:34
 OL,1,Rppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,B]DSWR >>P5DFUSSBALL            P5      
 OL,3,R#########"######################"######
@@ -33,9 +33,9 @@ OL,4,CLandesliga W}rttemberg, Staffel 1
 OL,6, B1. FV L|chgau             17 41:16  36
 OL,7, F2. FSV Waiblingen         17 42:24  35
 OL,8,  3. SG Schorndorf          16 40:22  35
-OL,9,  4. VfR Heilbronn          16 32:15  30
-OL,10,  5. TSV Ilshofen           17 34:28  26
-OL,11,  6. Sport-Union Neckarsulm 16 23:19  26
+OL,9,  4. VfR Heilbronn          17 33:17  30
+OL,10,  5. Sport-Union Neckarsulm 17 25:20  29
+OL,11,  6. TSV Ilshofen           17 34:28  26
 OL,12,  7. TSV Crailsheim         16 24:25  25
 OL,13,  8. TSV Heimerdingen       17 32:36  23
 OL,14,  9. TV Oeffingen           17 24:29  22
@@ -54,7 +54,7 @@ PN,24903
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G08:48:33
+OL,0,       BSWR BW C   So, 29.11.26G18:48:34
 OL,1,Rppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,B]DSWR >>P5DFUSSBALL            P5      
 OL,3,R#########"######################"######
@@ -67,9 +67,9 @@ OL,13, SC Geislingen   - Waldstetten     C0:2
 OL,14, 1. FC Heiningen - TSV K|ngen      C1:5 
 OL,15, FC Esslingen    - SV Waldhausen   C2:1 
 OL,16,FSonntag, 29. November                  
-OL,17, SV B|blingen    - FV Neuhausen   F13:30
-OL,18, GSV Maichingen  - 1. FC EislingenF14:30
-OL,19, ASV Botnang     - Dorfmerking. IIF14:30
+OL,17, SV B|blingen    - FV Neuhausen    C0:2 
+OL,18, GSV Maichingen  - 1. FC Eislingen C1:0 
+OL,19, ASV Botnang     - Dorfmerking. II C5:2 
 OL,23,B]D ]bersicht 220             Tabelle >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -77,15 +77,15 @@ PN,24904
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G08:48:33
+OL,0,       BSWR BW C   So, 29.11.26G18:48:34
 OL,1,Rppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,B]DSWR >>P5DFUSSBALL            P5      
 OL,3,R#########"######################"######
 OL,4,CLandesliga W}rttemberg, Staffel 2      
 OL,6, B1. FC Esslingen           17 66:17  43
-OL,7, F2. 1. FC Eislingen        16 34:20  34
-OL,8,  3. TSV K|ngen             17 43:28  31
-OL,9,  4. GSV Maichingen         16 31:20  29
+OL,7, F2. 1. FC Eislingen        17 34:21  34
+OL,8,  3. GSV Maichingen         17 32:20  32
+OL,9,  4. TSV K|ngen             17 43:28  31
 OL,10,  5. SV Waldhausen          17 33:27  29
 OL,11,  6. TV Echterdingen        17 34:25  28
 OL,12,  7. SC Geislingen          17 35:30  26
@@ -94,11 +94,11 @@ OL,14,  9. TSV Weilimdorf         17 31:38  24
 OL,15, 10. TSV Bernhausen         17 30:29  23
 OL,16, 11. TSGV Waldstetten       17 25:29  23
 OL,17, 12. TSV Bad Boll           16 23:33  19
-OL,18,F13. FV Neuhausen           16 21:37  15
-OL,19,B14. ASV Botnang            16 29:45  14
-OL,20,B15. SF Dorfmerkingen II    16 23:47  14
+OL,18,F13. FV Neuhausen           17 23:37  18
+OL,19,B14. ASV Botnang            17 34:47  17
+OL,20,B15. SF Dorfmerkingen II    17 25:52  14
 OL,21,B16. 1. FC Heiningen        17 27:52  10
-OL,22,B17. SV B|blingen           16 11:29   8
+OL,22,B17. SV B|blingen           17 11:31   8
 OL,23,B]D ]bersicht 220             Tabelle >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -106,7 +106,7 @@ PN,24905
 SC,0005
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G08:48:33
+OL,0,       BSWR BW C   So, 29.11.26G18:48:34
 OL,1,Rppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,B]DSWR >>P5DFUSSBALL            P5      
 OL,3,R#########"######################"######
@@ -117,10 +117,10 @@ OL,11, Dettingen/Gle.  - VfR Sulz        C0:0
 OL,12, Schwenningen    - SV Zimmern o.R. C5:2 
 OL,13, TSG T}bingen    - SV Seedorf      C2:1 
 OL,14,FSonntag, 29. November                  
-OL,15, VfL M}hlheim    - Spfr Gechingen F14:00
-OL,16, SV Nehren       - SG Empfingen   F14:30
-OL,17, VfB B|singen    - VfL Pfullingen F14:30
-OL,18, Cro.Reutlingen  - VfL Nagold     F15:00
+OL,15, VfL M}hlheim    - Spfr Gechingen  C2:2 
+OL,16, SV Nehren       - SG Empfingen    C3:3 
+OL,17, Cro.Reutlingen  - VfL Nagold      C0:2 
+OL,18, VfB B|singen    - VfL Pfullingen  C abg
 OL,23,B]D ]bersicht 220             Tabelle >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -128,25 +128,25 @@ PN,24906
 SC,0006
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G08:48:33
+OL,0,       BSWR BW C   So, 29.11.26G18:48:34
 OL,1,Rppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,B]DSWR >>P5DFUSSBALL            P5      
 OL,3,R#########"######################"######
 OL,4,CLandesliga W}rttemberg, Staffel 3      
-OL,6, B1. VfL Nagold             15 40:6   41
-OL,7, F2. SG Empfingen           15 39:18  31
+OL,6, B1. VfL Nagold             16 42:6   44
+OL,7, F2. SG Empfingen           16 42:21  32
 OL,8,  3. BSV 07 Schwenningen    16 44:22  30
 OL,9,  4. VfL Pfullingen         15 42:19  29
 OL,10,  5. VfB B|singen           15 37:20  29
-OL,11,  6. VfL M}hlheim           15 35:26  28
+OL,11,  6. VfL M}hlheim           16 37:28  29
 OL,12,  7. SV Zimmern o.R.        16 29:27  23
 OL,13,  8. SV Seedorf             16 26:22  22
 OL,14,  9. SC 04 Tuttlingen       16 31:33  22
 OL,15, 10. TSG T}bingen           16 22:28  22
-OL,16, 11. SV Nehren              15 27:32  16
-OL,17, 12. SGM Dei~lingen/L.      16 31:45  15
-OL,18,F13. Spfr Gechingen         15 29:48  15
-OL,19,B14. SV Croatia Reutlingen  15 15:45  10
+OL,16, 11. SV Nehren              16 30:35  17
+OL,17, 12. Spfr Gechingen         16 31:50  16
+OL,18,F13. SGM Dei~lingen/L.      16 31:45  15
+OL,19,B14. SV Croatia Reutlingen  16 15:47  10
 OL,20,B15. VfR Sulz               16 16:45   9
 OL,21,B16. SGM Dettingen/Glems    16 14:41   6
 OL,23,B]D ]bersicht 220           Staffel 3 >>
@@ -156,7 +156,7 @@ PN,24907
 SC,0007
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G08:48:33
+OL,0,       BSWR BW C   So, 29.11.26G18:48:34
 OL,1,Rppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,B]DSWR >>P5DFUSSBALL            P5      
 OL,3,R#########"######################"######
@@ -169,7 +169,7 @@ OL,14, TSV Heimenkirch - TSV Buch        C1:2
 OL,15, FC Blaubeuren   - SSG Ulm         C1:0 
 OL,16, TSV Riedlingen  - SV Mietingen    C abg
 OL,17,FSonntag, 29. November                  
-OL,18, TSV Eschach     - TSV Neu-Ulm    F14:30
+OL,18, TSV Eschach     - TSV Neu-Ulm     C1:6 
 OL,23,B]D ]bersicht 220             Tabelle >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -177,7 +177,7 @@ PN,24908
 SC,0008
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G08:48:33
+OL,0,       BSWR BW C   So, 29.11.26G18:48:34
 OL,1,Rppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,B]DSWR >>P5DFUSSBALL            P5      
 OL,3,R#########"######################"######
@@ -185,9 +185,9 @@ OL,4,CLandesliga W}rttemberg, Staffel 4
 OL,6, B1. SSV Ehingen-S}d        15 41:12  43
 OL,7, F2. FC Wangen              16 40:20  33
 OL,8,  3. FV Rot-Wei~ Weiler     16 31:17  32
-OL,9,  4. TSV Neu-Ulm            15 33:25  26
+OL,9,  4. TSV Neu-Ulm            16 39:26  29
 OL,10,  5. SV Mietingen           15 20:15  26
-OL,11,  6. TSV Eschach            15 34:27  25
+OL,11,  6. TSV Eschach            16 35:33  25
 OL,12,  7. FV Olympia Laupheim    16 32:23  24
 OL,13,  8. TSV Buch               16 27:25  23
 OL,14,  9. FC Blaubeuren          16 25:25  22

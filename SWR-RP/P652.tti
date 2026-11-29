@@ -1,19 +1,52 @@
 DE,SWR-RP 652
-PN,65200
-SC,0000
-PS,8208
+PN,65201
+SC,0001
+PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G09:28:39
+OL,0,       BSWR RLPC   So, 29.11.26G19:28:40
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
 OL,3,T#########"######################"######
 OL,9,FWARNUNG vor FROST                      
-OL,10, G}ltig: Sa 16:00 bis So 11:00          
-OL,12,FFrankenthal, Speyer, Bad D}rkheim      
-OL,13,FNeustadt an der Weinstra~e, Speyer     
+OL,10, G}ltig: So 16:00 bis Mo 08:00          
+OL,12,FNeustadt an der Weinstra~e             
+OL,13,FBad D}rkheim                           
 OL,14,FRhein-Pfalz-Kreis/Ludwigshafen         
-OL,16, Es tritt leichter Frost zwischen -2 `C 
-OL,17, und -5 `C auf.                         
-OL,23,D]GQuelle:DWD  Stand:12:36  Hinweise 654
+OL,16, Es tritt leichter Frost zwischen 0 `C  
+OL,17, und -2 `C auf.                         
+OL,23,D]GQuelle:DWD  Stand:12:32  Hinweise 654
+OL,24,A]berblick  BNachrichten CWetter  FSport
+FL,101,112,151,200,0,100
+PN,65202
+SC,0002
+PS,C200
+CT,15,T
+OL,0,       BSWR RLPC   So, 29.11.26G19:28:40
+OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
+OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
+OL,3,T#########"######################"######
+OL,10,FWARNUNG vor GL[TTE                     
+OL,11, G}ltig: Mo 00:00 bis Mo 09:00          
+OL,13,FNeustadt an der Weinstra~e             
+OL,14,FBad D}rkheim                           
+OL,16, Es besteht Gl{ttegefahr.               
+OL,23,D]GQuelle:DWD  Stand:16:02  Hinweise 654
+OL,24,A]berblick  BNachrichten CWetter  FSport
+FL,101,112,151,200,0,100
+PN,65203
+SC,0003
+PS,C200
+CT,15,T
+OL,0,       BSWR RLPC   So, 29.11.26G19:28:40
+OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
+OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
+OL,3,T#########"######################"######
+OL,10,CWARNUNG vor MARKANTER GL[TTE           
+OL,11, G}ltig: So 15:00 bis Mo 00:00          
+OL,13,FNeustadt an der Weinstra~e             
+OL,14,FBad D}rkheim                           
+OL,16, Es besteht erh|hte Gl{ttegefahr durch  
+OL,17, gefrierenden Regen.                    
+OL,23,D]GQuelle:DWD  Stand:10:32  Hinweise 654
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100

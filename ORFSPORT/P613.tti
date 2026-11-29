@@ -3,21 +3,26 @@ PN,61301
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G613CORF SPORT+G29.11.26 06:49:55
+OL,0,       G613CORF SPORT+G29.11.26 16:49:50
 OL,1,A]G                          Flugwetter 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########   G                    1/4  
-OL,4, Vorhersage f}r den 29.11.2026,         
-OL,5, vom 29.11.2026, 0500 Uhr lct           
+OL,4, Vorhersage f}r den 30.11.2026,         
+OL,5, vom 29.11.2026, 1700 Uhr lct           
 OL,7,FWetterlage:                            
-OL,8, Hochdruckeinfluss bei feuchter         
-OL,9, Grundschicht.                          
-OL,11,FWind freie Atmosph{re 1300 Uhr lct:    
-OL,12,  5000ft amsl 120-250/10-20kt           
-OL,13, 10000ft amsl 070-120/5-15kt            
-OL,14, 15000ft amsl 030-140/10-20kt           
-OL,16,FNullgradgrenze:                        
-OL,17, Am Boden und 8000ft amsl im W.         
+OL,8, Ein H|hentief zieht von West|sterreich 
+OL,9, nach Oberitalien und beeinflusst den   
+OL,10, Westen. Im Osten und S}den Hochdruck-  
+OL,11, einfluss mit teils feuchter Grund-     
+OL,12, schicht.                               
+OL,14,FWind freie Atmosph{re 1300 Uhr lct:    
+OL,15,  5000ft amsl 060-120/5-20kt im S       
+OL,16,              210-280/10kt im N         
+OL,17, 10000ft amsl vrb/05kt                  
+OL,18, 15000ft amsl 120-190/10kt              
+OL,20,FNullgradgrenze:                        
+OL,21, Im Westen auf 3000 bis 5000ft amsl     
+OL,22, steigend, sonst weiterhin in Bodenn{he.
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,GAustro Control 
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
@@ -25,21 +30,27 @@ PN,61302
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G613CORF SPORT+G29.11.26 06:49:55
+OL,0,       G613CORF SPORT+G29.11.26 16:49:50
 OL,1,A]G                          Flugwetter 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########   G                    2/4  
-OL,4, Vorhersage f}r den 29.11.2026,         
-OL,5, vom 29.11.2026, 0500 Uhr lct           
+OL,4, Vorhersage f}r den 30.11.2026,         
+OL,5, vom 29.11.2026, 1700 Uhr lct           
 OL,7,FInformationen Instrumentenflug:        
-OL,8, Tops im S um 8000ft amsl mit leichter, 
-OL,9, gelegentlich m{~iger Vereisung.        
-OL,11,FInformationen Sichtflug:               
-OL,12, Gefrierende Bodennebelfelder l|sen am  
-OL,13, Vormittag h{ufig auf. Im Waldviertel   
-OL,14, sowie s}dlichen und s}d|stlichen       
-OL,15, Beckenlagen bleiben Stratus und Nebel  
-OL,16, hingegen sehr best{ndig.               
+OL,8, Im Frontalbereich im W und NW unterhalb
+OL,9, von FL180 m{~ige Vereisung. Vor allem  
+OL,10, im Grenzbereich Ober|sterreich/Bayern  
+OL,11, gefrierender Regen m|glich.            
+OL,13,FInformationen Sichtflug:               
+OL,14, Westlich von Innsbruck und entlang der 
+OL,15, westlichen Kalkalpen Berge und P{sse   
+OL,16, hochreichend in Wolken. Schneefall bis 
+OL,17, in h|here Tallagen und Sichtweiten     
+OL,18, unter 3km. Die inneralpinen Lagen      
+OL,19, weiter |stlich bleiben mit mittelhoher 
+OL,20, Bew|lkung beg}nstigt. Im Flachland und 
+OL,21, den Beckenlagen h{ufig Behinderungen   
+OL,22, durch Stratus oder gefrierenden Nebel. 
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,GAustro Control 
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
@@ -47,23 +58,23 @@ PN,61303
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G613CORF SPORT+G29.11.26 06:49:55
+OL,0,       G613CORF SPORT+G29.11.26 16:49:50
 OL,1,A]G                          Flugwetter 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########   G                    3/4  
-OL,4, Vorhersage f}r den 29.11.2026,         
-OL,5, vom 29.11.2026, 0500 Uhr lct           
+OL,4, Vorhersage f}r den 30.11.2026,         
+OL,5, vom 29.11.2026, 1700 Uhr lct           
 OL,7,FInformationen Thermik/Wellen:          
 OL,8, Keine Wellen.                          
 OL,10,FInformationen Ballonfahrten:           
-OL,11, Am Morgen verbreitet Nebel/Stratus, im 
-OL,12, Waldviertel sowie s}dlichen Beckenlagen
-OL,13, h{lt sich dieser bis zum Nachmittag.   
-OL,14, Lebhafte E-Winde im gesamten Donauraum.
-OL,16,FVorschau f}r Montag, den 30.11.:       
-OL,17, H|hentiefeinfluss im W/NW. Sonst       
-OL,18, Hochnebel, der nicht }berall bis zum   
-OL,19, Nachmittag aufl|st.                    
+OL,11, Oftmals Behinderungen durch tiefe      
+OL,12, Untergrenzen, St|rungseinfluss im      
+OL,13, Westen. Im Nordosten oft lebhafter     
+OL,14, S}dost-Wind.                           
+OL,16,FVorschau f}r Dienstag, den 01.12.:     
+OL,17, Hochdruckeinfluss mit Zufuhr trockener 
+OL,18, Luftmassen aus S}dost, aber teilwei-   
+OL,19, se feuchter Grundschicht               
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,GAustro Control 
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
@@ -71,24 +82,21 @@ PN,61304
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       G613CORF SPORT+G29.11.26 06:49:55
+OL,0,       G613CORF SPORT+G29.11.26 16:49:50
 OL,1,A]G                          Flugwetter 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########   G                    4/4  
 OL,4, Flugwetterausblick:                    
-OL,6,FVorschau f}r Dienstag, den 01.12.:     
-OL,7, Hochdruckeinfluss mit trockeneren      
-OL,8, Luftmassen f}hrt im Tagesverlauf zu    
-OL,9, verbreitet VMC.                        
-OL,11,FVorschau f}r Mittwoch, den 02.12.:     
-OL,12, Langsam abnehmender Hochdruckeinfluss  
-OL,13, mit nochmals verbreitet VMC - Ausnahme 
-OL,14, Waldviertel und n|rdliches             
-OL,15, Alpenvorland.                          
-OL,17,FHinweis zur Prognosesicherheit:        
-OL,18, Recht sicher, unklar sind die          
-OL,19, Auswirkungen im N/E betreffend         
-OL,20, Hochnebelausma~ am Mittwoch.           
+OL,6,FVorschau f}r Mittwoch, den 02.12.:     
+OL,7, Hochdruckeinfluss mit zunehmend flacher
+OL,8, Druckverteilung.                       
+OL,10,FVorschau f}r Donnerstag, den 03.12.:   
+OL,11, Anhaltender Hochdruckeinfluss mit      
+OL,12, flachem Druckgradient.                 
+OL,14,FHinweis zur Prognosesicherheit:        
+OL,15, Die Verteilung und Best{ndigkeit von   
+OL,16, Stratus und Nebel sind noch nicht      
+OL,17, sicher.                                
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,GAustro Control 
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100

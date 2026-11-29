@@ -1,13 +1,47 @@
 DE,WDR-TEXT 669
-PN,66900
-SC,0000
-PS,8208
+PN,66901
+SC,0001
+PS,C200
 CT,15,T
-OL,0,     G669 WDR Text GSo 29.11.26 11:50:45
+OL,0,     G669 WDR Text GSo 29.11.26 21:49:28
 OL,1,]D]        G]               @]    CSPORT
 OL,2,]D]GWDR     ]DSpezial-Ticker ]          
 OL,3,]T5D     Fu~ball Live-Ticker       
-OL,5,CMagdeburg : Cottbus                -:- 
+OL,5,CMagdeburg : Cottbus           2:1 (1:0)
+OL,7,CTore:                                  
+OL,8, 1:0 Garc a MacNulty (45.)              
+OL,9, 2:0  ukowski (77.) 2:1 Bohdanov (87.)  
+OL,11,CStrafen:                               
+OL,12,S|GMichelbrink (34.) S|GM}ller (45.)    
+OL,14,CZuschauer: G28.208                     
+OL,16,CSR: GJarno Wienefeld                   
+OL,22,CMagdeburg : Cottbus           2:1 (1:0)
 OL,23,]D600 < ]bersicht              weiter >>
-OL,24,A]G- 668B]G+ 670  \                     
+OL,24,A]G- 668B]G+ 670  \               G(1/2)
+FL,668,670,0,0,0,100
+PN,66902
+SC,0002
+PS,C200
+CT,15,T
+OL,0,     G669 WDR Text GSo 29.11.26 21:49:28
+OL,1,]D]        G]               @]    CSPORT
+OL,2,]D]GWDR     ]DSpezial-Ticker ]          
+OL,3,]T5D     Fu~ball Live-Ticker       
+OL,6,CAustellungen:                          
+OL,8,CMagdeburg                              
+OL,9, Reimann Nollenberger Garc a MacNulty   
+OL,10, M}ller (65. Heber)                     
+OL,11, Nadjombe (46. Bockhorn) Hyryl{inen     
+OL,12, Kwarteng (83. Reitz) Ch vez            
+OL,13, Atik (89. Baars) Iyoha                 
+OL,14,  ukowski (83.  imi )                   
+OL,15,CCottbus                                
+OL,16, Lotka Pelivan (80. Malone) Campulka    
+OL,17, Rorig Kinsombi                         
+OL,18, Bittencourt (60. Borgmann)             
+OL,19, Michelbrink Hannemann                  
+OL,20, Boziaris (60. Butler) Ci erci          
+OL,21, Bohdanov                               
+OL,23,]D600 < ]bersicht              weiter >>
+OL,24,A]G- 668B]G+ 670  \               G(2/2)
 FL,668,670,0,0,0,100

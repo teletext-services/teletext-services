@@ -3,7 +3,7 @@ PN,26801
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G268FNDR TEXT GSo 29.11.B05:30:22
+OL,0,       G268FNDR TEXT GSo 29.11.B15:30:04
 OL,1, ]T  5                                  
 OL,2, ]Tthi,0<d                              
 OL,3, ]T5kjp%7iD FUSSBALL                    
@@ -17,7 +17,7 @@ OL,14,BSamstag, 28. November
 OL,15, SV B|rnsen     - Ahrensburg        3:0 
 OL,16, SC Eilbek II   - Concordia II      3:3 
 OL,18,BSonntag, 29. November                  
-OL,19, FC Bing|l      - Oststeinbek       -:- 
+OL,19, FC Bing|l      - Oststeinbek       2:3 
 OL,20, Dassendorf II  - TSV Glinde        -:- 
 OL,23,B]D250<                       TABELLE >>
 OL,24,AInhalt BSport CFernsehen FWetter G(1/4)
@@ -26,15 +26,15 @@ PN,26802
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G268FNDR TEXT GSo 29.11.B05:30:22
+OL,0,       G268FNDR TEXT GSo 29.11.B15:30:04
 OL,1, ]T  5                                  
 OL,2, ]Tthi,0<d                              
 OL,3, ]T5kjp%7iD FUSSBALL                    
 OL,4,F]T  %D     Bezirksliga HH 1            
 OL,6,C 1.SV Nettelnburg-A.    15   56:17   37
-OL,7,F 2.Oststeinbeker SV     15   56:29   34
+OL,7,F 2.Oststeinbeker SV     16   59:31   37
 OL,8,F 3.SV B|rnsen           16   56:37   30
-OL,9,F 4.FC Bing|l            15   43:31   29
+OL,9,F 4.FC Bing|l            16   45:34   29
 OL,10,F 5.Ahrensburger TSV     16   31:26   29
 OL,11,F 6.VW Billstedt II      15   42:37   25
 OL,12,F 7.BFSV Atlantik 97     15   46:30   23
@@ -54,22 +54,22 @@ PN,26803
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G268FNDR TEXT GSo 29.11.B05:30:22
+OL,0,       G268FNDR TEXT GSo 29.11.B15:30:04
 OL,1, ]T  5                                  
 OL,2, ]Tthi,0<d                              
 OL,3, ]T5kjp%7iD FUSSBALL                    
 OL,4,F]T  %D     Bezirksliga HH 2            
 OL,6,BFreitag, 27. November                  
 OL,7, VfL 93         - DSC Hanseat     abges 
-OL,8, Alstertal-Lan. - Wellingsb}ttel    1:4 
+OL,8, Alstertal-Lan. - Wellingsb}ttel   1:4  
 OL,10, KS Polonia     - Waldd|rfer SV   abges 
 OL,12,BSamstag, 28. November                  
-OL,13, TSV Sasel II   - UH-Adler          2:0 
+OL,13, TSV Sasel II   - UH-Adler         2:0  
 OL,15,BSonntag, 29. November                  
-OL,16, SC Eilbek      - HSV III           -:- 
-OL,17, TuS Berne      - Gro~ Borstel      -:- 
-OL,19, Duvenstedt     - HEBC II           -:- 
-OL,20, Croatia        - Harksheide II     -:- 
+OL,16, SC Eilbek      - HSV III          0:10 
+OL,17, TuS Berne      - Gro~ Borstel     0:4  
+OL,19, Duvenstedt     - HEBC II          -:-  
+OL,20, Croatia        - Harksheide II    -:-  
 OL,23,B]D250<                       TABELLE >>
 OL,24,AInhalt BSport CFernsehen FWetter G(3/4)
 FL,101,200,300,650,0,100
@@ -77,26 +77,26 @@ PN,26804
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       G268FNDR TEXT GSo 29.11.B05:30:22
+OL,0,       G268FNDR TEXT GSo 29.11.B15:30:04
 OL,1, ]T  5                                  
 OL,2, ]Tthi,0<d                              
 OL,3, ]T5kjp%7iD FUSSBALL                    
 OL,4,F]T  %D     Bezirksliga HH 2            
 OL,5,C 1.DSC Hanseat          13   53:10   36
 OL,6,F 2.UH-Adler             16   50:25   33
-OL,7,F 3.Duvenstedter SV      14   44:35   26
-OL,8,F 4.SV Gro~ Borstel      14   35:26   25
-OL,9,F 5.TSV Sasel II         16   39:29   23
-OL,10,F 6.VfL 93 Hamburg       13   32:19   21
-OL,11,F 7.HSV III              15   32:27   21
+OL,7,F 3.SV Gro~ Borstel      15   39:26   28
+OL,8,F 4.Duvenstedter SV      14   44:35   26
+OL,9,F 5.HSV III              16   42:27   24
+OL,10,F 6.TSV Sasel II         16   39:29   23
+OL,11,F 7.VfL 93 Hamburg       13   32:19   21
 OL,12,F 8.TuRa Harksheide II   15   31:33   21
 OL,13,F 9.HEBC II              15   36:38   19
 OL,14,F10.Croatia Hamburg      15   32:41   17
 OL,15,F11.KS Polonia           14   29:38   16
 OL,16,F12.Alstertal-Langenh.   16   27:40   15
 OL,17,F13.TSC Wellingsb}ttel   15   33:35   13
-OL,18, 14.TuS Berne            13   20:45   12
-OL,19, 15.SC Eilbek            15   21:53   11
+OL,18, 14.TuS Berne            14   20:49   12
+OL,19, 15.SC Eilbek            16   21:63   11
 OL,20, 16.Waldd|rfer SV        15   29:49    8
 OL,21,EAlstertal, Wellingsb}ttel, Sasel II,   
 OL,22,EWaldd|rfer: -3 Punkte                  

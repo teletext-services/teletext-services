@@ -1,23 +1,50 @@
 DE,WDR-TEXT 192
-PN,19200
-SC,0000
-PS,8208
+PN,19201
+SC,0001
+PS,C200
 CT,15,T
-OL,0,     G192 WDR Text GSo 29.11.26 11:38:10
+OL,0,     G192 WDR Text GSo 29.11.26 21:37:38
 OL,1,]D]        G]               @]   CWETTER
 OL,2,]D]GWDR     ]DAMTLICHE       ]          
 OL,3,]T5D     UNWETTERWARNUNGEN         
-OL,5, St{dte/KreiseCA-K  G(29.11., 11:35 Uhr)
-OL,7, Aachen St{dtereg. CMarkante Gl{tte     
-OL,8,BBonn              CMarkante Gl{tte     
-OL,9, D}ren, Kreis      CMarkante Gl{tte     
-OL,10,BEnnepe-Ruhr-Kreis CMarkante Gl{tte     
-OL,11, Euskirchen, Kreis CMarkante Gl{tte     
-OL,12,BHagen             CMarkante Gl{tte     
-OL,13, HochsauerlandkreisCMarkante Gl{tte     
-OL,14, HochsauerlandkreisFFrost               
-OL,15,BH|xter, Kreis     CMarkante Gl{tte     
+OL,5, St{dte/KreiseCA-K  G(29.11., 21:35 Uhr)
+OL,7, Aachen St{dtereg. FFrost               
+OL,8, Aachen St{dtereg. CMarkante Gl{tte     
+OL,9,BBochum            FGl{tte              
+OL,10, Bonn              FFrost               
+OL,11, Bonn              FGl{tte              
+OL,12,BDortmund          FGl{tte              
+OL,13, D}ren, Kreis      FFrost               
+OL,14, D}ren, Kreis      CMarkante Gl{tte     
+OL,15,BEnnepe-Ruhr-Kreis FFrost               
+OL,16,BEnnepe-Ruhr-Kreis CMarkante Gl{tte     
+OL,17, Essen             FGl{tte              
+OL,18,BEuskirchen, Kreis FFrost               
+OL,19,BEuskirchen, Kreis CMarkante Gl{tte     
+OL,20, Gelsenkirchen     FGl{tte              
+OL,21,BHagen             FFrost               
 OL,22,C(Quelle: Deutscher Wetterdienst)       
 OL,23,]D180 < ]bersicht      Anleitungen > 194
-OL,24,A]G- 191B]G+ 193C]DUnwetter \           
+OL,24,A]G- 191B]G+ 193C]DUnwetter \     G(1/2)
+FL,191,193,0,0,0,100
+PN,19202
+SC,0002
+PS,C200
+CT,15,T
+OL,0,     G192 WDR Text GSo 29.11.26 21:37:38
+OL,1,]D]        G]               @]   CWETTER
+OL,2,]D]GWDR     ]DAMTLICHE       ]          
+OL,3,]T5D     UNWETTERWARNUNGEN         
+OL,5, St{dte/KreiseCA-K  G(29.11., 21:35 Uhr)
+OL,7,BHagen             CMarkante Gl{tte     
+OL,8, Heinsberg, Kreis  FGl{tte              
+OL,9,BHerne             FGl{tte              
+OL,10, HochsauerlandkreisFFrost               
+OL,11, HochsauerlandkreisCMarkante Gl{tte     
+OL,12,BH|xter, Kreis     FFrost               
+OL,13,BH|xter, Kreis     CMarkante Gl{tte     
+OL,14, K|ln              FFrost               
+OL,22,C(Quelle: Deutscher Wetterdienst)       
+OL,23,]D180 < ]bersicht      Anleitungen > 194
+OL,24,A]G- 191B]G+ 193C]DUnwetter \     G(2/2)
 FL,191,193,0,0,0,100

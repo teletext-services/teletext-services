@@ -1,28 +1,55 @@
 DE,RTS2 112
-PN,11200
-SC,0000
-PS,8088
-CT,15,T
-OL,0,       G112  RTS 2     29.11.26 07:33:33
-OL,1,A]GSUISSE          G]@ 28.11.26 11:11   
-OL,3,CVD/BVB: r#ouverture de la ligne        
-OL,4,FApr`s huit mois de travaux d'envergure,
-OL,5,Fla ligne ferroviaire Bex-Villars-Bre-  
-OL,6,Ftaye (BVB) sera remise en exploitation 
-OL,7,Flundi matin t|t. De nombreux chantiers 
-OL,8,Font permis de moderniser les infra-    
-OL,9,Fstructures, de les mettre en conformit#
-OL,10,Fet d'am#liorer le confort et la s#curi-
-OL,11,Ft# des voyageurs.                      
-OL,13,GPr`s de 43 mio ont #t# investis. Parmi 
-OL,14,Gles principaux travaux r#alis#s: la    
-OL,15,Gconstruction des infrastructures ferro-
-OL,16,Gviaire et routi`re sur le nouveau pont 
-OL,17,Gde Barboleuse, ainsi que des interven- 
-OL,18,Gtions sur les murs de sout`nement.     
-OL,20,FLes gares ont #t# r#nov#es et les in-  
-OL,21,Ffrastructures s#curis#es afin d'\tre   
-OL,22,Fplus accessibles aux personnes @ mobi- 
-OL,23,Flit# r#duite.                          
+PN,11201
+SC,0001
+PS,C080
+CT,8,T
+OL,0,       G112  RTS 2     29.11.26 17:33:30
+OL,1,A]GSUISSE          G]@ 29.11.26 15:24 G%
+OL,2,G                                   1/2 
+OL,3,CCouples mari#s/imp|ts #quitables       
+OL,5,C      OUI     NON         OUI     NON  
+OL,6,CZHA 167'785A297'856ICSHB 17'837B 17'128
+OL,7,CBEA 139'475A225'131ICARA  8'813A 11'437
+OL,8,CLUA  62'086A 82'476ICAIB  2'981B  2'851
+OL,9,CURB   6'667B  6'436ICSGA 73'763A 82'969
+OL,10,CSZA  29'140A 30'533ICGRA 28'456A 37'746
+OL,11,COWA   7'176A  7'432ICAGA 88'640A121'156
+OL,12,CNWA   7'595A  9'499ICTGA 42'736A 45'828
+OL,13,CGLA   4'876A  6'715ICTIA 49'210A 50'608
+OL,14,CZGA  18'277A 24'373ICVDA 72'122A143'867
+OL,15,CFRA  45'053A 54'212ICVSA 52'405A 57'107
+OL,16,CSOA  36'318A 51'977ICNEA 19'194A 27'636
+OL,17,CBSA  18'116A 37'574ICGEA 45'985A 69'034
+OL,18,CBLA  38'585A 52'556ICJUA 11'246A 13'282
+OL,19,C         VOIX               CANTONS    
+OL,20,C    OUI         NON       OUI     NON  
+OL,21,GA1'094'537  A1'567'419    A2.5   A20.5 
+OL,24,AIndex    BSport     CMeteo    FTV&Radio
+FL,101,180,500,700,0,100
+PN,11202
+SC,0002
+PS,C080
+CT,8,T
+OL,0,       G112  RTS 2     29.11.26 17:33:30
+OL,1,A]GSUISSE          G]@ 29.11.26 17:32 G%
+OL,2,G                                   2/2 
+OL,3,CCouples mari#s/imp|ts #quitables       
+OL,5,C     OUI      NON         OUI     NON  
+OL,6,CZHGG 36.0% G 64.0%  CSHGG 51.0% G 49.0%
+OL,7,CBEGG 38.3% G 61.7%  CARGG 43.5% G 56.5%
+OL,8,CLUGG 42.9% G 57.1%  CAIGG 51.1% G 48.9%
+OL,9,CURGG 50.9% G 49.1%  CSGGG 47.1% G 52.9%
+OL,10,CSZGG 48.8% G 51.2%  CGRGG 43.0% G 57.0%
+OL,11,COWGG 49.1% G 50.9%  CAGGG 42.3% G 57.7%
+OL,12,CNWGG 44.4% G 55.6%  CTGGG 48.3% G 51.7%
+OL,13,CGLGG 42.1% G 57.9%  CTIGG 49.3% G 50.7%
+OL,14,CZGGG 42.9% G 57.1%  CVDGG 33.4% G 66.6%
+OL,15,CFRGG 45.4% G 54.6%  CVSGG 47.9% G 52.1%
+OL,16,CSOGG 41.1% G 58.9%  CNEGG 41.0% G 59.0%
+OL,17,CBSGG 32.5% G 67.5%  CGEGG 40.0% G 60.0%
+OL,18,CBLGG 42.3% G 57.7%  CJUGG 45.8% G 54.2%
+OL,19,G                                 G     
+OL,20,C                          TOTAL        
+OL,21,G                       G  41.1%G  58.9%
 OL,24,AIndex    BSport     CMeteo    FTV&Radio
 FL,101,180,500,700,0,100

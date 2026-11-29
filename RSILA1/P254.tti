@@ -3,7 +3,7 @@ PN,25401
 SC,0001
 PS,C300
 CT,8,T
-OL,0,       G254  RSI LA 1  29.11.26 06:56:00
+OL,0,       G254  RSI LA 1  29.11.26 16:56:01
 OL,1,C]@CALCIO           G]@28.11.26 20:26G.=
 OL,2,C                                       
 OL,3,                                    1/3 
@@ -28,7 +28,7 @@ PN,25402
 SC,0002
 PS,C300
 CT,8,T
-OL,0,       G254  RSI LA 1  29.11.26 06:56:00
+OL,0,       G254  RSI LA 1  29.11.26 16:56:01
 OL,1,C]@CALCIO           G]@28.11.26 23:22G.=
 OL,2,C                                       
 OL,3,                                    2/3 
@@ -53,11 +53,23 @@ PN,25403
 SC,0003
 PS,C300
 CT,8,T
-OL,0,       G254  RSI LA 1  29.11.26 06:56:00
-OL,1,C]@CALCIO           G]@24.11.26 13:02G.=
+OL,0,       G254  RSI LA 1  29.11.26 16:56:01
+OL,1,C]@CALCIO           G]@29.11.26 15:55G.=
 OL,2,C                                       
 OL,3,                                    3/3 
-OL,4,CValencia    - Osasuna    CDO 14h00     
-OL,21,FEstadio de Mestalla                    
+OL,4,CValencia    - Osasuna       C 1-1 (0-0)
+OL,5,G63'Santos 0-1,G74'Duro Perales 1-1.    
+OL,9,FValencia:GDimitrievski;GMartinez,C     
+OL,10,CTarrega,GCopete,GGaya;GRabaG           
+OL,11,G(68'Otorbi),CRodriguezG(68'Duro        
+OL,12,GPerales),GPepelu,CRiojaG(58'Danjuma);G 
+OL,13,GGuerra,GSadiqG(86'Blazquez).           
+OL,15,FOsasuna:GHerrera Piron;GRosier,GBoyomo,
+OL,16,GHerrando,GRico;GMoncayolaG             
+OL,17,G(86'Osambela),CGomezG(86'Munoz);COrozG 
+OL,18,G(71'Torro Marset);GDubasinG(58'Santos),
+OL,19,GBudimirG(87'Garcia),GMoro Prescoli.    
+OL,21,FEstadio de Mestalla: 43209             
+OL,22,GJavier Alberola RojasG(ESP)            
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100

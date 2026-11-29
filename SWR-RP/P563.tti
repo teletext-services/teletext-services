@@ -3,28 +3,28 @@ PN,56301
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G09:25:57
+OL,0,       BSWR RLPC   So, 29.11.26G19:25:25
 OL,1,Tppppppppp`ppppppppppppppppppppppppppppp
-OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  So 09:10 
+OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  So 19:10 
 OL,3,T#########"#############################
 OL,4,CAbflug Gnach       Plan Cerw. GTerminal
 OL,5, ---------------------------------------
-OL,6,FLH 1174 Porto      09:50 Gate B16   1 A
-OL,7, LH 1186 Z}rich     09:50 Gate A18   1 A
-OL,8,FLH 3540 Basel Bad  09:51C09:51     F3 J
-OL,9, DE 2548 Bangkok    09:55 Gate B45   1 B
-OL,10,FDE 4482 Prag       09:55 Gate B1    1 A
-OL,11, LH  978 Dublin     09:55 Gate B27   1 A
-OL,12,FLH 1112 Madrid     09:55 Gate A11   1 A
-OL,13, LH  012 Hamburg    10:00 Gate A16   1 A
-OL,14,FLH  440 Houston    10:00 Gate Z23   3 J
-OL,15, LH  468 Austin     10:00 Gate Z66   1 A
-OL,16,FLH 1474 Sarajevo   10:00 Gate B33   3 J
-OL,17, AC  841 Toronto    10:05 Gate B26   1 B
-OL,18,FDE 4412 Z}rich     10:05 Gate B14   3 J
-OL,19, VL  904 London     10:05 Gate B30   1 A
-OL,20,F4Y  010 Cancun     10:10 Gate C16   1 A
-OL,21, 4Y 2050 Gr.Canaria 10:10 Gate B11   1 A
+OL,6,FDE 4260 Mailand    20:10 Gate B12   3 J
+OL,7, DE 4300 Paris      20:10 Gate B4    1 B
+OL,8,FDE 4360 Wien       20:10 Gate B2    1 B
+OL,9, DE 4480 Prag       20:10 Gate B6    1 B
+OL,10,FLH  920 London     20:10C20:30     F1 A
+OL,11, LH 1462 Ljubljana  20:10 Gate A56   1 A
+OL,12,FLH 3626 K|ln Hbf   20:11 Gate T6    1 A
+OL,13, DE 4000 Berlin     20:15 Gate B11   3 J
+OL,14,FLH  124 M}nchen    20:15 Gate A1    1 A
+OL,15, AI 2028 Mumbai     20:20C21:20     G1 B
+OL,16,FEJU5428 Mailand    20:20 Gate H3    3 J
+OL,17, LH 3436 M}nchen    20:22 Gate T5    1 A
+OL,18,FLH 3526 Dus Hbf    20:22 Gate T6    3 J
+OL,19, JU  353 Belgrad    20:25 Gate J1    3 J
+OL,20,FLH 3494 Aachen Hbf 20:29 Gate T7    1 A
+OL,21, DX  198 Linz       20:30 Gate A4    1 A
 OL,23,D]G< 560       ohne Gew{hr         564 >
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -32,28 +32,28 @@ PN,56302
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G09:25:57
+OL,0,       BSWR RLPC   So, 29.11.26G19:25:25
 OL,1,Tppppppppp`ppppppppppppppppppppppppppppp
-OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  So 09:20 
+OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  So 19:20 
 OL,3,T#########"#############################
 OL,4,CAbflug Gnach       Plan Cerw. GTerminal
 OL,5, ---------------------------------------
-OL,6,FLH 1126 Barcelona  10:15 Gate B13   1 A
-OL,7, 4Y  300 Fuertevent 10:20 Gate B12   1 A
-OL,8,FKL 1816 Amsterdam  10:20 Gate H9    3 J
-OL,9, LH  490 Seattle    10:20 Gate Z64   1 A
-OL,10,FLH  686 Tel Aviv   10:20 Gate C4    1 A
-OL,11, OS  204 Wien       10:20 Gate A13   1 A
-OL,12,FLH 3408 M}nchen    10:22 Gate T4    1 A
-OL,13, LH 3506 Dus Hbf    10:22 Gate T7    1 A
-OL,14,FGF  016 Bahrain    10:25 Gate J13   3 J
-OL,15, LH  456 LosAngeles 10:25 Gate Z25   1 A
-OL,16,FLH 1160 Faro       10:25 Gate A60   1 A
-OL,17, LH 1310 Malta      10:25 Gate A56   1 A
-OL,18,FLH  444 Atlanta    10:30 Gate Z15   1 A
-OL,19, SK  640 Kopenhagen 10:30Cgestrichen    
-OL,20,FLH 1416 Bukarest   10:35 Gate A69   1 A
-OL,21, LO  382 Warschau   10:35 Gate A25   1 B
+OL,6,FLH 1172 Lissabon   20:40 Gate A17   1 A
+OL,7, LH 1456 Tirana     20:40 Gate B24   1 A
+OL,8,FAI 2030 Delhi      20:45 Gate C14   1 B
+OL,9, LH  892 Riga       20:45 Gate A19   1 A
+OL,10,FNH  224 Tokio      20:45 Gate B42   1 B
+OL,11, EN  256 Mailand    20:50 Gate A15   1 A
+OL,12,FLA 8071 Sao Paulo  20:50 Gate B46   1 C
+OL,13, OS  218 Wien       20:50 Gate A11   1 A
+OL,14,FLH 3438 M}nchen    20:51 Gate T5    1 A
+OL,15, LH 1390 Poznan     20:55 Gate B5    1 A
+OL,16,FLH 1406 Zagreb     20:55 Gate A2    1 A
+OL,17, OU  415 Zagreb     20:55 Gate B2    1 C
+OL,18,FTG  923 Bangkok    20:55 Gate C15   1 C
+OL,19, LH  240 Rom        21:00 Gate A16   1 A
+OL,20,FLH  876 Bergen     21:00 Gate A50   1 A
+OL,21, LH 1198 Z}rich     21:00 Gate A14   1 A
 OL,23,D]G< 560       ohne Gew{hr         564 >
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -61,28 +61,28 @@ PN,56303
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G09:25:57
+OL,0,       BSWR RLPC   So, 29.11.26G19:25:25
 OL,1,Tppppppppp`ppppppppppppppppppppppppppppp
-OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  So 09:20 
+OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  So 19:20 
 OL,3,T#########"#############################
 OL,4,CAbflug Gnach       Plan Cerw. GTerminal
 OL,5, ---------------------------------------
-OL,6,FVL  824 Kopenhagen 10:35 Gate A2    1 A
-OL,7, BA  901 London     10:40 Gate J2    3 J
-OL,8,FDE  030 Hurghada   10:40 Gate B24   1 B
-OL,9, DE 1408 Lanzarote  10:40 Gate B9    1 B
-OL,10,FDL  015 Atlanta    10:40 Gate J12   3 J
-OL,11, LH  492 Vancouver  10:40 Gate B28   1 A
-OL,12,FVL  942 Manchester 10:40 Gate B20   1 A
-OL,13, LH 3454 N}rnberg   10:42 Gate T5    1 A
-OL,14,F4Y 1240 Larnaca    10:45 Gate Z24   1 A
-OL,15, LH  448 St. Louis  10:45 Gate Z21   1 A
-OL,16,FLH  582 Kairo      10:45 Gate Z17   1 A
-OL,17, UX 1502 Madrid     10:45 Gate H5    3 J
-OL,18,FLH 3484 Aachen Hbf 10:48 Gate T7    1 A
-OL,19, AA  705 Charlotte  10:50 Gate J4    3 J
-OL,20,FDE 1504 Palma      10:50 Gate B16   1 B
-OL,21, LH  232 Rom        10:50 Gate A30   1 A
+OL,6,FLH 1348 Warschau   21:00 Gate A66   1 A
+OL,7, LH 3742 Leipzig    21:04 Gate T5    1 A
+OL,8,FLH 1400 Prag       21:05 Gate A18   1 A
+OL,9, EK  048 Dubai      21:10               
+OL,10,FEN  398 Luxemburg  21:10 Gate B13   1 A
+OL,11, LH  068 Dresden    21:10 Gate B11   1 A
+OL,12,FLH 3628 Dortmund   21:10 Gate T6    1 A
+OL,13, LH 3668 M}nster    21:10 Gate T6    1 A
+OL,14,FDE 2574 Bangkok    21:15 Gate B45   1 B
+OL,15, EN  302 Verona     21:15 Gate B16   1 A
+OL,16,FLH  034 Hamburg    21:15 Gate A60   1 A
+OL,17, LH 1118 Madrid     21:15 Gate A54   1 A
+OL,18,FEY  124 Abu Dhabi  21:20               
+OL,19, LH  148 N}rnberg   21:20 Gate A40   1 A
+OL,20,FLH  884 Tallinn    21:20 Gate A25   1 A
+OL,21, LH 1002 Amsterdam  21:20 Gate A64   1 A
 OL,23,D]G< 560       ohne Gew{hr         564 >
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -90,28 +90,28 @@ PN,56304
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G09:25:57
+OL,0,       BSWR RLPC   So, 29.11.26G19:25:25
 OL,1,Tppppppppp`ppppppppppppppppppppppppppppp
-OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  So 09:20 
+OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  So 19:20 
 OL,3,T#########"#############################
 OL,4,CAbflug Gnach       Plan Cerw. GTerminal
 OL,5, ---------------------------------------
-OL,6,FLH  430 Chicago    10:50 Gate Z62   1 A
-OL,7, LH  890 Riga       10:50 Gate A26   1 A
-OL,8,FLH 3410 M}nchen    10:51 Gate T5    1 A
-OL,9, DE 2402 Toronto    10:55 Gate B44   1 B
-OL,10,FLH  442 Detroit    10:55 Gate Z54   1 A
-OL,11, LH  960 Edinburgh  10:55 Gate B32   1 A
-OL,12,FTK 1588 Istanbul   10:55 Gate B47   1 C
-OL,13, CI  062 Taipeh     11:00               
-OL,14,FDE 2144 St Domingo 11:00 Gate B54   1 B
-OL,15, LH  400 New York   11:00 Gate Z69   1 A
-OL,16,FLH 1128 Barcelona  11:00 Gate B10   1 A
-OL,17, LH 1410 Belgrad    11:00 Gate B31   1 A
-OL,18,FLY  358 Tel Aviv   11:00 Gate C6    1 C
-OL,19, LH 3732 Dresden    11:04 Gate T5    1 A
-OL,20,F4Y  702 Funchal    11:05 Gate A1    1 A
-OL,21, 4Y 2004 MontegoBay 11:05 Gate C19   1 A
+OL,6,FLH 1138 Barcelona  21:20 Gate A23   1 A
+OL,7, LH 1222 Genf       21:20 Gate B12   1 A
+OL,8,FLH 1256 Graz       21:20 Gate A69   1 A
+OL,9, LH 3530 Dus Hbf    21:22 Gate T7    1 A
+OL,10,FLH  078 D}sseldrf  21:30 Gate A26   1 A
+OL,11, LH  704 Kuala Lump 21:30 Gate Z50   1 A
+OL,12,FLH 1266 Salzburg   21:30 Gate A22   1 A
+OL,13, LH 1370 Krakau     21:30 Gate A1    1 A
+OL,14,FSN 2618 Br}ssel    21:30 Gate A28   1 A
+OL,15, ET  707 Addis Abeb 21:35 Gate B44   1 C
+OL,16,F4Y  614 Lyon       21:40 Gate A19   1 A
+OL,17, LH  280 Mailand    21:40 Gate A4    1 A
+OL,18,FLH  780 Singapur   21:40 Gate Z20   1 A
+OL,19, LH  866 Oslo       21:40 Gate A13   1 A
+OL,20,FLH  982 Dublin     21:40 Gate B41   1 A
+OL,21, LH 1050 Paris      21:40 Gate B10   1 A
 OL,23,D]G< 560       ohne Gew{hr         564 >
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -119,28 +119,28 @@ PN,56305
 SC,0005
 PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G09:25:57
+OL,0,       BSWR RLPC   So, 29.11.26G19:25:25
 OL,1,Tppppppppp`ppppppppppppppppppppppppppppp
-OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  So 09:20 
+OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  So 19:20 
 OL,3,T#########"#############################
 OL,4,CAbflug Gnach       Plan Cerw. GTerminal
 OL,5, ---------------------------------------
-OL,6,FDE 1402 Fuertevent 11:05 Gate B14   1 B
-OL,7, LH  860 Oslo       11:05 Gate A21   1 A
-OL,8,FUA  043 Newark     11:05 Gate Z22   1 C
-OL,9, A3  831 Athen      11:10 Gate A36   1 B
-OL,10,FLH  422 Boston     11:10 Gate Z13   1 A
-OL,11, LH 3608 Dortmund   11:10 Gate T6    1 A
-OL,12,FLH 3648 Hamburg    11:10 Gate T6    1 A
-OL,13, UA  181 Denver     11:10 Gate Z18   1 C
-OL,14,FAI 2026 Delhi      11:15 Gate C13   1 B
-OL,15, LH  568 Malabo     11:15 Gate B22   1 A
-OL,16,FDE 1478 Teneriffa  11:20 Gate B13   1 B
-OL,17, DE 2028 Seattle    11:20 Gate B48   1 B
-OL,18,FLH  878 Tromso     11:20 Gate A28   1 A
-OL,19, LH 1188 Z}rich     11:20 Gate A16   1 A
-OL,20,FLH 3508 Dus Hbf    11:22 Gate T7    1 A
-OL,21, CZ  332 Guangzhou  11:25               
+OL,6,FLH 1208 Basel      21:40 Gate B4    1 A
+OL,7, OS  220 Wien       21:40 Gate A17   1 A
+OL,8,FSQ  325 Singapur   21:40 Gate B48   1 B
+OL,9, VL  922 London     21:40 Gate B43   1 A
+OL,10,F4Y  156 Mauritius  21:45 Gate C20   1 A
+OL,11, EN  288 Bologna    21:45 Gate A3    1 A
+OL,12,FLH  206 Berlin     21:45 Gate A58   1 A
+OL,13, LH  332 Venedig    21:45 Gate A21   1 A
+OL,14,FVL 1090 Marseille  21:45 Gate A30   1 A
+OL,15, LH  796 Hong Kong  21:50 Gate Z22   1 A
+OL,16,FLH  810 Stockholm  21:50 Gate A68   1 A
+OL,17, LH 3564 Karlsruhe  21:51C22:10         
+OL,18,FDE 2290 Kapstadt   21:55 Gate B54   1 B
+OL,19, EN  296 Turin      21:55 Gate B6    1 A
+OL,20,FLH  048 Hannover   21:55 Gate A16   1 A
+OL,21, LH  506 Sao Paulo  21:55 Gate B28   1 A
 OL,23,D]G< 560       ohne Gew{hr         564 >
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -148,28 +148,28 @@ PN,56306
 SC,0006
 PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G09:25:57
+OL,0,       BSWR RLPC   So, 29.11.26G19:25:25
 OL,1,Tppppppppp`ppppppppppppppppppppppppppppp
-OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  So 09:10 
+OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  So 19:20 
 OL,3,T#########"#############################
 OL,4,CAbflug Gnach       Plan Cerw. GTerminal
 OL,5, ---------------------------------------
-OL,6,FLH 3608 Dortmund   11:10 Gate T6    1 A
-OL,7, LH 3648 Hamburg    11:10 Gate T6    1 A
-OL,8,FUA  181 Denver     11:10 Gate Z18   1 C
-OL,9, AI 2026 Delhi      11:15 Gate C13   1 B
-OL,10,FLH  568 Malabo     11:15 Gate B22   1 A
-OL,11, DE 1478 Teneriffa  11:20 Gate B13   1 B
-OL,12,FDE 2028 Seattle    11:20 Gate B48   1 B
-OL,13, LH  878 Tromso     11:20 Gate A26   1 A
-OL,14,FLH 1188 Z}rich     11:20 Gate A16   1 A
-OL,15, LH 3508 Dus Hbf    11:22 Gate T7    1 A
-OL,16,FCZ  332 Guangzhou  11:25               
-OL,17, DE 1404 Gr.Canaria 11:25 Gate B11   1 B
-OL,18,FLH  272 Mailand    11:25 Gate A23   1 A
-OL,19, SQ  025 Singapur   11:25 Gate B46   1 B
-OL,20,FAY 1412 Helsinki   11:30 Gate H4    3 J
-OL,21, AZ  403 Rom        11:30 Gate A13   1 C
+OL,6,FLH 1068 Nizza      21:55 Gate A62   1 A
+OL,7, VL  948 Manchester 21:55 Gate B23   1 A
+OL,8,F4Y  132 Windhuk    22:00 Gate C17   1 A
+OL,9, LH  572 Johannesbg 22:00 Gate Z69   1 A
+OL,10,FLH 1414 Belgrad    22:00 Gate B27   1 A
+OL,11, LH  510 Buenos Air 22:05 Gate B26   1 A
+OL,12,FLH  842 Billund    22:05 Gate A56   1 A
+OL,13, LH 1340 Budapest   22:05 Gate A15   1 A
+OL,14,FQR  072 Doha-Hamad 22:05               
+OL,15, VL  852 Helsinki   22:05 Gate A2    1 A
+OL,16,FLH 1384 Gdansk     22:10 Gate A50   1 A
+OL,17, LH 3630 Dortmund   22:11 Gate T6    1 A
+OL,18,FLH  128 M}nchen    22:15 Gate A25   1 A
+OL,19, LH  158 Leipzig    22:15 Gate A52   1 A
+OL,20,FLH  500 Rio de Jan 22:15 Gate B22   1 A
+OL,21, LH  576 Kapstadt   22:15 Gate Z23   1 A
 OL,23,D]G< 560       ohne Gew{hr         564 >
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100

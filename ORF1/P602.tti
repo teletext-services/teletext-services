@@ -3,20 +3,26 @@ PN,60201
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G602FORF1   GSo 29.11.26 06:18:04
+OL,0,       G602FORF1   GSo 29.11.26 16:18:25
 OL,1,A]G                                Wien 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########G                       1/3  
-OL,4,FHeuteGh{lt sich zun{chst Hochnebel,    
-OL,5,Gnach und nach setzt sich aber die Sonne
-OL,6,Gdurch. M{~iger SO-Wind und weiterhin   
-OL,7,Gkalt mit maximal -3 bis 0 Grad.        
-OL,9,FMorgenGkann sich einige Zeit Hochnebel 
-OL,10,Ghalten, meist ist es aber zeitweise    
-OL,11,Gsonnig mit d}nnen Wolkenfeldern. Kalter
-OL,12,GSO-Wind setzt ein und die Temperatur   
-OL,13,Gerreicht maximal -3 bis 0 Grad.        
-OL,21,F                           ORF 00:00h  
+OL,4,FHeute NachtGzunehmend dichter Hoch-    
+OL,5,Gnebel, aus dem ein paar Schneeflocken  
+OL,6,Gfallen k|nnen. Zeitweise lebhafter     
+OL,7,GSO-Wind und ein Tiefstwert um -4 Grad. 
+OL,9,FMorgenGeinige Zeit Hochnebel, nach und 
+OL,10,Gnach aber Auflockerungen. Anschlie~end 
+OL,11,Ghoch liegende Wolkenfelder, durch die  
+OL,12,Gdie Sonne teilweise durchschimmert.    
+OL,13,GM{~iger bis lebhafter, kalter SO-Wind  
+OL,14,Gund maximal -2 bis etwa 0 Grad.        
+OL,16,F]bermorgenGmeist nur d}nne Schleier-   
+OL,17,Gwolken, anfangs aber ziemlich kalt und 
+OL,18,GHochnebel m|glich. Auch am Nachmittag  
+OL,19,Gleicht frostig, zudem eisiger, m{~iger 
+OL,20,Gbis lebhafter SO-Wind.                 
+OL,21,F                           ORF 16:00h  
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -24,23 +30,23 @@ PN,60202
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G602FORF1   GSo 29.11.26 06:18:04
+OL,0,       G602FORF1   GSo 29.11.26 16:18:25
 OL,1,A]G                                Wien 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########G                       2/3  
-OL,4,FDonaufeld     C06hGstark bew|lktF -3,0`
-OL,5, GNO   3-7 km/h 1036hPa  0,0mm/2h  75%LF
-OL,7,FFlughafen WienC06hGstark bew|lktF -3,6`
-OL,8, GNO   8-9 km/h 1036hPa  0,0mm/2h  84%LF
-OL,10,FHohe Warte    C06hGstark bew|lktF -3,1`
-OL,11, GNO   6-8 km/h 1036hPa  0,0mm/2h  81%LF
-OL,13,FInnere Stadt  C06hGstark bew|lktF -2,1`
-OL,14, GNO  6-11 km/h 1036hPa  0,0mm/2h  74%LF
-OL,16,FJubil{umswarteC06hGstark bew|lktF -5,2`
-OL,17, GO  13-15 km/h 1036hPa  0,0mm/2h  92%LF
-OL,19,FMariabrunn    C06hGstark bew|lktF -3,0`
-OL,20, GNO   2-5 km/h 1036hPa  0,0mm/2h  83%LF
-OL,21,F              Geosphere Austria  06:00h
+OL,4,FDonaufeld     C16hG       wolkigF  1,0`
+OL,5, GSO  6-18 km/h 1034hPa  0,0mm/2h  74%LF
+OL,7,FFlughafen WienC16hG       wolkigF  0,1`
+OL,8, GSO 18-26 km/h 1034hPa  0,0mm/2h  81%LF
+OL,10,FHohe Warte    C16hG       wolkigF  0,8`
+OL,11, GSO 12-22 km/h 1034hPa  0,0mm/2h  80%LF
+OL,13,FInnere Stadt  C16hG       wolkigF  1,3`
+OL,14, GSO 13-24 km/h 1034hPa  0,0mm/2h  75%LF
+OL,16,FJubil{umswarteC16hG       wolkigF -1,8`
+OL,17, GSO 22-36 km/h 1034hPa  0,0mm/2h  94%LF
+OL,19,FMariabrunn    C16hGstark bew|lktF  0,0`
+OL,20, GO  10-21 km/h 1033hPa  0,0mm/2h  83%LF
+OL,21,F              Geosphere Austria  16:00h
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -48,15 +54,15 @@ PN,60203
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G602FORF1   GSo 29.11.26 06:18:04
+OL,0,       G602FORF1   GSo 29.11.26 16:18:25
 OL,1,A]G                                Wien 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########G                       3/3  
-OL,4,FStammersdorf  C06hGstark bew|lktF -3,7`
-OL,5, GNO   4-7 km/h 1037hPa  0,0mm/2h  83%LF
-OL,7,FUnterlaa      C06hGstark bew|lktF -2,9`
-OL,8, GNO   5-6 km/h 1036hPa  0,0mm/2h  83%LF
-OL,21,F              Geosphere Austria  06:00h
+OL,4,FStammersdorf  C16hG       wolkigF  0,1`
+OL,5, GO  10-17 km/h 1035hPa  0,0mm/2h  84%LF
+OL,7,FUnterlaa      C16hG       wolkigF  0,5`
+OL,8, GSO 23-36 km/h 1034hPa  0,0mm/2h  82%LF
+OL,21,F              Geosphere Austria  16:00h
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100

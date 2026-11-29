@@ -1,13 +1,48 @@
 DE,WDR-TEXT 667
-PN,66700
-SC,0000
-PS,8208
+PN,66701
+SC,0001
+PS,C200
 CT,15,T
-OL,0,     G667 WDR Text GSo 29.11.26 11:49:44
+OL,0,     G667 WDR Text GSo 29.11.26 21:49:16
 OL,1,]D]        G]               @]    CSPORT
 OL,2,]D]GWDR     ]DLive-Ticker    ]          
 OL,3,]T5D     Fu~ball: 3. Liga          
-OL,5,CIngolstadt : Regensburg            -:- 
+OL,5,CIngolstadt : Regensburg       1:1 (0:0)
+OL,7,CTore:                                  
+OL,8, 0:1 Stolze (61.) 1:1 Kayg n (85.)      
+OL,10,CStrafen:                               
+OL,11,S|GHingerl (26.) S|GBoujellab (33.)     
+OL,12,S|GSch|nfelder (45.) S|GKarbstein (49.) 
+OL,13,S|GSaller (87.) S|GPlath (87.)          
+OL,14,S|GHildmann (87.) S|GStolze (88.)       
+OL,16,CZuschauer: G6.054                      
+OL,18,CSR: GHenry Schr|der                    
 OL,23,]D600 < ]bersicht   Spezial Ticker > 668
-OL,24,A]G- 666B]G+ 668  \                     
+OL,24,A]G- 666B]G+ 668  \               G(1/2)
+FL,666,668,0,0,0,100
+PN,66702
+SC,0002
+PS,C200
+CT,15,T
+OL,0,     G667 WDR Text GSo 29.11.26 21:49:16
+OL,1,]D]        G]               @]    CSPORT
+OL,2,]D]GWDR     ]DLive-Ticker    ]          
+OL,3,]T5D     Fu~ball: 3. Liga          
+OL,5,CIngolstadt : Regensburg       1:1 (0:0)
+OL,7,CAustellungen:                          
+OL,9,CIngolstadt                             
+OL,10, Klein Rosenl|cher Scholz Lorenz Plath  
+OL,11,  apina (70. Kanuri )                   
+OL,12, G}l (65. Bennetts) Fr|de               
+OL,13, Velupillay (65. Sekulovic) Ugondu      
+OL,14, Kayg n                                 
+OL,15,CRegensburg                             
+OL,16, Schmitt Karbstein M}hl Oliveira        
+OL,17, Sch|nfelder Hingerl (83. M{tzler)      
+OL,18, J n  (77. Bauer)                       
+OL,19, Boujellab (83. Dietz)                  
+OL,20, Fein (60. Saller)                      
+OL,21, Philipp (60. Stolze) Hermes            
+OL,23,]D600 < ]bersicht   Spezial Ticker > 668
+OL,24,A]G- 666B]G+ 668  \               G(2/2)
 FL,666,668,0,0,0,100

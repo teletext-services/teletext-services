@@ -3,7 +3,7 @@ PN,24801
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G08:49:28
+OL,0,       BSWR BW C   So, 29.11.26G18:48:32
 OL,1,Rppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,B]DSWR >>P5DFUSSBALL            P5      
 OL,3,R#########"######################"######
@@ -11,11 +11,11 @@ OL,4,CLandesliga Rhein-Neckar
 OL,10,FSamstag, 28. November                  
 OL,11, FV 1918 Br}hl   - SG-SV Lobbach   C1:1 
 OL,12,FSonntag, 29. November                  
-OL,13, VfB Gartenstadt - FC  Dossenheim F14:00
-OL,14, VfB St. Leon    - Srbija MannheimF14:00
-OL,15, VfB Leimen      - FC Bammental   F14:00
-OL,16, Zuzenhausen II  - Spvgg 06 KetschF14:00
-OL,17, L}tzelsachsen   - FV Nu~loch     F14:00
+OL,13, VfB Gartenstadt - FC  Dossenheim  C0:2 
+OL,14, VfB St. Leon    - Srbija Mannheim C0:2 
+OL,15, VfB Leimen      - FC Bammental    C1:3 
+OL,16, Zuzenhausen II  - Spvgg 06 Ketsch C1:4 
+OL,17, L}tzelsachsen   - FV Nu~loch      C5:1 
 OL,23,B]D ]bersicht 220           Tabelle 1 >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -23,26 +23,26 @@ PN,24802
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G08:49:28
+OL,0,       BSWR BW C   So, 29.11.26G18:48:32
 OL,1,Rppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,B]DSWR >>P5DFUSSBALL            P5      
 OL,3,R#########"######################"######
 OL,4,CLandesliga Rhein-Neckar                
 OL,7, B1. FV 1918 Br}hl          15 46:15  33
-OL,8, F2. FC T}rkspor Mannheim   14 40:15  28
-OL,9,  3. FC Victoria Bammental  14 33:19  27
-OL,10,  4. FK Srbija Mannheim     14 30:20  27
-OL,11,  5. TSG L}tzelsachsen      14 32:28  26
+OL,8, F2. FC Victoria Bammental  15 36:20  30
+OL,9,  3. FK Srbija Mannheim     15 32:20  30
+OL,10,  4. TSG L}tzelsachsen      15 37:29  29
+OL,11,  5. FC T}rkspor Mannheim   14 40:15  28
 OL,12,  6. TSV Amicitia Viernheim 14 29:23  25
-OL,13,  7. FC  Dossenheim         14 25:23  19
-OL,14,  8. FV Nu~loch             14 22:20  19
-OL,15,  9. VfB Leimen             14 24:28  16
-OL,16, 10. VfB Gartenstadt        14 21:27  16
+OL,13,  7. FC  Dossenheim         15 27:23  22
+OL,14,  8. FV Nu~loch             15 23:25  19
+OL,15,  9. VfB Leimen             15 25:31  16
+OL,16, 10. VfB Gartenstadt        15 21:29  16
 OL,17, 11. SG-SV Lobbach          15 25:44  15
-OL,18, 12. ASC Neuenheim          14 32:42  12
-OL,19,F13. VfB St. Leon           14 15:31  12
-OL,20,B14. Spvgg 06 Ketsch        14 19:32  11
-OL,21,B15. FC Zuzenhausen II      14 17:43   6
+OL,18, 12. Spvgg 06 Ketsch        15 23:33  14
+OL,19,F13. ASC Neuenheim          14 32:42  12
+OL,20,B14. VfB St. Leon           15 15:33  12
+OL,21,B15. FC Zuzenhausen II      15 18:47   6
 OL,23,B]D ]bersicht 220           Tabelle 2 >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -50,20 +50,20 @@ PN,24803
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G08:49:28
+OL,0,       BSWR BW C   So, 29.11.26G18:48:32
 OL,1,Rppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,B]DSWR >>P5DFUSSBALL            P5      
 OL,3,R#########"######################"######
 OL,4,CLandesliga Mittelbaden                 
 OL,10,FSonntag, 29. November                  
-OL,11, FC O. Kirrlach  - SV Huchenfeld  F14:00
-OL,12, VfB Bretten     - Heidelsheim    F14:00
-OL,13, 1. FC Ersingen  - FC Flehingen   F14:00
-OL,14, ASV Durlach     - Ettlingenweier F14:00
-OL,15, SG Stupferich   - 05 Reichenbach F14:00
-OL,16, FV Forchheim    - FC \stringen   F14:00
-OL,17, FV Wiesental    - VfB Knielingen F14:00
-OL,18, FC N|ttingen II - Conweiler-Sch. F14:00
+OL,11, FC O. Kirrlach  - SV Huchenfeld   C0:3 
+OL,12, VfB Bretten     - Heidelsheim     C1:0 
+OL,13, 1. FC Ersingen  - FC Flehingen    C3:1 
+OL,14, ASV Durlach     - Ettlingenweier  C1:2 
+OL,15, SG Stupferich   - 05 Reichenbach  C4:0 
+OL,16, FV Forchheim    - FC \stringen    C2:4 
+OL,17, FV Wiesental    - VfB Knielingen  C4:3 
+OL,18, FC N|ttingen II - Conweiler-Sch.  C1:2 
 OL,23,B]D ]bersicht 220         Mittelbaden >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -71,28 +71,28 @@ PN,24804
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G08:49:28
+OL,0,       BSWR BW C   So, 29.11.26G18:48:32
 OL,1,Rppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,B]DSWR >>P5DFUSSBALL            P5      
 OL,3,R#########"######################"######
 OL,4,CLandesliga Mittelbaden                 
-OL,6, B1. SG Stupferich          16 46:12  46
+OL,6, B1. SG Stupferich          17 50:12  49
 OL,7, F2. SV Langensteinbach     16 55:26  34
-OL,8,  3. TSV 05 Reichenbach     16 49:24  34
-OL,9,  4. FC \stringen           16 46:20  30
-OL,10,  5. VfB Bretten            16 30:26  29
-OL,11,  6. ASV Durlach            16 35:32  28
-OL,12,  7. Conweiler-Sch.         16 32:30  27
-OL,13,  8. FV 1912 Wiesental      16 47:36  25
-OL,14,  9. SpVgg FC Heidelsheim   16 32:22  25
-OL,15, 10. SV Huchenfeld          16 32:33  22
-OL,16, 11. FC Olympia Kirrlach    16 35:33  21
-OL,17, 12. FC N|ttingen II        16 37:36  21
-OL,18, 13. 1. FC Ersingen         16 30:38  14
-OL,19,F14. FC Flehingen           16 17:56  10
-OL,20,B15. FV Spfr. Forchheim     16 17:45   9
-OL,21,B16. FV Ettlingenweier      16 23:56   7
-OL,22,B17. VfB 05 Knielingen      16 19:57   7
+OL,8,  3. TSV 05 Reichenbach     17 49:28  34
+OL,9,  4. FC \stringen           17 50:22  33
+OL,10,  5. VfB Bretten            17 31:26  32
+OL,11,  6. Conweiler-Sch.         17 34:31  30
+OL,12,  7. FV 1912 Wiesental      17 51:39  28
+OL,13,  8. ASV Durlach            17 36:34  28
+OL,14,  9. SpVgg FC Heidelsheim   17 32:23  25
+OL,15, 10. SV Huchenfeld          17 35:33  25
+OL,16, 11. FC N|ttingen II        17 38:38  21
+OL,17, 12. FC Olympia Kirrlach    17 35:36  21
+OL,18, 13. 1. FC Ersingen         17 33:39  17
+OL,19,F14. FV Ettlingenweier      17 25:57  10
+OL,20,B15. FC Flehingen           17 18:59  10
+OL,21,B16. FV Spfr. Forchheim     17 19:49   9
+OL,22,B17. VfB 05 Knielingen      17 22:61   7
 OL,23,B]D ]bersicht 220             Tabelle >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -100,20 +100,20 @@ PN,24805
 SC,0005
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G08:49:28
+OL,0,       BSWR BW C   So, 29.11.26G18:48:32
 OL,1,Rppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,B]DSWR >>P5DFUSSBALL            P5      
 OL,3,R#########"######################"######
 OL,4,CLandesliga Odenwald                    
 OL,10,FSonntag, 29. November                  
-OL,11, TSV Mudau       - SpVgg.NeckarelzF14:00
-OL,12, TSV Billigheim  - SV E. Nassig   F14:00
-OL,13, SV Neckargerach - SV Osterburken F14:00
-OL,14, FC Gr}nsfeld    - VfB Sennfeld   F14:00
-OL,15, FV Mosbach      - FSV Waldbrunn  F14:00
-OL,16, TSV Assamstadt  - SV K|nigshofen F14:00
-OL,17, FSV Tauberh|he  - T'bischofsheim F14:00
-OL,18, FV Lauda 1913   - VfK Diedesheim F14:00
+OL,11, TSV Mudau       - SpVgg.Neckarelz C0:2 
+OL,12, TSV Billigheim  - SV E. Nassig    C0:0 
+OL,13, SV Neckargerach - SV Osterburken  C1:1 
+OL,14, FC Gr}nsfeld    - VfB Sennfeld    C2:1 
+OL,15, FV Mosbach      - FSV Waldbrunn   C0:1 
+OL,16, TSV Assamstadt  - SV K|nigshofen  C1:2 
+OL,17, FSV Tauberh|he  - T'bischofsheim  C1:2 
+OL,18, FV Lauda 1913   - VfK Diedesheim  C4:1 
 OL,23,B]D ]bersicht 220            Odenwald >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -121,27 +121,27 @@ PN,24806
 SC,0006
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G08:49:28
+OL,0,       BSWR BW C   So, 29.11.26G18:48:32
 OL,1,Rppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,B]DSWR >>P5DFUSSBALL            P5      
 OL,3,R#########"######################"######
 OL,4,CLandesliga Odenwald                    
-OL,6, B1. FC Gr}nsfeld           15 37:16  34
-OL,7, F2. SpVgg. Neckarelz       14 39:16  33
-OL,8,  3. TSV Billigheim         15 29:15  30
-OL,9,  4. TSV Mudau              15 34:15  29
-OL,10,  5. FV Mosbach             14 34:20  28
-OL,11,  6. TSV Tauberbischofsheim 15 27:12  25
-OL,12,  7. SV K|nigshofen         15 23:25  23
-OL,13,  8. SV Neckargerach        15 24:25  22
-OL,14,  9. FSV Waldbrunn          15 22:23  22
-OL,15, 10. SV Eintracht Nassig    15 20:24  19
-OL,16, 11. VfK Diedesheim         14 21:30  18
-OL,17, 12. SV Osterburken         15 18:31  13
-OL,18,F13. VfB Sennfeld           15 22:40  12
-OL,19,B14. FV Lauda 1913          15 21:29  10
-OL,20,B15. FSV Tauberh|he         15 10:32   7
-OL,21,B16. TSV Assamstadt         14  9:37   3
+OL,6, B1. FC Gr}nsfeld           16 39:17  37
+OL,7, F2. SpVgg. Neckarelz       15 41:16  36
+OL,8,  3. TSV Billigheim         16 29:15  31
+OL,9,  4. TSV Mudau              16 34:17  29
+OL,10,  5. TSV Tauberbischofsheim 16 29:13  28
+OL,11,  6. FV Mosbach             15 34:21  28
+OL,12,  7. SV K|nigshofen         16 25:26  26
+OL,13,  8. FSV Waldbrunn          16 23:23  25
+OL,14,  9. SV Neckargerach        16 25:26  23
+OL,15, 10. SV Eintracht Nassig    16 20:24  20
+OL,16, 11. VfK Diedesheim         15 22:34  18
+OL,17, 12. SV Osterburken         16 19:32  14
+OL,18,F13. FV Lauda 1913          16 25:30  13
+OL,19,B14. VfB Sennfeld           16 23:42  12
+OL,20,B15. FSV Tauberh|he         16 11:34   7
+OL,21,B16. TSV Assamstadt         15 10:39   3
 OL,23,B]D ]bersicht 220           Tabelle 1 >>
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100

@@ -3,7 +3,7 @@ PN,84201
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       BNOS-TT  842Czon 29 nov  05:52:38
+OL,0,       BNOS-TT  842Czon 29 nov  15:53:06
 OL,1,S OETBALQ,,,,,,,,,,,,,,,,,,,,,,,A 1/2 
 OL,2,S+,'A]C        Italie,Serie A           
 OL,3,Q#######################################
@@ -14,10 +14,10 @@ OL,7,CFrosinone        B3CParma            B0
 OL,8,BBobcek 3x                              
 OL,9,CTorino           B1CLazio            B2
 OL,10,CInternazionale   B4CGenoa            B0
-OL,11,BZondag,12.30 uur:                      
-OL,12,CUdinese          B-CFiorentina       B-
-OL,13,B15.00 uur:                             
-OL,14,CSassuolo         B-CNapoli           B-
+OL,11,BZondag:                                
+OL,12,CUdinese          B1CFiorentina       B0
+OL,13,B15.00 uur:                 FTUSSENSTAND
+OL,14,CSassuolo         F0CNapoli           F0
 OL,15,B18.00 uur:                             
 OL,16,CAS Roma          B-CMonza            B-
 OL,17,B20.45 uur:                             
@@ -33,9 +33,9 @@ PN,84202
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       BNOS-TT  842Czon 29 nov  05:52:36
+OL,0,       BNOS-TT  842Czon 29 nov  15:53:05
 OL,1,S OETBALQ,,,,,,,,,,,,,,,,,,,,,,,A 2/2 
-OL,2,S+,'A]C     Italie,stand per 28/11      
+OL,2,S+,'A]C     Italie,stand per 29/11      
 OL,3,Q#######################################
 OL,4,B 1.CLazio       B13 11  2  0  35  30-10
 OL,5,B 2.CInternazion.B13 10  2  1  32  36-17
@@ -52,10 +52,10 @@ OL,15,B12.CAtalanta    B12  4  3  5  15  21-24
 OL,16,B13.CTorino      B13  4  2  7  14  16-20
 OL,17,B14.CMonza       B12  3  1  8  10  20-25
 OL,18,B15.CLecce       B12  3  1  8  10  12-25
-OL,19,B16.CFiorentina  B12  2  3  7   9  17-28
-OL,20,B17.CSassuolo    B12  2  2  8   8  16-31
-OL,21,B18.CParma       B13  2  2  9   8  10-25
-OL,22,B19.CVenezia     B13  2  1 10   7   8-25
-OL,23,B20.CUdinese     B12  1  3  8   6  13-26
+OL,19,B16.CFiorentina  B13  2  3  8   9  17-29
+OL,20,B17.CUdinese     B13  2  3  8   9  14-26
+OL,21,B18.CSassuolo    B12  2  2  8   8  16-31
+OL,22,B19.CParma       B13  2  2  9   8  10-25
+OL,23,B20.CVenezia     B13  2  1 10   7   8-25
 OL,24,Aweer    Bnieuws    Csport    Fvoetbal@@
 FL,702,101,601,801,0,100

@@ -3,12 +3,40 @@ PN,27101
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G271FORF1   GSo 29.11.26 06:11:42
+OL,0,       G271FORF1   GSo 29.11.26 16:11:41
 OL,1,A]G                         Skispringen 
 OL,2,A]GSPORT  ]A                     Damen \
 OL,3,Q#########G                        1/3  
+OL,4,FWeltcup in Hinzenbach, Sonntag         
+OL,6,F2.Bewerb, Endstand      1.DG/2.DG  Pkt 
+OL,7,  1. N.Prevc        SLO  89,5 88,0 235,7
+OL,8,F 2. L.Fettner      AUT  87,5 88,0 233,5
+OL,9,  3. A.Reisch       GER  91,0 87,0 230,5
+OL,10,  4. N.Vodan        SLO  88,5 89,5 222,9
+OL,11,  5. I.S.Midtskogen NOR  88,0 90,0 220,9
+OL,12,  6. H.D.Traaserud  NOR  87,5 88,5 216,6
+OL,13,   . L.G|rlich      GER  84,5 88,0 216,6
+OL,14,  8. A.O.Str|m      NOR  83,5 88,5 215,5
+OL,15,  9. J.Malsiner     ITA  84,5 87,0 213,1
+OL,16, 10. S.Takanashi    JPN  86,0 85,0 207,5
+OL,17,F21.FJ.M}hlbacher   AUT  84,5 82,5 195,8
+OL,18,F22.FH.Wiegele      AUT  82,0 84,5 195,6
+OL,20,Fnicht im 2.DG:GPokorny (40.)           
+OL,21,FQuali verpasst:GSt}tz (44.), Pinkelnig 
+OL,22,G(50.), Kothbauer (54.), Tritscher (55.)
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,24,A]bersicht BSchlagzeilen CSport  FWetter
+FL,100,111,200,600,0,100
+PN,27102
+SC,0002
+PS,C200
+CT,15,T
+OL,0,       G271FORF1   GSo 29.11.26 16:11:41
+OL,1,A]G                         Skispringen 
+OL,2,A]GSPORT  ]A                     Damen \
+OL,3,Q#########G                        2/3  
 OL,4,FWeltcup in Hinzenbach, Samstag         
-OL,6,F1.Bewerb, Endstand      1.DG/2.DG      
+OL,6,F1.Bewerb, Endstand      1.DG/2.DG  Pkt 
 OL,7,F 1. L.Fettner      AUT  90,5 90,0 239,7
 OL,8,  2. N.Prevc        SLO  90,0 90,0 239,0
 OL,9,  3. A.O.Str|m      NOR  87,5 89,0 232,1
@@ -21,54 +49,34 @@ OL,15,  9. J.Pagnier      FRA  86,0 85,5 219,0
 OL,16, 10. A.Strate       CAN  85,5 89,5 214,6
 OL,17,F29.FJ.M}hlbacher   AUT  81,5 81,5 187,0
 OL,18,F30.FH.Wiegele      AUT  80,5 78,0 185,8
-OL,19,Fnicht f}r 2.DG qualifiziert            
-OL,20, 32. S.Pokorny      AUT  82,0       93,2
+OL,20,Fnicht im 2.DG:GPokorny (32.)           
 OL,21,FQuali verpasst:GSt}tz (45.), Pinkelnig 
 OL,22, (52.), Tritscher (53.), Kothbauer (56.)
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,A]bersicht BSchlagzeilen CSport  FWetter
-FL,100,111,200,600,0,100
-PN,27102
-SC,0002
-PS,C200
-CT,15,T
-OL,0,       G271FORF1   GSo 29.11.26 06:11:42
-OL,1,A]G                         Skispringen 
-OL,2,A]GSPORT  ]A                     Damen \
-OL,3,Q#########G                        2/3  
-OL,4,FWeltcup in Hinzenbach, Programm        
-OL,6,CSonntag                                
-OL,7, Einzel, 2.Bewerb              10.15hF* 
-OL,9,F\SV:GLisa Fettner, Julia M}hlbacher,   
-OL,10, Hannah Wiegele, Eva Pinkelnig, Sophie  
-OL,11, Kothbauer, Sara Pokorny, Pia St}tz,    
-OL,12, Luise Tritscher                        
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,F* live in ORF1 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
 PN,27103
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G271FORF1   GSo 29.11.26 06:11:42
+OL,0,       G271FORF1   GSo 29.11.26 16:11:41
 OL,1,A]G                         Skispringen 
 OL,2,A]GSPORT  ]A                     Damen \
 OL,3,Q#########G                        3/3  
-OL,4,FWeltcup, Stand nach 3 von 27 Bewerben  
-OL,6,  1. Anna Odine Str|m       NOR     210 
-OL,7,  2. Eirin Maria Kvandal    NOR     180 
-OL,8,  3. Ingvild S. Midtskogen  NOR     156 
-OL,9,F 4.FLisa Fettner           AUT     132 
-OL,10,  5. Nika Vodan             SLO     122 
-OL,11,G 6. Nika Prevc             SLO     120 
-OL,12,   . Gyda Westvold Hansen   NOR     120 
-OL,13,  8. Nozomi Maruyama        JPN     103 
-OL,14,  9. Heidi Dyhre Traaserud  NOR      79 
-OL,15, 10. Agnes Reisch           GER      74 
-OL,16,   . Selina Freitag         GER      74 
-OL,17,Fweiters                                
-OL,18, 13. Hannah Wiegele         AUT      63 
-OL,19, 26. Julia M}hlbacher       AUT      16 
+OL,4,FWeltcup, Stand nach 4 von 27 Bewerben  
+OL,6,  1. Anna Odine Str|m         NOR   242 
+OL,7,G 2. Nika Prevc               SLO   220 
+OL,8,F 3.FLisa Fettner             AUT   212 
+OL,9,  4. Ingvild S. Midtskogen    NOR   201 
+OL,10,  5. Eirin Maria Kvandal      NOR   180 
+OL,11,  6. Nika Vodan               SLO   172 
+OL,12,  7. Agnes Reisch             GER   134 
+OL,13,  8. Gyda Westvold Hansen     NOR   120 
+OL,14,  9. Heidi Dyhre Traaserud    NOR   119 
+OL,15, 10. Nozomi Maruyama          JPN   117 
+OL,16,Fweiters                                
+OL,17, 18. Hannah Wiegele           AUT    72 
+OL,18, 29. Julia M}hlbacher         AUT    26 
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100

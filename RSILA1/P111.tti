@@ -1,28 +1,56 @@
 DE,RSILA1 111
-PN,11100
-SC,0000
-PS,8308
-CT,15,T
-OL,0,       G111  RSI LA 1  29.11.26 06:52:04
-OL,1,A]GSVIZZERA      G]D   27.11.26 21:13G ,
-OL,3,CWinterthur, S-Bahn contro auto         
-OL,4,FLa linea ferroviaria Seen-Sennhof (ZH) 
-OL,5,F} rimasta interrotta per diverse ore   
-OL,6,Fvenerd~ a causa di un incidente avvenu-
-OL,7,Fto a Winterthur (ZH). Un'auto } finita 
-OL,8,Fsui binari ed } stata investita da un  
-OL,9,Ftreno della S-Bahn. Non sono stati re- 
-OL,10,Fgistrati feriti.                       
-OL,12,GStando a una nota della polizia comuna-
-OL,13,Gle di Winterthur, alle 16.30 un automo-
-OL,14,Gbilista di 90 anni ha perso il control-
-OL,15,Glo del proprio veicolo, che ha termina-
-OL,16,Gto la sua corsa sui binari della ferro-
-OL,17,Gvia.                                   
-OL,19,FIl 90enne } riuscito a mettersi in sal-
-OL,20,Fvo, ma il macchinista del treno della  
-OL,21,FS-Bahn non } riuscito a fermarsi in    
-OL,22,Ftempo. Il convoglio ha quindi investito
-OL,23,Fl'auto vuota.                          
+PN,11101
+SC,0001
+PS,C300
+CT,8,T
+OL,0,       G111  RSI LA 1  29.11.26 16:53:05
+OL,1,A]GSVIZZERA      G]D   29.11.26 15:22   
+OL,2,D                                 G 1/2 
+OL,3,CLimitazione fuochi d'artificio         
+OL,4,G                                       
+OL,5,C      SI'     NO          SI'     NO   
+OL,6,CZHB 296'036B176'685ICSHB 22'995B 13'486
+OL,7,CBEB 225'761B144'016ICARB 12'740B  7'957
+OL,8,CLUB  88'113B 59'082ICAIB  3'185B  2'735
+OL,9,CURB   7'710B  5'766ICSGB 97'554B 62'322
+OL,10,CSZB  32'134B 28'523ICGRB 41'271B 26'555
+OL,11,COWB   8'178B  6'708ICAGB135'428B 79'001
+OL,12,CNWB   9'669B  7'782ICTGB 54'992B 35'395
+OL,13,CGLB   7'758B  4'082ICTIB 53'928B 48'094
+OL,14,CZGB  25'870B 17'408ICVDB114'865B101'291
+OL,15,CFRB  57'394B 44'023ICVSB 61'780B 49'446
+OL,16,CSOB  57'381B 32'697ICNEB 25'949B 22'051
+OL,17,CBSB  39'736B 16'840ICGEB 62'211B 55'253
+OL,18,CBLB  61'800B 31'438ICJUB 14'122B 11'101
+OL,19,C         VOTI               CANTONI    
+OL,20,C    SI'         NO         SI'     NO  
+OL,21,GB1'618'560  B1'089'737    B23    B0    
+OL,24,AIndice    BSport    CMeteo    FTV&Radio
+FL,101,180,500,700,0,100
+PN,11102
+SC,0002
+PS,C300
+CT,8,T
+OL,0,       G111  RSI LA 1  29.11.26 16:53:05
+OL,1,A]GSVIZZERA      G]D   29.11.26 16:52   
+OL,2,D                                 G 2/2 
+OL,3,CLimitazione fuochi d'artificio         
+OL,5,C      SI'     NO           SI'     NO  
+OL,6,CZHGG 62.6% G 37.4%  CSHGG 63.0% G 37.0%
+OL,7,CBEGG 61.1% G 38.9%  CARGG 61.6% G 38.4%
+OL,8,CLUGG 59.9% G 40.1%  CAIGG 53.8% G 46.2%
+OL,9,CURGG 57.2% G 42.8%  CSGGG 61.0% G 39.0%
+OL,10,CSZGG 53.0% G 47.0%  CGRGG 60.8% G 39.2%
+OL,11,COWGG 54.9% G 45.1%  CAGGG 63.2% G 36.8%
+OL,12,CNWGG 55.4% G 44.6%  CTGGG 60.8% G 39.2%
+OL,13,CGLGG 65.5% G 34.5%  CTIGG 52.9% G 47.1%
+OL,14,CZGGG 59.8% G 40.2%  CVDGG 53.1% G 46.9%
+OL,15,CFRGG 56.6% G 43.4%  CVSGG 55.5% G 44.5%
+OL,16,CSOGG 63.7% G 36.3%  CNEGG 54.1% G 45.9%
+OL,17,CBSGG 70.2% G 29.8%  CGEGG 53.0% G 47.0%
+OL,18,CBLGG 66.3% G 33.7%  CJUGG 56.0% G 44.0%
+OL,19,G                                 G     
+OL,20,C                          TOTALE       
+OL,21,G                       G  59.8%G  40.2%
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100

@@ -3,26 +3,26 @@ PN,40101
 SC,0001
 PS,C000
 CT,5,T
-OL,0,       GCEEFAX 1 401 Sun 29 NovC01:34/37
+OL,0,       GCEEFAX 1 401 Sun 29 NovC12:26/46
 OL,1,T]G        Weather for Sunday           
 OL,2,            ZV`4`~|}             G1/3 
 OL,3,           ZRV?0~G9V%                  
 OL,4,           ZVj*^S}||t                
 OL,5,FShowers   ZV^({S?  CSunny        
 OL,6,            ZV!'~G8S!                
-OL,7,            ^ZV~oSw1                 
-OL,8,           ^ZRVy?Ssp                 
+OL,7,            ^ZV~oVw1                 
+OL,8,           ^ZRVy?Vsp                 
 OL,9,            ZSj)"G8S}                
 OL,10,        ZSp|t Sx^gS0               
-OL,11,       ZSnG8StS+"SG9S               
+OL,11,       ZSnG9StS+"SG9S               
 OL,12,       ZS+S`4 +^S|0             
 OL,13,        ZS+%*o!S"   *^Su             
-OL,14,              ZS`  S*G10S}            
-OL,15,             ^ZSk||S            
-OL,16,              ZS'oG9S^S}zt         
-OL,17,              ZRSj^S_G9S         
-OL,18,             ZSx|G11S^SS_'         
-OL,19,             ^ZS! +S'i_G11Sqp0        
+OL,14,              ZV`  S*G10S}            
+OL,15,             ^ZVk||S            
+OL,16,              ZV'oG9S^S}zt         
+OL,17,              ZRVj^S_G9S         
+OL,18,             ZVx|G12S^SS_'         
+OL,19,             ^ZV! +S'i_G11Sqp0        
 OL,20,             ^ZS  tSS/!        
 OL,21,             ZShG11S/s/S/?           
 OL,22,            ZS8?' "'    "               
@@ -33,24 +33,24 @@ PN,40102
 SC,0002
 PS,C000
 CT,5,T
-OL,0,       GCEEFAX 1 401 Sun 29 NovC01:34/37
+OL,0,       GCEEFAX 1 401 Sun 29 NovC12:26/46
 OL,1,T]G        Weather for Monday           
 OL,2,            ZV`4`~|}             G2/3 
-OL,3,           ZRV?0~G14V%                  
-OL,4,           ZVj*^R}||t                
-OL,5,FShowers   ZV^({R?  BCloudy       
-OL,6,            ZV!'~G13R!                
+OL,3,           ZRV?0~G13V%                  
+OL,4,           ZVj*^V}||t                
+OL,5,FShowers   ZV^({V?                
+OL,6,            ZV!'~G13V!                
 OL,7,            ^ZV~oVw1                 
-OL,8,           ^ZRVy?Vsp                 
+OL,8,           ^ZRVy?Vsp  BCloudy        
 OL,9,            ZVj)"G13R}                
 OL,10,        ZVp|t Vx^gR0               
-OL,11,       ZVnG13VtV+"VG11R               
-OL,12,       ZV+V`4 +^V|0             
-OL,13,        ZV+%*o!V"   *^Vu             
-OL,14,              ZV`  V*G13V}            
+OL,11,       ZVnG13VtV+"RG11R               
+OL,12,       ZV+R`4 +^V|0             
+OL,13,        ZV+%*o!R"   *^Vu             
+OL,14,              ZV`  R*G13V}            
 OL,15,             ^ZVk||V            
 OL,16,              ZV'oG12V^S}zt         
-OL,17,              ZRVj^V_G12S         
+OL,17,              ZRVj^V_G11S         
 OL,18,             ZVx|G13R^VS_'CSunny   
 OL,19,             ^ZV! +R'i_G13Rqp0        
 OL,20,             ^ZV  tRR/!        
@@ -63,10 +63,10 @@ PN,40103
 SC,0003
 PS,C000
 CT,5,T
-OL,0,       GCEEFAX 1 401 Sun 29 NovC01:34/37
+OL,0,       GCEEFAX 1 401 Sun 29 NovC12:26/46
 OL,1,T]G       Weather for Tuesday           
 OL,2,            ZV`4`~|}             G3/3 
-OL,3,           ZRV?0~G14V%                  
+OL,3,           ZRV?0~G13V%                  
 OL,4,           ZVj*^V}||t                
 OL,5,FShowers   ZV^({V?                
 OL,6,            ZV!'~G14V!                
@@ -74,14 +74,14 @@ OL,7,            ^ZV~oVw1
 OL,8,           ^ZRVy?Vsp                 
 OL,9,            ZVj)"G14V}                
 OL,10,        ZVp|t Vx^gV0               
-OL,11,       ZVnG15VtV+"VG15V               
+OL,11,       ZVnG15VtV+"VG14V               
 OL,12,       ZV+V`4 +^V|0             
 OL,13,        ZV+%*o!V"   *^Vu             
-OL,14,              ZV`  V*G16V}            
+OL,14,              ZV`  V*G15V}            
 OL,15,             ^ZVk||V            
-OL,16,              ZV'oG14V^V}zt         
-OL,17,              ZRVj^V_G12V         
-OL,18,             ZVx|G14V^VV_'         
+OL,16,              ZV'oG14V^R}zt         
+OL,17,              ZRVj^V_G12R         
+OL,18,             ZVx|G14V^VR_'BCloudy  
 OL,19,             ^ZV! +V'i_G13Vqp0        
 OL,20,             ^ZV  tVV/!        
 OL,21,             ZVhG13V/s/V/?           

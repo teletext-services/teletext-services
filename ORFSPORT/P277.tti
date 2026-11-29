@@ -3,10 +3,35 @@ PN,27701
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G277CORF SPORT+G29.11.26 06:48:03
+OL,0,       G277CORF SPORT+G29.11.26 16:48:11
 OL,1,A]G                            Biathlon 
 OL,2,A]GSPORT  ]A                           \
-OL,3,Q#########G                        1/3  
+OL,3,Q#########G                        1/4  
+OL,4,FWeltcup in Kontiolahti, Sonntag        
+OL,6,FHerren-Sprint (10 km)                * 
+OL,7,  1. Eric Perrot          FRA 23:15,6 0 
+OL,8,  2. Campbell Wright      USA  + 26,8 1 
+OL,9,  3. Sebastian Samuelsson SWE    29,6 0 
+OL,10,  4. Philipp Nawrath      GER    31,4 0 
+OL,11,  5. Justus Strelow       GER    34,8 0 
+OL,12,  6. Johan-Olav Botn      NOR    35,9 2 
+OL,13,Fweiters                                
+OL,14, 46. Dominic Unterweger   AUT  2:06,3 2 
+OL,15, 47.GFredrik M}hlbacher   AUT  2:06,4 0 
+OL,16, 49.GLukas Haslinger      AUT  2:10,2 1 
+OL,17, 53. Fabian M}llauer      AUT  2:12,1 3 
+OL,19,F     * Fehlsch}sse = Strafrunden       
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,24,A]bersicht  BSport   CFernsehen  FWetter
+FL,100,200,300,600,0,100
+PN,27702
+SC,0002
+PS,C200
+CT,15,T
+OL,0,       G277CORF SPORT+G29.11.26 16:48:11
+OL,1,A]G                            Biathlon 
+OL,2,A]GSPORT  ]A                           \
+OL,3,Q#########G                        2/4  
 OL,4,FWeltcup in Kontiolahti, Samstag        
 OL,6,FSingle-Mixed-Staffel                *  
 OL,7,F 1. Schweden              36:25,3  0/5 
@@ -25,14 +50,14 @@ OL,20,       F* Strafrunden/Nachlader
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
-PN,27702
-SC,0002
+PN,27703
+SC,0003
 PS,C200
 CT,15,T
-OL,0,       G277CORF SPORT+G29.11.26 06:48:03
+OL,0,       G277CORF SPORT+G29.11.26 16:48:11
 OL,1,A]G                            Biathlon 
 OL,2,A]GSPORT  ]A                           \
-OL,3,Q#########G                        2/3  
+OL,3,Q#########G                        3/4  
 OL,4,FWeltcup in Kontiolahti, Samstag        
 OL,6,FMixed-Staffel                       *  
 OL,7,F 1. Norwegen            1:09:00,6  0/5 
@@ -54,23 +79,23 @@ OL,22,       F* Strafrunden/Nachlader
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
-PN,27703
-SC,0003
+PN,27704
+SC,0004
 PS,C200
 CT,15,T
-OL,0,       G277CORF SPORT+G29.11.26 06:48:03
+OL,0,       G277CORF SPORT+G29.11.26 16:48:11
 OL,1,A]G                            Biathlon 
 OL,2,A]GSPORT  ]A                           \
-OL,3,Q#########G                        3/3  
-OL,4,FWeltcup, nach 1 von 21 Bewerben        
-OL,6,FHerren                                 
-OL,7,  1. Campbell Wright          FRA    90 
-OL,8,  2. Justus Strelow           NOR    75 
-OL,9,  3. Vetle S.Christiansen     NOR    65 
+OL,3,Q#########G                        4/4  
+OL,4,FWeltcup                                
+OL,6,FHerren, nach 2 von 21 Bewerben         
+OL,7,  1. Campbell Wright          FRA   165 
+OL,8,  2. Justus Strelow           NOR   125 
+OL,9,  3. Eric Perrot              FRA   120 
 OL,10,Fweiters                                
-OL,11, 19. Dominic Unterweger       AUT    22 
-OL,12,G38.GLukas Haslinger          AUT     3 
-OL,14,FDamen                                  
+OL,11, 28. Dominic Unterweger       AUT    22 
+OL,12,G56.GLukas Haslinger          AUT     3 
+OL,14,FDamen, nach 1 von 21 Bewerben          
 OL,15,  1. Elvira \berg             SWE    90 
 OL,16,  2. Sonja Leinamo            FIN    75 
 OL,17,  3. Julia Simon              FRA    63 

@@ -3,29 +3,29 @@ PN,48601
 SC,0001
 PS,C100
 CT,15,T
-OL,0,       GDR   S486  son 29 nov   04:13:39
+OL,0,       GDR   S486  son 29 nov   14:13:48
 OL,1,D]G                                     
 OL,2,D]G        BILLUND   INDENRIGS/UDENRIGS 
 OL,3,D]G        LUFTHAVN             ANKOMST 
 OL,4,T#######################################
 OL,5,CTID  FORV FLY    FRA          BEMARK   
 OL,6,   -------  2026-11-29  -------         
-OL,7, 0745      BT147  Riga                  
-OL,8, 0755      W43211 Bukarest OTP          
-OL,9, 0935      KL1291 Amsterdam             
-OL,10, 0950      LH836  Frankfurt             
-OL,11, 1015      SK1281 Copenhagen            
-OL,12, 1015      D85380 Alicante              
-OL,13, 1125      KL1293 Amsterdam             
-OL,14, 1205      BA820  London LHR            
-OL,15, 1345      KL1295 Amsterdam             
-OL,16, 1425      AF1264 Paris CDG             
-OL,17, 1455      DY998  Oslo                  
-OL,18, 1505      SK1285 Copenhagen            
-OL,19, 1530      KL1297 Amsterdam             
-OL,20, 1535      WF282  Bergen                
-OL,21, 1645      D83535 London LGW            
-OL,22, 1700      W61777 Gdansk                
+OL,7, 1425 1420 AF1264 Paris CDG             
+OL,8, 1455      DY998  Oslo          Delayed 
+OL,9, 1505      SK1285 Copenhagen            
+OL,10, 1530      KL1297 Amsterdam             
+OL,11, 1535      WF282  Bergen                
+OL,12, 1645      D83535 London LGW            
+OL,13, 1700      W61777 Gdansk                
+OL,14, 1800      KL1299 Amsterdam             
+OL,15, 1820      LH840  Frankfurt             
+OL,16, 1830 1825 CAT608 Sharm el Sheik        
+OL,17, 1920      LO467  Warsaw                
+OL,18, 1930      RC7185 Hurghada              
+OL,19, 1945      JTD518 Gran Canaria          
+OL,20, 1955      BA822  London LHR            
+OL,21, 2045      SK1287 Copenhagen            
+OL,22, 2115      SK1905 Oslo                  
 OL,23, ]A485@AFGANG      P5A480@FLY       1/3 
 OL,24,  ANyheder    BSport    CTV    FVejret  
 FL,110,200,300,400,0,100
@@ -33,29 +33,29 @@ PN,48602
 SC,0002
 PS,C100
 CT,15,T
-OL,0,       GDR   S486  son 29 nov   04:13:09
+OL,0,       GDR   S486  son 29 nov   14:13:18
 OL,1,D]G                                     
 OL,2,D]G        BILLUND   INDENRIGS/UDENRIGS 
 OL,3,D]G        LUFTHAVN             ANKOMST 
 OL,4,T#######################################
 OL,5,CTID  FORV FLY    FRA          BEMARK   
-OL,6, 0940      KL1291 Amsterdam             
-OL,7, 0950      LO465  Warsaw                
-OL,8, 0950      LH836  Frankfurt             
-OL,9, 1015      SK2497 Stockholm             
-OL,10, 1025      DY998  Oslo                  
-OL,11, 1025      SK1281 Copenhagen            
-OL,12, 1120      BA820  London LHR            
-OL,13, 1125      KL1293 Amsterdam             
-OL,14, 1230      WF282  Bergen                
-OL,15, 1250      W61097 Katowice              
-OL,16, 1345      KL1295 Amsterdam             
-OL,17, 1415      W43695 Iasi                  
-OL,18, 1425      AF1264 Paris CDG             
-OL,19, 1500      SK1285 Copenhagen            
-OL,20, 1530      KL1297 Amsterdam             
-OL,21, 1755      CAT746 Fuerteventura         
-OL,22, 1800      KL1299 Amsterdam             
+OL,6, 1250      W61097 Katowice              
+OL,7, 1345      KL1295 Amsterdam             
+OL,8, 1415      W43695 Iasi                  
+OL,9, 1425      AF1264 Paris CDG             
+OL,10, 1500      SK1285 Copenhagen            
+OL,11, 1530      KL1297 Amsterdam             
+OL,12, 1755      CAT746 Fuerteventura         
+OL,13, 1800      RC470  Faroe Islands         
+OL,14, 1800      KL1299 Amsterdam             
+OL,15, 1820      LH840  Frankfurt             
+OL,16, 1830      CAT338 Porto Santo           
+OL,17, 1910      D85084 Malaga                
+OL,18, 1920      BT147  Riga                  
+OL,19, 2005      BA822  London LHR            
+OL,20, 2045      SK1287 Copenhagen            
+OL,21, 2145      AF1764 Paris CDG             
+OL,22, 2240      DK447  Sal Cap Verde         
 OL,23, ]A485@AFGANG      P5A480@FLY       3/3 
 OL,24,  ANyheder    BSport    CTV    FVejret  
 FL,110,200,300,400,0,100

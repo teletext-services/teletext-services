@@ -4,18 +4,18 @@ SC,0001
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP3     268Cnie 29 lis  10:26:44
+OL,0,      BTVP3     268Cnie 29 lis  20:27:16
 OL,1,A]  GInformacje Urz`du Wojew_dzkiego    
 OL,2,A]G]   @Informacja o stanie w_d      Q
 OL,3,Q##!      Cwojew_dztwo lubuskie     Q"##
-OL,4,E29.11.2026 10:00    GStany:            
+OL,4,E29.11.2026 20:00    GStany:            
 OL,5, Miejscowo|^     wody ostrzeg. alarm.zm.
 OL,7, Rzeka:FB_br                            
-OL,8,FSzprotawa / B_brB107   F200    250    =
-OL,9, [aga$ / B_br    B212   G340    400    =
-OL,10,FNowogr_d Bobrza$B133   F250    300    +
+OL,8,FSzprotawa / B_brB106   F200    250    +
+OL,9, [aga$ / B_br    B213   G340    400    +
+OL,10,FNowogr_d Bobrza$B132   F250    300    =
 OL,12, Rzeka:FCzerna Ma}a                     
-OL,13,FI}owa           B156   F180    200    -
+OL,13,FI}owa           B168   F180    200    +
 OL,15, Rzeka:FDrawa                           
 OL,16,FDrawiny          B24   F120    170    =
 OL,18, Rzeka:FKwisa                           
@@ -27,24 +27,24 @@ SC,0002
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP3     268Cnie 29 lis  10:26:45
+OL,0,      BTVP3     268Cnie 29 lis  20:27:16
 OL,1,A]  GInformacje Urz`du Wojew_dzkiego    
 OL,2,A]G]   @Informacja o stanie w_d      Q
 OL,3,Q##!      Cwojew_dztwo lubuskie     Q"##
-OL,4,E29.11.2026 10:00    GStany:            
+OL,4,E29.11.2026 20:00    GStany:            
 OL,5, Miejscowo|^     wody ostrzeg. alarm.zm.
 OL,7, Rzeka:FNote^                           
-OL,8,FNowe Drezdenko  B117   F290    340    =
+OL,8,FNowe Drezdenko  B107   F290    340    -
 OL,10, Rzeka:FNysa ]u{ycka                    
-OL,11,FPrzew_z          B86   F290    350    +
-OL,12, Gubin           B138   G300    400    =
+OL,11,FPrzew_z          B80   F290    350    =
+OL,12, Gubin           B135   G300    400    =
 OL,14, Rzeka:FObra                            
-OL,15,FBledzew         B103   F200    220    -
+OL,15,FBledzew          B92   F200    220    =
 OL,17, Rzeka:FOdra                            
-OL,18,FNowa S_l        B115   F400    450    =
-OL,19, Cigacice        B129   G350    400    =
-OL,20,FNietk_w         B128   F370    400    =
-OL,21, Po}`cko          B58   G310    350    =
+OL,18,FNowa S_l        B117   F400    450    +
+OL,19, Cigacice        B126   G350    400    =
+OL,20,FNietk_w         B125   F370    400    -
+OL,21, Po}`cko          B56   G310    350    =
 OL,22,FS}ubice         B118   F360    410    =
 OL,23,                        ~r_d}o: IMGW-PIB
 FL,267,269,100,100,0,100
@@ -53,19 +53,19 @@ SC,0003
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP3     268Cnie 29 lis  10:26:45
+OL,0,      BTVP3     268Cnie 29 lis  20:27:16
 OL,1,A]  GInformacje Urz`du Wojew_dzkiego    
 OL,2,A]G]   @Informacja o stanie w_d      Q
 OL,3,Q##!      Cwojew_dztwo lubuskie     Q"##
-OL,4,E29.11.2026 10:00    GStany:            
+OL,4,E29.11.2026 20:00    GStany:            
 OL,5, Miejscowo|^     wody ostrzeg. alarm.zm.
 OL,7, Rzeka:FOdra                            
-OL,8,FKostrzyn Nad OdrB162   F420    470    =
+OL,8,FKostrzyn Nad OdrB161   F420    470    =
 OL,10, Rzeka:FSzprotawa                       
-OL,11,FSzprotawa / SzprB135   F230    270    =
+OL,11,FSzprotawa / SzprB136   F230    270    =
 OL,13, Rzeka:FWarta                           
 OL,14,FSkwierzyna      B152   F380    460    =
-OL,15, Gorz_w WielkopolB198   G390    470    =
+OL,15, Gorz_w WielkopolB199   G390    470    +
 OL,16,FKostrzyn Nad OdrB170   F360    410    =
 OL,23,                        ~r_d}o: IMGW-PIB
 FL,267,269,100,100,0,100

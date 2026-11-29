@@ -3,76 +3,96 @@ PN,73501
 SC,0001
 PS,C300
 CT,8,T
-OL,0,       G735  RSI LA 1  29.11.26 07:02:57
+OL,0,       G735  RSI LA 1  29.11.26 17:02:34
 OL,1,A]GRSI   ]@LA2       LUNEDI 30 novembre 
-OL,2,G                                   1/3 
-OL,3, G05:00  GRepliche informazione         
-OL,4, F05:20  FA tutto hockey                
-OL,5, G05:30  GAlbachiara in TVCST           
-OL,6, F07:00  FRadiogiornale e lanci     CST 
-OL,7,         Fsport                         
-OL,8, G07:20  GSetteventi in TVCST           
-OL,9, F08:30  FModemCST                      
-OL,10, G09:00  GRadiogiornaleCST              
-OL,11, F09:10  FCasa SvizzeraCST              
-OL,12, G10:00  GMillevoci in TVCST            
-OL,13, F11:00  FMillestorieCST                
-OL,14, G11:45  GControcorrente in TVCST       
-OL,15, F12:35  FSiamo fuoriCSTCR              
-OL,16, G13:35  GDonne che hanno cambiato  CST 
-OL,17,         Gil mondo                      
-OL,18,         GRosa Luxemburg                
-OL,19, F13:45  FEverywhere I go -         CST 
-OL,20,         FCoincidenze d'amore           
-OL,21,         FEpisodio 45                   
+OL,2,G                                   1/4 
+OL,3, G05:00  GTG Notte                      
+OL,4, F05:10  FMeteoCST                      
+OL,5, G05:20  GA tutto hockey                
+OL,6, F05:30  FAlbachiara in TVCST           
+OL,7, G07:00  GRadiogiornale e lanci     CST 
+OL,8,         Gsport                         
+OL,9, F07:20  FSetteventi in TVCST           
+OL,10, G08:30  GModemCST                      
+OL,11, F09:00  FRadiogiornaleCST              
+OL,12, G09:10  GCasa SvizzeraCST              
+OL,13, F10:00  FMillevoci in TVCST            
+OL,14, G11:00  GMillestorieCST                
+OL,15, F11:45  FControcorrente in TVCST       
+OL,16, G12:35  GSiamo fuoriCST                
+OL,17, F13:35  FDonne che hanno cambiato  CST 
+OL,18,         Fil mondo                      
+OL,19,         FRosa Luxemburg                
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
 PN,73502
 SC,0002
 PS,C300
 CT,8,T
-OL,0,       G735  RSI LA 1  29.11.26 07:02:57
+OL,0,       G735  RSI LA 1  29.11.26 17:02:34
 OL,1,A]GRSI   ]@LA2       LUNEDI 30 novembre 
-OL,2,G                                   2/3 
-OL,3, G14:30  GInsiemeCST                    
-OL,4, F14:40  FStorieCST                     
-OL,5, G15:40  GLa signora in gialloCSTCI/II  
-OL,6,         GNatale con la pistola         
-OL,7, F16:30  FSpie nell'oceanoCST           
-OL,8,         FPensatori profondi            
-OL,9, G17:25  GPrivate EyesCSTCI/II          
-OL,10,         GIl cortile del demonio        
-OL,11, F18:10  FWalker, Texas RangerCSTCI/II  
-OL,12,         FIl processo LaRue             
-OL,13, G19:00  GLe sorelle McLeodCSTCI/II     
-OL,14,         GSole e disperate              
-OL,15, F19:40  FModern FamilyCSTCI/II         
-OL,16,         FTre tacchini                  
-OL,17, G20:05  GTelesguardCST                 
-OL,18, F20:35  FMigliori sportivi    CSTCI/II 
-OL,19,         Fticinesi 2026                 
-OL,20,         FSerata di premiazione dello   
-OL,21,         Fsport ticinese                
+OL,2,G                                   2/4 
+OL,3, G13:45  GEverywhere I go -         CST 
+OL,4,         GCoincidenze d'amore           
+OL,5,         GEpisodio 45                   
+OL,6, F14:30  FInsiemeCST                    
+OL,7, G14:35  GCuba, il tramonto della   CST 
+OL,8,         GRevolucion                    
+OL,9, F14:40  FStorieCST                     
+OL,10, G15:40  GLa signora in gialloCSTCI/II  
+OL,11,         GNatale con la pistola         
+OL,12, F16:30  FSpie nell'oceanoCST           
+OL,13,         FPensatori profondi            
+OL,14, G17:25  GPrivate EyesCSTCI/II          
+OL,15,         GIl cortile del demonio        
+OL,16, F18:10  FWalker, Texas RangerCSTCI/II  
+OL,17,         FIl processo LaRue             
+OL,18, G19:00  GLe sorelle McLeodCSTCI/II     
+OL,19,         GSole e disperate              
+OL,20, F19:50  FModern FamilyCSTCI/II         
+OL,21,         FTre tacchini                  
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
 PN,73503
 SC,0003
 PS,C300
 CT,8,T
-OL,0,       G735  RSI LA 1  29.11.26 07:02:57
+OL,0,       G735  RSI LA 1  29.11.26 17:02:34
 OL,1,A]GRSI   ]@LA2       LUNEDI 30 novembre 
-OL,2,G                                   3/3 
-OL,3, G22:00  GTutti i corpi      CSTC1TVC711
-OL,4,         Gdanzano                       
-OL,5, F23:00  FA tutto hockey                
-OL,6, G23:15  GSegni dei tempiCST            
-OL,7, F23:35  FPaganini                      
-OL,8, G00:30  GTelesguardCST                 
-OL,9, F00:40  FA tutto hockey                
-OL,10, G00:55  GMigliori sportivi       CSTCR 
-OL,11,         Gticinesi 2026                 
-OL,12,         GSerata di premiazione dello   
-OL,13,         Gsport ticinese                
-OL,14, F02:10  FRepliche informazione         
+OL,2,G                                   3/4 
+OL,3, G20:15  GTelesguardCST                 
+OL,4, F20:35  FMigliori sportivi    CSTCI/II 
+OL,5,         Fticinesi 2026                 
+OL,6,         FSerata di premiazione dello   
+OL,7,         Fsport ticinese                
+OL,8, G22:00  GTutti i corpi      CSTC1TVC711
+OL,9,         Gdanzano                       
+OL,10, F23:00  FA tutto hockey                
+OL,11, G23:15  GSegni dei tempiCST            
+OL,12, F23:35  FPaganini                      
+OL,13, G23:35  GUno sguardo indietro per  CST 
+OL,14,         Gandare avanti                 
+OL,15, F00:30  FTelesguardCST                 
+OL,16, G00:40  GA tutto hockey                
+OL,17, F00:55  FMigliori sportivi ticinesiCST 
+OL,18,         F2026                          
+OL,19,         FSerata di premiazione dello   
+OL,20,         Fsport ticinese                
+OL,24,AIndice    BSport    CMeteo    FTV&Radio
+FL,101,180,500,700,0,100
+PN,73504
+SC,0004
+PS,C300
+CT,8,T
+OL,0,       G735  RSI LA 1  29.11.26 17:02:34
+OL,1,A]GRSI   ]@LA2       LUNEDI 30 novembre 
+OL,2,G                                   4/4 
+OL,3, G02:10  GTG Notte                      
+OL,4, F02:25  FMeteoCST                      
+OL,5, G02:30  GPrima OraCST                  
+OL,6, F03:25  FIl QuotidianoCST              
+OL,7, G03:55  GTelegiornaleCST               
+OL,8, F04:25  FTG Notte                      
+OL,9, G04:45  GMeteoCST                      
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100

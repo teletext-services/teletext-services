@@ -1,13 +1,59 @@
 DE,WDR-TEXT 632
-PN,63200
-SC,0000
-PS,8208
+PN,63201
+SC,0001
+PS,C200
 CT,15,T
-OL,0,     G632 WDR Text GSo 29.11.26 11:49:31
+OL,0,     G632 WDR Text GSo 29.11.26 21:48:15
 OL,1,]D]        G]               @]    CSPORT
 OL,2,]D]GWDR     ]DLive-Ticker    ]          
 OL,3,]T5D     Fu~ball: Bundesliga/M     
-OL,5,CDortmund : Leverkusen              -:- 
+OL,5,CDortmund : Leverkusen         1:2 (1:0)
+OL,7,CTore:                                  
+OL,8, 1:0 Nmecha (8.) 1:1 Schick (69.)       
+OL,9, 1:2 Fern ndez (80.)                    
+OL,11,CStrafen:                               
+OL,12,S|GAleix Garc a (9.) S|GAnton (12.)     
+OL,13,S|GNmecha (45.)                         
+OL,15,CSR: GDaniel Schlager                   
 OL,23,]D600 < ]bersicht      1.BL Frauen > 633
-OL,24,A]G- 631B]G+ 633  \                     
+OL,24,A]G- 631B]G+ 633  \               G(1/3)
+FL,631,633,0,0,0,100
+PN,63202
+SC,0002
+PS,C200
+CT,15,T
+OL,0,     G632 WDR Text GSo 29.11.26 21:48:15
+OL,1,]D]        G]               @]    CSPORT
+OL,2,]D]GWDR     ]DLive-Ticker    ]          
+OL,3,]T5D     Fu~ball: Bundesliga/M     
+OL,5,CDortmund : Leverkusen         1:2 (1:0)
+OL,7,CAustellungen:                          
+OL,9,CDortmund                               
+OL,10, Kobel Schlotterbeck                    
+OL,11, Anton (70. Bensebaini) Gadou           
+OL,12, Beier (70. Chukwuemeka) Veerman        
+OL,13, Svensson Nmecha                        
+OL,14, Bellingham (70. Nwaneri)               
+OL,15, Guirassy (62. Ryerson)                 
+OL,16, Karetsas (39. F bio Silva)             
+OL,17,CLeverkusen                             
+OL,18, Flekken Miguel Gutierrez Medina        
+OL,19, Tapsoba Quansah Fern ndez              
+OL,20, Aleix Garc a                           
+OL,21, Afonso Moreira (76. Tillman)           
+OL,23,]D600 < ]bersicht      1.BL Frauen > 633
+OL,24,A]G- 631B]G+ 633  \               G(2/3)
+FL,631,633,0,0,0,100
+PN,63203
+SC,0003
+PS,C200
+CT,15,T
+OL,0,     G632 WDR Text GSo 29.11.26 21:48:15
+OL,1,]D]        G]               @]    CSPORT
+OL,2,]D]GWDR     ]DLive-Ticker    ]          
+OL,3,]T5D     Fu~ball: Bundesliga/M     
+OL,5, Maza (88. Doue) Tella (61. Diaby)      
+OL,6, Schick (88. Kofane)                    
+OL,23,]D600 < ]bersicht      1.BL Frauen > 633
+OL,24,A]G- 631B]G+ 633  \               G(3/3)
 FL,631,633,0,0,0,100

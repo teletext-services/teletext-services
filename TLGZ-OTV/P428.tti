@@ -4,23 +4,23 @@ SC,0001
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP3     428Cnie 29 lis  10:29:59
+OL,0,      BTVP3     428Cnie 29 lis  20:29:46
 OL,1,A]  GInformacje Urz`du Wojew_dzkiego    
 OL,2,A]G]   @Informacja o stanie w_d      Q
 OL,3,Q##!    Cwojew_dztwo ma}opolskie    Q"##
-OL,4,E29.11.2026 10:00    GStany:            
+OL,4,E29.11.2026 20:00    GStany:            
 OL,5, Miejscowo|^     wody ostrzeg. alarm.zm.
 OL,7, Rzeka:FBia}a                           
 OL,8,FCi`{kowice      B163   F350    500    =
 OL,10, Rzeka:FDunajec                         
-OL,11,FNowy Targ-KowaniB148   F300    380    =
+OL,11,FNowy Targ-KowaniB149   F300    380    +
 OL,12, Kro|cienko      B162   G320    390    =
-OL,13,FNowy S@cz        B63   F250    380    -
-OL,14, [abno           B122   G530    750    -
+OL,13,FNowy S@cz        B60   F250    380    =
+OL,14, [abno           B121   G530    750    =
 OL,16, Rzeka:FKamienica                       
 OL,17,FNowy S@cz        B78   F200    260    =
 OL,19, Rzeka:F]ubinka                         
-OL,20,FNowy S@cz       B203   F300    380    =
+OL,20,FNowy S@cz       B202   F300    380    =
 OL,23,                        ~r_d}o: IMGW-PIB
 FL,427,429,100,100,0,100
 PN,42802
@@ -28,20 +28,20 @@ SC,0002
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP3     428Cnie 29 lis  10:29:59
+OL,0,      BTVP3     428Cnie 29 lis  20:29:46
 OL,1,A]  GInformacje Urz`du Wojew_dzkiego    
 OL,2,A]G]   @Informacja o stanie w_d      Q
 OL,3,Q##!    Cwojew_dztwo ma}opolskie    Q"##
-OL,4,E29.11.2026 10:00    GStany:            
+OL,4,E29.11.2026 20:00    GStany:            
 OL,5, Miejscowo|^     wody ostrzeg. alarm.zm.
 OL,7, Rzeka:FPoprad                          
-OL,8,FStary S@cz      B145   F300    400    +
+OL,8,FStary S@cz      B139   F300    400    +
 OL,10, Rzeka:FRaba                            
-OL,11,FRabka            B71   F140    180    =
-OL,12, Str_{a           B32   G220    290    =
-OL,13,FProsz_wki       B208   F500    700    =
+OL,11,FRabka            B72   F140    180    =
+OL,12, Str_{a           B33   G220    290    +
+OL,13,FProsz_wki       B206   F500    700    =
 OL,15, Rzeka:FSkawa                           
-OL,16,FSucha Beskidzka  B89   F215    285    -
+OL,16,FSucha Beskidzka  B90   F215    285    =
 OL,17, Wadowice        B105   G370    490    =
 OL,19, Rzeka:FSo}a                            
 OL,20,FO|wi`cim        B257   F370    460    =
@@ -52,21 +52,21 @@ SC,0003
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP3     428Cnie 29 lis  10:30:00
+OL,0,      BTVP3     428Cnie 29 lis  20:29:47
 OL,1,A]  GInformacje Urz`du Wojew_dzkiego    
 OL,2,A]G]   @Informacja o stanie w_d      Q
 OL,3,Q##!    Cwojew_dztwo ma}opolskie    Q"##
-OL,4,E29.11.2026 10:00    GStany:            
+OL,4,E29.11.2026 20:00    GStany:            
 OL,5, Miejscowo|^     wody ostrzeg. alarm.zm.
 OL,7, Rzeka:FSzreniawa                       
-OL,8,FBiskupice       B278   F410    450    =
+OL,8,FBiskupice       B277   F410    450    +
 OL,10, Rzeka:FUszwica                         
-OL,11,FBorz`cin        B102   F300    400    =
+OL,11,FBorz`cin        B101   F300    400    =
 OL,13, Rzeka:FWis}a                           
-OL,14,FSmolice         B137   F450    630    =
-OL,15, Krak_w Bielany  B149   G370    520    =
-OL,16,FPop`dzynka      B156   F580    750    =
-OL,17, Karsy            B86   G550    750    =
-OL,18,FSzczucin         B80   F460    660    =
+OL,14,FSmolice         B135   F450    630    =
+OL,15, Krak_w Bielany  B146   G370    520    -
+OL,16,FPop`dzynka      B151   F580    750    +
+OL,17, Karsy            B83   G550    750    =
+OL,18,FSzczucin         B82   F460    660    =
 OL,23,                        ~r_d}o: IMGW-PIB
 FL,427,429,100,100,0,100

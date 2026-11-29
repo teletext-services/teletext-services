@@ -3,22 +3,18 @@ PN,70500
 SC,0000
 PS,8308
 CT,15,T
-OL,0,       G705  RSI LA 2  29.11.26 07:13:35
+OL,0,       G705  RSI LA 2  29.11.26 17:13:24
 OL,1,A]GRSI   ]@LA2     DOMENICA 29 novembre 
 OL,2,G                                       
-OL,3, F00:15  FLa domenica sportivaCST       
-OL,4,         FPrima parte                   
-OL,5, G00:35  GLa domenica sportivaCST       
-OL,6,         GSeconda parte                 
-OL,7, F00:55  FAutomobilismo: Formula UnoCST 
-OL,8,         F2026                          
-OL,9,         FGran Premio del Qatar         
-OL,10, G03:05  GMotomondiale 2026CST          
-OL,11,         GGran Premio di Valencia       
-OL,12, F04:05  FSci alpino: Coppa del     CST 
-OL,13,         FMondo 2026/2027               
-OL,14,         FSlalom gigante maschile       
-OL,15, G04:40  GTG Notte                      
-OL,16, F04:50  FMeteoCST                      
+OL,3, G00:55  GAutomobilismo: Formula UnoCST 
+OL,4,         G2026                          
+OL,5,         GGran Premio del Qatar         
+OL,6, F03:05  FMotomondiale 2026CST          
+OL,7,         FGran Premio di Valencia       
+OL,8, G04:05  GSci alpino: Coppa del     CST 
+OL,9,         GMondo 2026/2027               
+OL,10,         GSlalom gigante maschile       
+OL,11, F04:40  FTG Notte                      
+OL,12, G04:50  GMeteoCST                      
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100

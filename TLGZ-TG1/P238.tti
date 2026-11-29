@@ -4,29 +4,22 @@ SC,0001
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP1     238Cnie 29 lis  11:08:25
+OL,0,      BTVP1     238Cnie 29 lis  21:07:22
 OL,1,C]DPI]KA NO[NA  ] GHISZPANIA - LaLiga   
-OL,2,                 C27.11                 
-OL,3,FLevante        - Santander         1:3 
-OL,4, Romero 42 - Garcia 66,90+5,Zabiri 81   
-OL,5,                 C28.11                 
-OL,6,FBetis          - Vallecano         0:1 
-OL,7,                  de Frutos 72          
-OL,8,FMalaga         - Ath. Bilbao       3:4 
-OL,9, Cajuste 36,Nino 49,82 - Sancet 27,     
-OL,10, Berenguer 34,N.Williams 38,Rincon 44   
-OL,11,FElche          - Atl. Madryt       2:3 
-OL,12, Neto 27,Sangare 48                     
-OL,13,         - Grimaldo 5k,Lee 7,Alvarez 41 
-OL,14,FReal Madryt    - Alaves            1:2 
-OL,15, Mbappe 69        Martinez 22,Perez 61  
-OL,17,                 C29.11                 
-OL,18,FValencia       - Osasuna          14.00
-OL,19,FDeportivo      - Barcelona        16.15
-OL,20,FCelta Vigo     - Villarreal       18.30
-OL,21,FReal Sociedad  - Sevilla          21.00
-OL,22,                 C30.11                 
-OL,23,FEspanyol       - Getafe           21.00
+OL,3,                 C27.11                 
+OL,4,FLevante        - Santander         1:3 
+OL,5, Romero 42 - Garcia 66,90+5,Zabiri 81   
+OL,7,                 C28.11                 
+OL,8,FBetis          - Vallecano         0:1 
+OL,9,                  de Frutos 72          
+OL,11,FMalaga         - Ath. Bilbao       3:4 
+OL,12, Cajuste 36,Nino 49,82 - Sancet 27,     
+OL,13, Berenguer 34,N.Williams 38,Rincon 44   
+OL,15,FElche          - Atl. Madryt       2:3 
+OL,16, Neto 27,Sangare 48                     
+OL,17,         - Grimaldo 5k,Lee 7,Alvarez 41 
+OL,19,FReal Madryt    - Alaves            1:2 
+OL,20, Mbappe 69        Martinez 22,Perez 61  
 OL,24,   A237      B239      C240      F241   
 FL,237,239,240,241,0,100
 PN,23802
@@ -34,9 +27,29 @@ SC,0002
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP1     238Cnie 29 lis  11:08:25
+OL,0,      BTVP1     238Cnie 29 lis  21:07:22
 OL,1,C]DPI]KA NO[NA  ] GHISZPANIA - LaLiga   
-OL,2, B1.Barcelona (m)   13 12  0  1 51-15 36
+OL,4,                 C29.11                 
+OL,5,FValencia       - Osasuna           1:1 
+OL,6, Duro 74          Garcia 63             
+OL,8,FDeportivo      - Barcelona         1:5 
+OL,9, Aubameyang 9 - Yamal 2,Olmo 20,        
+OL,10,                Raphinha 50,83,90+1     
+OL,12,FCelta Vigo     - Villarreal        1:2 
+OL,13, Jutgla 30        Mikautadze 3k,54      
+OL,15,FReal Sociedad  - Sevilla          21.00
+OL,19,                 C30.11                 
+OL,20,FEspanyol       - Getafe           21.00
+OL,24,   A237      B239      C240      F241   
+FL,237,239,240,241,0,100
+PN,23803
+SC,0003
+PS,C000
+RE,1
+CT,15,T
+OL,0,      BTVP1     238Cnie 29 lis  21:07:22
+OL,1,C]DPI]KA NO[NA  ] GHISZPANIA - LaLiga   
+OL,2, B1.Barcelona (m)   14 13  0  1 56-16 39
 OL,3, B2.Atletico Madryt 14 11  1  2 29-12 34
 OL,4, B3.Real Madryt     14 11  0  3 34-13 33
 OL,5, B4.Betis           14  8  3  3 21-17 27
@@ -45,14 +58,14 @@ OL,7, C6.Santander (b)   14  6  2  6 23-33 20
 OL,8, F7.Ath. Bilbao     13  5  4  4 19-15 19
 OL,9,  8.Alaves          14  5  4  5 20-19 19
 OL,10,  9.Sevilla         13  5  4  4 18-20 19
-OL,11, 10.Villarreal      13  4  3  6 19-18 15
-OL,12, 11.Espanyol        13  4  3  6 14-14 15
-OL,13, 12.Deportivo (b)   13  3  6  4 16-17 15
-OL,14, 13.Vallecano       13  4  3  6 16-22 15
-OL,15, 14.Osasuna         13  4  3  6 13-23 15
-OL,16, 15.Celta Vigo      13  2  7  4 11-12 13
-OL,17, 16.Levante         14  2  6  6 18-25 12
-OL,18, 17.Valencia        13  3  3  7  9-20 12
+OL,11, 10.Villarreal      14  5  3  6 21-19 18
+OL,12, 11.Osasuna         14  4  4  6 14-24 16
+OL,13, 12.Espanyol        13  4  3  6 14-14 15
+OL,14, 13.Deportivo (b)   14  3  6  5 17-22 15
+OL,15, 14.Vallecano       13  4  3  6 16-22 15
+OL,16, 15.Celta Vigo      14  2  7  5 12-14 13
+OL,17, 16.Valencia        14  3  4  7 10-21 13
+OL,18, 17.Levante         14  2  6  6 18-25 12
 OL,19,A18.Getafe          13  3  3  7  8-21 12
 OL,20,A19.Elche           14  2  5  7 17-24 11
 OL,21,A20.Malaga (b)      14  0  5  9 12-28  5
@@ -60,12 +73,12 @@ OL,22,B- LM C- L.EuropyF- L.Konferencji Europy
 OL,23,A- spadek                 D]GW]OCHY =>  
 OL,24,   A237      B239      C240      F241   
 FL,237,239,240,241,0,100
-PN,23803
-SC,0003
+PN,23804
+SC,0004
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP1     238Cnie 29 lis  11:08:25
+OL,0,      BTVP1     238Cnie 29 lis  21:07:22
 OL,1,C]DPI]KA NO[NA  ]  GW]OCHY - Serie A    
 OL,2,                 C27.11                 
 OL,3,FVenezia        - Bologna           0:0 
@@ -77,42 +90,44 @@ OL,8, Adams 62 - Provstgaard 42,Isaksen 44
 OL,9,FInter          - Genoa             4:0 
 OL,10, Martinez 29,Thuram 40,54,Suci^ 45+3k   
 OL,11,                 C29.11                 
-OL,12,FUdinese        - Fiorentina       12.30
-OL,14,FSassuolo       - Napoli           15.00
-OL,16,FRoma           - Monza            18.00
+OL,12,FUdinese        - Fiorentina        1:0 
+OL,13, Lovri^ 8                               
+OL,14,FSassuolo       - Napoli            0:0 
+OL,16,FRoma           - Monza             4:0 
+OL,17, Malen 12,Soule 24,36,Castro 90+1       
 OL,18,FComo           - Juventus         20.45
 OL,20,                 C30.11                 
 OL,21,FLecce          - Atalanta         18.30
 OL,23,FCagliari       - Milan            20.45
 OL,24,   A237      B239      C240      F241   
 FL,237,239,240,241,0,100
-PN,23804
-SC,0004
+PN,23805
+SC,0005
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP1     238Cnie 29 lis  11:08:25
+OL,0,      BTVP1     238Cnie 29 lis  21:07:22
 OL,1,C]DPI]KA NO[NA  ]  GW]OCHY - Serie A    
 OL,2, B1.Lazio           13 11  2  0 30-10 35
-OL,3, B2.Inter (m,p)     13 10  2  1 36-17 32
-OL,4, B3.AS Roma         12  9  3  0 36-11 30
+OL,3, B2.AS Roma         13 10  3  0 40-11 33
+OL,4, B3.Inter (m,p)     13 10  2  1 36-17 32
 OL,5, B4.AC Milan        12  8  3  1 28-14 27
 OL,6, C5.Como            12  8  2  2 20-10 26
 OL,7, C6.Frosinone (b)   13  7  2  4 28-20 23
 OL,8, F7.Juventus        12  6  3  3 19-12 21
-OL,9,  8.Bologna         13  5  4  4 17-15 19
-OL,10,  9.Napoli          12  5  3  4 19-14 18
+OL,9,  8.Napoli          13  5  4  4 19-14 19
+OL,10,  9.Bologna         13  5  4  4 17-15 19
 OL,11, 10.Genoa           13  5  1  7 13-20 16
 OL,12, 11.Cagliari        12  5  1  6 10-17 16
 OL,13, 12.Atalanta        12  4  3  5 21-24 15
 OL,14, 13.Torino          13  4  2  7 16-20 14
-OL,15, 14.Lecce           12  3  1  8 12-25 10
-OL,16, 15.Monza (b)       12  3  1  8 20-25 10
-OL,17, 16.Fiorentina      12  2  3  7 17-28  9
-OL,18, 17.Parma           13  2  2  9 10-25  8
-OL,19,A18.Sassuolo        12  2  2  8 16-31  8
-OL,20,A19.Venezia (b)     13  2  1 10  8-25  7
-OL,21,A20.Udinese         12  1  3  8 13-26  6
+OL,15, 14.Monza (b)       13  3  1  9 20-29 10
+OL,16, 15.Lecce           12  3  1  8 12-25 10
+OL,17, 16.Fiorentina      13  2  3  8 17-29  9
+OL,18, 17.Udinese         13  2  3  8 14-26  9
+OL,19,A18.Sassuolo        13  2  3  8 16-31  9
+OL,20,A19.Parma           13  2  2  9 10-25  8
+OL,21,A20.Venezia (b)     13  2  1 10  8-25  7
 OL,22,B- LM  C- LE  F- LKE A- spadek          
 OL,23,                       D]GHISZPANIA =>  
 OL,24,   A237      B239      C240      F241   

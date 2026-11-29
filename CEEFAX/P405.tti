@@ -1,20 +1,40 @@
 DE,CEEFAX 405
-PN,40500
-SC,0000
-PS,8008
-CT,15,T
-OL,0,       GCEEFAX 1 405 Sun 29 NovC03:09/25
+PN,40501
+SC,0001
+PS,C000
+CT,5,T
+OL,0,       GCEEFAX 1 405 Sun 29 NovC12:37/29
 OL,1,Wj#3kj#3kj#3kT]QSh44|h<h<|(|$|h4|$|l    
 OL,2,Wj $kj $kj 'kT]QS*uu?jwj7  k51k4   
 OL,3,W"###"###"###T////,,.-,-.,/,/,-.,.,-.///
+OL,4,                                   G1/2 
 OL,5,FMW E A T H E R  W A R N I N G S        
 OL,7,A ``````````````````````````````        
 OL,9,CYellow warning - RainFCentral, Tayside 
 OL,10,F& Fife, Grampian, Highlands & Eilean   
-OL,11,FSiar, North West England, Strathclyde, 
-OL,12,FSW Scotland, Lothian BordersF-FTomorrow
-OL,14,CYellow warning - RainFNorth West       
+OL,11,FSiar, Strathclyde, SW Scotland,        
+OL,12,FLothian BordersF-FTomorrow             
+OL,14,CYellow warning - RainFSouth West       
 OL,15,FEngland, WalesF-FTomorrow              
+OL,17,CYellow warning - RainFNorth West       
+OL,18,FEngland, Wales, Yorkshire & HumberF-   
+OL,19,FTomorrow                               
+OL,23,D]C        From the Met Office          
+OL,24,AUK cities BSport  CWeather  FMain Menu 
+FL,406,300,400,199,0,100
+PN,40502
+SC,0002
+PS,C000
+CT,5,T
+OL,0,       GCEEFAX 1 405 Sun 29 NovC12:37/29
+OL,1,Wj#3kj#3kj#3kT]QSh44|h<h<|(|$|h4|$|l    
+OL,2,Wj $kj $kj 'kT]QS*uu?jwj7  k51k4   
+OL,3,W"###"###"###T////,,.-,-.,/,/,-.,.,-.///
+OL,4,                                   G2/2 
+OL,5,FMW E A T H E R  W A R N I N G S        
+OL,7,A ``````````````````````````````        
+OL,9,CYellow warning - RainFSouth West       
+OL,10,FEnglandF-FTue 1                        
 OL,23,D]C        From the Met Office          
 OL,24,AUK cities BSport  CWeather  FMain Menu 
 FL,406,300,400,199,0,100

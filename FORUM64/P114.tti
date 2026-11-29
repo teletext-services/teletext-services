@@ -3,60 +3,60 @@ PN,11401
 SC,0001
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GSo 29 Nov F04:22:25
+OL,0,         GFORUM64   GSo 29 Nov F14:21:46
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,2,EThe whole internet is a floppy drive   
-OL,3,Efor you Commodore with Meatloaf!       
-OL,5,CAntwort:  Bwhodan                      
-OL,6,CComments: B365                         
-OL,7,F                                       
-OL,8,Fwie ich schon geschrieben habe, w{re   
-OL,9,Fich f}r das Carrier Board auch         
-OL,10,Fteilbest}ck (SMD) ein Fix K{ufer.      
-OL,12,CErster Beitrag:                        
-OL,14,GI hope it is ok to post in English.    
-OL,15,GI've been a user for a while now but   
-OL,16,Ghave not posted anything.              
-OL,18,GI apologize in advance if not. I could 
-OL,19,Guse a translator but I'm afraid it     
-OL,20,Gwould not do as good a job as I'd like.
-OL,22,GI was hoping people might be interested
-OL,23,Gin my little gadget. It's a 1541 multi 
+OL,2,E1541 mit Dolphindos 2.0 - Dauerl{ufer  
+OL,4,CAntwort:  BT3V6                        
+OL,5,CComments: B20                          
+OL,6,F                                       
+OL,7,F*hervorkram*                           
+OL,9,FIch habe das gleiche Problem. In meinem
+OL,10,FDolphin, identisches wie in diesem     
+OL,11,FThread, geht alless.                   
+OL,13,FIch habe aber ganz neu eine zweite, mit
+OL,14,Fgenau dem hier beschriebenen Problem.  
+OL,15,FDazu fiel mir als erstes ein: Das      
+OL,16,FDolphin-ROM enth{lt nicht DD und das   
+OL,18,CErster Beitrag:                        
+OL,20,GHabe heute eine 1541 alt mit einem     
+OL,21,GDolphindos 2.0 zur Reparatur bekommen. 
+OL,22,GIch dachte mir, es w{re kein Problem,  
+OL,23,Geinen Dauerl{ufer zu fixen. Aber das   
 OL,24,D]FForum64.de RSS feed            (1/3) 
 FL,0,0,0,0,0,100
 PN,11402
 SC,0002
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GSo 29 Nov F04:22:25
+OL,0,         GFORUM64   GSo 29 Nov F14:21:46
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,3,Gdrive emulator and wifi modem. No need 
-OL,4,Gfor a PC. It has 16MB of flash memory  
-OL,5,Gonboard. Can hold a lot of             
-OL,6,GD64/D71/D81/T64/TCRT/PRG/P00 file      
-OL,7,Gimages. It can also access disk images 
-OL,8,Gvia HTTP and load them like they were  
-OL,9,Gdirectly mounted from flash. You use   
-OL,10,Gsimple LOAD commands to connect via    
-OL,11,Ghttp, change directories and mount disk
-OL,12,Gimages. It doesn't support any fast    
-OL,13,Gloaders yet but I'm working on that.   
-OL,14,GAll operations at the moment are read  
-OL,15,Gonly as well.                          
-OL,17,GI also integrated a WebDAV server so   
-OL,18,Gyou can connect to it from your        
-OL,19,Gcomputer over Wifi and mount it like   
-OL,20,Gany network drive to add/edit/delete   
-OL,21,Gfiles in the flash memory.             
-OL,23,GIt can be configured to emulate any/all
+OL,3,Ghier ist komisch, denn das Problem     
+OL,4,Gexitiert nur im DD 2.0 Modus. Das ROM  
+OL,5,Genth{lt beide Betriebssysteme, also    
+OL,6,G1541 und DD 2.0 umschaltbar.           
+OL,8,G- im 1541 Modus alle Funktionen normal 
+OL,9,G! - im DD 2.0 Modus Dauerl{ufer - CPU  
+OL,10,Gund 6522 von der abgezogenen DD-Platine
+OL,11,Gdirekt auf das 1541 Board: Funktion    
+OL,12,Gnormal - DD-Platine in einer anderen   
+OL,13,Gfunktionierenden 1541 getestet:        
+OL,14,Ggleiches Problem, im DD 2.0 Modus      
+OL,15,GDauerl{ufer - die drei LS IC's         
+OL,16,G(74LS32N, 74LS04, 74LS08) auf dem      
+OL,17,GDD-Board gegen neue getauscht: immer   
+OL,18,Gnoch Dauerl{ufer - alles nachgel|tet - 
+OL,19,GFehlerkanal auslesen geht nicht, es    
+OL,20,Gwerden keine Befehle angenommen        
+OL,22,GViel bleibt da nicht mehr viel. Die    
+OL,23,GPlatine allerdings macht bei genauerem 
 OL,24,D]FForum64.de RSS feed            (2/3) 
 FL,0,0,0,0,0,100
 PN,11403
 SC,0003
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GSo 29 Nov F04:22:25
+OL,0,         GFORUM64   GSo 29 Nov F14:21:46
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,3,GDevice IDs from 4-30 with a different  
+OL,3,GHinsehen einen ramponierten Eindruck,  
 OL,24,D]FForum64.de RSS feed            (3/3) 
 FL,0,0,0,0,0,100

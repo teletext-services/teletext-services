@@ -3,28 +3,25 @@ PN,21501
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G215CORF SPORT+G29.11.26 06:46:22
+OL,0,       G215CORF SPORT+G29.11.26 16:46:20
 OL,1,A]G                             Fu~ball 
 OL,2,A]GSPORT  ]A     Deutschland, 11.Runde \
 OL,3,Q#########G                        1/3  
 OL,4,CSonntag, 15.30h                        
-OL,5,FFreiburg      - Leipzig      F-:- (-:-)
-OL,6,C17.30h                                 
-OL,7,FHoffenheim    - Augsburg     F-:- (-:-)
-OL,8,C19.30h                                 
-OL,9,FDortmund      - Leverkusen   F-:- (-:-)
-OL,11,CSamstag                                
-OL,12,FHamburg       - Bayern       F0:0      
-OL,13, Rot: Kimmich 44./B;                    
-OL,14, Laimer ab 52. und bis 87. (B)          
-OL,15,FK|ln          - Elversberg   F5:0 (3:0)
-OL,16, B}lter 8.,39.,63., El Mala 16.,68.;    
-OL,17, mit Kristof (E)                        
-OL,18,FPaderborn     - Schalke      F8:1 (3:0)
-OL,19, Ter Horst 21., Marino 39.,45.+4,57.,   
-OL,20, Tigges 55., Zeitler 73., Vidovic 85./E,
-OL,21, G|tze 95.; Aouchiche 59.; mit Ljubicic 
-OL,22, (S), Adamu (S) bis 69.                 
+OL,5,FFreiburg      - Leipzig      A2:1F(2:0)
+OL,6, Matanovic 11., M.Eggestein 43./E;      
+OL,7, Nkunku 53./E                           
+OL,8,C17.30h                                 
+OL,9,FHoffenheim    - Augsburg     F-:- (-:-)
+OL,10,C19.30h                                 
+OL,11,FDortmund      - Leverkusen   F-:- (-:-)
+OL,13,CSamstag                                
+OL,14,FHamburg       - Bayern       F0:0      
+OL,15, Rot: Kimmich 44./B;                    
+OL,16, Laimer ab 52. und bis 87. (B)          
+OL,17,FK|ln          - Elversberg   F5:0 (3:0)
+OL,18, B}lter 8.,39.,63., El Mala 16.,68.;    
+OL,19, mit Kristof (E)                        
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
@@ -32,23 +29,28 @@ PN,21502
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G215CORF SPORT+G29.11.26 06:46:23
+OL,0,       G215CORF SPORT+G29.11.26 16:46:20
 OL,1,A]G                             Fu~ball 
 OL,2,A]GSPORT  ]A     Deutschland, 11.Runde \
 OL,3,Q#########G                        2/3  
 OL,4,CSamstag (Forts.)                       
-OL,5,FMainz         - Union Berlin F2:1 (0:1)
-OL,6, Tietz 85., Caci 92.; Haberer 37.;      
-OL,7, mit Posch (M); mit Querfeld (U),       
-OL,8, Trimmel (U) ab 76.                     
-OL,9,FStuttgart     - Frankfurt    F2:2 (1:1)
-OL,10, Pr|mel 42., Jaquez 53.; Knauff 45.+2,  
-OL,11, Ebnoutalib 62.                         
-OL,13,CFreitag                                
-OL,14,FBremen        - M'gladbach   F3:3 (1:1)
-OL,15, Dinkci 38.,85., F}llkrug 92.;          
-OL,16, Diks 27./E, Honorat 46.,78.            
-OL,17, mit Friedl (B)                         
+OL,5,FPaderborn     - Schalke      F8:1 (3:0)
+OL,6, Ter Horst 21., Marino 39.,45.+4,57.,   
+OL,7, Tigges 55., Zeitler 73., Vidovic 85./E,
+OL,8, G|tze 95.; Aouchiche 59.; mit Ljubicic 
+OL,9, (S), Adamu (S) bis 69.                 
+OL,10,FMainz         - Union Berlin F2:1 (0:1)
+OL,11, Tietz 85., Caci 92.; Haberer 37.;      
+OL,12, mit Posch (M); mit Querfeld (U),       
+OL,13, Trimmel (U) ab 76.                     
+OL,14,FStuttgart     - Frankfurt    F2:2 (1:1)
+OL,15, Pr|mel 42., Jaquez 53.; Knauff 45.+2,  
+OL,16, Ebnoutalib 62.                         
+OL,18,CFreitag                                
+OL,19,FBremen        - M'gladbach   F3:3 (1:1)
+OL,20, Dinkci 38.,85., F}llkrug 92.;          
+OL,21, Diks 27./E, Honorat 46.,78.            
+OL,22, mit Friedl (B)                         
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
@@ -56,14 +58,14 @@ PN,21503
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G215CORF SPORT+G29.11.26 06:46:23
+OL,0,       G215CORF SPORT+G29.11.26 16:46:20
 OL,1,A]G                             Fu~ball 
-OL,2,A]GSPORT  ]A     ADeutschland, Tabelle \
+OL,2,A]GSPORT  ]ELIVE!ADeutschland, Tabelle \
 OL,3,Q#########G                        3/3  
-OL,4,G 1 Bor.Dortmund    10  7  3  0 17:7  24
-OL,5,G 2 Bayern M}nchen  11  6  5  0 30:10 23
-OL,6,G 3 SC Freiburg     10  7  1  2 21:10 22
-OL,7,G 4 RB Leipzig      10  7  0  3 32:14 21
+OL,4,G 1 SC Freiburg     11  8  1  2 23:11 25
+OL,5,G 2 Bor.Dortmund    10  7  3  0 17:7  24
+OL,6,G 3 Bayern M}nchen  11  6  5  0 30:10 23
+OL,7,G 4 RB Leipzig      11  7  0  4 33:16 21
 OL,8,F 5 Bay.Leverkusen  10  6  1  3 24:17 19
 OL,9,F 6 Werder Bremen   11  5  4  2 24:18 19
 OL,10,G 7 Eintr.Frankfurt 11  4  4  3 18:22 16

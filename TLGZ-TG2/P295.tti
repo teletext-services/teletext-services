@@ -4,28 +4,28 @@ SC,0001
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP2     295Cnie 29 lis  11:27:13
+OL,0,      BTVP2     295Cnie 29 lis  21:27:35
 OL,1, ]DPREMIER LEAGUE  ]G12. kolejka     LA 
 OL,2,FNottingham     - Chelsea           3:2 
 OL,3, Leeds          - Coventry          3:0 
 OL,4, Manchester Utd.- Brentford         0:4 
 OL,5, Ipswich        - Aston Villa       2:2 
-OL,6,FEverton        - Liverpool  29.11 13.00
-OL,7,FBrighton       - Newcastle        15.05
-OL,8,FCrystal Palace - Hull             15.05
-OL,9,FFulham         - Bournemouth      15.05
-OL,10,FSunderland     - Tottenham        15.05
-OL,11,FArsenal        - Manchester City  17.30
+OL,6,FEverton        - Liverpool         1:1 
+OL,7,FBrighton       - Newcastle         0:1 
+OL,8,FCrystal Palace - Hull              2:3 
+OL,9,FFulham         - Bournemouth       1:2 
+OL,10,FSunderland     - Tottenham         0:2 
+OL,11,FArsenal        - Manchester City   2:2 
 OL,12,W,,,,,,,,,,,,,,,,^T,,,,,,,,,,,,,,,,,,,,,
-OL,13,              F1 1 2 XD? ? ? ? ? ? Fpkt.
+OL,13,              F1 1 2 X X 2 2 2 2 X  pkt.
 OL,14,W,,,,,,,,,,,,,,,,^T,,,,,,,,,,,,,,,,,,,,,
 OL,15, FRAK                               F58 
-OL,16, Agencik      D2F1D1FXG2 X 1 X 2 X  F55 
-OL,17, EkrudyDref   D2F1 2 XG2 1 X 2 2 1  F55 
-OL,18, RESOVIAK     D2F1D1 2G2 1 1 2 2 1  F54 
-OL,19, Lapi63       D2F1D1FXGX 1 1 X X 1  F53 
-OL,20, Strzelba     D2F1D1 2G2 2 1 1 2 2  F53 
-OL,21, Hegemon01    D2F1 2D2G1 1 2 2 2 1  F52 
+OL,16, Agencik      D2F1D1FXD2 X 1 XF2 X   59 
+OL,17, EkrudyDref   D2F1 2 XD2 1 XF2 2D1  F60 
+OL,18, RESOVIAK     D2F1D1 2 2 1 1F2 2D1  F57 
+OL,19, Lapi63       D2F1D1FX XD1 1 X X 1  F56 
+OL,20, Strzelba     D2F1D1 2 2F2D1 1F2D2  F56 
+OL,21, Hegemon01    D2F1 2D2 1 1F2 2 2D1  F57 
 OL,22, FrancoLoco                         F51 
 OL,23,W,,,,,,,,,,,,,,,,^T,,,,,,,,,,,,,,,,,,,,,
 OL,24,   A294      B296      C297      F298   
@@ -35,16 +35,16 @@ SC,0002
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP2     295Cnie 29 lis  11:27:13
+OL,0,      BTVP2     295Cnie 29 lis  21:27:35
 OL,1, ]DPREMIER LEAGUE  ]G12. kolejka     LA 
 OL,2,W,,,,,,,,,,,,,,,,^T,,,,,,,,,,,,,,,,,,,,,
-OL,3,              F1 1 2 XD? ? ? ? ? ? Fpkt.
+OL,3,              F1 1 2 X X 2 2 2 2 X  pkt.
 OL,4,W,,,,,,,,,,,,,,,,^T,,,,,,,,,,,,,,,,,,,,,
-OL,5, Evertonian   D2F1D1 2GX 1 1 1 2 X  F49 
-OL,6, Go|^1z92     D2F1D1 2G2 1 1 2 2 1  F49 
-OL,7, EFIALTES     D2 X 1 2G2 1 1 X 2 2  F47 
-OL,8, Spawacz      DXF1D1FXG2 1 1 2 X X  F43 
-OL,9, Robson       DXF1 2D2G1 1 2 X X 2  F41 
+OL,5, Evertonian   D2F1D1 2FXD1 1 1F2 X   53 
+OL,6, Go|^1z92     D2F1D1 2 2 1 1F2 2D1  F52 
+OL,7, EFIALTES     D2 X 1 2 2 1 1 XF2D2  F48 
+OL,8, Spawacz      DXF1D1FXD2 1 1F2DXFX   47 
+OL,9, Robson       DXF1 2D2 1 1F2DX X 2  F44 
 OL,10, Filippo828                         F22 
 OL,11, Pjablo                             F20 
 OL,12, JAGArysKLIM                         F5 
@@ -57,7 +57,7 @@ SC,0003
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP2     295Cnie 29 lis  11:27:13
+OL,0,      BTVP2     295Cnie 29 lis  21:27:35
 OL,1, ]DPREMIER LEAGUE  ]G13. kolejka     LA 
 OL,2,FCoventry       - Ipswich    01.12 21.00
 OL,3, Chelsea        - Crystal Palace   20.30
@@ -85,7 +85,7 @@ SC,0004
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP2     295Cnie 29 lis  11:27:13
+OL,0,      BTVP2     295Cnie 29 lis  21:27:36
 OL,1, ]DPREMIER LEAGUE  ]G14. kolejka     LA 
 OL,2, Chelsea        - Liverpool  05.12 13.30
 OL,3, Aston Villa    - Crystal Palace   16.00
@@ -102,6 +102,7 @@ OL,13,              D? ? ? ? ? ? ? ? ? ? Fpkt.
 OL,14,W,,,,,,,,,,,,,,,,^T,,,,,,,,,,,,,,,,,,,,,
 OL,15, Go|^1z92      2 1 1 1 1 2 2 1 1 2      
 OL,16, Strzelba      2 1 1 1 1 1 2 1 1 2      
+OL,17, Hegemon01     1 1 1 1 2 2 2 1 2 2      
 OL,23,W,,,,,,,,,,,,,,,,^T,,,,,,,,,,,,,,,,,,,,,
 OL,24,   A294      B296      C297      F298   
 FL,294,296,297,298,0,100
@@ -110,7 +111,7 @@ SC,0005
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP2     295Cnie 29 lis  11:27:13
+OL,0,      BTVP2     295Cnie 29 lis  21:27:36
 OL,1, ]DPREMIER LEAGUE  ]G15. kolejka     LA 
 OL,2, Fulham         - Brentford  12.12 16.00
 OL,3, Ipswich        - Newcastle        16.00
@@ -135,7 +136,7 @@ SC,0006
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP2     295Cnie 29 lis  11:27:13
+OL,0,      BTVP2     295Cnie 29 lis  21:27:36
 OL,1, ]DPREMIER LEAGUE  ]G16. kolejka     LA 
 OL,2, Brentford      - Newcastle  19.12 13.30
 OL,3, Bournemouth    - Coventry         16.00
@@ -159,7 +160,7 @@ SC,0007
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP2     295Cnie 29 lis  11:27:13
+OL,0,      BTVP2     295Cnie 29 lis  21:27:36
 OL,1, ]DPREMIER LEAGUE  ]G17. kolejka     LA 
 OL,2, Aston Villa    - Leeds      26.12 13.30
 OL,3, Everton        - Sunderland       16.00
@@ -183,7 +184,7 @@ SC,0008
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP2     295Cnie 29 lis  11:27:13
+OL,0,      BTVP2     295Cnie 29 lis  21:27:36
 OL,1, ]DPREMIER LEAGUE  ]G18. kolejka     LA 
 OL,2,FHull           - Leeds      29.12 20.30
 OL,3,FTottenham      - Brighton         20.30
@@ -207,7 +208,7 @@ SC,0009
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP2     295Cnie 29 lis  11:27:13
+OL,0,      BTVP2     295Cnie 29 lis  21:27:36
 OL,1, ]DCHAMPIONSHIP  ]  G18. kolejka    LA2 
 OL,2,FSouthampton    - Middlesbrough     2:0 
 OL,3, Blackburn      - Charlton          1:0 
@@ -220,17 +221,17 @@ OL,9, QPR            - Sheffield Utd     1:1
 OL,10, West Brom      - Bristol City      1:0 
 OL,11, West Ham       - Stoke             1:0 
 OL,12, Wrexham        - Portsmouth        1:0 
-OL,13,FSwansea        - Cardiff    29.11 13.00
-OL,14,           F1 1 X X 2 X 2 X 1 1 1D?Fpkt.
-OL,15, RESOVIAK  F1 1D2 2 1 2 1 1F1 1 1G1F101 
+OL,13,FSwansea        - Cardiff           3:0 
+OL,14,           F1 1 X X 2 X 2 X 1 1 1 1 pkt.
+OL,15, RESOVIAK  F1 1D2 2 1 2 1 1F1 1 1 1 102 
 OL,16, FRAK                               F89 
-OL,17, Strzelba  F1 1D1 1 1 1 1 1F1 1 1G1 F90 
-OL,18, Agencik   F1 1D2 2 1FXD1 1F1 1 1G1 F90 
-OL,19, EkrudyDrefF1 1D2 2 1FXD1 1F1 1 1G2 F90 
-OL,20, EFIALTES  F1 1D2 2 1 2 1FX 1 1DXGX F86 
-OL,21, EvertonianF1 1D2FXD1 1 X 2F1 1 1GX F87 
-OL,22, Hegemon01 D2 2 2 2 1 2F2D2F1D2 2G1 F82 
-OL,23, Robson    DX X 2 1 1 2F2 X 1D2 XG1 F81 
+OL,17, Strzelba  F1 1D1 1 1 1 1 1F1 1 1 1  91 
+OL,18, Agencik   F1 1D2 2 1FXD1 1F1 1 1 1  91 
+OL,19, EkrudyDrefF1 1D2 2 1FXD1 1F1 1 1D2 F90 
+OL,20, EFIALTES  F1 1D2 2 1 2 1FX 1 1DX X F86 
+OL,21, EvertonianF1 1D2FXD1 1 X 2F1 1 1DX F87 
+OL,22, Hegemon01 D2 2 2 2 1 2F2D2F1D2 2F1  83 
+OL,23, Robson    DX X 2 1 1 2F2 X 1D2 XF1  82 
 OL,24,   A295      B297      C298      F299   
 FL,295,297,298,299,0,100
 PN,29510
@@ -238,7 +239,7 @@ SC,0010
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP2     295Cnie 29 lis  11:27:13
+OL,0,      BTVP2     295Cnie 29 lis  21:27:36
 OL,1, ]DCHAMPIONSHIP  ]  G19. kolejka    LA2 
 OL,2,FSheffield Utd  - West Ham   04.12 21.00
 OL,3, Bolton         - Blackburn  05.12 13.30
@@ -253,15 +254,15 @@ OL,11, Stoke          - QPR              16.00
 OL,12, Wolves         - Southampton      16.00
 OL,13,FBurnley        - Preston    06.12 13.00
 OL,14,           D? ? ? ? ? ? ? ? ? ? ? ?Fpkt.
-OL,15, RESOVIAK                               
-OL,16, FRAK                                   
-OL,17, Strzelba   1 1 1 1 1 1 1 1 1 1 1 1     
-OL,18, Agencik                                
-OL,19, EkrudyDref                             
-OL,20, Evertonian                             
-OL,21, EFIALTES                               
-OL,22, Robson                                 
-OL,23, Hegemon01  1 2 2 1 1 1 2 1 2 1 2 2     
+OL,15, RESOVIAK                          F102 
+OL,16, FRAK                               F89 
+OL,17, Agencik                            F91 
+OL,18, Strzelba   1 1 1 1 1 1 1 1 1 1 1 1 F91 
+OL,19, EkrudyDref                         F90 
+OL,20, Evertonian                         F87 
+OL,21, EFIALTES                           F86 
+OL,22, Hegemon01  1 2 2 1 1 1 2 1 2 1 2 2 F83 
+OL,23, Robson                             F82 
 OL,24,   A295      B297      C298      F299   
 FL,295,297,298,299,0,100
 PN,29511
@@ -269,7 +270,7 @@ SC,0011
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP2     295Cnie 29 lis  11:27:13
+OL,0,      BTVP2     295Cnie 29 lis  21:27:36
 OL,1, ]DCHAMPIONSHIP  ]  G20. kolejka    LA2 
 OL,2, Blackburn      - Norwich    08.12 20.45
 OL,3, Millwall       - Sheffield Utd    20.45
@@ -300,7 +301,7 @@ SC,0012
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP2     295Cnie 29 lis  11:27:14
+OL,0,      BTVP2     295Cnie 29 lis  21:27:36
 OL,1, ]DCHAMPIONSHIP  ]  G21. kolejka    LA2 
 OL,2,FBolton         - Wrexham    11.12 21.00
 OL,3, Preston        - Middlesbrough    13.30
@@ -331,7 +332,7 @@ SC,0013
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP2     295Cnie 29 lis  11:27:14
+OL,0,      BTVP2     295Cnie 29 lis  21:27:36
 OL,1, ]DCHAMPIONSHIP  ]  G22. kolejka    LA2 
 OL,2,FWest Brom      - Sheffield Utd 18 21.00
 OL,3, Birmingham     - West Ham   19.12 13.30
@@ -362,7 +363,7 @@ SC,0014
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP2     295Cnie 29 lis  11:27:14
+OL,0,      BTVP2     295Cnie 29 lis  21:27:36
 OL,1, ]DCHAMPIONSHIP  ]  G23. kolejka    LA2 
 OL,2, Bolton         - Burnley    26.12 13.30
 OL,3, Sheffield Utd  - Middlesbrough    13.30
@@ -393,7 +394,7 @@ SC,0015
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP2     295Cnie 29 lis  11:27:14
+OL,0,      BTVP2     295Cnie 29 lis  21:27:37
 OL,1, ]DCHAMPIONSHIP  ]  G24. kolejka    LA2 
 OL,2, Wrexham        - Blackburn  29.12 19.00
 OL,3, Bristol City   - Stoke            20.45

@@ -1,13 +1,46 @@
 DE,WDR-TEXT 670
-PN,67000
-SC,0000
-PS,8208
+PN,67001
+SC,0001
+PS,C200
 CT,15,T
-OL,0,     G670 WDR Text GSo 29.11.26 11:49:48
+OL,0,     G670 WDR Text GSo 29.11.26 21:49:34
 OL,1,]D]        G]               @]    CSPORT
 OL,2,]D]GWDR     ]DSpezial-Ticker ]          
 OL,3,]T5D     Fu~ball Live-Ticker       
-OL,5,CBraunschweig : Wolfsburg           -:- 
+OL,5,CBraunschweig : Wolfsburg      1:1 (0:0)
+OL,7,CTore:                                  
+OL,8, 0:1 Glatzel (80.) 1:1 Heu~er (90.)     
+OL,10,CStrafen:                               
+OL,11,S|GKornetka (25.) S|GDamar (30.)        
+OL,12,S|GVinicius Souza (33.) S|GGlatzel (63.)
+OL,13,S|GM hle (86.) S|GMijatovi  (90.)       
+OL,15,CZuschauer: G22.220                     
+OL,17,CSR: GSven Jablonski                    
+OL,22,CBraunschweig : Wolfsburg      1:1 (0:0)
 OL,23,]D600 < ]bersicht              weiter >>
-OL,24,A]G- 669B]G+ 671  \                     
+OL,24,A]G- 669B]G+ 671  \               G(1/2)
+FL,669,671,0,0,0,100
+PN,67002
+SC,0002
+PS,C200
+CT,15,T
+OL,0,     G670 WDR Text GSo 29.11.26 21:49:34
+OL,1,]D]        G]               @]    CSPORT
+OL,2,]D]GWDR     ]DSpezial-Ticker ]          
+OL,3,]T5D     Fu~ball Live-Ticker       
+OL,6,CAustellungen:                          
+OL,8,CBraunschweig                           
+OL,9, Hoffmann Wagner Ehlers Ayd n           
+OL,10, Di Michele Sanchez Flick               
+OL,11, Opoku (78. Awali)                      
+OL,12, Katterbach (86. Mijatovi ) Heu~er      
+OL,13, Sturm Entrup (58. Urbich)              
+OL,14,CWolfsburg                              
+OL,15, Wellenreuther M hle Arnold Wahl        
+OL,16, Kumbedi Gerhardt (78. Rexhbecaj)       
+OL,17, Vinicius Souza Damar (62. Hornby)      
+OL,18, Reese (79. Besio) Glatzel              
+OL,19, Bernhardsson (86. Fischer)             
+OL,23,]D600 < ]bersicht              weiter >>
+OL,24,A]G- 669B]G+ 671  \               G(2/2)
 FL,669,671,0,0,0,100

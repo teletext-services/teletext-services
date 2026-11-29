@@ -3,10 +3,20 @@ PN,70900
 SC,0000
 PS,8308
 CT,15,T
-OL,0,       G709  RSI LA 1  29.11.26 07:01:39
+OL,0,       G709  RSI LA 1  29.11.26 17:01:46
 OL,1,A]GRSI   ]@LA1       LUNEDI 30 novembre 
 OL,2,G                                       
-OL,3, F01:30  FSiamo fuoriCSTCR              
-OL,4, G02:25  GRepliche informazione         
+OL,3, F00:00  FDetective Maria      CSTCI/II 
+OL,4,         FKallio                        
+OL,5,         FIl dolore si manifesta        
+OL,6, G00:45  GDetective Maria      CSTCI/II 
+OL,7,         GKallio                        
+OL,8,         GProiettile accidentale        
+OL,9, F01:30  FSiamo fuoriCST                
+OL,10, G02:25  GTG Notte                      
+OL,11, F02:45  FMeteoCST                      
+OL,12, G02:50  GPrima OraCST                  
+OL,13, F03:45  FIl QuotidianoCST              
+OL,14, G04:15  GTelegiornaleCST               
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
