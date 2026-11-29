@@ -3,40 +3,10 @@ PN,40101
 SC,0001
 PS,C000
 CT,5,T
-OL,0,       GCEEFAX 1 401 Sat 28 NovC12:30/25
-OL,1,T]G       Weather for Saturday          
-OL,2,            ZV`4`~|}             G1/3 
-OL,3,           ZRV?0~G7V%                  
-OL,4,           ZVj*^V}||t                
-OL,5,FShowers   ZV^({V?                
-OL,6,            ZV!'~G6V!                
-OL,7,            ^ZV~oVw1                 
-OL,8,           ^ZRVy?Vsp                 
-OL,9,            ZVj)"G6V}                
-OL,10,        ZVp|t Vx^gV0               
-OL,11,       ZVnG9VtV+"VG9V               
-OL,12,       ZV+V`4 +^V|0             
-OL,13,        ZV+%*o!V"   *^Vu             
-OL,14,              ZV`  V*G12V}            
-OL,15,             ^ZVk||V            
-OL,16,              ZV'oG10V^V}zt         
-OL,17,              ZRVj^V_G7V         
-OL,18,             ZVx|G13V^VV_'         
-OL,19,             ^ZV! +V'i_G11Vqp0        
-OL,20,             ^ZV  tVV/!        
-OL,21,             ZVhG11V/s/V/?           
-OL,22,            ZV8?' "'    "               
-OL,23,D]G      Data from the Met Office       
-OL,24,ARegionWeath BSport  CTravel FMain Menu 
-FL,402,300,430,100,0,100
-PN,40102
-SC,0002
-PS,C000
-CT,5,T
-OL,0,       GCEEFAX 1 401 Sat 28 NovC12:30/25
+OL,0,       GCEEFAX 1 401 Sun 29 NovC01:34/37
 OL,1,T]G        Weather for Sunday           
-OL,2,            ZV`4`~|}             G2/3 
-OL,3,           ZRV?0~G8V%                  
+OL,2,            ZV`4`~|}             G1/3 
+OL,3,           ZRV?0~G9V%                  
 OL,4,           ZVj*^S}||t                
 OL,5,FShowers   ZV^({S?  CSunny        
 OL,6,            ZV!'~G8S!                
@@ -44,18 +14,48 @@ OL,7,            ^ZV~oSw1
 OL,8,           ^ZRVy?Ssp                 
 OL,9,            ZSj)"G8S}                
 OL,10,        ZSp|t Sx^gS0               
-OL,11,       ZSnG9StS+"SG9S               
+OL,11,       ZSnG8StS+"SG9S               
 OL,12,       ZS+S`4 +^S|0             
 OL,13,        ZS+%*o!S"   *^Su             
 OL,14,              ZS`  S*G10S}            
 OL,15,             ^ZSk||S            
 OL,16,              ZS'oG9S^S}zt         
 OL,17,              ZRSj^S_G9S         
-OL,18,             ZSx|G11S^SS_'BMist    
-OL,19,             ^ZS! +S'i_G10Rqp0        
-OL,20,             ^ZS  tSR/!        
-OL,21,             ZShG10S/s/R/?           
+OL,18,             ZSx|G11S^SS_'         
+OL,19,             ^ZS! +S'i_G11Sqp0        
+OL,20,             ^ZS  tSS/!        
+OL,21,             ZShG11S/s/S/?           
 OL,22,            ZS8?' "'    "               
+OL,23,D]G      Data from the Met Office       
+OL,24,ARegionWeath BSport  CTravel FMain Menu 
+FL,402,300,430,100,0,100
+PN,40102
+SC,0002
+PS,C000
+CT,5,T
+OL,0,       GCEEFAX 1 401 Sun 29 NovC01:34/37
+OL,1,T]G        Weather for Monday           
+OL,2,            ZV`4`~|}             G2/3 
+OL,3,           ZRV?0~G14V%                  
+OL,4,           ZVj*^R}||t                
+OL,5,FShowers   ZV^({R?  BCloudy       
+OL,6,            ZV!'~G13R!                
+OL,7,            ^ZV~oVw1                 
+OL,8,           ^ZRVy?Vsp                 
+OL,9,            ZVj)"G13R}                
+OL,10,        ZVp|t Vx^gR0               
+OL,11,       ZVnG13VtV+"VG11R               
+OL,12,       ZV+V`4 +^V|0             
+OL,13,        ZV+%*o!V"   *^Vu             
+OL,14,              ZV`  V*G13V}            
+OL,15,             ^ZVk||V            
+OL,16,              ZV'oG12V^S}zt         
+OL,17,              ZRVj^V_G12S         
+OL,18,             ZVx|G13R^VS_'CSunny   
+OL,19,             ^ZV! +R'i_G13Rqp0        
+OL,20,             ^ZV  tRR/!        
+OL,21,             ZVhG13V/s/R/?           
+OL,22,            ZV8?' "'    "               
 OL,23,D]G      Data from the Met Office       
 OL,24,ARegionWeath BSport  CTravel FMain Menu 
 FL,402,300,430,100,0,100
@@ -63,28 +63,28 @@ PN,40103
 SC,0003
 PS,C000
 CT,5,T
-OL,0,       GCEEFAX 1 401 Sat 28 NovC12:30/25
-OL,1,T]G        Weather for Monday           
+OL,0,       GCEEFAX 1 401 Sun 29 NovC01:34/37
+OL,1,T]G       Weather for Tuesday           
 OL,2,            ZV`4`~|}             G3/3 
-OL,3,           ZRV?0~G13V%                  
+OL,3,           ZRV?0~G14V%                  
 OL,4,           ZVj*^V}||t                
 OL,5,FShowers   ZV^({V?                
-OL,6,            ZV!'~G13V!                
+OL,6,            ZV!'~G14V!                
 OL,7,            ^ZV~oVw1                 
 OL,8,           ^ZRVy?Vsp                 
-OL,9,            ZVj)"G13V}                
+OL,9,            ZVj)"G14V}                
 OL,10,        ZVp|t Vx^gV0               
-OL,11,       ZVnG13VtV+"VG12V               
+OL,11,       ZVnG15VtV+"VG15V               
 OL,12,       ZV+V`4 +^V|0             
 OL,13,        ZV+%*o!V"   *^Vu             
-OL,14,              ZV`  V*G13V}            
+OL,14,              ZV`  V*G16V}            
 OL,15,             ^ZVk||V            
-OL,16,              ZV'oG12V^S}zt         
-OL,17,BCloudy       ZRVj^V_G12S         
-OL,18,             ZVx|G12R^VS_'CSunny   
-OL,19,             ^ZV! +R'i_G13Rqp0        
-OL,20,             ^ZV  tRR/!        
-OL,21,             ZVhG13V/s/R/?           
+OL,16,              ZV'oG14V^V}zt         
+OL,17,              ZRVj^V_G12V         
+OL,18,             ZVx|G14V^VV_'         
+OL,19,             ^ZV! +V'i_G13Vqp0        
+OL,20,             ^ZV  tVV/!        
+OL,21,             ZVhG13V/s/V/?           
 OL,22,            ZV8?' "'    "               
 OL,23,D]G      Data from the Met Office       
 OL,24,ARegionWeath BSport  CTravel FMain Menu 

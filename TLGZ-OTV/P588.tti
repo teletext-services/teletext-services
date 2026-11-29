@@ -4,24 +4,24 @@ SC,0001
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP3     588Csob 28 lis  18:01:53
+OL,0,      BTVP3     588Cnie 29 lis  10:32:09
 OL,1,A]  GInformacje Urz`du Wojew_dzkiego    
 OL,2,A]G]   @Informacja o stanie w_d      Q
 OL,3,Q##!      Cwojew_dztwo opolskie     Q"##
-OL,4,E28.11.2026 17:00    GStany:            
+OL,4,E29.11.2026 10:00    GStany:            
 OL,5, Miejscowo|^     wody ostrzeg. alarm.zm.
 OL,7, Rzeka:FBia}a                           
 OL,8,FDobra            B81   F140    200    =
 OL,10, Rzeka:FK}odnica                        
-OL,11,FLenartowice     B136   F210    260    =
+OL,11,FLenartowice     B135   F210    260    =
 OL,13, Rzeka:FMa}a Panew                      
-OL,14,FTurawa          B123   F210    250    =
+OL,14,FTurawa          B122   F210    250    =
 OL,16, Rzeka:FOdra                            
-OL,17,FKo~le           B280   F400    500    =
-OL,18, Krapkowice      B211   G340    450    =
-OL,19,FOpole GroszowiceB401   F500    600    =
-OL,20, Uj|cie Nysy K}odB274   G400    530    =
-OL,21,FBrzeg           B145   F460    530    =
+OL,17,FKo~le           B279   F400    500    =
+OL,18, Krapkowice      B204   G340    450    +
+OL,19,FOpole GroszowiceB400   F500    600    =
+OL,20, Uj|cie Nysy K}odB275   G400    530    =
+OL,21,FBrzeg           B143   F460    530    =
 OL,23,                        ~r_d}o: IMGW-PIB
 FL,587,589,100,100,0,100
 PN,58802
@@ -29,22 +29,22 @@ SC,0002
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP3     588Csob 28 lis  18:01:53
+OL,0,      BTVP3     588Cnie 29 lis  10:32:09
 OL,1,A]  GInformacje Urz`du Wojew_dzkiego    
 OL,2,A]G]   @Informacja o stanie w_d      Q
 OL,3,Q##!      Cwojew_dztwo opolskie     Q"##
-OL,4,E28.11.2026 17:00    GStany:            
+OL,4,E29.11.2026 10:00    GStany:            
 OL,5, Miejscowo|^     wody ostrzeg. alarm.zm.
 OL,7, Rzeka:FOpawa                           
-OL,8,FBranice          B83   F180    240    =
+OL,8,FBranice          B81   F180    240    =
 OL,10, Rzeka:FOsob}oga                        
-OL,11,FRac}awice \l@skiB186   F300    350    +
+OL,11,FRac}awice \l@skiB186   F300    350    =
 OL,13, Rzeka:FProsna                          
-OL,14,FGorz_w \l@ski   B135   F160    210    =
+OL,14,FGorz_w \l@ski   B134   F160    210    =
 OL,16, Rzeka:FPrudnik                         
-OL,17,FPrudnik         B110   F180    230    =
+OL,17,FPrudnik         B113   F180    230    +
 OL,19, Rzeka:FStobrawa                        
-OL,20,FKar}owice       B173   F250    300    =
+OL,20,FKar}owice       B172   F250    300    =
 OL,23,                        ~r_d}o: IMGW-PIB
 FL,587,589,100,100,0,100
 PN,58803
@@ -52,18 +52,18 @@ SC,0003
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP3     588Csob 28 lis  18:01:53
+OL,0,      BTVP3     588Cnie 29 lis  10:32:10
 OL,1,A]  GInformacje Urz`du Wojew_dzkiego    
 OL,2,A]G]   @Informacja o stanie w_d      Q
 OL,3,Q##!      Cwojew_dztwo opolskie     Q"##
-OL,4,E28.11.2026 17:00    GStany:            
+OL,4,E29.11.2026 10:00    GStany:            
 OL,5, Miejscowo|^     wody ostrzeg. alarm.zm.
 OL,7, Rzeka:FStradunia                       
-OL,8,FKamionka        B119   F180    240     
+OL,8,FKamionka        B120   F180    240    =
 OL,10, Rzeka:F\cinawa Niemodli$ska            
-OL,11,FNiemodlin       B245   F320    350    =
+OL,11,FNiemodlin       B244   F320    350    -
 OL,13, Rzeka:FWidawa                          
-OL,14,FNamys}_w        B137   F210    250    =
+OL,14,FNamys}_w        B136   F210    250    =
 OL,16, Rzeka:FZ}oty Potok                     
 OL,17,FJarno}t_wek      B66   F120    170    =
 OL,23,                        ~r_d}o: IMGW-PIB

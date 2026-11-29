@@ -3,8 +3,8 @@ PN,47701
 SC,0001
 PS,C100
 CT,15,T
-OL,0,       G477 YLE TEKSTI-TV 28.03.15:03:13
-OL,1,D]G         VOITTAJAVETO 1         1/17 
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:06
+OL,1,D]G         VOITTAJAVETO 1         1/32 
 OL,2,K                                       
 OL,3,BM       Salibandyn MM-kisat 2026       
 OL,5,K                                       
@@ -32,39 +32,10 @@ PN,47702
 SC,0002
 PS,C100
 CT,15,T
-OL,0,       G477 YLE TEKSTI-TV 28.03.15:03:13
-OL,1,D]G         VOITTAJAVETO 2         2/17 
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:06
+OL,1,D]G         VOITTAJAVETO 2         2/32 
 OL,2,K                                       
-OL,3,BMAmpumahiihto, sekaviesti, Kontiolahti 
-OL,5,K                                       
-OL,6,K                                       
-OL,7,G 1 Ranska                              
-OL,8,G 2 Norja                               
-OL,9,G 3 Saksa                               
-OL,10,G 4 Ruotsi                              
-OL,11,G 5 Italia                              
-OL,12,G 6 USA                                 
-OL,13,G 7 Suomi                               
-OL,14,G 8 Tshekki                             
-OL,15,G 9 Sveitsi                             
-OL,16,G10 Viro                                
-OL,17,G11 It{valta                            
-OL,18,G12 Muu voittaja                        
-OL,19,K                                       
-OL,20,K                                       
-OL,21,K                                       
-OL,22,K                                       
-OL,23,BPelaaminen p{{ttyy la 28.11. klo 16.15.
-OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
-FL,100,200,300,400,0,100
-PN,47703
-SC,0003
-PS,C100
-CT,15,T
-OL,0,       G477 YLE TEKSTI-TV 28.03.15:03:13
-OL,1,D]G         VOITTAJAVETO 5         3/17 
-OL,2,K                                       
-OL,3,BM         F1, aika-ajot, Qatar         
+OL,3,BM            F1, Qatarin GP            
 OL,5,K                                       
 OL,6,K                                       
 OL,7,G 1 Antonelli Kimi                      
@@ -83,17 +54,17 @@ OL,19,G13 Bearman Oliver
 OL,20,G14 Bottas Valtteri                     
 OL,21,G15 Muu voittaja                        
 OL,22,K                                       
-OL,23,BPelaaminen p{{ttyy la 28.11. klo 20.00.
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 18.00.
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
-PN,47704
-SC,0004
+PN,47703
+SC,0003
 PS,C100
 CT,15,T
-OL,0,       G477 YLE TEKSTI-TV 28.03.15:03:13
-OL,1,D]G         VOITTAJAVETO 6         4/17 
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:06
+OL,1,D]G         VOITTAJAVETO 3         3/32 
 OL,2,K                                       
-OL,3,BMF1, aika-ajot, Qatar, Valtteri Bottaks
+OL,3,BMF1, Qatarin GP, Valtteri Bottaksen sij
 OL,5,K                                       
 OL,6,K                                       
 OL,7,G 1 1.-3.                               
@@ -112,44 +83,189 @@ OL,19,K
 OL,20,K                                       
 OL,21,K                                       
 OL,22,K                                       
-OL,23,BPelaaminen p{{ttyy la 28.11. klo 20.00.
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 18.00.
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47704
+SC,0004
+PS,C100
+CT,15,T
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:06
+OL,1,D]G         VOITTAJAVETO 4         4/32 
+OL,2,K                                       
+OL,3,BMAmpumahiihto, miehet pikakilpailu, Kon
+OL,5,K                                       
+OL,6,K                                       
+OL,7,G 1 Perrot Eric      16 Lombardot Oscar 
+OL,8,G 2 Laegreid Sturla  17 Muu Voittaja    
+OL,9,G 3 Botn Johan-Olav                     
+OL,10,G 4 Christiansen Vet                    
+OL,11,G 5 Samuelsson Sebas                    
+OL,12,G 6 Giacomel Tommaso                    
+OL,13,G 7 Dale Johannes                       
+OL,14,G 8 Nawrath Philipp                     
+OL,15,G 9 Wright Campbell                     
+OL,16,G10 Uldal Martin                        
+OL,17,G11 Frey Isak                           
+OL,18,G12 Hofer Lukas                         
+OL,19,G13 Fillon Maillet Q                    
+OL,20,G14 Claude Fabien                       
+OL,21,G15 Horn Philipp                        
+OL,22,K                                       
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 14.00.
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
 PN,47705
 SC,0005
 PS,C100
 CT,15,T
-OL,0,       G477 YLE TEKSTI-TV 28.03.15:03:13
-OL,1,D]G         SUPERTRIPLA 1          5/17 
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:06
+OL,1,D]G         VOITTAJAVETO 7         5/32 
 OL,2,K                                       
-OL,3,BMAmpumahiihto, sekaviesti, Kontiolahti 
+OL,3,BMHiihto, miehet 20km (v) yhteisl{ht| - 
 OL,5,K                                       
-OL,6,BVoittaja                               
-OL,7,K                                       
-OL,8,G 1 Ranska           15 Bulgaria        
-OL,9,G 2 Norja            16 Muu voittaja    
-OL,10,G 3 Ruotsi                              
-OL,11,G 4 Italia                              
-OL,12,G 5 USA                                 
-OL,13,G 6 Tshekki                             
-OL,14,G 7 Saksa                               
-OL,15,G 8 Sveitsi                             
-OL,16,G 9 Suomi                               
-OL,17,G10 It{valta                            
-OL,18,G11 Slovenia                            
-OL,19,G12 Ukraina                             
-OL,20,G13 Viro                                
-OL,21,G14 Puola                               
+OL,6,K                                       
+OL,7,G 1 Klaebo Johannes  16 Michelsen Even S
+OL,8,G 2 Nyenget Martin   17 Muu voittaja    
+OL,9,G 3 Ree Andreas                         
+OL,10,G 4 Amundsen Harald                     
+OL,11,G 5 Iversen Emil                        
+OL,12,G 6 Stenshagen Matti                    
+OL,13,G 7 Schumacher Gus                      
+OL,14,G 8 Barp Elia                           
+OL,15,G 9 Graz Davide                         
+OL,16,G10 Lapalus Hugo                        
+OL,17,G11 Musgrave Andrew                     
+OL,18,G12 Anttola Niko                        
+OL,19,G13 Heggen Lars                         
+OL,20,G14 Korostelev Savel                    
+OL,21,G15 Desloges Mathis                     
 OL,22,K                                       
-OL,23,BPelaaminen p{{ttyy la 28.11. klo 16.15.
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 11.00.
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
 PN,47706
 SC,0006
 PS,C100
 CT,15,T
-OL,0,       G477 YLE TEKSTI-TV 28.03.15:03:13
-OL,1,D]G         SUPERTRIPLA 4          6/17 
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:06
+OL,1,D]G         VOITTAJAVETO 8         6/32 
+OL,2,K                                       
+OL,3,BMAmpumahiihto, naiset, pikakilpailu, Ko
+OL,5,K                                       
+OL,6,K                                       
+OL,7,G 1 \berg Elivira    16 Knotten Karoline
+OL,8,G 2 Jeanmonnot Lou   17 Muu voittaja    
+OL,9,G 3 Vittozzi Lisa                       
+OL,10,G 4 Simon Julia                         
+OL,11,G 5 Michelon Oceane                     
+OL,12,G 6 Kirkeeide Maren                     
+OL,13,G 7 Magnusson Anna                      
+OL,14,G 8  Halvarsson Ella                    
+OL,15,G 9 Braisaz Bouchet                     
+OL,16,G10 Vobornikova Tere                    
+OL,17,G11 Tandrevold Ingri                    
+OL,18,G12 Minkkinen Suvi                      
+OL,19,G13 Hettich Walz Jan                    
+OL,20,G14 Tannheimer Julia                    
+OL,21,G15 Leinamo Sonja                       
+OL,22,K                                       
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 17.15.
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47707
+SC,0007
+PS,C100
+CT,15,T
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:06
+OL,1,D]G         VOITTAJAVETO 9         7/32 
+OL,2,K                                       
+OL,3,BMHiihto, naiset 20km (v) yhteisl{ht| - 
+OL,5,K                                       
+OL,6,K                                       
+OL,7,G 1 Karlsson Frida   16 Janatova Katerin
+OL,8,G 2 Andersson Ebba   17 Muu voittaja    
+OL,9,G 3 Weng Heidi                          
+OL,10,G 4 Ilar Moa                            
+OL,11,G 5 Svahn Linn                          
+OL,12,G 6 Stadlober Teresa                    
+OL,13,G 7 Fosnaes Kristin                     
+OL,14,G 8 Terenteva Natali                    
+OL,15,G 9 Groetting Karoli                    
+OL,16,G10 Eriksson Lisa                       
+OL,17,G11 Sanness Nora                        
+OL,18,G12 Kaelin Nadja                        
+OL,19,G13 Ryytty Vilma                        
+OL,20,G14 Weng Tiril Udnes                    
+OL,21,G15 Fink Pia                            
+OL,22,K                                       
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 12.55.
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47708
+SC,0008
+PS,C100
+CT,15,T
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:06
+OL,1,D]G         SUPERTRIPLA 1          8/32 
+OL,2,K                                       
+OL,3,BM            F1, Qatarin GP            
+OL,5,K                                       
+OL,6,BVoittaja                               
+OL,7,K                                       
+OL,8,G 1 Antonelli KimiI  15 Bottas ValtteriI
+OL,9,G 2 Verstappen MaxI  16 Muu voittaja    
+OL,10,G 3 Hamilton LewisI                     
+OL,11,G 4 Russell GeorgeI                     
+OL,12,G 5 Norris LandoI                       
+OL,13,G 6 Leclerc CharlesI                    
+OL,14,G 7 Piastri OscarI                      
+OL,15,G 8 Hadjar IsackI                       
+OL,16,G 9 Lawson LiamI                        
+OL,17,G10 Gasly PierreI                       
+OL,18,G11 Lindblad ArvidI                     
+OL,19,G12 Colapinto Franco                    
+OL,20,G13 Bearman Oliver I                    
+OL,21,G14 Bortoleto Gabrie                    
+OL,22,K                                       
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 18.00.
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47709
+SC,0009
+PS,C100
+CT,15,T
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:06
+OL,1,D]G         SUPERTRIPLA 2          9/32 
+OL,2,K                                       
+OL,3,BM  F1, Qatarin GP, ilman k{rkitalleja  
+OL,5,K                                       
+OL,6,BVoittaja                               
+OL,7,K                                       
+OL,8,G 1 Lawson LiamI                        
+OL,9,G 2 Lindblad ArvidI                     
+OL,10,G 3 Gasly PierreI                       
+OL,11,G 4 Colapinto FrancoI                   
+OL,12,G 5 Bearman OliverI                     
+OL,13,G 6 Camara RafaelI                      
+OL,14,G 7 Bortoleto GabrielI                  
+OL,15,G 8 H lkenberg NicoI                    
+OL,16,G 9 Sainz Carlos I                      
+OL,17,G10 Albon AlexanderI                    
+OL,18,G11 Alonso FernandoI                    
+OL,19,G12 Stroll LanceI                       
+OL,20,G13 Bottas ValtteriI                    
+OL,21,G14 Perez SergioI                       
+OL,22,K                                       
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 18.00.
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47710
+SC,0010
+PS,C100
+CT,15,T
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:06
+OL,1,D]G         SUPERTRIPLA 4          10/32
 OL,2,K                                       
 OL,3,BM        MotoGP, Valencian  GP         
 OL,5,K                                       
@@ -173,128 +289,331 @@ OL,22,K
 OL,23,BPelaaminen p{{ttyy su 29.11. klo 15.00.
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
-PN,47707
-SC,0007
+PN,47711
+SC,0011
 PS,C100
 CT,15,T
-OL,0,       G477 YLE TEKSTI-TV 28.03.15:03:13
-OL,1,D]G         SUPERTRIPLA 6          7/17 
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:06
+OL,1,D]G         SUPERTRIPLA 5          11/32
+OL,2,K                                       
+OL,3,BMAmpumahiihto, miehet pikakilpailu, Kon
+OL,5,K                                       
+OL,6,BVoittaja                               
+OL,7,K                                       
+OL,8,G 1 Perrot Eric      15 Horn Philipp    
+OL,9,G 2 Laegreid Sturla  16 Muu voittaja    
+OL,10,G 3 Botn Johan-Olav                     
+OL,11,G 4 Christiansen Vet                    
+OL,12,G 5 Samuelsson Sebas                    
+OL,13,G 6 Giacomel Tommaso                    
+OL,14,G 7 Dale Johannes                       
+OL,15,G 8 Nawrath Philipp                     
+OL,16,G 9 Wright Campbell                     
+OL,17,G10 Uldal Martin                        
+OL,18,G11 Frey Isak                           
+OL,19,G12 Hofer Lukas                         
+OL,20,G13 Fillon Maillet Q                    
+OL,21,G14 Claude Fabien                       
+OL,22,K                                       
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 14.00.
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47712
+SC,0012
+PS,C100
+CT,15,T
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:06
+OL,1,D]G         SUPERTRIPLA 6          12/32
+OL,2,K                                       
+OL,3,BMHiihto, miehet 20km (v) yhteisl{ht| - 
+OL,5,K                                       
+OL,6,BVoittaja                               
+OL,7,K                                       
+OL,8,G 1 Klaebo Johannes  15 Desloges Mathis 
+OL,9,G 2 Nyenget Martin   16 Muu voittaja    
+OL,10,G 3 Ree Andreas                         
+OL,11,G 4 Amundsen Harald                     
+OL,12,G 5 Iversen Emil                        
+OL,13,G 6 Stenshagen Matti                    
+OL,14,G 7 Schumacher Gus                      
+OL,15,G 8 Barp Elia                           
+OL,16,G 9 Graz Davide                         
+OL,17,G10 Lapalus Hugo                        
+OL,18,G11 Musgrave Andrew                     
+OL,19,G12 Anttola Niko                        
+OL,20,G13 Heggen Lars                         
+OL,21,G14 Korostelev Savel                    
+OL,22,K                                       
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 11.00.
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47713
+SC,0013
+PS,C100
+CT,15,T
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:06
+OL,1,D]G         SUPERTRIPLA 9          13/32
+OL,2,K                                       
+OL,3,BMAmpumahiihto, naiset pikakilpailu, Kon
+OL,5,K                                       
+OL,6,BVoittaja                               
+OL,7,K                                       
+OL,8,G 1 \berg Elivira    15 Leinamo Sonja   
+OL,9,G 2 Jeanmonnot Lou   16 Muu voittaja    
+OL,10,G 3 Vittozzi Lisa                       
+OL,11,G 4 Simon Julia                         
+OL,12,G 5 Michelon Oceane                     
+OL,13,G 6 Kirkeeide Maren                     
+OL,14,G 7 Magnusson Anna                      
+OL,15,G 8  Halvarsson Ella                    
+OL,16,G 9 Braisaz Bouchet                     
+OL,17,G10 Vobornikova Tere                    
+OL,18,G11 Tandrevold Ingri                    
+OL,19,G12 Minkkinen Suvi                      
+OL,20,G13 Hettich Walz Jan                    
+OL,21,G14 Tannheimer Julia                    
+OL,22,K                                       
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 17.15.
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47714
+SC,0014
+PS,C100
+CT,15,T
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:06
+OL,1,D]G         SUPERTRIPLA 10         14/32
+OL,2,K                                       
+OL,3,BMHiihto, naiset 20km (v) yhteisl{ht| - 
+OL,5,K                                       
+OL,6,BVoittaja                               
+OL,7,K                                       
+OL,8,G 1 Karlsson Frida   15 Fink Pia        
+OL,9,G 2 Andersson Ebba   16 Muu voittaja    
+OL,10,G 3 Weng Heidi                          
+OL,11,G 4 Ilar Moa                            
+OL,12,G 5 Svahn Linn                          
+OL,13,G 6 Stadlober Teresa                    
+OL,14,G 7 Fosnaes Kristin                     
+OL,15,G 8 Terenteva Natali                    
+OL,16,G 9 Groetting Karoli                    
+OL,17,G10 Eriksson Lisa                       
+OL,18,G11 Sanness Nora                        
+OL,19,G12 Kaelin Nadja                        
+OL,20,G13 Ryytty Vilma                        
+OL,21,G14 Weng Tiril Udnes                    
+OL,22,K                                       
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 12.55.
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47715
+SC,0015
+PS,C100
+CT,15,T
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:06
+OL,1,D]G         SUPERTRIPLA 11         15/32
 OL,2,K                                       
 OL,3,BM        M{kihyppy, Ruka HS142         
 OL,5,K                                       
 OL,6,BVoittaja                               
 OL,7,K                                       
-OL,8,G 1 Lindvik Marius   15 Kraft Stefan    
-OL,9,G 2 Hauswirth Sandro 16 Prevc Domen     
-OL,10,G 3 Hoerl Jan        17 Muu voittaja    
-OL,11,G 4 Tschofenig Danie                    
-OL,12,G 5 Ortner Maximilia                    
-OL,13,G 6 Embacher Stephan                    
-OL,14,G 7 Sundal Eriksen K                    
-OL,15,G 8 Langmo Andreas                      
-OL,16,G 9 Lanisek Anze                        
-OL,17,G10 Tomasiak Kacper                     
-OL,18,G11 Raimund Philipp                     
+OL,8,G 1 Embacher Stephan 15 Kobayashi Ryoyu 
+OL,9,G 2 Ortner Maximilia 16 Muu voittaja    
+OL,10,G 3 Lindvik Marius                      
+OL,11,G 4 Langmo Isak                         
+OL,12,G 5 Hauswirth Sandro                    
+OL,13,G 6 Zimmermann Raffa                    
+OL,14,G 7 Hoerl Jan                           
+OL,15,G 8 Sundal Kristoffe                    
+OL,16,G 9 Tomasiak Kacper                     
+OL,17,G10 Tschofenig Danie                    
+OL,18,G11 Granerud Halvor                     
 OL,19,G12 Aigner Clemens                      
-OL,20,G13 Kobayashi Ruoyu                     
-OL,21,G14 Deschwanden Greg                    
+OL,20,G13 Zajc Timi                           
+OL,21,G14 Prevc Domen                         
 OL,22,K                                       
-OL,23,BPelaaminen p{{ttyy la 28.11. klo 17.30.
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 15.20.
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
-PN,47708
-SC,0008
+PN,47716
+SC,0016
 PS,C100
 CT,15,T
-OL,0,       G477 YLE TEKSTI-TV 28.03.15:03:13
-OL,1,D]G         SUPERTRIPLA 7          8/17 
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:06
+OL,1,D]G         P[IV[N TRIO 2          16/32
 OL,2,K                                       
-OL,3,BM         F1, aika-ajot, Qatar         
+OL,3,BM            F1, Qatarin GP            
 OL,5,K                                       
-OL,6,BVoittaja                               
+OL,6,Bkilpailu 1: Ryhm{n paras               
 OL,7,K                                       
-OL,8,G 1 Antonelli KimiI  15 Bottas ValtteriI
-OL,9,G 2 Verstappen MaxI  16 Muu voittaja    
-OL,10,G 3 Hamilton LewisI                     
-OL,11,G 4 Russell GeorgeI                     
-OL,12,G 5 Norris LandoI                       
-OL,13,G 6 Leclerc CharlesI                    
-OL,14,G 7 Piastri OscarI                      
-OL,15,G 8 Hadjar IsackI                       
-OL,16,G 9 Lawson LiamI                        
-OL,17,G10 Gasly PierreI                       
-OL,18,G11 Lindblad ArvidI                     
-OL,19,G12 Colapinto Franco                    
-OL,20,G13 Bearman Oliver I                    
-OL,21,G14 Bortoleto Gabrie                    
+OL,8,G 1 Antonelli Kimi                      
+OL,9,G 2 Verstappen Max                      
+OL,10,G 3 Hamilton Lewis                      
+OL,11,G 4 Russell George                      
+OL,12,K                                       
+OL,13,K                                       
+OL,14,K                                       
+OL,15,K                                       
+OL,16,K                                       
+OL,17,K                                       
+OL,18,K                                       
+OL,19,K                                       
+OL,20,K                                       
+OL,21,K                                       
 OL,22,K                                       
-OL,23,BPelaaminen p{{ttyy la 28.11. klo 20.00.
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 18.00.
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
-PN,47709
-SC,0009
+PN,47717
+SC,0017
 PS,C100
 CT,15,T
-OL,0,       G477 YLE TEKSTI-TV 28.03.15:03:13
-OL,1,D]G         SUPERTRIPLA 8          9/17 
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:06
+OL,1,D]G         P[IV[N TRIO 2          17/32
 OL,2,K                                       
-OL,3,BMF1, aika-ajot, Qatar, ilman k{rkitalle
+OL,3,BM            F1, Qatarin GP            
 OL,5,K                                       
-OL,6,BVoittaja                               
+OL,6,Bkilpailu 2: Ryhm{n paras               
 OL,7,K                                       
-OL,8,G 1 Lawson LiamI                        
-OL,9,G 2 Lindblad ArvidI                     
-OL,10,G 3 Gasly PierreI                       
-OL,11,G 4 Colapinto FrancoI                   
-OL,12,G 5 Bearman OliverI                     
-OL,13,G 6 Camara RafaelI                      
-OL,14,G 7 Bortoleto GabrielI                  
-OL,15,G 8 H lkenberg NicoI                    
-OL,16,G 9 Sainz Carlos I                      
-OL,17,G10 Albon AlexanderI                    
-OL,18,G11 Alonso FernandoI                    
-OL,19,G12 Stroll LanceI                       
-OL,20,G13 Bottas ValtteriI                    
-OL,21,G14 Perez SergioI                       
+OL,8,G 1 Norris Lando                        
+OL,9,G 2 Leclerc Charles                     
+OL,10,G 3 Piastri Oscar                       
+OL,11,G 4 Hadjar Isack                        
+OL,12,G 5 Lawson Liam                         
+OL,13,G 6 Gasly Pierre                        
+OL,14,K                                       
+OL,15,K                                       
+OL,16,K                                       
+OL,17,K                                       
+OL,18,K                                       
+OL,19,K                                       
+OL,20,K                                       
+OL,21,K                                       
 OL,22,K                                       
-OL,23,BPelaaminen p{{ttyy la 28.11. klo 20.00.
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 18.00.
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
-PN,47710
-SC,0010
+PN,47718
+SC,0018
 PS,C100
 CT,15,T
-OL,0,       G477 YLE TEKSTI-TV 28.03.15:03:13
-OL,1,D]G         P[IV[N TRIO 1          10/17
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:06
+OL,1,D]G         P[IV[N TRIO 2          18/32
 OL,2,K                                       
-OL,3,BM        Otteluiden maalim{{r{t        
+OL,3,BM            F1, Qatarin GP            
 OL,5,K                                       
-OL,6,Bkilpailu 1: Dallas - Utah              
-OL,7,Bkilpailu 2: Los Angeles - Anaheim      
-OL,8,Bkilpailu 3: Colorado - San Jose        
-OL,9,K                                       
-OL,10,G 1 0-1 maalia                          
-OL,11,G 2 2 maalia                            
-OL,12,G 3 3 maalia                            
-OL,13,G 4 4 maalia                            
-OL,14,G 5 5 maalia                            
-OL,15,G 6 6 maalia                            
-OL,16,G 7 7 maalia                            
-OL,17,G 8 8 maalia                            
-OL,18,G 9 9 maalia                            
-OL,19,G10 10 maalia                           
-OL,20,G11 11 maalia                           
-OL,21,G12 12 maalia tai yli                   
+OL,6,Bkilpailu 3: Ryhm{n paras               
+OL,7,K                                       
+OL,8,G 1 Lindblad Arvid                      
+OL,9,G 2 Colapinto Franco                    
+OL,10,G 3 Bearman Oliver                      
+OL,11,G 4 Bortoleto Gabriel                   
+OL,12,G 5 H lkenberg Nico                     
+OL,13,G 6 Bottas Valtteri                     
+OL,14,K                                       
+OL,15,K                                       
+OL,16,K                                       
+OL,17,K                                       
+OL,18,K                                       
+OL,19,K                                       
+OL,20,K                                       
+OL,21,K                                       
 OL,22,K                                       
-OL,23,BPelaaminen p{{ttyy su 29.11. klo 03.00.
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 18.00.
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
-PN,47711
-SC,0011
+PN,47719
+SC,0019
 PS,C100
 CT,15,T
-OL,0,       G477 YLE TEKSTI-TV 28.03.15:03:13
-OL,1,D]G         P[IV[N TRIO 4          11/17
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:07
+OL,1,D]G         P[IV[N TRIO 3          19/32
+OL,2,K                                       
+OL,3,BMAmpumahiihto, naiset pikakilpailu, Kon
+OL,5,K                                       
+OL,6,Bkilpailu 1: Ryhm{n parhaiten sijottuva 
+OL,7,K                                       
+OL,8,G 1 \berg Elvira                        
+OL,9,G 2 Vittozzi Lisa                       
+OL,10,G 3 Simon Julia                         
+OL,11,G 4 Jeanmonnot Lou                      
+OL,12,G 5 Braisaz Bouchet Justine             
+OL,13,K                                       
+OL,14,K                                       
+OL,15,K                                       
+OL,16,K                                       
+OL,17,K                                       
+OL,18,K                                       
+OL,19,K                                       
+OL,20,K                                       
+OL,21,K                                       
+OL,22,K                                       
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 17.15.
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47720
+SC,0020
+PS,C100
+CT,15,T
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:07
+OL,1,D]G         P[IV[N TRIO 3          20/32
+OL,2,K                                       
+OL,3,BMAmpumahiihto, naiset pikakilpailu, Kon
+OL,5,K                                       
+OL,6,Bkilpailu 2: Ryhm{n parhaiten sijoittuva
+OL,7,K                                       
+OL,8,G 1 Knotten Karoline                    
+OL,9,G 2 Minkkinen Suvi                      
+OL,10,G 3 Tandrevold Ingrid                   
+OL,11,G 4 Michelon Oceane                     
+OL,12,G 5 Kirkeeide Maren                     
+OL,13,K                                       
+OL,14,K                                       
+OL,15,K                                       
+OL,16,K                                       
+OL,17,K                                       
+OL,18,K                                       
+OL,19,K                                       
+OL,20,K                                       
+OL,21,K                                       
+OL,22,K                                       
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 17.15.
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47721
+SC,0021
+PS,C100
+CT,15,T
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:07
+OL,1,D]G         P[IV[N TRIO 3          21/32
+OL,2,K                                       
+OL,3,BMAmpumahiihto, naiset pikakilpailu, Kon
+OL,5,K                                       
+OL,6,Bkilpailu 3: Ryhm{n parhaiten sijoittuva
+OL,7,K                                       
+OL,8,G 1 Leinamo Sonja                       
+OL,9,G 2 Tannheimer Julia                    
+OL,10,G 3 Charvatova Lucie                    
+OL,11,G 4 Heijdenberg Anna Karin              
+OL,12,G 5 Carrara Michela                     
+OL,13,K                                       
+OL,14,K                                       
+OL,15,K                                       
+OL,16,K                                       
+OL,17,K                                       
+OL,18,K                                       
+OL,19,K                                       
+OL,20,K                                       
+OL,21,K                                       
+OL,22,K                                       
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 17.15.
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47722
+SC,0022
+PS,C100
+CT,15,T
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:07
+OL,1,D]G         P[IV[N TRIO 4          22/32
 OL,2,K                                       
 OL,3,BM        Otteluiden maalim{{r{t        
 OL,5,K                                       
@@ -318,12 +637,12 @@ OL,22,K
 OL,23,BPelaaminen p{{ttyy su 29.11. klo 17.00.
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
-PN,47712
-SC,0012
+PN,47723
+SC,0023
 PS,C100
 CT,15,T
-OL,0,       G477 YLE TEKSTI-TV 28.03.15:03:13
-OL,1,D]G         P[IV[N TRIO 5          12/17
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:07
+OL,1,D]G         P[IV[N TRIO 5          23/32
 OL,2,K                                       
 OL,3,BM         Puoliaika/lopputulos         
 OL,5,K                                       
@@ -347,22 +666,22 @@ OL,22,K
 OL,23,BPelaaminen p{{ttyy su 29.11. klo 18.30.
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
-PN,47713
-SC,0013
+PN,47724
+SC,0024
 PS,C100
 CT,15,T
-OL,0,       G477 YLE TEKSTI-TV 28.03.15:03:13
-OL,1,D]G         P[IV[N TRIO 6          13/17
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:07
+OL,1,D]G         P[IV[N TRIO 7          24/32
 OL,2,K                                       
-OL,3,BM         F1, aika-ajot, Qatar         
+OL,3,BMAmpumahiihto, miehet pikakilpailu, Kon
 OL,5,K                                       
-OL,6,Bkilpailu 1: Ryhm{n paras               
+OL,6,Bkilpailu 1: Ryhm{n parhaiten sijoittuva
 OL,7,K                                       
-OL,8,G 1 Antonelli Kimi                      
-OL,9,G 2 Verstappen Max                      
-OL,10,G 3 Hamilton Lewis                      
-OL,11,G 4 Russell George                      
-OL,12,K                                       
+OL,8,G 1 Perrot Eric                         
+OL,9,G 2 Laegreid Sturla Holm                
+OL,10,G 3 Christiansen Vetle                  
+OL,11,G 4 Botn Johan-Olav                     
+OL,12,G 5 Samuelsson Sebastian                
 OL,13,K                                       
 OL,14,K                                       
 OL,15,K                                       
@@ -373,26 +692,26 @@ OL,19,K
 OL,20,K                                       
 OL,21,K                                       
 OL,22,K                                       
-OL,23,BPelaaminen p{{ttyy la 28.11. klo 20.00.
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 14.00.
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
-PN,47714
-SC,0014
+PN,47725
+SC,0025
 PS,C100
 CT,15,T
-OL,0,       G477 YLE TEKSTI-TV 28.03.15:03:13
-OL,1,D]G         P[IV[N TRIO 6          14/17
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:07
+OL,1,D]G         P[IV[N TRIO 7          25/32
 OL,2,K                                       
-OL,3,BM         F1, aika-ajot, Qatar         
+OL,3,BMAmpumahiihto, miehet pikakilpailu, Kon
 OL,5,K                                       
-OL,6,Bkilpailu 2: Ryhm{n paras               
+OL,6,Bkilpailu 2: Ryhm{n parhaiten sijoittuva
 OL,7,K                                       
-OL,8,G 1 Norris Lando                        
-OL,9,G 2 Leclerc Charles                     
-OL,10,G 3 Piastri Oscar                       
-OL,11,G 4 Hadjar Isack                        
-OL,12,G 5 Lawson Liam                         
-OL,13,G 6 Gasly Pierre                        
+OL,8,G 1 Horn Philipp                        
+OL,9,G 2 Dale Johannes                       
+OL,10,G 3 Uldal Martin                        
+OL,11,G 4 Nawrath Philipp                     
+OL,12,G 5 Hartweg Niklas                      
+OL,13,K                                       
 OL,14,K                                       
 OL,15,K                                       
 OL,16,K                                       
@@ -402,26 +721,26 @@ OL,19,K
 OL,20,K                                       
 OL,21,K                                       
 OL,22,K                                       
-OL,23,BPelaaminen p{{ttyy la 28.11. klo 20.00.
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 14.00.
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
-PN,47715
-SC,0015
+PN,47726
+SC,0026
 PS,C100
 CT,15,T
-OL,0,       G477 YLE TEKSTI-TV 28.03.15:03:13
-OL,1,D]G         P[IV[N TRIO 6          15/17
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:07
+OL,1,D]G         P[IV[N TRIO 7          26/32
 OL,2,K                                       
-OL,3,BM         F1, aika-ajot, Qatar         
+OL,3,BMAmpumahiihto, miehet pikakilpailu, Kon
 OL,5,K                                       
-OL,6,Bkilpailu 3: Ryhm{n paras               
+OL,6,Bkilpailu 3: Ryhm{n parhaiten sijoittuva
 OL,7,K                                       
-OL,8,G 1 Lindblad Arvid                      
-OL,9,G 2 Colapinto Franco                    
-OL,10,G 3 Bearman Oliver                      
-OL,11,G 4 Bortoleto Gabriel                   
-OL,12,G 5 H lkenberg Nico                     
-OL,13,G 6 Bottas Valtteri                     
+OL,8,G 1 Brandt Viktor                       
+OL,9,G 2 Finello Jeremy                      
+OL,10,G 3 Heikkinen Arttu                     
+OL,11,G 4 Hiidensalo Olli                     
+OL,12,G 5 Siimer Kristo                       
+OL,13,K                                       
 OL,14,K                                       
 OL,15,K                                       
 OL,16,K                                       
@@ -431,64 +750,180 @@ OL,19,K
 OL,20,K                                       
 OL,21,K                                       
 OL,22,K                                       
-OL,23,BPelaaminen p{{ttyy la 28.11. klo 20.00.
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 14.00.
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
-PN,47716
-SC,0016
+PN,47727
+SC,0027
 PS,C100
 CT,15,T
-OL,0,       G477 YLE TEKSTI-TV 28.03.15:03:13
-OL,1,D]G         P[IV[N TRIO 8          16/17
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:07
+OL,1,D]G         P[IV[N TRIO 8          27/32
 OL,2,K                                       
-OL,3,BM        Otteluiden maalim{{r{t        
+OL,3,BMHiihto, miehet 20km (v) yhteisl{ht| - 
 OL,5,K                                       
-OL,6,Bkilpailu 1: SaiPa - Jokerit            
-OL,7,Bkilpailu 2: Jukurit - Lukko            
-OL,8,Bkilpailu 3: Ilves - HIFK               
-OL,9,K                                       
-OL,10,G 1 0-1 maalia                          
-OL,11,G 2 2 maalia                            
-OL,12,G 3 3 maalia                            
-OL,13,G 4 4 maalia                            
-OL,14,G 5 5 maalia                            
-OL,15,G 6 6 maalia                            
-OL,16,G 7 7 maalia                            
-OL,17,G 8 8 maalia                            
-OL,18,G 9 9 maalia                            
-OL,19,G10 10 maalia                           
-OL,20,G11 11 maalia                           
-OL,21,G12 12 maalia tai yli                   
-OL,22,K                                       
-OL,23,BPelaaminen p{{ttyy la 28.11. klo 17.00.
-OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
-FL,100,200,300,400,0,100
-PN,47717
-SC,0017
-PS,C100
-CT,15,T
-OL,0,       G477 YLE TEKSTI-TV 28.03.15:03:13
-OL,1,D]G         P[IV[N TRIO 9          17/17
-OL,2,K                                       
-OL,3,BM         Puoliaika/lopputulos         
-OL,5,K                                       
-OL,6,Bkilpailu 1: Ipswich T - Aston Villa    
-OL,7,Bkilpailu 2: Elche - At. Madrid         
-OL,8,Bkilpailu 3: VfB Stuttgart - E. Frankfur
-OL,9,K                                       
-OL,10,G 1 1/1                                 
-OL,11,G 2 1/X                                 
-OL,12,G 3 1/2                                 
-OL,13,G 4 X/1                                 
-OL,14,G 5 X/X                                 
-OL,15,G 6 X/2                                 
-OL,16,G 7 2/1                                 
-OL,17,G 8 2/X                                 
-OL,18,G 9 2/2                                 
+OL,6,Bkilpailu 1: Ryhm{n parhaiten sijoittuva
+OL,7,K                                       
+OL,8,G 1 Nyenget Martin                      
+OL,9,G 2 Ree Andreas                         
+OL,10,G 3 Iversen Emil                        
+OL,11,G 4 Amundsen Harald                     
+OL,12,G 5 Michelsen Even                      
+OL,13,K                                       
+OL,14,K                                       
+OL,15,K                                       
+OL,16,K                                       
+OL,17,K                                       
+OL,18,K                                       
 OL,19,K                                       
 OL,20,K                                       
 OL,21,K                                       
 OL,22,K                                       
-OL,23,BPelaaminen p{{ttyy la 28.11. klo 19.30.
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 11.00.
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47728
+SC,0028
+PS,C100
+CT,15,T
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:07
+OL,1,D]G         P[IV[N TRIO 8          28/32
+OL,2,K                                       
+OL,3,BMHiihto, miehet 20km (v) yhteisl{ht| - 
+OL,5,K                                       
+OL,6,Bkilpailu 2: Ryhm{n parhaiten sijoittuva
+OL,7,K                                       
+OL,8,G 1 Graz Davide                         
+OL,9,G 2 Vermeulen Mika                      
+OL,10,G 3 Anttola Niko                        
+OL,11,G 4 Lapalus Hugo                        
+OL,12,G 5 Musgrave Andrew                     
+OL,13,K                                       
+OL,14,K                                       
+OL,15,K                                       
+OL,16,K                                       
+OL,17,K                                       
+OL,18,K                                       
+OL,19,K                                       
+OL,20,K                                       
+OL,21,K                                       
+OL,22,K                                       
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 11.00.
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47729
+SC,0029
+PS,C100
+CT,15,T
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:07
+OL,1,D]G         P[IV[N TRIO 8          29/32
+OL,2,K                                       
+OL,3,BMHiihto, miehet 20km (v) yhteisl{ht| - 
+OL,5,K                                       
+OL,6,Bkilpailu 3: Ryhm{n parhaiten sijoittuva
+OL,7,K                                       
+OL,8,G 1 Koivisto Petteri                    
+OL,9,G 2 Pyykk| Veeti                        
+OL,10,G 3 St}hlberg Alexander                 
+OL,11,G 4 Lindholm Remi                       
+OL,12,G 5 Halfvarsson Calle                   
+OL,13,K                                       
+OL,14,K                                       
+OL,15,K                                       
+OL,16,K                                       
+OL,17,K                                       
+OL,18,K                                       
+OL,19,K                                       
+OL,20,K                                       
+OL,21,K                                       
+OL,22,K                                       
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 11.00.
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47730
+SC,0030
+PS,C100
+CT,15,T
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:07
+OL,1,D]G         P[IV[N TRIO 10         30/32
+OL,2,K                                       
+OL,3,BMHiihto naiset 20km (v) yhteisl{ht| - R
+OL,5,K                                       
+OL,6,Bkilpailu 1: Ryhm{n parhaiten sijoittuva
+OL,7,K                                       
+OL,8,G 1 Svahn Linn                          
+OL,9,G 2 Karlsson Frida                      
+OL,10,G 3 Andersson Ebba                      
+OL,11,G 4 Weng Heidi                          
+OL,12,G 5 Ilar Moa                            
+OL,13,K                                       
+OL,14,K                                       
+OL,15,K                                       
+OL,16,K                                       
+OL,17,K                                       
+OL,18,K                                       
+OL,19,K                                       
+OL,20,K                                       
+OL,21,K                                       
+OL,22,K                                       
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 12.55.
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47731
+SC,0031
+PS,C100
+CT,15,T
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:07
+OL,1,D]G         P[IV[N TRIO 10         31/32
+OL,2,K                                       
+OL,3,BMHiihto naiset 20km (v) yhteisl{ht| - R
+OL,5,K                                       
+OL,6,Bkilpailu 2: Ryhm{n parhaiten sijoittuva
+OL,7,K                                       
+OL,8,G 1 Stadlober Teresa                    
+OL,9,G 2 Terenteva Natalia                   
+OL,10,G 3 Groetting Karoline                  
+OL,11,G 4 Sannes Nora                         
+OL,12,G 5 Ingebrigtsen Eva                    
+OL,13,K                                       
+OL,14,K                                       
+OL,15,K                                       
+OL,16,K                                       
+OL,17,K                                       
+OL,18,K                                       
+OL,19,K                                       
+OL,20,K                                       
+OL,21,K                                       
+OL,22,K                                       
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 12.55.
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47732
+SC,0032
+PS,C100
+CT,15,T
+OL,0,       G477 YLE TEKSTI-TV 29.03.09:53:07
+OL,1,D]G         P[IV[N TRIO 10         32/32
+OL,2,K                                       
+OL,3,BMHiihto naiset 20km (v) yhteisl{ht| - R
+OL,5,K                                       
+OL,6,Bkilpailu 3: Ryhm{n parhaiten sijoittuva
+OL,7,K                                       
+OL,8,G 1 Hoffmann Helen                      
+OL,9,G 2 Ryytty Vilma                        
+OL,10,G 3 Janatova Katerina                   
+OL,11,G 4 Weber Anja                          
+OL,12,G 5 Gismondi Maria                      
+OL,13,K                                       
+OL,14,K                                       
+OL,15,K                                       
+OL,16,K                                       
+OL,17,K                                       
+OL,18,K                                       
+OL,19,K                                       
+OL,20,K                                       
+OL,21,K                                       
+OL,22,K                                       
+OL,23,BPelaaminen p{{ttyy su 29.11. klo 12.55.
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100

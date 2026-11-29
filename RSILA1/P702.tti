@@ -3,27 +3,28 @@ PN,70200
 SC,0000
 PS,8308
 CT,15,T
-OL,0,       G702  RSI LA 1  28.11.26 21:04:05
-OL,1,A]GRSI   ]@LA1       SABATO 28 novembre 
+OL,0,       G702  RSI LA 1  29.11.26 07:02:02
+OL,1,A]GRSI   ]@LA1     DOMENICA 29 novembre 
 OL,2,G                                       
-OL,3, G04:45  GTG NotteCR                    
-OL,4, F05:00  FTG Notte                      
-OL,5, G05:25  GPrima OraCST                  
-OL,6, F05:30  FMeteoCST                      
-OL,7, G06:25  GIl QuotidianoCST              
-OL,8, F07:00  FSiamo fuoriCST                
-OL,9, G08:00  GColazione con PeoCST          
-OL,10, F08:25  FPiotta la marmottaCST         
-OL,11,         FFesta a sorpresa              
-OL,12, G08:30  GMinieroi della foresta -  CST 
-OL,13,         Gstagione 2                    
-OL,14,         GConsegne a domicilio          
-OL,15, F08:35  FI perch@ di ElinorCST         
-OL,16,         FLa casa costruita dalle       
-OL,17,         Fformiche                      
-OL,18, G08:50  GPocoyoCST                     
-OL,19,         GIl coniglietto birichino -    
-OL,20,         Gprima parte                   
+OL,3, G05:10  GMeteoCST                      
+OL,4, F05:15  FIl QuotidianoCST              
+OL,5, G05:25  Gneo.                          
+OL,6, F05:45  FTelegiornaleCST               
+OL,7, G06:15  GTG Notte                      
+OL,8, F06:25  FMeteoCST                      
+OL,9, G06:30  GIl QuotidianoCST              
+OL,10, F06:40  Fneo.CST                       
+OL,11, G07:00  GTG Notte                      
+OL,12, F07:10  FMeteo                         
+OL,13, G07:10  GCuntrasts                     
+OL,14, F07:40  FStrada reginaCST              
+OL,15, G08:00  GIl TG pupazzo del mondoCST    
+OL,16,         GGary riordina il locale       
+OL,17,         Gtecnico                       
+OL,18, F08:15  FMasha e Orso, Stagione 8CST   
+OL,19,         FGran Premio                   
+OL,20, G08:25  GGris`CST                      
+OL,21,         GGris` e il tendone del circo  
 OL,23,@HTechnical problems, no data available 
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100

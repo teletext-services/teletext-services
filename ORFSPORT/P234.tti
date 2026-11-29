@@ -3,27 +3,27 @@ PN,23401
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G234CORF SPORT+G28.11.26 08:34:23
+OL,0,       G234CORF SPORT+G29.11.26 06:47:06
 OL,1,A]G                            Motorrad 
-OL,2,A]GSPORT  ]A         A                 \
-OL,3,Q#########G                        1/2  
-OL,4,FMarc Marquez verk}ndet Karriereende    
-OL,6, Der achtfache MotoGP-Weltmeister Marc  
-OL,7, Marquez wird nach dieser Saison, die   
-OL,8, am Wochenende in Valencia ausklingt,   
-OL,9, seine }beraus erfolgreiche Karriere    
-OL,10, beenden. "Manchmal braucht man keine   
-OL,11, Gr}nde", sagte der Spanier. "Ich habe  
-OL,12, begonnen, langsam die Angst zu sp}ren -
-OL,13, nicht vor den Motorr{dern oder der Ge- 
-OL,14, schwindigkeit", betonte der 33-J{hrige.
-OL,16, Marquez deb}tierte 2008 in der Stra~en-
-OL,17, WM und gewann 2010 (125 ccm) und 2012  
-OL,18, (Moto2) seine ersten beiden WM-Titel,  
-OL,19, denen er 2013 den ersten in der K|nigs-
-OL,20, klasse folgen lie~. Trotz zahlreicher  
-OL,21, Verletzungspausen waren es am Ende in  
-OL,22, Summe zehn Titel und 106 GP-Triumphe.  
+OL,2,A]GSPORT  ]A    Valencia, 21.WM-Bewerb \
+OL,3,Q#########G                        1/5  
+OL,4,FFeuerdrama bei Marquez im Sprint       
+OL,6, Das Abschiedswochenende von MotoGP-Star
+OL,7, Marc Marquez in Valencia ist von einem 
+OL,8, skurrilen Feuerzwischenfall }berschat- 
+OL,9, tet worden. Unmittelbar vor dem Start  
+OL,10, des Sprintrennens ging die Ducati des  
+OL,11, frischgebackenen Weltmeisters in Flam- 
+OL,12, men auf. Marquez sprang von seiner Ma- 
+OL,13, schine und humpelte zur Box. Ausl|ser  
+OL,14, f}r den Vorfall war wohl ein verz|ger- 
+OL,15, ter Start wegen einer defekten Ampel.  
+OL,17, Den Sprint beim Saisonfinale gewann im 
+OL,18, Anschluss nach einem Neustart Aprilia- 
+OL,19, Pilot Marco Bezzecchi vor seinem Team- 
+OL,20, kollegen Jorge Martin sowie KTM-Fahrer 
+OL,21, Enea Bastianini. Marquez kam im letzten
+OL,22, Sprint seiner Karriere auf den 13.Rang.
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
@@ -31,28 +31,108 @@ PN,23402
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G234CORF SPORT+G28.11.26 08:34:23
+OL,0,       G234CORF SPORT+G29.11.26 06:47:06
 OL,1,A]G                            Motorrad 
-OL,2,A]GSPORT  ]A         A    WM-Wertungen \
-OL,3,Q#########G                        2/2  
-OL,4,FMotoGP, nach 41 von 43 Bewerben *      
-OL,5,  1. M.MARQUEZ     ESP/Ducati       439 
-OL,6,  2. J.Martin      ESP/Aprilia      396 
-OL,7,  3. M.Bezzecchi   ITA/Aprilia      394 
-OL,8,  4. P.Acosta      ESP/KTM          315 
-OL,9,  5. A.Ogura       JPN/Aprilia      309 
-OL,10,  6. Giannantonio  ITA/Ducati       298 
-OL,11,FMoto2, nach 20 von 21 Bewerben         
-OL,12,  1. M.Gonzalez    ESP/Kalex      286,5 
-OL,13,  2. I.Guevara     ESP/Boscoscuro 282,0 
-OL,14,  3. I.Ortola      ESP/Kalex      230,5 
-OL,15,FMoto3, nach 20 von 21 Bewerben         
-OL,16,  1. M.QUILESF G   ESP/KTM          417 
-OL,17,  2. D.Almansa     ESP/KTM          266 
-OL,18,  3. A.Carpe       ESP/KTM          224 
-OL,19,Fweiters                                
-OL,20, 26. Rammerstorfer AUT/Honda          2 
-OL,22,FN{chster Bewerb:GValencia (ESP/28.11.) 
+OL,2,A]GSPORT  ]A    Valencia, 21.WM-Bewerb \
+OL,3,Q#########G                        2/5  
+OL,4,FMotoGP, Samstag, Sprint                
+OL,6,FEndstand nach 12 Runden = 48,060 km    
+OL,7,  1. M.Bezzecchi   ITA/Aprilia 18:01,139
+OL,8,  2. J.Martin      ESP/Aprilia   + 2,924
+OL,9,  3. E.Bastianini  ITA/KTM         3,759
+OL,10,  4. A.Ogura       JPN/Aprilia     3,946
+OL,11,G 5. Giannantonio  ITA/Ducati      5,062
+OL,12,  6. A.Marquez     ESP/Ducati      5,375
+OL,13, 13. M.Marquez     ESP/Ducati     12,697
+OL,15,FStand nach 42 nach 43 Bewerben *       
+OL,16,  1. M.MARQUEZ     ESP/Ducati       439 
+OL,17,  2. M.Bezzecchi   ITA/Aprilia      406 
+OL,18,  3. J.Martin      ESP/Aprilia      405 
+OL,19,  4. P.Acosta      ESP/KTM          318 
+OL,20,  5. A.Ogura       JPN/Aprilia      315 
+OL,21,  6. Giannantonio  ITA/Ducati       303 
+OL,22,FN{chster Bewerb:GValencia (29.11.)     
 OL,23,Q,,,,,,,,,,,,,,,,F* 22 Sprints + 21 GPs 
+OL,24,A]bersicht  BSport   CFernsehen  FWetter
+FL,100,200,300,600,0,100
+PN,23403
+SC,0003
+PS,C200
+CT,15,T
+OL,0,       G234CORF SPORT+G29.11.26 06:47:06
+OL,1,A]G                            Motorrad 
+OL,2,A]GSPORT  ]A    Valencia, 21.WM-Bewerb \
+OL,3,Q#########G                        3/5  
+OL,4,FMotoGP, Samstag                        
+OL,6,FQualifying                             
+OL,7,  1. M.Bezzecchi   ITA/Aprilia 1:27,844 
+OL,8,  2. M.Marquez     ESP/Ducati   + 0,463 
+OL,9,  3. R.Fernandez   ESP/Aprilia    0,589 
+OL,10,  4. A.Marquez     ESP/Ducati     0,736 
+OL,11,G 5. J.Martin      ESP/Aprilia    0,795 
+OL,12,  6. Giannantonio  ITA/Ducati     0,851 
+OL,14,FStand nach 42 nach 43 Bewerben *       
+OL,15,  1. M.MARQUEZ     ESP/Ducati       439 
+OL,16,  2. M.Bezzecchi   ITA/Aprilia      406 
+OL,17,  3. J.Martin      ESP/Aprilia      405 
+OL,18,  4. P.Acosta      ESP/KTM          318 
+OL,19,  5. A.Ogura       JPN/Aprilia      315 
+OL,20,  6. Giannantonio  ITA/Ducati       303 
+OL,22,FN{chster Bewerb:GValencia (29.11.)     
+OL,23,Q,,,,,,,,,,,,,,,,F* 22 Sprints + 21 GPs 
+OL,24,A]bersicht  BSport   CFernsehen  FWetter
+FL,100,200,300,600,0,100
+PN,23404
+SC,0004
+PS,C200
+CT,15,T
+OL,0,       G234CORF SPORT+G29.11.26 06:47:06
+OL,1,A]G                            Motorrad 
+OL,2,A]GSPORT  ]A    Valencia, 21.WM-Bewerb \
+OL,3,Q#########G                        4/5  
+OL,4,FMoto3, Samstag                         
+OL,6,FQualifying                             
+OL,7,  1. B.Uriarte     ESP/KTM     1:35,938 
+OL,8,  2. D.Almansa     ESP/KTM      + 0,025 
+OL,9,  3. M.Quiles      ESP/KTM        0,041 
+OL,10,  4. A.Carpe       ESP/KTM        0,214 
+OL,11,  5. G.Pini        ITA/Honda      0,245 
+OL,12,F25. Rammerstorfer AUT/Honda   1:38,385 
+OL,14,FStand nach 20 von 21 Bewerben          
+OL,15,  1. M.QUILES  G   ESP/KTM          417 
+OL,16,  2. D.Almansa     ESP/KTM          266 
+OL,17,  3. A.Carpe       ESP/KTM          224 
+OL,18,  4. B.Uriarte     ESP/KTM          217 
+OL,19,  5. A.Fernandez   ESP/Honda        193 
+OL,20,F26. Rammerstorfer AUT/Honda          2 
+OL,22,FN{chster Bewerb:GValencia (29.11.)     
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,24,A]bersicht  BSport   CFernsehen  FWetter
+FL,100,200,300,600,0,100
+PN,23405
+SC,0005
+PS,C200
+CT,15,T
+OL,0,       G234CORF SPORT+G29.11.26 06:47:07
+OL,1,A]G                            Motorrad 
+OL,2,A]GSPORT  ]A    Valencia, 21.WM-Bewerb \
+OL,3,Q#########G                        5/5  
+OL,4,FMoto2, Samstag                         
+OL,6,FQualifying                             
+OL,7,  1. I.Ortola      ESP/Kalex   1:32,003 
+OL,8,  2. M.Aji         INA/Kalex    + 0,035 
+OL,9,  3. J.Roberts     USA/Kalex      0,112 
+OL,10,  4. C.Vietti      ITA/Boscoscuro 0,119 
+OL,11,  5. D.\nc}        TUR/Boscoscuro 0,146 
+OL,12,  6. X.Zurutuza    ESP/Forward    0,189 
+OL,14,FStand nach 20 von 21 Bewerben          
+OL,15,  1. M.Gonzalez    ESP/Kalex      286,5 
+OL,16,  2. I.Guevara     ESP/Boscoscuro 282,0 
+OL,17,  3. I.Ortola      ESP/Kalex      230,5 
+OL,18,  4. D.Holgado     ESP/Kalex      225,0 
+OL,19,  5. D.Alonso      COL/Kalex      217,0 
+OL,20,  6. S.Agius       AUS/Kalex      191,0 
+OL,22,FN{chster Bewerb:GValencia (ESP/29.11.) 
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100

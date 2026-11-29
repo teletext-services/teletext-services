@@ -3,26 +3,28 @@ PN,21501
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G215FORF1   GSa 28.11.26 08:03:44
+OL,0,       G215FORF1   GSo 29.11.26 06:09:51
 OL,1,A]G                             Fu~ball 
 OL,2,A]GSPORT  ]A     Deutschland, 11.Runde \
-OL,3,Q#########G                        1/2  
-OL,4,CSamstag, 15.30h                        
-OL,5,FHamburg       - Bayern       F-:- (-:-)
-OL,6,FK|ln          - Elversberg   F-:- (-:-)
-OL,7,FMainz         - Union Berlin F-:- (-:-)
-OL,8,FPaderborn     - Schalke      F-:- (-:-)
-OL,9,C18.30h                                 
-OL,10,FStuttgart     - Frankfurt    F-:- (-:-)
-OL,12,CSonntag                                
-OL,13,GFreiburg      - Leipzig      G15.30h   
-OL,14,GHoffenheim    - Augsburg     G17.30h   
-OL,15,GDortmund      - Leverkusen   G19.30h   
-OL,17,CFreitag                                
-OL,18,FBremen        - M'gladbach   F3:3 (1:1)
-OL,19, Dinkci 38.,85., F}llkrug 92.;          
-OL,20, Diks 27./E, Honorat 46.,78.            
-OL,21, mit Friedl (B)                         
+OL,3,Q#########G                        1/3  
+OL,4,CSonntag, 15.30h                        
+OL,5,FFreiburg      - Leipzig      F-:- (-:-)
+OL,6,C17.30h                                 
+OL,7,FHoffenheim    - Augsburg     F-:- (-:-)
+OL,8,C19.30h                                 
+OL,9,FDortmund      - Leverkusen   F-:- (-:-)
+OL,11,CSamstag                                
+OL,12,FHamburg       - Bayern       F0:0      
+OL,13, Rot: Kimmich 44./B;                    
+OL,14, Laimer ab 52. und bis 87. (B)          
+OL,15,FK|ln          - Elversberg   F5:0 (3:0)
+OL,16, B}lter 8.,39.,63., El Mala 16.,68.;    
+OL,17, mit Kristof (E)                        
+OL,18,FPaderborn     - Schalke      F8:1 (3:0)
+OL,19, Ter Horst 21., Marino 39.,45.+4,57.,   
+OL,20, Tigges 55., Zeitler 73., Vidovic 85./E,
+OL,21, G|tze 95.; Aouchiche 59.; mit Ljubicic 
+OL,22, (S), Adamu (S) bis 69.                 
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -30,27 +32,51 @@ PN,21502
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G215FORF1   GSa 28.11.26 08:03:44
+OL,0,       G215FORF1   GSo 29.11.26 06:09:51
+OL,1,A]G                             Fu~ball 
+OL,2,A]GSPORT  ]A     Deutschland, 11.Runde \
+OL,3,Q#########G                        2/3  
+OL,4,CSamstag (Forts.)                       
+OL,5,FMainz         - Union Berlin F2:1 (0:1)
+OL,6, Tietz 85., Caci 92.; Haberer 37.;      
+OL,7, mit Posch (M); mit Querfeld (U),       
+OL,8, Trimmel (U) ab 76.                     
+OL,9,FStuttgart     - Frankfurt    F2:2 (1:1)
+OL,10, Pr|mel 42., Jaquez 53.; Knauff 45.+2,  
+OL,11, Ebnoutalib 62.                         
+OL,13,CFreitag                                
+OL,14,FBremen        - M'gladbach   F3:3 (1:1)
+OL,15, Dinkci 38.,85., F}llkrug 92.;          
+OL,16, Diks 27./E, Honorat 46.,78.            
+OL,17, mit Friedl (B)                         
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,24,A]bersicht BSchlagzeilen CSport  FWetter
+FL,100,111,200,600,0,100
+PN,21503
+SC,0003
+PS,C200
+CT,15,T
+OL,0,       G215FORF1   GSo 29.11.26 06:09:51
 OL,1,A]G                             Fu~ball 
 OL,2,A]GSPORT  ]A     ADeutschland, Tabelle \
-OL,3,Q#########G                        2/2  
+OL,3,Q#########G                        3/3  
 OL,4,G 1 Bor.Dortmund    10  7  3  0 17:7  24
-OL,5,G 2 Bayern M}nchen  10  6  4  0 30:10 22
+OL,5,G 2 Bayern M}nchen  11  6  5  0 30:10 23
 OL,6,G 3 SC Freiburg     10  7  1  2 21:10 22
 OL,7,G 4 RB Leipzig      10  7  0  3 32:14 21
 OL,8,F 5 Bay.Leverkusen  10  6  1  3 24:17 19
 OL,9,F 6 Werder Bremen   11  5  4  2 24:18 19
-OL,10,G 7 Eintr.Frankfurt 10  4  3  3 16:20 15
-OL,11,G 8 VfB Stuttgart   10  4  1  5 15:15 13
-OL,12,G 9 SV07 Elversberg 10  4  1  5 17:19 13
-OL,13,G10 FC Augsburg     10  3  3  4 23:21 12
-OL,14,G11 1899 Hoffenheim 10  4  0  6 16:18 12
-OL,15,G12 Hamburger SV    10  4  0  6 10:24 12
-OL,16,G13 FSV Mainz 05    10  3  1  6 19:22 10
-OL,17,G14 1.FC K|ln       10  2  4  4 11:15 10
-OL,18,G15 SC Paderborn 07 10  2  4  4  8:15 10
-OL,19,F16 FC Schalke 04   10  1  4  5  5:11  7
-OL,20,G17 Union Berlin    10  1  4  5  8:26  7
+OL,10,G 7 Eintr.Frankfurt 11  4  4  3 18:22 16
+OL,11,G 8 VfB Stuttgart   11  4  2  5 17:17 14
+OL,12,G 9 1.FC K|ln       11  3  4  4 16:15 13
+OL,13,G10 SC Paderborn 07 11  3  4  4 16:16 13
+OL,14,G11 FSV Mainz 05    11  4  1  6 21:23 13
+OL,15,G12 SV07 Elversberg 11  4  1  6 17:24 13
+OL,16,G13 Hamburger SV    11  4  1  6 10:24 13
+OL,17,G14 FC Augsburg     10  3  3  4 23:21 12
+OL,18,G15 1899 Hoffenheim 10  4  0  6 16:18 12
+OL,19,F16 FC Schalke 04   11  1  4  6  6:19  7
+OL,20,G17 Union Berlin    11  1  4  6  9:28  7
 OL,21,G18 Bor.M'gladbach  11  1  2  8 15:29  5
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter

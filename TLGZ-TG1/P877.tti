@@ -4,23 +4,28 @@ SC,0001
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP1     877Cnie 29 lis  01:43:51
+OL,0,      BTVP1     877Cnie 29 lis  11:20:50
 OL,1,E] D] A M I G ] O W K A     Zapa}kowe   
 OL,2,E]D] EL O G I C Z N A    ]  Dr_wnania   
 OL,3,U#######################################
 OL,4,     MRozwi@zanieFz godziny E8:00.      
-OL,6, V,,d   `,,d    ,,d                     
-OL,7,   Vj h j  j      j                     
-OL,8,   Vb(n,",,fbss`,,&                     
-OL,9,   Vj *    j   j                        
-OL,10,   V"    ,,&   ",,$                     
+OL,6, V,,d    ,,d   `,,d  U`,,d      `   `,,d
+OL,7,   Vj      j   j  j  Uj  j      j   j  j
+OL,8, V,,f(,,   bbssb,,f  U",,f(,,   bbssb,,f
+OL,9,   Vj      j   j  j     Uj      j   j  j
+OL,10, V,,&      "   ",,&   U,,&      "   ",,&
 OL,11, S,,,^U$ S,,,,U$ S,,,,U$ S,,,,U$ S,,,,U$
-OL,12,                   U,,d   `,,d       ,,d
-OL,13,                     Uj   j  j         j
-OL,14,                     Ub(,,",,fbss(,,`,,&
-OL,15,                     Uj      j      j   
-OL,16,                     U"    ,,&      ",,$
+OL,12,   V`,,$      `       ,,d               
+OL,13,   Vj         j         j               
+OL,14,V(,,",,d(,,   bbss(,,`,,&               
+OL,15,      Vj      j      j                  
+OL,16,    V,,&      "      ",,$               
 OL,17, S,,,^U$ S,,,,U$ S,,,,U$ S,,,,U$ S,,,,U$
+OL,18,                  U`,,$    ,,d       ,,d
+OL,19,                  Uj         j         j
+OL,20,                  U",,d(,,   bbss(,,`,,&
+OL,21,                     Uj      j      j   
+OL,22,                   U,,&      "      ",,$
 OL,23,E]DNowe godz. 08:00 ] E867 <<< powr_t   
 OL,24, A<<< 867    B876      C878      F879   
 FL,867,876,878,879,0,100
@@ -29,22 +34,22 @@ SC,0002
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP1     877Cnie 29 lis  01:43:51
+OL,0,      BTVP1     877Cnie 29 lis  11:20:50
 OL,1,E] D] A M I G ] O W K A     Zapa}kowe   
 OL,2,E]D] EL O G I C Z N A    ]  Dr_wnania   
 OL,3,U#######################################
 OL,4,     MRozwi@zanieFz godziny E8:00.      
-OL,6,   V``,,d    ,,d      `                 
-OL,7,   Vjj  j h    j      j                 
-OL,8,   Vbb  b(n, ,,fbss   b                 
-OL,9,   Vjj  j *    j      j                 
-OL,10,   V"",,&    ,,&      "                 
+OL,6,   V``  `   `,,d    ,,d`,,d             
+OL,7,   Vjj  j   j  j      jj  j             
+OL,8,   Vb",,f(,,b,,fbss`,,&b  b             
+OL,9,   Vj   j   j  j   j   j  j             
+OL,10,   V"   "   ",,&   ",,$",,&             
 OL,11, S,,,^U$ S,,,,U$ S,,,,U$ S,,,,U$ S,,,,U$
-OL,12,                    U``,,d    ,,d    ,,d
-OL,13,                    Ujj  j      j      j
-OL,14,                    Ubb  b(,, ,,fbss   b
-OL,15,                    Ujj  j      j      j
-OL,16,                    U"",,&    ,,&      "
+OL,12,                U``  `   `,,$    ,,d`,,d
+OL,13,                Ujj  j h j         jj  j
+OL,14,                Ub",,f(n,b,,dbss`,,&b  b
+OL,15,                Uj   j * j  j   j   j  j
+OL,16,                U"   "   ",,&   ",,$",,&
 OL,17, S,,,^U$ S,,,,U$ S,,,,U$ S,,,,U$ S,,,,U$
 OL,23,E]DNowe godz. 08:00 ] E867 <<< powr_t   
 OL,24, A<<< 867    B876      C878      F879   
@@ -54,32 +59,7 @@ SC,0003
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP1     877Cnie 29 lis  01:43:51
-OL,1,E] D] A M I G ] O W K A     Zapa}kowe   
-OL,2,E]D] EL O G I C Z N A    ]  Dr_wnania   
-OL,3,U#######################################
-OL,4,     MRozwi@zanieFz godziny E8:00.      
-OL,6,   V``  `      ` ,,d      ``  `         
-OL,7,   Vjj  j h    j   j      jj  j         
-OL,8,   Vb",,f(n,   b   bbss   b",,f         
-OL,9,   Vj   j *    j   j      j   j         
-OL,10,   V"   "      "   "      "   "         
-OL,11, S,,,^U$ S,,,,U$ S,,,,U$ S,,,,U$ S,,,,U$
-OL,12,         U``  `      `      `      ``  `
-OL,13,         Ujj  j h    j      j      jj  j
-OL,14,         Ub",,f(n,   b(,,   bbss   b",,f
-OL,15,         Uj   j *    j      j      j   j
-OL,16,         U"   "      "      "      "   "
-OL,17, S,,,^U$ S,,,,U$ S,,,,U$ S,,,,U$ S,,,,U$
-OL,23,E]DNowe godz. 08:00 ] E867 <<< powr_t   
-OL,24, A<<< 867    B876      C878      F879   
-FL,867,876,878,879,0,100
-PN,87704
-SC,0004
-PS,C000
-RE,1
-CT,15,T
-OL,0,      BTVP1     877Cnie 29 lis  01:43:52
+OL,0,      BTVP1     877Cnie 29 lis  11:20:50
 OL,1,E] D] A M I G ] O W K A     Zapa}kowe   
 OL,2,E]D] EL O G I C Z N A    ]  Dr_wnania   
 OL,3,U#######################################
@@ -104,12 +84,12 @@ OL,22,                  U,,&      " ,,&   ",,&
 OL,23,E]DNowe godz. 18:00 ] E867 <<< powr_t   
 OL,24, A<<< 867    B876      C878      F879   
 FL,867,876,878,879,0,100
-PN,87705
-SC,0005
+PN,87704
+SC,0004
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP1     877Cnie 29 lis  01:43:52
+OL,0,      BTVP1     877Cnie 29 lis  11:20:50
 OL,1,E] D] A M I G ] O W K A     Zapa}kowe   
 OL,2,E]D] EL O G I C Z N A    ]  Dr_wnania   
 OL,3,U#######################################

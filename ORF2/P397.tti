@@ -3,26 +3,23 @@ PN,39701
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G397FORF2   GSa 28.11.26 12:54:36
+OL,0,       G397FORF2   GSo 29.11.26 06:32:24
 OL,1,A]G                       Radio K{rnten 
 OL,2,A]GRADIO  ]A                  Programm \
 OL,3,Q#########G                        1/3  
-OL,4,F 5:00 Guten Morgen K{rnten             
-OL,5,F      mit viel Musik, halbst}ndlich    
-OL,6,F      Nachrichten, Sport, Wetter,      
-OL,7,F      Verkehr (5:40 Morgengedanken;    
-OL,8,F      6:45 Radio K{rnten Journal)      
-OL,9,G 9:00 Radio K{rnten am Vormittag       
-OL,10,G      (9:00, 10:00 Nachrichten; 9:30,  
-OL,11,G      10:30 K{rnten aktuell)           
-OL,12,F11:00 Radio K{rnten zur Mittagszeit    
-OL,13,F      (11:00 Nachrichten; 11:30        
-OL,14,F      K{rnten aktuell; 12:00           
-OL,15,F      Mittagsglocken aus der           
-OL,16,F      Pfarrkirche Kittsee im           
-OL,17,F      Burgenland; 12:02                
-OL,18,F      Mittagsjournal; 12:30 Radio      
-OL,19,F      K{rnten Journal)                 
+OL,4,F 5:00 Guten Morgen K{rnten - Dobro     
+OL,5,F      Jutro                            
+OL,6,F      Die zweisprachige                
+OL,7,F      Morgensendung mit viel Musik,    
+OL,8,F      halbst}ndlich Nachrichten,       
+OL,9,F      Sport, Wetter, Verkehr,          
+OL,10,F      Morgengedanken (7:45 Radio       
+OL,11,F      K{rnten Journal)                 
+OL,12,G10:00 Katholischer Gottesdienst        
+OL,13,G      ]bertragung aus der Pfarre       
+OL,14,G      Graz-St. Leonhard, Steiermark    
+OL,15,F11:00 Vom Glockner bis zur Koralm      
+OL,16,F      (11:00 Nachrichten)              
 OL,23,Q,,,,,,,,,GNachrichten aus K{rnten >708 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -30,25 +27,28 @@ PN,39702
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G397FORF2   GSa 28.11.26 12:54:36
+OL,0,       G397FORF2   GSo 29.11.26 06:32:24
 OL,1,A]G                       Radio K{rnten 
 OL,2,A]GRADIO  ]A                  Programm \
 OL,3,Q#########G                        2/3  
-OL,4,F13:00 Tausend Fragen                   
-OL,5,F      (13:00 Nachrichten; 13:30 Uhr    
-OL,6,F      K{rnten aktuell)                 
-OL,7,G14:00 Radio K{rnten am Wochenende      
-OL,8,G      mit Fu~ball                      
-OL,9,G      ab 17:00 Einstiege vom Fu~ball   
-OL,10,G      Bundesligaspiel Austria Wien     
-OL,11,G      vs. WAC (zur halben Stunde       
-OL,12,G      K{rnten aktuell; zur vollen      
-OL,13,G      Stunde Nachrichten; 17:00        
-OL,14,G      Radio K{rnten Journal)           
-OL,15,F19:00 Oldies but Goldies               
-OL,16,F      zur vollen Stunde Nachrichten    
-OL,17,F      (19:30 Nachrichten in            
-OL,18,F      einfacher Sprache)               
+OL,4,F12:00 Schlagerparade                   
+OL,5,F      pr{sentiert von Rudi Omann (12:  
+OL,6,F      00 Mittagsglocken aus der        
+OL,7,F      Kirche von Lind ob Velden in     
+OL,8,F      K{rnten; 12:02 Mittagsjournal;   
+OL,9,F      12:30 K{rnten aktuell)           
+OL,10,G13:00 Tausend Fragen                   
+OL,11,G      (13:00 Nachrichten; 13:03        
+OL,12,G      Radio K{rnten Journal; 13:30     
+OL,13,G      Uhr K{rnten aktuell)             
+OL,14,F14:00 Radio K{rnten am Wochenende      
+OL,15,F      mit Eishockey                    
+OL,16,F      ab 14:03 Kaffee und Kuchen; ab   
+OL,17,F      15:00 Einstiege vom ICE Hockey   
+OL,18,F      League Match VSV vs. KAC (zur    
+OL,19,F      halben Stunde K{rnten aktuell;   
+OL,20,F      zur vollen Stunde Nachrichten;   
+OL,21,F      17:00 Radio K{rnten Journal)     
 OL,23,Q,,,,,,,,,GNachrichten aus K{rnten >708 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -56,17 +56,19 @@ PN,39703
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G397FORF2   GSa 28.11.26 12:54:36
+OL,0,       G397FORF2   GSo 29.11.26 06:32:24
 OL,1,A]G                       Radio K{rnten 
 OL,2,A]GRADIO  ]A                  Programm \
 OL,3,Q#########G                        3/3  
-OL,4,F20:00 Mailbox                          
-OL,5,F      Der Samstag-Abend in Radio       
-OL,6,F      K{rnten (zu jeder vollen         
-OL,7,F      Stunde Nachrichten)              
-OL,8,G 0:00 Schlagersterne                   
+OL,4,F18:00 Gedanken im Advent               
+OL,5,F      "Schenken mit Sinn" -            
+OL,6,F      Gestaltung: Ute Pichler (18:04   
+OL,7,F      Radio K{rnten Sport)             
+OL,8,G19:00 Immer wieder sonntags            
 OL,9,G      zu jeder vollen Stunde           
 OL,10,G      Nachrichten                      
+OL,11,F 0:00 Schlagersterne                   
+OL,12,F      zur vollen Stunde Nachrichten    
 OL,23,Q,,,,,,,,,GNachrichten aus K{rnten >708 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100

@@ -1,29 +1,47 @@
 DE,WDR-TEXT 629
-PN,62900
-SC,0000
-PS,8208
+PN,62901
+SC,0001
+PS,C200
 CT,15,T
-OL,0,     G629 WDR Text GSa 28.11.26 19:06:02
+OL,0,     G629 WDR Text GSo 29.11.26 11:48:29
 OL,1,]D]        G]               @]    CSPORT
 OL,2,]D]GWDR     ]DLive-Ticker    ]          
 OL,3,]T5D     Fu~ball: Bundesliga/M     
-OL,5,CStuttgart : E. Frankfurt          E0:0 
-OL,6, 31. Leweling bekommt denn Ball rechts  
-OL,7, im Strafraum und zieht direkt wuchtig  
-OL,8, ab. Baum wirft sich in den Schuss und  
-OL,9, blockt ihn dadurch. Kurz darauf zieht  
-OL,10, Mittelst{dt aus der Distanz ab, doch   
-OL,11, Atubolu greift zu.                     
-OL,12, 29. Die Eintracht verlagert das Spiel  
-OL,13, nun immer mehr in die gegnerische      
-OL,14, H{lfte. Die G{ste stehen hoch und      
-OL,15, erobern die Kugel kurz vor der Box.    
-OL,16, Schlie~lich schlenzt Burkardt das      
-OL,17, Leder aufs Tor, Seimen h{lt es aber    
-OL,18, fest.                                  
-OL,19, 26. Chaibi wird durch den linken       
-OL,20, Halbraum in die Tiefe geschickt und    
-OL,21, schafft es in den Sechzehner. Dann     
+OL,5,CStuttgart : E. Frankfurt      2:2 (1:1)
+OL,7,CTore:                                  
+OL,8, 1:0 Pr|mel (42.) 1:1 Knauff (45.)      
+OL,9, 2:1 Jaquez (53.) 2:2 Ebnoutalib (62.)  
+OL,11,CStrafen:                               
+OL,12,S|GJaquez (45.) S|GKarazor (49.)        
+OL,13,S|GKoch (64.) S|GChabot (87.)           
+OL,14,S|GMittelst{dt (90.)                    
+OL,16,CZuschauer: G60.000                     
+OL,18,CSR: GSascha Stegemann                  
 OL,23,]D600 < ]bersicht      Live-Ticker > 630
-OL,24,A]G- 628B]G+ 630  \                     
+OL,24,A]G- 628B]G+ 630  \               G(1/2)
+FL,628,630,0,0,0,100
+PN,62902
+SC,0002
+PS,C200
+CT,15,T
+OL,0,     G629 WDR Text GSo 29.11.26 11:48:29
+OL,1,]D]        G]               @]    CSPORT
+OL,2,]D]GWDR     ]DLive-Ticker    ]          
+OL,3,]T5D     Fu~ball: Bundesliga/M     
+OL,5,CStuttgart : E. Frankfurt      2:2 (1:1)
+OL,7,CAustellungen:                          
+OL,9,CStuttgart                              
+OL,10, Seimen Hendriks (67. F}hrich) Chabot   
+OL,11, Jaquez Mittelst{dt                     
+OL,12, Karazor (67. El Khannouss) Leweling    
+OL,13, Nartey (57. Stiller) Pr|mel            
+OL,14, Undav (85. Pej inovi )                 
+OL,15, Demirovi  (85. Tiago Tom s)            
+OL,16,CE. Frankfurt                           
+OL,17, Atubolu Baum Brassier Koch Knauff      
+OL,18, Onyedika G|tze (73. Aseko) Chaibi      
+OL,19, D an (78. Ili evi ) Burkardt           
+OL,20, Ebnoutalib (78. Amaimouni-Echghouyab)  
+OL,23,]D600 < ]bersicht      Live-Ticker > 630
+OL,24,A]G- 628B]G+ 630  \               G(2/2)
 FL,628,630,0,0,0,100

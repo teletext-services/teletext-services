@@ -1,25 +1,44 @@
 DE,ORFSPORT 213
-PN,21300
-SC,0000
-PS,8208
+PN,21301
+SC,0001
+PS,C200
 CT,15,T
-OL,0,       G213CORF SPORT+G28.11.26 08:00:50
+OL,0,       G213CORF SPORT+G29.11.26 06:46:20
 OL,1,A]G                             Fu~ball 
 OL,2,A]GSPORT  ]A  ADMIRAL 2.Liga, 14.Runde \
-OL,3,Q#########G                             
-OL,4,CSamstag, 15.30h                        
-OL,5,FVoitsberg     - Young VioletsF-:- (-:-)
-OL,6,FAdmira        - Liefering    F-:- (-:-)
-OL,7,FBregenz       - A.Salzburg   F-:- (-:-)
-OL,8,FAmstetten     - St.P|lten    F-:- (-:-)
-OL,9,FRapid II      - Kapfenberg   F-:- (-:-)
-OL,10,C17.30h                                 
-OL,11,FBW Linz       - Sturm II     F-:- (-:-)
-OL,13,CSonntag                                
-OL,14,GWels          - FAC Wien     G10.30h   
-OL,16,CFreitag                                
-OL,17,FInnsbruck     - Vienna       F0:1 (0:0)
-OL,18, Soukouna 85.                           
+OL,3,Q#########G                        1/2  
+OL,4,CSonntag, 10.30h                        
+OL,5,FWels          - FAC Wien     F-:- (-:-)
+OL,7,CSamstag                                
+OL,8,FBW Linz       - Sturm II     F2:1 (1:1)
+OL,9, Weinhauer 24., Ronivaldo 75./E;        
+OL,10, Giuliani 10./ET                        
+OL,11,FAdmira        - Liefering    F2:1 (1:0)
+OL,12, Forst 2., Schmidt 93.; Matjasec 64.    
+OL,13,FVoitsberg     - Young VioletsF3:2 (2:1)
+OL,14, Mustafic 26., Schubert 43.,            
+OL,15, Polster 79.; Mustafic 5./ET,           
+OL,16, Polonkai 60.; Gelb-Rot: Jager 62./V    
+OL,17,FBregenz       - A.Salzburg   F2:1 (0:1)
+OL,18, Mateus 63.,80.; Huetz 19.              
+OL,19,FAmstetten     - St.P|lten    F0:1 (0:1)
+OL,20, Messerer 11.; Rot: Mayer 80./A         
+OL,21,FRapid II      - Kapfenberg   F1:2 (0:1)
+OL,22, Moizi 64.; Heuser 9., Zlibanovic 68.   
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,24,A]bersicht  BSport   CFernsehen  FWetter
+FL,100,200,300,600,0,100
+PN,21302
+SC,0002
+PS,C200
+CT,15,T
+OL,0,       G213CORF SPORT+G29.11.26 06:46:20
+OL,1,A]G                             Fu~ball 
+OL,2,A]GSPORT  ]A  ADMIRAL 2.Liga, 14.Runde \
+OL,3,Q#########G                        2/2  
+OL,4,CFreitag                                
+OL,5,FInnsbruck     - Vienna       F0:1 (0:0)
+OL,6, Soukouna 85.                           
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100

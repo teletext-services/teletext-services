@@ -3,12 +3,12 @@ PN,61301
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G613FORF IIIGSa 28.11.26 18:40:35
+OL,0,       G613FORF IIIGSo 29.11.26 06:44:15
 OL,1,A]G                          Flugwetter 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########   G                    1/4  
 OL,4, Vorhersage f}r den 29.11.2026,         
-OL,5, vom 28.11.2026, 1700 Uhr lct           
+OL,5, vom 29.11.2026, 0500 Uhr lct           
 OL,7,FWetterlage:                            
 OL,8, Hochdruckeinfluss bei feuchter         
 OL,9, Grundschicht.                          
@@ -25,20 +25,21 @@ PN,61302
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G613FORF IIIGSa 28.11.26 18:40:35
+OL,0,       G613FORF IIIGSo 29.11.26 06:44:16
 OL,1,A]G                          Flugwetter 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########   G                    2/4  
 OL,4, Vorhersage f}r den 29.11.2026,         
-OL,5, vom 28.11.2026, 1700 Uhr lct           
+OL,5, vom 29.11.2026, 0500 Uhr lct           
 OL,7,FInformationen Instrumentenflug:        
 OL,8, Tops im S um 8000ft amsl mit leichter, 
 OL,9, gelegentlich m{~iger Vereisung.        
 OL,11,FInformationen Sichtflug:               
 OL,12, Gefrierende Bodennebelfelder l|sen am  
-OL,13, Vormittag weitgehend auf, best{ndig    
-OL,14, bleiben diese im Waldviertel, im       
-OL,15, Rheintal und im S/SE.                  
+OL,13, Vormittag h{ufig auf. Im Waldviertel   
+OL,14, sowie s}dlichen und s}d|stlichen       
+OL,15, Beckenlagen bleiben Stratus und Nebel  
+OL,16, hingegen sehr best{ndig.               
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,GAustro Control 
 OL,24,A]bersichtBFernsehenCKultur+Show FWetter
 FL,100,300,400,600,0,100
@@ -46,26 +47,23 @@ PN,61303
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G613FORF IIIGSa 28.11.26 18:40:35
+OL,0,       G613FORF IIIGSo 29.11.26 06:44:16
 OL,1,A]G                          Flugwetter 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########   G                    3/4  
 OL,4, Vorhersage f}r den 29.11.2026,         
-OL,5, vom 28.11.2026, 1700 Uhr lct           
+OL,5, vom 29.11.2026, 0500 Uhr lct           
 OL,7,FInformationen Thermik/Wellen:          
 OL,8, Keine Wellen.                          
 OL,10,FInformationen Ballonfahrten:           
-OL,11, Am Morgen oftmals Behinderungen durch  
-OL,12, Nebel/Hochnebel, am Nachmittag         
-OL,13, im Waldviertel, stellenweise im        
-OL,14, Rheintal und besonders im S            
-OL,15, Behinderungen durch ST/SC. Allgemein   
-OL,16, lebhafte Ostwinde im gesamten          
-OL,17, Donauraum/N.                           
-OL,19,FVorschau f}r Montag, den 30.11.:       
-OL,20, H|hentiefeinfluss im W/NW. Sonst       
-OL,21, Hochnebel, der nicht }berall bis zum   
-OL,22, Nachmittag aufl|st.                    
+OL,11, Am Morgen verbreitet Nebel/Stratus, im 
+OL,12, Waldviertel sowie s}dlichen Beckenlagen
+OL,13, h{lt sich dieser bis zum Nachmittag.   
+OL,14, Lebhafte E-Winde im gesamten Donauraum.
+OL,16,FVorschau f}r Montag, den 30.11.:       
+OL,17, H|hentiefeinfluss im W/NW. Sonst       
+OL,18, Hochnebel, der nicht }berall bis zum   
+OL,19, Nachmittag aufl|st.                    
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,GAustro Control 
 OL,24,A]bersichtBFernsehenCKultur+Show FWetter
 FL,100,300,400,600,0,100
@@ -73,7 +71,7 @@ PN,61304
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       G613FORF IIIGSa 28.11.26 18:40:35
+OL,0,       G613FORF IIIGSo 29.11.26 06:44:16
 OL,1,A]G                          Flugwetter 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########   G                    4/4  
@@ -89,7 +87,7 @@ OL,14, Waldviertel und n|rdliches
 OL,15, Alpenvorland.                          
 OL,17,FHinweis zur Prognosesicherheit:        
 OL,18, Recht sicher, unklar sind die          
-OL,19, Auswirkungen im N/E betr.              
+OL,19, Auswirkungen im N/E betreffend         
 OL,20, Hochnebelausma~ am Mittwoch.           
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,GAustro Control 
 OL,24,A]bersichtBFernsehenCKultur+Show FWetter

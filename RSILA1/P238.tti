@@ -3,7 +3,7 @@ PN,23801
 SC,0001
 PS,C300
 CT,8,T
-OL,0,       G238  RSI LA 1  28.11.26 08:41:32
+OL,0,       G238  RSI LA 1  29.11.26 06:55:19
 OL,1,C]@CALCIO           G]@27.11.26 22:28G.=
 OL,2,C                                       
 OL,3,                                    1/3 
@@ -29,23 +29,46 @@ PN,23802
 SC,0002
 PS,C300
 CT,8,T
-OL,0,       G238  RSI LA 1  28.11.26 08:41:32
-OL,1,C]@CALCIO           G]@24.11.26 13:00G.=
+OL,0,       G238  RSI LA 1  29.11.26 06:55:19
+OL,1,C]@CALCIO           G]@28.11.26 17:30G.=
 OL,2,C                                       
 OL,3,                                    2/3 
-OL,4,CAmburgo     - Bayern M.  CSA 15h30     
-OL,21,FVolksparkstadion                       
+OL,4,CAmburgo     - Bayern M.     C 0-0      
+OL,9,FAmburgo:GFernandes;GVuskovic,GBornauw,G
+OL,10,GOmari;CEl OuahdiC(65'Jatta),GGronbaek,G
+OL,11,GAdeline,GLemkeG(64'Vieira),CWolfe;GDaka
+OL,12,G(76'Moffi),GRossing-LelesiitG          
+OL,13,G(65'Stange).                           
+OL,15,FBayern M.:GUrbig;GBoey,GTah,GMJ.Kim,G  
+OL,16,GStanisic;AKimmich/44',GPavlovic;GKarlG 
+OL,17,G(52'Laimer,G87'Brown);GBischof,GSapoko 
+OL,18,GNdiayeG(46'Diaz);GCodjo-Evora.         
+OL,21,FVolksparkstadion: 57000                
+OL,22,GBastian DankertG(GER)                  
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
 PN,23803
 SC,0003
 PS,C300
 CT,8,T
-OL,0,       G238  RSI LA 1  28.11.26 08:41:32
-OL,1,C]@CALCIO           G]@24.11.26 13:00G.=
+OL,0,       G238  RSI LA 1  29.11.26 06:55:19
+OL,1,C]@CALCIO           G]@28.11.26 17:55G.=
 OL,2,C                                       
 OL,3,                                    3/3 
-OL,4,CColonia     - Elversberg CSA 15h30     
-OL,21,FRheinEnergieStadion                    
+OL,4,CColonia     - Elversberg    C 5-0 (3-0)
+OL,5,G8'Bulter,G16'El Mala,G39'/63'Bulter,G  
+OL,6,G68'El Mala.                            
+OL,9,FColonia:GSchwabe;GSchmied,GSimpson-    
+OL,10,GPusey,GKraussG(78'Lochoshvili);GOkon-  
+OL,11,GEngstler;GSebulonsenG(73'Thielmann),C  
+OL,12,CMaina,GMooreG(65'Johannesson),GSosa;G  
+OL,13,GBulterG(73'Ache),GEl MalaG(78'Heskey). 
+OL,15,FElversberg:GKristof;GGyamerahG         
+OL,16,G(60'Cond@),GPinckert,CRohr,GGuntherG   
+OL,17,G(89'Adam);GKeidelG(69'Sirch),GPoreba;G 
+OL,18,GPetkov,GOnyekaG(69'Schmahl),G          
+OL,19,GKrattenmacherG(60'Campbell);GMokwa.    
+OL,21,FRheinEnergieStadion: 50000             
+OL,22,GSoren StorksG(GER)                     
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100

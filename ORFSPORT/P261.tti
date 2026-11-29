@@ -3,28 +3,27 @@ PN,26101
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G261CORF SPORT+G28.11.26 09:17:28
+OL,0,       G261CORF SPORT+G29.11.26 06:47:34
 OL,1,A]G                           Ski alpin 
 OL,2,A]GSPORT  ]A                    Herren \
-OL,3,Q#########G                        1/3  
-OL,4,FSuper-G in Copper Mountain, Startliste 
-OL,6,FSamstag, 19.45h (live in ORF1)         
-OL,7,  1 GJan Zabystran          CZE         
-OL,8,  2 FMarco Schwarz          AUT         
-OL,9,  3 GMattia Casse           ITA         
-OL,10,  4 FDaniel Hemetsberger    AUT         
-OL,11,  5 GFredrik M|ller         NOR         
-OL,12,  6 GFranjo von Allmen      SUI         
-OL,13,  7 GDominik Paris          ITA         
-OL,14,  8 FVincent Kriechmayr     AUT         
-OL,15,  9 GStefan Rogentin        SUI         
-OL,16, 10 FStefan Babinsky        AUT         
-OL,17, 11 GMarco Odermatt         SUI         
-OL,18, 12 GCyprien Sarrazin       FRA         
-OL,19, 13 GGiovanni Franzoni      ITA         
-OL,20, 14 FRaphael Haaser         AUT         
-OL,21, 15 GAlexis Monney          SUI         
-OL,22, 16 GNils Allegre           FRA         
+OL,3,Q#########G                        1/2  
+OL,4,FSuper-G in Copper Mountain abgesagt    
+OL,6, Der f}r Samstag in Copper Mountain an- 
+OL,7, gesetzte Weltcup-Auftakt der Speed-    
+OL,8, Herren im Super-G ist abgesagt worden. 
+OL,9, Wie die FIS mitteilte, musste das Ren- 
+OL,10, nen aufgrund des Schneefalls und zuneh-
+OL,11, menden Windes abgesagt werden. Dem Rie-
+OL,12, sentorlauf am Sonntag soll aber nichts 
+OL,13, im Wege stehen. Die Durchg{nge steigen 
+OL,14, um 18.00h bzw. 21.00h (jeweils ORF1).  
+OL,16, Ob das Rennen nachgeholt wird, ist nach
+OL,17, Angaben von \SV-Alpinchef Christian    
+OL,18, Mitter offen. Fix ist nur, dass die    
+OL,19, Speed-Herren zumindest bis kommenden   
+OL,20, Donnerstag, an dem in Beaver Creek eine
+OL,21, Abfahrt geplant ist, auf ihren ersten  
+OL,22, Bewerb in dieser Saison warten m}ssen. 
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
@@ -32,52 +31,16 @@ PN,26102
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G261CORF SPORT+G28.11.26 09:17:29
+OL,0,       G261CORF SPORT+G29.11.26 06:47:34
 OL,1,A]G                           Ski alpin 
 OL,2,A]GSPORT  ]A                    Herren \
-OL,3,Q#########G                        2/3  
-OL,4,FSuper-G in Copper Mountain, Startliste 
-OL,6,FSamstag, 19.45h (live in ORF1)         
-OL,7, 17 GGuglielmo Bosca        ITA         
-OL,8, 18 GAdrian S. Sejersted    NOR         
-OL,9, 19 GChristof Innerhofer    ITA         
-OL,10, 20 GRyan Cochran-Siegle    USA         
-OL,11, 21 GSimon Jocher           GER         
-OL,12, 22 GMatthieu Bailet        FRA         
-OL,13, 23 GCameron Alexander      CAN         
-OL,14, 24 GMiha Hrobat            SLO         
-OL,15, 25 GRiver Radamus          USA         
-OL,16, 26 FLukas Feurstein        AUT         
-OL,17, 27 GJames Crawford         CAN         
-OL,18,Fweiters                                
-OL,19, 29 FStefan Eichberger      AUT         
-OL,20, 39 FManuel Traninger       AUT         
-OL,21, 62 FAndreas Ploier         AUT         
-OL,22, 66 FPatrick Feurstein      AUT         
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,A]bersicht  BSport   CFernsehen  FWetter
-FL,100,200,300,600,0,100
-PN,26103
-SC,0003
-PS,C200
-CT,15,T
-OL,0,       G261CORF SPORT+G28.11.26 09:17:29
-OL,1,A]G                           Ski alpin 
-OL,2,A]GSPORT  ]A                    Herren \
-OL,3,Q#########G                        3/3  
+OL,3,Q#########G                        2/2  
 OL,4,FWeltcup in Copper Mountain, Programm   
-OL,6,CSamstag                                
-OL,7, Super-G                       19.45hF* 
-OL,9,F\SV-Aufgebot:GStefan Babinsky, Stefan  
-OL,10,GEichberger, Lukas Feurstein, Patrick   
-OL,11,GFeurstein, Raphael Haaser, Daniel He-  
-OL,12,Gmetsberger, Vincent Kriechmayr, Andreas
-OL,13,GPloier, Marco Schwarz, Manuel Traninger
-OL,15,CSonntag                                
-OL,16, RTL                18.00hF*G+ 21.00hF* 
-OL,18,F\SV-Aufgebot:GStefan Brennsteiner,Lukas
-OL,19,GFeurstein, Patrick Feurstein, Raphael  
-OL,20, Haaser, Marco Schwarz, Joshua Sturm    
+OL,6,CSonntag                                
+OL,7, RTL                18.00hF*G+ 21.00hF* 
+OL,9,F\SV-Team:GStefan Brennsteiner, Lukas   
+OL,10,GFeurstein, Patrick Feurstein, Raphael  
+OL,11, Haaser, Marco Schwarz, Joshua Sturm    
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,F* live in ORF1 
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100

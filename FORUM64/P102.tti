@@ -3,65 +3,66 @@ PN,10201
 SC,0001
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GSa 28 Nov F05:04:15
+OL,0,         GFORUM64   GSo 29 Nov F04:21:42
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,2,EUltimate Control: Eine neue            
-OL,3,EiPad-/Mac-App f}r den C64U/Ultimate 64 
-OL,4,Esucht Beta-Tester                      
-OL,6,CAntwort:  BMad2                        
-OL,7,CComments: B42                          
-OL,8,F                                       
-OL,9,F( )                                    
-OL,11,Fich habe jetzt noch mal zwei           
-OL,12,FScreenshots gemacht . Nach dem ersten  
-OL,13,FVersuch :                              
-OL,15,Fund nach dem save & Retry geklickt     
-OL,16,Fwurde                                  
-OL,18,CErster Beitrag:                        
-OL,20,GHallo zusammen,                        
-OL,22,Gich m|chte euch ein Projekt vorstellen,
-OL,23,Gan dem ich schon eine Weile arbeite:   
+OL,2,EFable64 - C64 Expansion PCB mit fpga   
+OL,3,Eund usb gevibed                        
+OL,5,CAntwort:  Bdaybyter                    
+OL,6,CComments: B18                          
+OL,7,F                                       
+OL,8,FJa, das ist wohl die Maximall|sung. Ich
+OL,9,Fhatte eigentlich die Vorstellung, nur  
+OL,10,Fdie cpu auf die Karte zu machen, und   
+OL,11,FRam/Laufwerk vom c64 zu benutzen. Halt 
+OL,12,Fwie beim cp/m. Aber diese L|sung ist   
+OL,13,Fwohl viel performanter.                
+OL,15,CErster Beitrag:                        
+OL,17,GHi,                                    
+OL,19,Ghab mit Claude Fable (daher Fable64,   
+OL,20,Gwollte das schon immer machen, habs    
+OL,21,Gdamals Software Defined Cartridge      
+OL,22,Ggenannt) eine Expansion PCB mit fpga   
+OL,23,Gund usb Anbindung erstellen lassen.    
 OL,24,D]FForum64.de RSS feed            (1/3) 
 FL,0,0,0,0,0,100
 PN,10202
 SC,0002
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GSa 28 Nov F05:04:15
+OL,0,         GFORUM64   GSo 29 Nov F04:21:42
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,3,GUltimate Control. Der eine oder andere 
-OL,4,Ghat diese App schon auf der Breakout   
-OL,5,Goder DoReCo bei mir auf meinem iPad    
-OL,6,Ggesehen. Diese App macht aus dem iPad  
-OL,7,Goder aus einem Apple Silicon Mac (also 
-OL,8,Geinem Mac mit einem M-Chip) ein        
-OL,9,GBedienpanel f}r den Commodore 64       
-OL,10,GUltimate und den Ultimate 64 und das   
-OL,11,Gmit Stil. Passend zu meinem Nickname   
-OL,12,Gmusste es also nach Star Trek aussehen 
-OL,13,Gund das tut es auch.                   
-OL,15,GIch habe diese App in unz{hligen       
-OL,16,GStunden mit Hilfe der KI entwickelt,   
-OL,17,Gdas "if then else", also das           
-OL,18,Geigentliche Coden, hat die KI gemacht, 
-OL,19,Gentwickelt, gezeichnet und             
-OL,20,Gkonzeptioniert habe ich. Ich habe mir  
-OL,21,Gdabei auch unz{hlige Stunden von Star  
-OL,22,GTrek Voyager reingezogen und bei jeder 
-OL,23,GAbbildung eines LCARS-Schirms habe ich 
+OL,3,GPlatine war in <2h geprompted, (ging   
+OL,4,Gsich mit 2 mal den 5 Stunden 5.2 fable 
+OL,5,GTockenlimit aus) und war auch gleich   
+OL,6,Gbestellt, hatte schon bange ob sie     
+OL,7,G}berhaupt geht, aber ging einfach auf  
+OL,8,GAnhieb komplett irre....               
+OL,10,Gkleiner Prompt Auszug der mich zum     
+OL,11,GLachen brachte, verwies ihm dann auf   
+OL,12,Geine C64 Expansion Karte auf Github was
+OL,13,Gich schon mal als Vorlage verwendet    
+OL,14,Ggehabt hab: Mechanik: Zungenbreite     
+OL,15,G(57,8 mm), Fingerl{nge und die Lage von
+OL,16,GPin 1 habe ich aus dem Ged{chtnis      
+OL,17,Gangesetzt. Bitte gegen eine echte      
+OL,18,GCartridge messen.                      
+OL,20,GPCB mit allen Daten und Software ist   
+OL,21,Gverf}gbar unter:                       
+OL,22,Ghttps://gitlab.sandbox64.at/xeniter/fab
 OL,24,D]FForum64.de RSS feed            (2/3) 
 FL,0,0,0,0,0,100
 PN,10203
 SC,0003
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GSa 28 Nov F05:04:15
+OL,0,         GFORUM64   GSo 29 Nov F04:21:42
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,3,Ganalysiert, welche Elemente ich wie    
-OL,4,Gverwenden kann und wie dort die        
-OL,5,GAnimationslogik funktioniert. Ich habe 
-OL,6,Gall das Gelernte in der App umgesetzt. 
-OL,8,GWas kann Ultimate Control?             
-OL,10,GUltimate Control kann                  
+OL,3,Gle64                                   
+OL,5,GKann kompletten Bus mitschneiden oder  
+OL,6,Gauch im Bus eingreifen, jetzt br{uchte 
+OL,7,Gman noch coole Ideen hat auch 2 pmod   
+OL,8,Gf}r Erweiterungen, hab ich noch nicht  
+OL,9,Ggetestetn sollte aber gehen, k|nnte man
+OL,10,Gtaster,                                
 OL,24,D]FForum64.de RSS feed            (3/3) 
 FL,0,0,0,0,0,100

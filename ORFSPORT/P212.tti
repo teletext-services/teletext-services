@@ -3,26 +3,25 @@ PN,21201
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G212CORF SPORT+G28.11.26 07:58:58
+OL,0,       G212CORF SPORT+G29.11.26 06:46:19
 OL,1,A]G                             Fu~ball 
 OL,2,A]GSPORT  ]A    ADMIRAL Liga, 14.Runde \
-OL,3,Q#########G                        1/4  
-OL,4,CFreitag                                
-OL,5,FGAK - Altach 2:3 (0:2)                 
-OL,6, Stadion Graz-Liebenau, SR Sadikovski   
-OL,8,FTore:GItaliano 51., Hofleitner 92.;    
-OL,9, Elongo-Yombo 27., Massombo 44.,        
-OL,10, Diawara 86.                            
-OL,12,FGAK:GStankovic - Oberleitner,CPines,   
-OL,13, Gragger (87.Guerti) -CTrummerG(75.     
-OL,14, Mandey), Michorl, Cvetko, Klassen (57. 
-OL,15, Anderson) - Italiano, Hofleitner,      
-OL,16, Lichtenberger                          
-OL,18,FAltach:GStojanovic - J{ger, Milojevic, 
-OL,19, Zech - Niehoff, Greil (72.             
-OL,20, Naschberger), B{hre, Massombo (89.     
-OL,21, Demaku),CB|ckleG- Elongo-Yombo (46.    
-OL,22, Eisschill), Hrstic (61.Diawara)        
+OL,3,Q#########G                        1/6  
+OL,4,CSamstag                                
+OL,5,FA.Lustenau - Rapid 2:3 (1:2)           
+OL,6, Sun Minimeal Arena, 5.150; SR Lechner  
+OL,8,FTore:GWeixelbraun 33., Diarra 60.;     
+OL,9, Adamsen 29.,48., Dahl 45.              
+OL,11,FLustenau:GSchierl - Gmeiner, Maak,     
+OL,12,CVoisine,GSoares (38.Ibertsberger) -    
+OL,13,CKacuriG(80.Grabher) - Weixelbraun      
+OL,14,G(87.Tuna), Delaye (80.Afrifa),CGashiG  
+OL,15,G(87.Conateh), Diarra -CJastremski      
+OL,17,FRapid:GHedl - Bolla, Cvetkovic,        
+OL,18,GRaux-Yao, Horn - Bajlicz (88.Sch|ller),
+OL,19,GM.Seidl -CY.DemirG(93.Tilio), Adamsen  
+OL,20,G(88.Schaub), Dahl (88.Wurmbrand) -     
+OL,21,GKara (74.Mbuyi)                        
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
@@ -30,10 +29,64 @@ PN,21202
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G212CORF SPORT+G28.11.26 07:58:58
+OL,0,       G212CORF SPORT+G29.11.26 06:46:19
+OL,1,A]G                             Fu~ball 
+OL,2,A]GSPORT  ]A    ADMIRAL Liga, 14.Runde \
+OL,3,Q#########G                        2/6  
+OL,4,CSamstag                                
+OL,5,FAustria - WAC F4:1 (1:0)               
+OL,6, Wien, Generali-Arena, 13.800; SR Harkam
+OL,8,FTore:GEggestein 16., M}ller 83.,       
+OL,9, Fischer 87., Boateng 92.; Kitz 91.     
+OL,10,FGelb-Rot:GDragovic 38./Foul            
+OL,12,FAustria:GSahin-Radlinger - Ranftl,     
+OL,13,ADragovic,GVorsager, Schablas           
+OL,14,G(88.Lee K.) - Wustinger (88.Nnodim),   
+OL,15,GM}ller - Saljic (46.Feddersen),        
+OL,16,GFischer, Markovic (90.Jerabek) -       
+OL,17,GEggestein (82.Boateng)                 
+OL,19,FWAC:GGliklich - Wohlmuth, Kitz,        
+OL,20, Piesinger, Sulzner, Matic -CAvdijaj    
+OL,21, (63.Pink), Drabo, Fitz - Verhounig,    
+OL,22,CKaramokoG(46.Ramsbacher)               
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,24,A]bersicht  BSport   CFernsehen  FWetter
+FL,100,200,300,600,0,100
+PN,21203
+SC,0003
+PS,C200
+CT,15,T
+OL,0,       G212CORF SPORT+G29.11.26 06:46:19
+OL,1,A]G                             Fu~ball 
+OL,2,A]GSPORT  ]A    ADMIRAL Liga, 14.Runde \
+OL,3,Q#########G                        3/6  
+OL,4,CFreitag                                
+OL,5,FGAK - Altach  2:3 (0:2)                
+OL,6, Graz-Liebenau, 5.300; SR Sadikovski    
+OL,8,FTore:GItaliano 51., Hofleitner 92.;    
+OL,9, Elongo-Yombo 27., Massombo 44.,        
+OL,10, Diawara 86.                            
+OL,12,FGAK:GStankovic - Oberleitner,CPines,   
+OL,13, Gragger (87.Guerti) -CTrummerG         
+OL,14,G(75.Mandey), Michorl, Cvetko, Klassen  
+OL,15,G(57.Anderson) - Italiano, Hofleitner,  
+OL,16, Lichtenberger                          
+OL,18,FAltach:GStojanovic - J{ger,            
+OL,19,GMilojevic, Zech - Niehoff, Greil       
+OL,20, (72.Naschberger), B{hre, Massombo      
+OL,21, (89.Demaku),CB|ckleG- Elongo-Yombo     
+OL,22,G(46.Eisschill), Hrstic (61.Diawara)    
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,24,A]bersicht  BSport   CFernsehen  FWetter
+FL,100,200,300,600,0,100
+PN,21204
+SC,0004
+PS,C200
+CT,15,T
+OL,0,       G212CORF SPORT+G29.11.26 06:46:19
 OL,1,A]G                             Fu~ball 
 OL,2,A]GSPORT  ]A    ADMIRAL Liga, 15.Runde \
-OL,3,Q#########G                        2/4  
+OL,3,Q#########G                        4/6  
 OL,4,CFreitag, 4.Dezember                    
 OL,5,FAltach        - Salzburg     G19.30h   
 OL,6, Schnabelholz                           
@@ -52,14 +105,14 @@ OL,20, Graz-Liebenau
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
-PN,21203
-SC,0003
+PN,21205
+SC,0005
 PS,C200
 CT,15,T
-OL,0,       G212CORF SPORT+G28.11.26 07:58:58
+OL,0,       G212CORF SPORT+G29.11.26 06:46:19
 OL,1,A]G                             Fu~ball 
 OL,2,A]GSPORT  ]AA             ADMIRAL LIGA \
-OL,3,Q#########G                        3/4  
+OL,3,Q#########G                        5/6  
 OL,4,FPlatzierung bei Punktegleichheit       
 OL,6,F1.  Direktes Duell *                   
 OL,7, 1.1 Anzahl der Punkte                  
@@ -76,26 +129,26 @@ OL,22,F6. H|here Zahl erzielter Ausw{rtstore
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
-PN,21204
-SC,0004
+PN,21206
+SC,0006
 PS,C200
 CT,15,T
-OL,0,       G212CORF SPORT+G28.11.26 07:58:58
+OL,0,       G212CORF SPORT+G29.11.26 06:46:19
 OL,1,A]G                             Fu~ball 
 OL,2,A]GSPORT  ]AA             ADMIRAL LIGA \
-OL,3,Q#########G                        4/4  
+OL,3,Q#########G                        6/6  
 OL,4,FTorsch}tzenliste                       
 OL,6,F 1. Marco Hoffmann       Hartberg   10 
 OL,8,  2. Oumar Diakite        Sturm       9 
-OL,10,F 3. Ercan Kara           Rapid       8 
-OL,11,F  . Christoph Lang       LASK        8 
-OL,12,F  . Haris Tabakovic      Salzburg    8 
-OL,14,  6. Petter Nosa Dahl     Rapid       7 
-OL,15,   . Yusuf Demir          Rapid       7 
-OL,17,F 8. Samuel Adeniran      LASK        6 
-OL,18,F  . Dominik Weixelbraun  A.Lustenau  6 
-OL,19, 10. Tonni Adamsen        Rapid       5 
-OL,20,   . N. Baden Frederiksen WSG Tirol   5 
+OL,10,F 3. Petter Nosa Dahl     Rapid       8 
+OL,11,F  . Ercan Kara           Rapid       8 
+OL,12,F  . Christoph Lang       LASK        8 
+OL,13,F  . Haris Tabakovic      Salzburg    8 
+OL,15,  7. Tonni Adamsen        Rapid       7 
+OL,16,   . Yusuf Demir          Rapid       7 
+OL,17,G  . Dominik Weixelbraun  A.Lustenau  7 
+OL,19,F10. Samuel Adeniran      LASK        6 
+OL,20, 11. N. Baden Frederiksen WSG Tirol   5 
 OL,21,G  . Alexander Hofleitner GAK         5 
 OL,22,G  . Isaac Kiese Thelin   Ried        5 
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

@@ -3,24 +3,24 @@ PN,19801
 SC,0001
 PS,C200
 CT,15,T
-OL,0,           Fhr-textGSa 28.11.26F07:36:51
+OL,0,           Fhr-textGSo 29.11.26F04:31:13
 OL,1,      Q      }0      C  Sonnenaufgang  
 OL,2,Q          tS`~       FKasselG Ffm 
-OL,3,Q       o^T|S   _GSa F08:00G07:58
-OL,4,Q        +^T|S}0 _GSo F08:01G07:59
-OL,5,R|||p   ^Q"#ThOQ}0   _GMo F08:02G08:00
-OL,6,Rt     Tj^Q0  _GDi F08:04G08:02
-OL,7,R4    Tz^Q  _GMi F08:05G08:03
-OL,8,R    T^Q+/'  _GDo F08:07G08:04
-OL,9,R||so   Th}0    GFr F08:08G08:06
+OL,3,Q       o^T|S   _GSo F08:01G07:59
+OL,4,Q        +^T|S}0 _GMo F08:02G08:00
+OL,5,R|||p   ^Q"#ThOQ}0   _GDi F08:04G08:02
+OL,6,Rt     Tj^Q0  _GMi F08:05G08:03
+OL,7,R4    Tz^Q  _GDo F08:07G08:04
+OL,8,R    T^Q+/'  _GFr F08:08G08:06
+OL,9,R||so   Th}0    GSa F08:09G08:07
 OL,10,Ruo7  T`t C  Sonnenuntergang
-OL,11,R//j% Tx4  GSa F16:19G16:27
-OL,12,R|;5 ^Up|T*/// _GSo F16:18G16:2
-OL,13,R^U||||T  _GMo F16:18G16:26
-OL,14,Ry<U*7   GDi F16:17G16:25
-OL,15,R! U *'    GMi F16:16G16:25
-OL,16,U     *%     GDo F16:16G16:24
-OL,17,U      "o'      GFr F16:15G16:24
+OL,11,R//j% Tx4  GSo F16:18G16:27
+OL,12,R|;5 ^Up|T*/// _GMo F16:18G16:2
+OL,13,R^U||||T  _GDi F16:17G16:25
+OL,14,Ry<U*7   GMi F16:16G16:25
+OL,15,R! U *'    GDo F16:16G16:24
+OL,16,U     *%     GFr F16:15G16:24
+OL,17,U      "o'      GSa F16:15G16:24
 OL,18,U        +%           S ppp       
 OL,19,U T`pp   U"+o7    S      x~}t Z  
 OL,20,Tx~t0  S +}0    Tx|pSzuTp|
@@ -33,25 +33,25 @@ PN,19802
 SC,0002
 PS,C200
 CT,15,T
-OL,0,           Fhr-textGSa 28.11.26F07:36:51
+OL,0,           Fhr-textGSo 29.11.26F04:31:13
 OL,1,             C * *M*     FMondaufgang   
 OL,3,  V p|?!  C*    *           KasselGFfm. 
-OL,4,V `~!C      *   *     GSa C20:31G20:41
-OL,5,V ~7 C         *  *   GSo C22:00G22:07
-OL,6,Vj%                  GMo C23:24G23:29
-OL,7,V T   ppp     ppp   GDi C-----G-----
-OL,8,Vo     T#+o?'#    GMi C00:43G00:47
-OL,9,V*4   Sx|tTo?Sx|t   GDo C02:00G02:03
-OL,10,V ku  Sjuz5   juz5  GFr C03:16G03:17
+OL,4,V `~!C      *   *     GSo C22:00G22:07
+OL,5,V ~7 C         *  *   GMo C23:24G23:29
+OL,6,Vj%                  GDi C-----G-----
+OL,7,V T   ppp     ppp   GMi C00:43G00:47
+OL,8,Vo     T#+o?'#    GDo C02:00G02:03
+OL,9,V*4   Sx|tTo?Sx|t   GFr C03:16G03:17
+OL,10,V ku  Sjuz5   juz5  GSa C04:31G04:31
 OL,11,  V#/t S"o?!MVL"o?!  FMMonduntergang 
 OL,12,S V     S                               
-OL,13,         Tx^ZjxxzYj}0  _GSa C12:04G12:
-OL,14,      T  h^ZjzzzYj}  _GSo C12:28G12:2
-OL,15,        Tj^ZjzzzYj  _GMo C12:45G12:4
-OL,16,Tppp     j^ZjzzzYj  _GDi C13:00G13:0
-OL,17,T    j^ZjzzzYj  _GMi C13:12G13:1
-OL,18,T5    "^ZjzzzYj7  _GDo C13:25G13:3
-OL,19,T     k^ZjzzzYj!  _GFr C13:38G13:
+OL,13,         Tx^ZjxxzYj}0  _GSo C12:28G12:
+OL,14,      T  h^ZjzzzYj}  _GMo C12:45G12:4
+OL,15,        Tj^ZjzzzYj  _GDi C13:00G13:0
+OL,16,Tppp     j^ZjzzzYj  _GMi C13:12G13:1
+OL,17,T    j^ZjzzzYj  _GDo C13:25G13:3
+OL,18,T5    "^ZjzzzYj7  _GFr C13:38G13:4
+OL,19,T     k^ZjzzzYj!  _GSa C13:53G14:
 OL,20,T     "^ZjzzzYj7  `_F01. Dezember 
 OL,21,T0   Z  #+////#! Yx?FLetztes Viertel
 OL,22,T///^Sjoo joT*////////////////

@@ -1,29 +1,48 @@
 DE,RTS1 372
-PN,37200
-SC,0000
-PS,8088
-CT,15,T
-OL,0,       G372  RTS 1     28.11.26 12:15:32
-OL,1,C]@SPORT            G]@27.11.26 19:17G,<
+PN,37201
+SC,0001
+PS,C080
+CT,8,T
+OL,0,       G372  RTS 1     29.11.26 07:28:14
+OL,1,C]@SPORT            G]@28.11.26 20:07G,<
 OL,2,G                                       
+OL,3,                                    1/2 
 OL,4,CF1: GP QAT, Doha (29.11)               
-OL,5,CEssais libres 2 (27.11)                
-OL,6,  1.GAntonelli   ITA/Mercedes   1'23"077
-OL,7,  2.GRussell     GBR/Mercedes   1'23"204
-OL,8,  3.GNorris      GBR/McLaren    1'23"522
-OL,9,  4.GPiastri     AUS/McLaren    1'23"549
-OL,10,  5.GVerstappen  NED/Red Bull   1'23"576
-OL,11,  6.GHadjar      FRA/Red Bull   1'23"583
-OL,12,  7.GLeclerc     MON/Ferrari    1'24"099
-OL,13,  8.GHamilton    GBR/Ferrari    1'24"216
-OL,14,  9.GLawson      NZL/Racing B.  1'24"425
-OL,15, 10.GLindblad    GBR/Racing B.  1'24"547
-OL,16, 11.GBortoleto   BRA/Audi       1'24"614
-OL,17, 12.GGasly       FRA/Alpine     1'24"764
-OL,18, 13.GHuelkenberg GER/Audi       1'24"871
-OL,19, 14.GAlbon       THA/Williams   1'25"276
-OL,20, 15.GColapinto   ARG/Alpine     1'25"733
-OL,21, 16.GSainz       ESP/Williams   1'25"839
-OL,22, 17.GCamara      BRA/Haas       1'25"962
+OL,6,CQualification (28.11)                  
+OL,8,  1.GRussell     GBR/Mercedes   1'21"695
+OL,9,  2.GAntonelli   ITA/Mercedes   1'21"823
+OL,10,  3.GNorris      GBR/McLaren    1'22"175
+OL,11,  4.GPiastri     AUS/McLaren    1'22"245
+OL,12,  5.GHadjar      FRA/Red Bull   1'22"291
+OL,13,  6.GVerstappen  NED/Red Bull   1'22"332
+OL,14,  7.GLeclerc     MON/Ferrari    1'22"955
+OL,15,  8.GLindblad    GBR/Racing B.  1'23"032
+OL,16,  9.GHamilton    GBR/Ferrari    1'23"108
+OL,17, 10.GLawson      NZL/Racing B.  1'23"134
+OL,24,AIndex    BSport     CMeteo    FTV&Radio
+FL,101,180,500,700,0,100
+PN,37202
+SC,0002
+PS,C080
+CT,8,T
+OL,0,       G372  RTS 1     29.11.26 07:28:14
+OL,1,C]@SPORT            G]@28.11.26 19:45G,<
+OL,2,G                                       
+OL,3,CF1: GP QAT, Doha (29.11)           2/2 
+OL,4,CQualification (28.11)                  
+OL,6,Cout apr`s part 2                       
+OL,7, 11.GBearman     GBR/Haas       1'23"367
+OL,8, 12.GGasly       FRA/Alpine     1'23"568
+OL,9, 13.GBortoleto   BRA/Audi       1'23"654
+OL,10, 14.GColapinto   ARG/Alpine     1'23"659
+OL,11, 15.GCamara      BRA/Haas       1'23"863
+OL,12, 16.GHuelkenberg GER/Audi       1'23"899
+OL,14,Cout apr`s part 1                       
+OL,15, 17.GSainz       ESP/Williams   1'24"621
+OL,16, 18.GAlbon       THA/Williams   1'24"689
+OL,17, 19.GAlonso      ESP/Aston M.   1'24"814
+OL,18, 20.GStroll      CAN/Aston M.   1'25"259
+OL,19, 21.GBottas      FIN/Cadillac   1'25"363
+OL,20, 22.GP#rez       MEX/Cadillac   1'25"799
 OL,24,AIndex    BSport     CMeteo    FTV&Radio
 FL,101,180,500,700,0,100

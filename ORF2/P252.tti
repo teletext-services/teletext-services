@@ -3,16 +3,16 @@ PN,25201
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G252FORF2   GSa 28.11.26 09:02:56
+OL,0,       G252FORF2   GSo 29.11.26 06:27:26
 OL,1,A]G                          Volleyball 
 OL,2,A]GSPORT  ]A  Herren-AVL, N. + 9.Runde \
 OL,3,Q#########G                        1/4  
-OL,4,CSamstag                                
-OL,5, Hartberg    - St.P|lten  19.00h        
-OL,6, Ried        - Graz       19.00h        
-OL,7, Waldviertel - Aich/Dob   19.00h        
-OL,9,CSonntag                                
-OL,10, Klagenfurt  - Bisamberg  15.00h        
+OL,4,CSonntag                                
+OL,5, Klagenfurt  - Bisamberg  15.00h        
+OL,7,CSamstag                                
+OL,8,FWaldviertel - Aich/Dob   3:0           
+OL,9,FHartberg    - St.P|lten  3:1           
+OL,10,FRied        - Graz       0:3           
 OL,12,CMittwoch                               
 OL,13,FAich/Dob    - Graz       3:1           
 OL,14,FWaldviertel - Amstetten  3:1           
@@ -26,19 +26,19 @@ PN,25202
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G252FORF2   GSa 28.11.26 09:02:57
+OL,0,       G252FORF2   GSo 29.11.26 06:27:26
 OL,1,A]G                          Volleyball 
 OL,2,A]GSPORT  ]            Apowerfusion VL \
 OL,3,Q#########G                        2/4  
 OL,4,FTabelle                                
-OL,5, 1.Zadruga Aich/Dob     8  7  1 23:5  22
-OL,6, 2.McDonalds Ried       8  7  1 21:10 19
-OL,7, 3.TSV Hartberg         6  5  1 15:6  14
-OL,8, 4.UVC Holding Graz     7  5  2 17:10 14
-OL,9, 5.Raiffeisen Waldv.    8  4  4 17:14 14
+OL,5, 1.Zadruga Aich/Dob     9  7  2 23:8  22
+OL,6, 2.McDonalds Ried       9  7  2 21:13 19
+OL,7, 3.TSV Hartberg         7  6  1 18:7  17
+OL,8, 4.UVC Holding Graz     8  6  2 20:10 17
+OL,9, 5.Raiffeisen Waldv.    9  5  4 20:14 17
 OL,10, 6.W|rthersee Klagenf.  7  3  4 11:17  7
-OL,11, 7.SU St.P|lten         7  2  5 10:15  7
-OL,12, 8.Sokol/Post Wien      7  2  5 11:17  7
+OL,11, 7.Sokol/Post Wien      7  2  5 11:17  7
+OL,12, 8.SU St.P|lten         8  2  6 11:18  7
 OL,13,F---------------------------------------
 OL,14, 9.Amstetten N\         9  2  7 12:23  7
 OL,15,10.Bisamberg-Hollabr.   7  0  7  1:21  0
@@ -49,17 +49,17 @@ PN,25203
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G252FORF2   GSa 28.11.26 09:02:57
+OL,0,       G252FORF2   GSo 29.11.26 06:27:26
 OL,1,A]G                          Volleyball 
 OL,2,A]GSPORT  ]A  Damen-AVL, N. + 10.Runde \
 OL,3,Q#########G                        3/4  
-OL,4,CSamstag                                
-OL,5, Hartberg   - St.P|lten  16.30h         
-OL,6, Klagenfurt - Graz       17.00h         
-OL,7, Purgstall  - Inzing     20.00h         
-OL,9,CSonntag                                
-OL,10, Linz       - Bisamberg  12.00h         
-OL,11, Hartberg   - Inzing     15.30h         
+OL,4,CSonntag                                
+OL,5, Linz       - Bisamberg  12.00h         
+OL,6, Hartberg   - Inzing     15.30h         
+OL,8,CSamstag                                
+OL,9,FHartberg   - St.P|lten  3:0            
+OL,10,FKlagenfurt - Graz       3:2            
+OL,11,FPurgstall  - Inzing     3:1            
 OL,13,CDienstag                               
 OL,14,FSokol/Post - Trofaiach  0:3            
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -69,22 +69,22 @@ PN,25204
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       G252FORF2   GSa 28.11.26 09:02:57
+OL,0,       G252FORF2   GSo 29.11.26 06:27:26
 OL,1,A]G                          Volleyball 
 OL,2,A]GSPORT  ]        A         Damen-AVL \
 OL,3,Q#########G                        4/4  
 OL,4,FTabelle                                
 OL,5, 1.Erzbergmadln Trofa. 10  9  1 28:8  25
-OL,6, 2.UVC Holding Graz     8  7  1 23:8  21
-OL,7, 3.Kelag Klagenfurt  G  8  6  2 20:11 17
+OL,6, 2.UVC Holding Graz     9  7  2 25:11 22
+OL,7, 3.Kelag Klagenfurt  G  9  7  2 23:13 19
 OL,8, 4.N\ Sokol/Post        9  6  3 21:15 17
-OL,9, 5.LinzAG Steelvolleys  8  5  3 17:10 16
-OL,10, 6.TSV Hartberg         9  4  5 19:17 14
-OL,11, 7.Inzing/Mils          9  2  7 10:24  6
-OL,12, 8.Bisamberg/Hollabr.   9  2  7  9:24  6
+OL,9, 5.TSV Hartberg        10  5  5 22:17 17
+OL,10, 6.LinzAG Steelvolleys  8  5  3 17:10 16
+OL,11, 7.Volksbank Purgstall  9  2  7 10:22  7
+OL,12, 8.Inzing/Mils         10  2  8 11:27  6
 OL,13,F---------------------------------------
-OL,14, 9.Volksbank Purgstall  8  1  7  7:21  4
-OL,15,10.SU St.P|lten         8  1  7  7:23  3
+OL,14, 9.Bisamberg/Hollabr.   9  2  7  9:24  6
+OL,15,10.SU St.P|lten         9  1  8  7:26  3
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100

@@ -3,8 +3,8 @@ PN,68001
 SC,0001
 PS,C100
 CT,15,T
-OL,0,       G680 YLE TEKSTI-TV 28.03.20:27:45
-OL,1,G]AITALIAN SERIE B       B]D28.11.  1/4 
+OL,0,       G680 YLE TEKSTI-TV 29.03.09:57:04
+OL,1,G]AITALIAN SERIE B       B]D28.11.  1/3 
 OL,2,K                                       
 OL,3, Ascoli        - Entella      B2-0 (1-0)
 OL,4,FD'Uffizi     33GCorona    erp90+2      
@@ -22,10 +22,10 @@ OL,15,K
 OL,16, LR Vicenza    - Cesena       B1-1 (0-1)
 OL,17,FCorazza      67FVecchia      30        
 OL,18,K                                       
-OL,19,K                                       
-OL,20,K                                       
-OL,21,K                                       
-OL,22,K                                       
+OL,19, Palermo       - Benevento    B3-0 (3-0)
+OL,20,FJohnsen      09                        
+OL,21,BPohjanpalo   28                        
+OL,22,FVavassori    40                        
 OL,23,K                                       
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
@@ -33,47 +33,17 @@ PN,68002
 SC,0002
 PS,C100
 CT,15,T
-OL,0,       G680 YLE TEKSTI-TV 28.03.20:27:45
-OL,1,G]AITALIAN SERIE B       B]D28.11.  2/4 
+OL,0,       G680 YLE TEKSTI-TV 29.03.09:57:04
+OL,1,G]AITALIAN SERIE B       B]D        2/3 
 OL,2,K                                       
-OL,3,Bklo 20.30                              
-OL,4,K                                       
-OL,5, Palermo       - Benevento    F3-0 (3-0)
-OL,6,FJohnsen      09                        
-OL,7,BPohjanpalo   28                        
-OL,8,FVavassori    40                        
-OL,9,K                                       
-OL,10,K                                       
-OL,11,K                                       
-OL,12,K                                       
-OL,13,K                                       
-OL,14,K                                       
-OL,15,K                                       
-OL,16,K                                       
-OL,17,K                                       
-OL,18,K                                       
-OL,19,K                                       
-OL,20,K                                       
-OL,21,K                                       
-OL,22,K                                       
-OL,23,K                                       
-OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
-FL,100,200,300,400,0,100
-PN,68003
-SC,0003
-PS,C100
-CT,15,T
-OL,0,       G680 YLE TEKSTI-TV 28.03.20:27:45
-OL,1,G]AITALIAN SERIE B       B]D        3/4 
-OL,2,K                                       
-OL,3,BPalermo         13  9  3  1  30-17   30
+OL,3,BPalermo         14 10  3  1  33-17   33
 OL,4,BModena          13  8  3  2  23-11   27
 OL,5,FAscoli          14  6  6  2  22-14   24
 OL,6,FAvellino        13  6  4  3  21-12   22
 OL,7,FCesena          14  5  7  2  20-16   22
 OL,8,FMantova         13  6  4  3  19-15   22
 OL,9,FPisa            13  5  5  3  22-18   20
-OL,10,FBenevento       13  5  4  4  21-14   19
+OL,10,FBenevento       14  5  4  5  21-17   19
 OL,11,GCarrarese       14  6  1  7  14-15   19
 OL,12,GSudtirol        13  4  6  3  15-16   18
 OL,13,GVerona          14  4  5  5  22-19   17
@@ -89,12 +59,12 @@ OL,22,FEmpoli          14  2  4  8  14-27   10
 OL,23,K                                       
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
-PN,68004
-SC,0004
+PN,68003
+SC,0003
 PS,C100
 CT,15,T
-OL,0,       G680 YLE TEKSTI-TV 28.03.20:27:45
-OL,1,G]AITALIAN SERIE B       B]D        4/4 
+OL,0,       G680 YLE TEKSTI-TV 29.03.09:57:04
+OL,1,G]AITALIAN SERIE B       B]D        3/3 
 OL,2,K                                       
 OL,3,B29.11.                                 
 OL,4, Modena        - Padova       F16.00    

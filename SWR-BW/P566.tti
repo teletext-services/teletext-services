@@ -3,28 +3,28 @@ PN,56601
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   Sa, 28.11.26G17:25:48
+OL,0,       BSWR BW C   So, 29.11.26G08:58:46
 OL,1,Tppppppppp`ppppppppppppppppppppppppppppp
-OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  Sa 17:20 
+OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  So 08:50 
 OL,3,T#########"#############################
 OL,4,CAnkunftGvon        Plan Cerw. GTerminal
 OL,5, ---------------------------------------
-OL,6,FDE 4005 Berlin     17:45C17:40     F1 C
-OL,7, DE 4035 Hamburg    17:45C17:26     G1 B
-OL,8,FDE 4065 M}nchen    17:45C17:28     F1 B
-OL,9, DE 4415 Z}rich     17:45C17:38     G1 B
-OL,10,FLH 3625 Dortmund   17:49            1 T
-OL,11, LH 3659 Hamburg    17:49            1 T
-OL,12,FLH 1193 Z}rich     17:50C17:37     F1 A
-OL,13, KL 1821 Amsterdam  17:55            3 J
-OL,14,FUX 1509 Madrid     17:55            3 J
-OL,15, A3  832 Athen      18:00C17:53     G1 A
-OL,16,FLH  113 M}nchen    18:00            1 A
-OL,17, VL  909 London     18:05            1 B
-OL,18,FLH 3557 Karlsruhe  18:08            1 T
-OL,19, DE 4305 Paris      18:10C18:15     G1 B
-OL,20,FCA  957 Peking     18:15C17:37     F1 B
-OL,21, DE 2282 Sansibar   18:15C18:16     G1 C
+OL,6,FLH 3609 Dortmund   08:49            1 T
+OL,7, LH 3641 M}nster    08:49            1 T
+OL,8,F4Y 2003 La Romana  08:50C08:38 gel.F1 C
+OL,9, DE 4301 Paris      08:50Cim Anflug G1 B
+OL,10,FLH  207 Berlin     08:50C08:36 gel.F1 A
+OL,11, LH 1147 Bilbao     08:50C08:25 gel.G1 B
+OL,12,FVL  853 Helsinki   08:50Cim Anflug F1 B
+OL,13, LH  753 Hyderabad  08:55C09:17     G1 A
+OL,14,FDE 3705 La Romana  09:00C08:32 gel.F1 C
+OL,15, DE 4309 Tel Aviv   09:00C09:02     G1 B
+OL,16,FLH  127 M}nchen    09:00Cim Anflug F1 A
+OL,17, LH  241 Rom        09:00C08:57     G1 A
+OL,18,FLH  491 Seattle    09:00C08:37 gel.F1 B
+OL,19, LH 1139 Barcelona  09:00Cim Anflug G1 A
+OL,20,FLH 1173 Lissabon   09:00C08:44 gel.F1 A
+OL,21, DE 4481 Prag       09:05C09:11     G1 B
 OL,23,D]G< 560       ohne Gew{hr         567 >
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -32,28 +32,28 @@ PN,56602
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   Sa, 28.11.26G17:25:48
+OL,0,       BSWR BW C   So, 29.11.26G08:58:46
 OL,1,Tppppppppp`ppppppppppppppppppppppppppppp
-OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  Sa 17:10 
+OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  So 08:50 
 OL,3,T#########"#############################
 OL,4,CAnkunftGvon        Plan Cerw. GTerminal
 OL,5, ---------------------------------------
-OL,6,FDE 4305 Paris      18:10C18:15     F1 B
-OL,7, CA  957 Peking     18:15C17:37     G1 B
-OL,8,FDE 2282 Sansibar   18:15C18:16     F1 C
-OL,9, DE 4265 Mailand    18:15            1 B
-OL,10,FDE 4485 Prag       18:15C18:08     F1 B
-OL,11, EY  123 Abu Dhabi  18:15C18:04     G3 J
-OL,12,FLH 3469 N}rnberg   18:19            1  
-OL,13, LH 3591 Dortmund   18:19            1  
-OL,14,FSN 2615 Br}ssel    18:20            1 A
-OL,15, DE 2575 Bangkok    18:25C17:52     G1 B
-OL,16,FAI 2027 Mumbai     18:30C20:09     F1 B
-OL,17, DE 4365 Wien       18:30            1 B
-OL,18,FLH 1455 Tirana     18:30C18:39     F1 C
-OL,19, EJU5427 Mailand    18:35            3 J
-OL,20,FX3 2965 Gr.Canaria 18:35C18:29     F3 J
-OL,21, LH 3529 Dus Hbf    18:39            1 T
+OL,6,FLH  439 Dallas     09:05C08:42 gel.F1 A
+OL,7, LH  965 Edinburgh  09:05C08:55     G1 A
+OL,8,FVL  921 London     09:05C08:41 gel.F1 A
+OL,9, LH 3409 M}nchen    09:08            1 T
+OL,10,F4Y  061 Fort Myers 09:10C08:34 gel.F1 C
+OL,11, DE 4361 Wien       09:10C09:24     G1 B
+OL,12,FLH  755 Bangalore  09:10C09:11     F1 A
+OL,13, UA  042 Newark     09:10C08:36 gel.G1 A
+OL,14,FLH 3481 Aachen Hbf 09:13            1 T
+OL,15, 4Y  003 Punta Cana 09:15C09:05     G1 C
+OL,16,FLH 3451 N}rnberg   09:17            1  
+OL,17, A3  530 Thessaloni 09:20C09:13     G1 A
+OL,18,FSQ  330 Singapur   09:20C09:15     F1 B
+OL,19, UA  182 Denver     09:20C08:59     G1 A
+OL,20,FAY 1411 Helsinki   09:25C10:35     F3 J
+OL,21, LH 1005 Br}ssel    09:25            1 A
 OL,23,D]G< 560       ohne Gew{hr         567 >
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -61,28 +61,28 @@ PN,56603
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   Sa, 28.11.26G17:25:48
+OL,0,       BSWR BW C   So, 29.11.26G08:58:46
 OL,1,Tppppppppp`ppppppppppppppppppppppppppppp
-OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  Sa 17:20 
+OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  So 08:40 
 OL,3,T#########"#############################
 OL,4,CAnkunftGvon        Plan Cerw. GTerminal
 OL,5, ---------------------------------------
-OL,6,FLH  713 Seoul      18:40C18:47     F1 A
-OL,7, OS  215 Wien       18:40            1 A
-OL,8,FLH 3627 Dortmund   18:49            1 T
-OL,9, LH 3661 Hamburg    18:49            1 T
-OL,10,FIB 1333 Madrid     18:50C19:23     F3 J
-OL,11, LH  193 Berlin     18:50            1 A
-OL,12,FLH  729 Shanghai   18:50C18:59     F1 A
-OL,13, LH  863 Oslo       18:50C18:44     G1 A
-OL,14,FXQ 1650 Kayseri    18:50C18:20     F1 B
-OL,15, AI 2029 Delhi      18:55C18:24     G1 C
-OL,16,FDE  031 Hurghada   18:55C18:53     F1 B
-OL,17, DE 1403 Fuertevent 18:55C18:57     G1 A
-OL,18,FDE 1479 Teneriffa  18:55C19:37     F1 B
-OL,19, X3 2259 Gr.Canaria 18:55C18:53     G3 J
-OL,20,FLH 3743 Dresden    18:59            1  
-OL,21, LH  717 Tokio      19:00C19:06     G1 B
+OL,6,F4Y  065 Tampa      09:30Cim Anflug F1 B
+OL,7, LH  129 M}nchen    09:30C09:22     G1 A
+OL,8,FOS  203 Wien       09:30C09:20     F1 A
+OL,9, TK 1587 Istanbul   09:30C09:08     G1 B
+OL,10,FUA  907 Chicago    09:35C09:13     F1 A
+OL,11, LH 3509 Dus Hbf    09:39            1 T
+OL,12,FDE 4063 M}nchen    09:40            1 B
+OL,13, KL 1815 Amsterdam  09:40            3 J
+OL,14,FLH 1179 Porto      09:40C09:19     F1 A
+OL,15, LO  381 Warschau   09:40C09:48     G1 B
+OL,16,FAI 2025 Delhi      09:45C08:58     F1 C
+OL,17, LH  141 N}rnberg   09:45            1 B
+OL,18,FLY  357 Tel Aviv   09:45C09:41     F1 C
+OL,19, SK  639 Kopenhagen 09:45CgestrichenG3 J
+OL,20,FUX 1503 Madrid     09:45C09:10     F3 J
+OL,21, LH 3611 Dortmund   09:49            1 T
 OL,23,D]G< 560       ohne Gew{hr         567 >
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -90,28 +90,28 @@ PN,56604
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   Sa, 28.11.26G17:25:48
+OL,0,       BSWR BW C   So, 29.11.26G08:58:47
 OL,1,Tppppppppp`ppppppppppppppppppppppppppppp
-OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  Sa 17:20 
+OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  So 08:50 
 OL,3,T#########"#############################
 OL,4,CAnkunftGvon        Plan Cerw. GTerminal
 OL,5, ---------------------------------------
-OL,6,FWY  117 Muscat     19:00C18:41     F3 J
-OL,7, X3 2143 Teneriffa  19:00C18:43     G3 J
-OL,8,FLH  277 Mailand    19:05            1 A
-OL,9, LH 1159 Palma      19:05C19:07     G1 A
-OL,10,FTG  922 Bangkok    19:05C18:54     F1 C
-OL,11, LH 3437 M}nchen    19:08            1 T
-OL,12,FLH  805 Stockholm  19:10C18:56     F1 A
-OL,13, VL  025 Hamburg    19:10            1 B
-OL,14,FLH 3491 Aachen Hbf 19:12            1 T
-OL,15, LH 1195 Z}rich     19:15            1 A
-OL,16,FLH 3471 N}rnberg   19:16            1  
-OL,17, EK  047 Dubai      19:20C19:47     G3 J
-OL,18,FLH 1283 Athen      19:20C19:50     F1 A
-OL,19, VL  851 Helsinki   19:20            1 A
-OL,20,FLH  879 Tromso     19:25C20:13     F1 A
-OL,21, LH 1131 Barcelona  19:25            1 B
+OL,6,FBA  900 London     09:50C09:22     F3 J
+OL,7, DE 2163 MontegoBay 09:50C09:54     G1 B
+OL,8,FLH  173 Berlin     09:50C09:45     F1 A
+OL,9, SQ  025 New York   09:50C09:02     G1 B
+OL,10,FVL  993 Amsterdam  09:50            1 B
+OL,11, UA  058 SFrancisco 09:55C09:31     G1 A
+OL,12,FLH  095 M}nchen    10:00            1 A
+OL,13, LH 1183 Z}rich     10:00            1 A
+OL,14,FLH  923 London     10:05            1 A
+OL,15, LH 3541 Karlsruhe  10:08            1 T
+OL,16,FLH  005 Hamburg    10:10            1 A
+OL,17, A3  830 Athen      10:15C10:16     G1 A
+OL,18,FLH  507 Sao Paulo  10:15C10:16     F1 A
+OL,19, LH 3453 N}rnberg   10:16            1  
+OL,20,FLH 3585 Dortmund   10:19            1  
+OL,21, OS  205 Wien       10:25            1 A
 OL,23,D]G< 560       ohne Gew{hr         567 >
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -119,28 +119,28 @@ PN,56605
 SC,0005
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   Sa, 28.11.26G17:25:48
+OL,0,       BSWR BW C   So, 29.11.26G08:58:47
 OL,1,Tppppppppp`ppppppppppppppppppppppppppppp
-OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  Sa 17:20 
+OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  So 08:50 
 OL,3,T#########"#############################
 OL,4,CAnkunftGvon        Plan Cerw. GTerminal
 OL,5, ---------------------------------------
-OL,6,FLH  883 Tallinn    19:30            1 B
-OL,7, OU  414 Zagreb     19:30            1 A
-OL,8,FSQ  326 Singapur   19:30C19:01     F1 B
-OL,9, LH  077 D}sseldrf  19:35            1 A
-OL,10,FLH 3439 M}nchen    19:38            1 T
-OL,11, LH 3531 Dus Hbf    19:39            1 T
-OL,12,F4Y 1241 Larnaca    19:40C19:30     F1 B
-OL,13, LH  157 Leipzig    19:40            1 A
-OL,14,FLH  845 Kuusamo    19:40C19:34     F1 A
-OL,15, 4Y  309 Lanzarote  19:45C19:38     G1 B
-OL,16,FLH  147 N}rnberg   19:45            1 C
-OL,17, LH  999 Amsterdam  19:45            1 A
-OL,18,FLH 1115 Madrid     19:45            1 A
-OL,19, LH 1221 Genf       19:45            1 A
-OL,20,FLH 3629 Dortmund   19:49            1 T
-OL,21, DE  525 Agadir     19:50C19:24     G1 C
+OL,6,FLH  455 SFrancisco 10:30C09:57     F1 A
+OL,7, LH 1213 Genf       10:30            1 A
+OL,8,FPC  993 Istanbul   10:30C10:36     F3 J
+OL,9, TU  744 Tunis      10:30            3 J
+OL,10,FX3 2433 Palma      10:30            3 J
+OL,11, LH 3511 Dus Hbf    10:39            1 T
+OL,12,FAZ  400 Rom        10:40            1 A
+OL,13, ME  217 Beirut     10:40C10:21     G3 J
+OL,14,FOU  416 Zagreb     10:40            1 A
+OL,15, SN 2609 Br}ssel    10:40            1 A
+OL,16,F4Y  077 Calgary    10:45C10:10     F1 B
+OL,17, LH 3613 Dortmund   10:49            1 T
+OL,18,FLH 3645 Hamburg    10:49            1 T
+OL,19, LH  175 Berlin     10:50            1 A
+OL,20,FDE 3845 La Romana  10:55C10:39     F1 C
+OL,21, LH  447 Denver     10:55C10:17     G1 A
 OL,23,D]G< 560       ohne Gew{hr         567 >
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -148,28 +148,28 @@ PN,56606
 SC,0006
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   Sa, 28.11.26G17:25:48
+OL,0,       BSWR BW C   So, 29.11.26G08:58:47
 OL,1,Tppppppppp`ppppppppppppppppppppppppppppp
-OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  Sa 17:20 
+OL,2,D]GSWR >>P5GFRANKFURT AIRPORT  So 08:50 
 OL,3,T#########"#############################
 OL,4,CAnkunftGvon        Plan Cerw. GTerminal
 OL,5, ---------------------------------------
-OL,6,FLH  195 Berlin     19:50            1 A
-OL,7, LH 1177 Porto      19:50            1 A
-OL,8,FEN  253 Mailand    19:55            1 A
-OL,9, LH  047 Hannover   19:55            1 A
-OL,10,FLH  117 M}nchen    20:00            1 A
-OL,11, OS  217 Wien       20:00            1 A
-OL,12,F4Y  303 Gr.Canaria 20:05C19:59     F1 B
-OL,13, LH  915 London     20:05            1 A
-OL,14,FLH 3561 Basel Bad  20:08            1 T
-OL,15, LH  027 Hamburg    20:10            1 A
-OL,16,FLH  067 Dresden    20:10            1 A
-OL,17, LH 1301 Istanbul   20:10            1 B
-OL,18,F4Y  503 Malaga     20:15            1 B
-OL,19, LH  687 Tel Aviv   20:15C19:51     G1 B
-OL,20,FLH  981 Dublin     20:15            1 A
-OL,21, LH 3593 Dortmund   20:19            1 T
+OL,6,FLH  457 LosAngeles 10:55C10:20     F1 A
+OL,7, LH 3735 Dresden    10:58            1  
+OL,8,F4Y  069 Orlando    11:00C10:51     F1 C
+OL,9, LH  097 M}nchen    11:00            1 A
+OL,10,FLH  511 Buenos Air 11:00C10:22     F1 B
+OL,11, LH  953 Birmingham 11:00            1 B
+OL,12,FLH  073 D}sseldrf  11:05            1 B
+OL,13, VL  925 London     11:05            1 A
+OL,14,FLH 3415 M}nchen    11:08            1 T
+OL,15, AC  842 Toronto    11:10C10:39     G1 B
+OL,16,FKL 1817 Amsterdam  11:10            3 J
+OL,17, LH  007 Hamburg    11:10            1 A
+OL,18,FLH  143 N}rnberg   11:10            1 B
+OL,19, LH 3483 Aachen Hbf 11:13            1 T
+OL,20,FAF 1618 Paris      11:15            3 J
+OL,21, LH 3455 N}rnberg   11:19            1  
 OL,23,D]G< 560       ohne Gew{hr         567 >
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100

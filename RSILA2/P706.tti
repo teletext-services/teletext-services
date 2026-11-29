@@ -3,26 +3,27 @@ PN,70600
 SC,0000
 PS,8308
 CT,15,T
-OL,0,       G706  RSI LA 2  28.11.26 21:10:21
-OL,1,A]GRSI   ]@LA2     DOMENICA 29 novembre 
+OL,0,       G706  RSI LA 2  29.11.26 07:13:37
+OL,1,A]GRSI   ]@LA2       LUNEDI 30 novembre 
 OL,2,G                                       
-OL,3, G05:00  GTG Notte                      
-OL,4, F05:10  FMeteoCST                      
-OL,5, G05:15  GIl QuotidianoCST              
-OL,6, F05:25  Fneo.CST                       
-OL,7, G05:50  GCalcio: Super League 2026/CST 
-OL,8,         G2027                          
-OL,9,         GServette - Losanna            
-OL,10, F07:10  FA tutto hockey                
-OL,11, G07:20  GLa Storia del RegionaleCST    
-OL,12, F07:50  FLa Storia del RegionaleCST    
-OL,13, G08:20  GLa Storia del RegionaleCST    
-OL,14, F08:45  FAutomobilismo: Formula UnoCST 
-OL,15,         F2026                          
-OL,16,         FGran Premio del Qatar         
-OL,17, G09:55  GSci di fondo: Coppa  CSTCI/II 
-OL,18,         Gdel Mondo 2026/2027           
-OL,19,         G20km maschile partenza in     
-OL,20,         Gmassa                         
+OL,3, G05:00  GRepliche informazione         
+OL,4, F05:20  FA tutto hockey                
+OL,5, G05:30  GAlbachiara in TVCST           
+OL,6, F07:00  FRadiogiornale e lanci     CST 
+OL,7,         Fsport                         
+OL,8, G07:20  GSetteventi in TVCST           
+OL,9, F08:30  FModemCST                      
+OL,10, G09:00  GRadiogiornaleCST              
+OL,11, F09:10  FCasa SvizzeraCST              
+OL,12, G10:00  GMillevoci in TVCST            
+OL,13, F11:00  FMillestorieCST                
+OL,14, G11:45  GControcorrente in TVCST       
+OL,15, F12:35  FSiamo fuoriCSTCR              
+OL,16, G13:35  GDonne che hanno cambiato  CST 
+OL,17,         Gil mondo                      
+OL,18,         GRosa Luxemburg                
+OL,19, F13:45  FEverywhere I go -         CST 
+OL,20,         FCoincidenze d'amore           
+OL,21,         FEpisodio 45                   
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100

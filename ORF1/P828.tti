@@ -3,179 +3,179 @@ PN,82801
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G828FORF1   GSo 29.11.26 00:24:29
+OL,0,       G828FORF1   GSo 29.11.26 06:21:33
 OL,1,A]G                      Flughafen Wien 
 OL,2,A]GFLUGHAFEN  ]A                Abflug \
 OL,3,Q#############G                    1/6  
 OL,4,  CFLUG  PLAN AKTUELL         NACH      
-OL,5,OS 083   2355B     closed ...GTel Aviv  
-OL,6,FR 1565  0555G     ..........GCatania   
-OL,7,FR 104   0600G     ..........GMallorca  
-OL,8,FR 2021  0600G     ..........GParis BVA 
-OL,9,OS 199   0600G     ..........GFrankfurt 
-OL,10,OS 181   0610G     ..........GMunich    
-OL,11,AF 1239  0615G     ..........GParis CDG 
-OL,12,FR 1567  0615G     ..........GAlicante  
-OL,13,FR 708   0620G     ..........GLarnaca   
-OL,14,FR 802   0620G     ..........GValencia  
-OL,15,FR 087   0635G     ..........GCharleroi 
-OL,16,KL 1900  0650G     ..........GAmsterdam 
-OL,17,OS 331   0650G     ..........GLondon LHR
-OL,18,OS 131   0700G     ..........GZurich    
-OL,19,OS 201   0700G     ..........GFrankfurt 
-OL,20,ET 730   0705G     ..........GWarsaw    
-OL,21,IB 798   0705G     ..........GMadrid    
-OL,22,OS 361   0710G     ..........GParis CDG 
-OL,23,Q,,F00:24GFlughafen WienF01/7007-0      
+OL,5,OS 199   0600B     closed ...GFrankfurt 
+OL,6,OS 181   0610B     closed ...GMunich    
+OL,7,AF 1239  0615B     closed ...GParis CDG 
+OL,8,FR 1567  0615B     gestartet GAlicante  
+OL,9,FR 708   0620B     closed ...GLarnaca   
+OL,10,FR 802   0620B     closed ...GValencia  
+OL,11,FR 087   0635B     closed ...GCharleroi 
+OL,12,KL 1900  0650F **  boarding .GAmsterdam 
+OL,13,OS 331   0650F **  boarding .GLondon LHR
+OL,14,OS 131   0700F     gate open GZurich    
+OL,15,OS 201   0700F     gate open GFrankfurt 
+OL,16,ET 730   0705G     ..........GWarsaw    
+OL,17,IB 798   0705F     gate open GMadrid    
+OL,18,OS 361   0710G     ..........GParis CDG 
+OL,19,OS 151   0715G     ..........GGeneva    
+OL,20,OS 311   0715G     ..........GAmsterdam 
+OL,21,TK 1890  0715F     gate open GIstanbul  
+OL,22,OS 251   0720G     ..........GHamburg   
+OL,23,Q,,F06:21GFlughafen WienF01/7007-0      
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
 PN,82802
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G828FORF1   GSo 29.11.26 00:24:29
+OL,0,       G828FORF1   GSo 29.11.26 06:21:33
 OL,1,A]G                      Flughafen Wien 
 OL,2,A]GFLUGHAFEN  ]A                Abflug \
 OL,3,Q#############G                    2/6  
 OL,4,  CFLUG  PLAN AKTUELL         NACH      
-OL,5,OS 151   0715G     ..........GGeneva    
-OL,6,OS 311   0715G     ..........GAmsterdam 
-OL,7,TK 1890  0715G     ..........GIstanbul  
-OL,8,OS 251   0720G     ..........GHamburg   
-OL,9,OS 291   0720G     ..........GBrussels  
-OL,10,OS 471   0725G     ..........GLas Palmas
-OL,11,FR 9066  0730G     ..........GBari      
-OL,12,OS 161   0730G     ..........GDusseldorf
-OL,13,OS 521   0730G     ..........GMilan LIN 
-OL,14,BA 703   0740G     ..........GLondon LHR
-OL,15,FR 4767  0745G     ..........GBologna   
-OL,16,FR 755   0745G     ..........GStockholm 
-OL,17,FR 947   0745G     ..........GKrakow    
-OL,18,DE 4361  0750G     ..........GFrankfurt 
-OL,19,FR 045   0750G     ..........GAthens    
-OL,20,OS 465   0755G     ..........GTenerife  
-OL,21,OS 203   0800G     ..........GFrankfurt 
-OL,22,OS 271   0810G     ..........GHanover   
-OL,23,Q,,F00:24GFlughafen WienF01/7007-0      
+OL,5,OS 291   0720G     ..........GBrussels  
+OL,6,OS 471   0725G     ..........GLas Palmas
+OL,7,FR 9066  0730G     ..........GBari      
+OL,8,OS 161   0730G     ..........GDusseldorf
+OL,9,OS 521   0730G     ..........GMilan LIN 
+OL,10,BA 703   0740G     ..........GLondon LHR
+OL,11,FR 4767  0745G     ..........GBologna   
+OL,12,FR 755   0745G     ..........GStockholm 
+OL,13,FR 947   0745G     ..........GKrakow    
+OL,14,DE 4361  0750G     ..........GFrankfurt 
+OL,15,FR 045   0750G     ..........GAthens    
+OL,16,OS 465   0755G     ..........GTenerife  
+OL,17,OS 203   0800G     ..........GFrankfurt 
+OL,18,OS 271   0810G     ..........GHanover   
+OL,19,FR 7177  0825G     ..........GRome FCO  
+OL,20,FR 4167  0830G     ..........GLisbon    
+OL,21,TO 4381  0845G     ..........GParis ORY 
+OL,22,JU 1315  0850G     ..........GNis       
+OL,23,Q,,F06:21GFlughafen WienF01/7007-0      
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
 PN,82803
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G828FORF1   GSo 29.11.26 00:24:29
+OL,0,       G828FORF1   GSo 29.11.26 06:21:33
 OL,1,A]G                      Flughafen Wien 
 OL,2,A]GFLUGHAFEN  ]A                Abflug \
 OL,3,Q#############G                    3/6  
 OL,4,  CFLUG  PLAN AKTUELL         NACH      
-OL,5,FR 7177  0825G     ..........GRome FCO  
-OL,6,FR 4167  0830G     ..........GLisbon    
-OL,7,TO 4381  0845G     ..........GParis ORY 
-OL,8,JU 1315  0850G     ..........GNis       
-OL,9,FR 6890  0855G     ..........GTirana    
-OL,10,FR 7360  0855G     ..........GMilan BGY 
-OL,11,OS 205   0900G     ..........GFrankfurt 
-OL,12,QR 190   0900G     ..........GDoha      
-OL,13,SN 2902  0905G     ..........GBrussels  
-OL,14,FR 9480  0920G     ..........GCologne   
-OL,15,OS 225   0920G     ..........GBerlin    
-OL,16,OS 721   0920G     ..........GBelgrade  
-OL,17,OS 771   0920G     ..........GSofia     
-OL,18,OS 183   0925G     ..........GMunich    
-OL,19,OS 643   0925G     ..........GPrague    
-OL,20,PC 1674  0925G     ..........GAnkara    
-OL,21,OS 801   0930G     ..........GAthens    
-OL,22,OS 451   0935G     ..........GMalaga    
-OL,23,Q,,F00:24GFlughafen WienF01/7007-0      
+OL,5,FR 6890  0855G     ..........GTirana    
+OL,6,FR 7360  0855G     ..........GMilan BGY 
+OL,7,OS 205   0900G     ..........GFrankfurt 
+OL,8,QR 190   0900G     ..........GDoha      
+OL,9,SN 2902  0905G     ..........GBrussels  
+OL,10,FR 9480  0920G     ..........GCologne   
+OL,11,OS 225   0920G     ..........GBerlin    
+OL,12,OS 721   0920G     ..........GBelgrade  
+OL,13,OS 771   0920G     ..........GSofia     
+OL,14,OS 183   0925G     ..........GMunich    
+OL,15,OS 643   0925G     ..........GPrague    
+OL,16,PC 1674  0925G     ..........GAnkara    
+OL,17,OS 801   0930G     ..........GAthens    
+OL,18,OS 451   0935G     ..........GMalaga    
+OL,19,OS 313   0940G     ..........GAmsterdam 
+OL,20,OS 603   0940G     ..........GZagreb    
+OL,21,JU 311   0945G     ..........GBelgrade  
+OL,22,OS 109   0945G     ..........GKlagenfurt
+OL,23,Q,,F06:21GFlughafen WienF01/7007-0      
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
 PN,82804
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       G828FORF1   GSo 29.11.26 00:24:29
+OL,0,       G828FORF1   GSo 29.11.26 06:21:33
 OL,1,A]G                      Flughafen Wien 
 OL,2,A]GFLUGHAFEN  ]A                Abflug \
 OL,3,Q#############G                    4/6  
 OL,4,  CFLUG  PLAN AKTUELL         NACH      
-OL,5,OS 313   0940G     ..........GAmsterdam 
-OL,6,OS 603   0940G     ..........GZagreb    
-OL,7,JU 311   0945G     ..........GBelgrade  
-OL,8,OS 109   0945G     ..........GKlagenfurt
-OL,9,OS 135   0945G     ..........GZurich    
-OL,10,PC 902   0950G     ..........GIstanbul  
-OL,11,OS 693   0955G     ..........GBucharest 
-OL,12,TK 1884  0955G     ..........GIstanbul  
-OL,13,OS 431   1000G     ..........GValencia  
-OL,14,OS 753   1000G     ..........GTirana    
-OL,15,OS 917   1000G     ..........GVilnius   
-OL,16,TR 061   1000G     ..........GSingapore 
-OL,17,A9 682   1005G     ..........GTbilisi   
-OL,18,OS 745   1005G     ..........GPristina  
-OL,19,OU 441   1005G     ..........GZagreb    
-OL,20,OS 353   1015G     ..........GLyon      
-OL,21,OS 761   1015G     ..........GSkopje    
-OL,22,SK 1694  1015G     ..........GCopenhagen
-OL,23,Q,,F00:24GFlughafen WienF01/7007-0      
+OL,5,OS 135   0945G     ..........GZurich    
+OL,6,PC 902   0950G     ..........GIstanbul  
+OL,7,OS 693   0955G     ..........GBucharest 
+OL,8,TK 1884  0955G     ..........GIstanbul  
+OL,9,OS 431   1000G     ..........GValencia  
+OL,10,OS 753   1000G     ..........GTirana    
+OL,11,OS 917   1000G     ..........GVilnius   
+OL,12,TR 061   1000G     ..........GSingapore 
+OL,13,A9 682   1005G     ..........GTbilisi   
+OL,14,OS 745   1005G     ..........GPristina  
+OL,15,OU 441   1005G     ..........GZagreb    
+OL,16,OS 353   1015G     ..........GLyon      
+OL,17,OS 761   1015G     ..........GSkopje    
+OL,18,SK 1694  1015G     ..........GCopenhagen
+OL,19,OS 041   1020G     ..........GWashington
+OL,20,OS 079   1020G     ..........GTel Aviv  
+OL,21,TU 643   1020G     ..........GTunis     
+OL,22,OS 2339  1025G     ..........GHurghada  
+OL,23,Q,,F06:21GFlughafen WienF01/7007-0      
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
 PN,82805
 SC,0005
 PS,C200
 CT,15,T
-OL,0,       G828FORF1   GSo 29.11.26 00:24:29
+OL,0,       G828FORF1   GSo 29.11.26 06:21:33
 OL,1,A]G                      Flughafen Wien 
 OL,2,A]GFLUGHAFEN  ]A                Abflug \
 OL,3,Q#############G                    5/6  
 OL,4,  CFLUG  PLAN AKTUELL         NACH      
-OL,5,OS 041   1020G     ..........GWashington
-OL,6,OS 079   1020G     ..........GTel Aviv  
-OL,7,TU 643   1020G     ..........GTunis     
-OL,8,OS 2339  1025G     ..........GHurghada  
-OL,9,OS 207   1030G     ..........GFrankfurt 
-OL,10,AC 887   1035G     ..........GToronto   
-OL,11,OS 037   1040G     ..........GNewark EWR
-OL,12,NH 206   1045G     ..........GTokyo HND 
-OL,13,OS 031   1045G     ..........GBoston    
-OL,14,EY 154   1050G     ..........GAbu Dhabi 
-OL,15,OS 095   1050G     ..........GAmman     
-OL,16,BA 693   1100G     ..........GLondon LHR
-OL,17,DE 4363  1110G     ..........GFrankfurt 
-OL,18,FR 7336  1110G     ..........GDublin    
-OL,19,OS 071   1110G     ..........GCairo     
-OL,20,OS 227   1115G     ..........GBerlin    
-OL,21,OS 977   1115G     ..........GOslo OSL  
-OL,22,FR 9004  1120G     ..........GBari      
-OL,23,Q,,F00:24GFlughafen WienF01/7007-0      
+OL,5,OS 207   1030G     ..........GFrankfurt 
+OL,6,AC 887   1035G     ..........GToronto   
+OL,7,OS 037   1040G     ..........GNewark EWR
+OL,8,NH 206   1045G     ..........GTokyo HND 
+OL,9,OS 031   1045G     ..........GBoston    
+OL,10,EY 154   1050G     ..........GAbu Dhabi 
+OL,11,OS 095   1050G     ..........GAmman     
+OL,12,BA 693   1100G     ..........GLondon LHR
+OL,13,DE 4363  1110G     ..........GFrankfurt 
+OL,14,FR 7336  1110G     ..........GDublin    
+OL,15,OS 071   1110G     ..........GCairo     
+OL,16,OS 227   1115G     ..........GBerlin    
+OL,17,OS 977   1115G     ..........GOslo OSL  
+OL,18,FR 9004  1120G     ..........GBari      
+OL,19,OS 209   1120G     ..........GFrankfurt 
+OL,20,XK 813   1120G     ..........GBastia    
+OL,21,FR 488   1125G     ..........GMallorca  
+OL,22,MI 4811  1125G     ..........GAswan     
+OL,23,Q,,F06:21GFlughafen WienF01/7007-0      
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
 PN,82806
 SC,0006
 PS,C200
 CT,15,T
-OL,0,       G828FORF1   GSo 29.11.26 00:24:29
+OL,0,       G828FORF1   GSo 29.11.26 06:21:33
 OL,1,A]G                      Flughafen Wien 
 OL,2,A]GFLUGHAFEN  ]A                Abflug \
 OL,3,Q#############G                    6/6  
 OL,4,  CFLUG  PLAN AKTUELL         NACH      
-OL,5,OS 209   1120G     ..........GFrankfurt 
-OL,6,XK 813   1120G     ..........GBastia    
-OL,7,FR 488   1125G     ..........GMallorca  
-OL,8,MI 4811  1125G     ..........GAswan     
-OL,9,EI 661   1130G     ..........GDublin    
-OL,10,EW 5201  1130G     ..........GZurich    
-OL,11,FR 743   1130G     ..........GFuerteven.
-OL,12,FR 1624  1135G     ..........GEdinburgh 
-OL,13,FR 731   1135G     ..........GLondon STN
-OL,14,FR 751   1135G     ..........GPorto     
-OL,15,OS 335   1135G     ..........GLondon LHR
-OL,16,AY 1472  1140G     ..........GHelsinki  
-OL,17,FR 182   1140G     ..........GSofia     
-OL,18,LS 4192  1140G     ..........GLondon LGW
-OL,19,FR 432   1145G     ..........GTenerife  
-OL,20,HU 782   1150G     ..........GChengdu   
-OL,21,FR 013   1200G     ..........GBarcelona 
-OL,22,G9 971   1210G     ..........GSharjah   
-OL,23,Q,,F00:24GFlughafen WienF01/7007-0      
+OL,5,EI 661   1130G     ..........GDublin    
+OL,6,EW 5201  1130G     ..........GZurich    
+OL,7,FR 743   1130G     ..........GFuerteven.
+OL,8,FR 1624  1135G     ..........GEdinburgh 
+OL,9,FR 731   1135G     ..........GLondon STN
+OL,10,FR 751   1135G     ..........GPorto     
+OL,11,OS 335   1135G     ..........GLondon LHR
+OL,12,AY 1472  1140G     ..........GHelsinki  
+OL,13,FR 182   1140G     ..........GSofia     
+OL,14,LS 4192  1140G     ..........GLondon LGW
+OL,15,FR 432   1145G     ..........GTenerife  
+OL,16,HU 782   1150G     ..........GChengdu   
+OL,17,FR 013   1200G     ..........GBarcelona 
+OL,18,G9 971   1210G     ..........GSharjah   
+OL,19,KL 1902  1210G     ..........GAmsterdam 
+OL,20,DY 1633  1220G     ..........GOslo OSL  
+OL,21,IB 792   1220G     ..........GMadrid    
+OL,22,OS 293   1220G     ..........GBrussels  
+OL,23,Q,,F06:21GFlughafen WienF01/7007-0      
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100

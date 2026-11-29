@@ -3,26 +3,29 @@ PN,21701
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G217CORF SPORT+G28.11.26 08:08:11
+OL,0,       G217CORF SPORT+G29.11.26 06:46:25
 OL,1,A]G                             Fu~ball 
 OL,2,A]GSPORT  ]A         Italien, 13.Runde \
-OL,3,Q#########G                        1/2  
-OL,4,CSamstag, 15.00h                        
-OL,5,FFrosinone     - Parma        F-:- (-:-)
-OL,6,C18.00h                                 
-OL,7,FTorino        - Lazio        F-:- (-:-)
-OL,8,C20.45h                                 
-OL,9,FInter         - Genoa        F-:- (-:-)
-OL,11,CSonntag                                
-OL,12,GUdinese       - Fiorentina   G12.30h   
-OL,13,GSassuolo      - Napoli       G15.00h   
-OL,14,GRoma          - Monza        G18.00h   
-OL,15,GComo          - Juventus     G20.45h   
-OL,17,CMontag                                 
-OL,18,GLecce         - Atalanta     G18.30h   
-OL,19,GCagliari      - Milan        G20.45h   
-OL,21,CFreitag                                
-OL,22,FVenezia       - Bologna      F0:0      
+OL,3,Q#########G                        1/3  
+OL,4,CSonntag, 12.30h                        
+OL,5,FUdinese       - Fiorentina   F-:- (-:-)
+OL,6,C15.00h                                 
+OL,7,FSassuolo      - Napoli       F-:- (-:-)
+OL,8,C18.00h                                 
+OL,9,FRoma          - Monza        F-:- (-:-)
+OL,10,C20.45h                                 
+OL,11,FComo          - Juventus     F-:- (-:-)
+OL,12,CMontag                                 
+OL,13,GLecce         - Atalanta     G18.30h   
+OL,14,GCagliari      - Milan        G20.45h   
+OL,15,CSamstag                                
+OL,16,FFrosinone     - Parma        F3:0 (0:0)
+OL,17, Bobcek 55.,61.,79.; mit Schmid (F)     
+OL,18,FTorino        - Lazio        F1:2 (0:2)
+OL,19, Adams 62.; Provstgaard 42., Isaksen 44.
+OL,20,FInter         - Genoa        F4:0 (3:0)
+OL,21, L.Martinez 29., Thuram 40.,54.,        
+OL,22, Sucic 45.+3/E; Havel (G) ab 82.        
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
@@ -30,28 +33,41 @@ PN,21702
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G217CORF SPORT+G28.11.26 08:08:11
+OL,0,       G217CORF SPORT+G29.11.26 06:46:25
+OL,1,A]G                             Fu~ball 
+OL,2,A]GSPORT  ]A         Italien, 13.Runde \
+OL,3,Q#########G                        2/3  
+OL,4,CFreitag                                
+OL,5,FVenezia       - Bologna      F0:0      
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,24,A]bersicht  BSport   CFernsehen  FWetter
+FL,100,200,300,600,0,100
+PN,21703
+SC,0003
+PS,C200
+CT,15,T
+OL,0,       G217CORF SPORT+G29.11.26 06:46:25
 OL,1,A]G                             Fu~ball 
 OL,2,A]GSPORT  ]A         AItalien, Tabelle \
-OL,3,Q#########G                        2/2  
-OL,4,G 1 Lazio Rom       12 10  2  0 28:9  32
-OL,5,G 2 AS Roma         12  9  3  0 36:11 30
-OL,6,G 3 Inter Mailand   12  9  2  1 32:17 29
+OL,3,Q#########G                        3/3  
+OL,4,G 1 Lazio Rom       13 11  2  0 30:10 35
+OL,5,G 2 Inter Mailand   13 10  2  1 36:17 32
+OL,6,G 3 AS Roma         12  9  3  0 36:11 30
 OL,7,G 4 AC Milan        12  8  3  1 28:14 27
 OL,8,F 5 Como 1907       12  8  2  2 20:10 26
-OL,9,F 6 Juventus Turin  12  6  3  3 19:12 21
-OL,10,G 7 Frosinone C.    12  6  2  4 25:20 20
+OL,9,F 6 Frosinone C.    13  7  2  4 28:20 23
+OL,10,G 7 Juventus Turin  12  6  3  3 19:12 21
 OL,11,G 8 Bologna FC      13  5  4  4 17:15 19
 OL,12,G 9 SSC Napoli      12  5  3  4 19:14 18
-OL,13,G10 Genoa CFC       12  5  1  6 13:16 16
-OL,14,G11 Cagliari Calcio 12  5  1  6 10:17 16
+OL,13,G10 Cagliari Calcio 12  5  1  6 10:17 16
+OL,14,G11 Genoa CFC       13  5  1  7 13:20 16
 OL,15,G12 Atalanta BC     12  4  3  5 21:24 15
-OL,16,G13 Torino FC       12  4  2  6 15:18 14
+OL,16,G13 Torino FC       13  4  2  7 16:20 14
 OL,17,G14 AC Monza        12  3  1  8 20:25 10
 OL,18,G15 US Lecce        12  3  1  8 12:25 10
 OL,19,G16 AC Fiorentina   12  2  3  7 17:28  9
-OL,20,G17 Parma Calcio    12  2  2  8 10:22  8
-OL,21,F18 US Sassuolo     12  2  2  8 16:31  8
+OL,20,G17 US Sassuolo     12  2  2  8 16:31  8
+OL,21,F18 Parma Calcio    13  2  2  9 10:25  8
 OL,22,F19 Venezia FC      13  2  1 10  8:25  7
 OL,23,F20 Udinese Calcio  12  1  3  8 13:26  6
 OL,24,A]bersicht  BSport   CFernsehen  FWetter

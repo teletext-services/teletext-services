@@ -3,107 +3,91 @@ PN,73501
 SC,0001
 PS,C300
 CT,8,T
-OL,0,       G735  RSI LA 2  28.11.26 21:56:09
-OL,1,A]GRSI   ]@LA1     DOMENICA 29 novembre 
+OL,0,       G735  RSI LA 2  29.11.26 07:14:25
+OL,1,A]GRSI   ]@LA1       LUNEDI 30 novembre 
 OL,2,G                                       
-OL,3, G05:00  GTG Notte                  1/4 
-OL,4, F05:10  FMeteoCST                      
-OL,5, G05:15  GIl QuotidianoCST              
-OL,6, F05:45  FTelegiornaleCST               
-OL,7, G06:15  GTG Notte                      
-OL,8, F06:25  FMeteoCST                      
-OL,9, G06:30  GIl QuotidianoCST              
-OL,10, F06:40  Fneo.CST                       
-OL,11, G07:00  GTG Notte                      
-OL,12, F07:10  FCuntrasts                     
-OL,13, G07:40  GStrada reginaCST              
-OL,14, F08:00  FIl TG pupazzo del mondoCST    
-OL,15,         FGary riordina il locale       
-OL,16,         Ftecnico                       
-OL,17, G08:15  GMasha e Orso, Stagione 8CST   
-OL,18,         GGran Premio                   
-OL,19, F08:25  FGris`CST                      
-OL,20,         FGris` e il tendone del circo  
+OL,3, G05:00  GRepliche informazione     1/4 
+OL,4, F06:30  FLa domenica sportivaCSTCR     
+OL,5,         FPrima parte                   
+OL,6, G06:50  GLa domenica sportivaCSTCR     
+OL,7,         GSeconda parte                 
+OL,8, F07:10  FMezz'ora per voiCST           
+OL,9, G07:35  GMezz'ora per voi -        CST 
+OL,10,         GGinnastica dolce              
+OL,11,         GPercezione movimento e        
+OL,12,         Grespiro: ll respiro, prezioso 
+OL,13,         Galleato                       
+OL,14, F08:00  FEverywhere I go -         CST 
+OL,15,         FCoincidenze d'amore           
+OL,16,         FEpisodio 45                   
+OL,17, G08:50  GLa signora in gialloCSTCI/II  
+OL,18,         GNatale con la pistola         
+OL,19, F09:35  FSpie nell'oceanoCST           
+OL,20,         FPensatori profondi            
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
 PN,73502
 SC,0002
 PS,C300
 CT,8,T
-OL,0,       G735  RSI LA 2  28.11.26 21:56:09
-OL,1,A]GRSI   ]@LA1     DOMENICA 29 novembre 
+OL,0,       G735  RSI LA 2  29.11.26 07:14:25
+OL,1,A]GRSI   ]@LA1       LUNEDI 30 novembre 
 OL,2,G                                       
-OL,3, G08:35  GZouk, Stagione 1CST       2/4 
-OL,4,         GNonno Zik                     
-OL,5, F08:45  FMojo CambiotopCST             
-OL,6,         FGelato da urlo                
-OL,7, G08:55  GPiripinguiniCST               
-OL,8,         GUn ristorante strampalato     
-OL,9, F09:05  FUnderdog e i Canine       CST 
-OL,10,         FDefenders                     
-OL,11,         FPollyBot                      
-OL,12, G09:20  GLeo Da VinciCST               
-OL,13,         GIl diario dei pirati          
-OL,14, F09:30  FLe avventure di SnoopyCST     
-OL,15,         FScambio di Snoopy             
-OL,16, G09:40  GLa banda della casa   CSTC1TV 
-OL,17,         Gsull'albero                   
-OL,18,         GAttenti agli anatroccoli      
-OL,19, F09:45  FCI STA!CST                    
-OL,20,         F3A Cevio: Noi e la TV         
+OL,3, G10:30  GPrivate EyesCSTCI/II      2/4 
+OL,4,         GIl cortile del demonio        
+OL,5, F11:15  FWalker, Texas RangerCSTCI/II  
+OL,6,         FIl processo LaRue             
+OL,7, G12:05  GModern FamilyCSTCI/II         
+OL,8,         GTre tacchini                  
+OL,9, F12:30  FTelegiornaleCST               
+OL,10, G12:45  GMeteo regionaleCST            
+OL,11, F12:55  FL'arte del nataleCSTCI/II     
+OL,12, G14:20  GTesori del mondoCST           
+OL,13,         GL'Opera di Sydney             
+OL,14, F14:40  FLe sorelle McLeodCSTCI/II     
+OL,15,         FSole e disperate              
+OL,16, G15:20  GDonne che hanno cambiato  CST 
+OL,17,         Gil mondo                      
+OL,18,         GCher                          
+OL,19, F15:30  FNatale a prima vistaCSTCI/II  
+OL,20, G16:55  GSiamo fuoriCST                
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
 PN,73503
 SC,0003
 PS,C300
 CT,8,T
-OL,0,       G735  RSI LA 2  28.11.26 21:56:09
-OL,1,A]GRSI   ]@LA1     DOMENICA 29 novembre 
+OL,0,       G735  RSI LA 2  29.11.26 07:14:25
+OL,1,A]GRSI   ]@LA1       LUNEDI 30 novembre 
 OL,2,G                                       
-OL,3, G10:00  GSegni                     3/4 
-OL,4,         GRolf Ruf: l'entusiasta        
-OL,5, F10:35  FIl giardino di AlbertCST      
-OL,6,         FL'agguato del web             
-OL,7, G11:35  GPaganini                      
-OL,8, F11:35  FUno sguardo indietro per  CST 
-OL,9,         Fandare avanti                 
-OL,10, G12:30  GTelegiornaleCST               
-OL,11, F12:45  FMeteo regionaleCST            
-OL,12, G12:55  GSpeciale votazioniCST         
-OL,13, F15:45  FSpettacolareCST               
-OL,14, G16:30  GDarrow & DarrowCSTCI/II       
-OL,15,         GDarrow & Darrow - La ciambella
-OL,16,         Gdella verit{                  
-OL,17, F18:00  FTelegiornale flashCST         
-OL,18, G18:10  GSpeciale votazioniCST         
-OL,19, F19:00  FIl QuotidianoCST              
-OL,20, G19:20  GLo SpecchioCST                
+OL,3, F18:00  FPrima OraCST              3/4 
+OL,4, G19:00  GIl QuotidianoCST              
+OL,5, F19:40  FZeroveroCST                   
+OL,6, G19:55  GMeteo regionaleCST            
+OL,7, F20:00  FTelegiornaleCST               
+OL,8, G20:35  GMeteoCST                      
+OL,9, F20:40  FL'elefanteCST.............C711
+OL,10,         FLavoro                        
+OL,11, G21:40  GCome ammazzare  CSTCI/IIAC712
+OL,12,         Gil capo 2                     
+OL,13, F23:30  FTG Notte                      
+OL,14, G23:55  GMeteoCST                      
+OL,15, F00:00  FDetective Maria      CSTCI/II 
+OL,16,         FKallio                        
+OL,17,         FIl dolore si manifesta        
+OL,18, G00:45  GDetective Maria      CSTCI/II 
+OL,19,         GKallio                        
+OL,20,         GProiettile accidentale        
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
 PN,73504
 SC,0004
 PS,C300
 CT,8,T
-OL,0,       G735  RSI LA 2  28.11.26 21:56:09
-OL,1,A]GRSI   ]@LA1     DOMENICA 29 novembre 
+OL,0,       G735  RSI LA 2  29.11.26 07:14:25
+OL,1,A]GRSI   ]@LA1       LUNEDI 30 novembre 
 OL,2,G                                       
-OL,3, F19:55  FMeteo regionaleCST        4/4 
-OL,4, G20:00  GTelegiornaleCST               
-OL,5, F20:35  FMeteoCST                      
-OL,6, G20:40  GStorieCST                     
-OL,7, F20:45  FCuba, il tramonto     CSTC1TV 
-OL,8,         Fdella Revolucion              
-OL,9, G21:50  GGstaad PalaceCSTC1TV......C711
-OL,10,         GUn albergo tra lusso e        
-OL,11,         Gtradizione                    
-OL,12, F22:45  FTG Notte                      
-OL,13, G23:00  GMeteoCST                      
-OL,14, F23:10  FPlac@e -  Una    CSTCI/IIC1TV 
-OL,15,         Fvita rubata                   
-OL,16,         FTerzo episodio                
-OL,17, G00:00  GPlac@e -  Una    CSTCI/IIC1TV 
-OL,18,         Gvita rubata                   
-OL,19,         GQuarto episodio               
-OL,20, F00:50  FQuo vadis, Aida?CST           
+OL,3, F01:30  FSiamo fuoriCSTCR          4/4 
+OL,4, G02:25  GRepliche informazione         
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100

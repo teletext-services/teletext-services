@@ -3,26 +3,27 @@ PN,71800
 SC,0000
 PS,8208
 CT,15,T
-OL,0,       G718  SRF info  28.11.26 21:29:00
-OL,1,A]GSRF info G]@Sonntag, 29. November    
+OL,0,       G718  SRF info  29.11.26 08:27:28
+OL,1,A]GSRF info G]@Montag, 30. November     
 OL,2,G                                       
-OL,3,F00:05 FSportflash (W)..............C   
-OL,4,       FDie Sportnews des TagesCDD      
-OL,5,G00:15 GSuper League - Highlights  .C   
-OL,6,       G (W)                            
-OL,7,       GAlle Spiele, alle ToreCDDCUT    
-OL,8,F01:05 FTagesschau (W)..............C   
-OL,9,       FSp{tausgabeCDD                  
-OL,10,G01:15 GMeteo (W)...................C   
-OL,11,       GSp{tausgabeCDD                  
-OL,12,F01:20 FSportflash (W)..............C   
-OL,13,       FDie Sportnews des TagesCDD      
-OL,14,G01:30 GSuper League - Highlights  .C   
-OL,15,       G (W)                            
-OL,16,       GAlle Spiele, alle ToreCDDCUT    
-OL,17,F02:20 FTagesschau (W)..............C   
-OL,18,       FSp{tausgabeCDD                  
-OL,19,G02:30 GMeteo (W)...................C   
-OL,20,       GSp{tausgabeCDD                  
+OL,3,G22:15 GMeteo (W)...................C   
+OL,4,       GAbendausgabeCDDCUT              
+OL,5,F22:20 FTelesguard (W)CDDCUT........C   
+OL,6,G22:30 GSRF B|rse (W)CDDCUT.........C   
+OL,7,F22:35 FSportflash (W)..............C   
+OL,8,       FDie Sportnews des TagesCDD      
+OL,9,G22:40 GMeteo (W)...................C   
+OL,10,       GAbendausgabeCDDCUT              
+OL,11,F22:45 F10 vor 10 (W)CDDCUT.........C767
+OL,12,G23:10 GMeteo (W)...................C   
+OL,13,       GSp{tausgabeCDDCUT               
+OL,14,F23:15 FTelesguard (W)CDDCUT........C   
+OL,15,G23:25 GSchweiz aktuell (W)CDDCUT...C765
+OL,16,F23:45 FSportflash (W)..............C   
+OL,17,       FDie Sportnews des TagesCDD      
+OL,18,G23:49 GSRF B|rse (W)CDDCUT.........C   
+OL,19,F23:50 F10 vor 10 (W)CDDCUT.........C   
+OL,20,G00:15 GMeteo (W)...................C   
+OL,21,       GSp{tausgabeCDDCUT               
 OL,24,AKurz]bersicht  BSport  CMeteo FTV&Radio
 FL,101,180,500,700,0,100

@@ -3,15 +3,15 @@ PN,22301
 SC,0001
 PS,C280
 CT,15,T
-OL,0,      BANTENA 3 223Cs[b 28 nov  08:18:00
+OL,0,      BANTENA 3 223Cdom 29 nov  03:06:58
 OL,1, ]              DFUTBOL                 
 OL,2,D]         MCLIGA ITALIANA         A1/2 
 OL,4,W#######################################
 OL,5,D]GJornada 13         C]   D27-11-2026  
 OL,6,CVenezia      - Bologna      B0-0       
-OL,7, Frosinone    - Parma        S.15:00    
-OL,8,CTorino       - Lazio        S.18:00    
-OL,9, Inter        - Genoa        S.20:45    
+OL,7, Frosinone    - Parma        B3-0       
+OL,8,CTorino       - Lazio        B1-2       
+OL,9, Inter        - Genoa        B4-0       
 OL,10,CUdinese      - Fiorentina   D.12:30    
 OL,11, Sassuolo     - Napoli       D.15:00    
 OL,12,CAS Roma      - Monza        D.18:00    
@@ -25,28 +25,28 @@ PN,22302
 SC,0002
 PS,C280
 CT,15,T
-OL,0,      BANTENA 3 223Cs[b 28 nov  08:18:00
+OL,0,      BANTENA 3 223Cdom 29 nov  03:06:58
 OL,1, ]@FUTBOL  DITALIA  @CLASIFICACION A2/2 
 OL,2,D]               GPT J  G  E  P GF GC   
-OL,3, F1o Lazio         32 12 10 2  0  28 9  
-OL,4, F2o AS Roma       30 12 9  3  0  36 11 
-OL,5, F3o Inter         29 12 9  2  1  32 17 
+OL,3, F1o Lazio         35 13 11 2  0  30 10 
+OL,4, F2o Inter         32 13 10 2  1  36 17 
+OL,5, F3o AS Roma       30 12 9  3  0  36 11 
 OL,6, F4o AC Milan      27 12 8  3  1  28 14 
 OL,7, B5o Como          26 12 8  2  2  20 10 
-OL,8, B6o Juventus      21 12 6  3  3  19 12 
-OL,9, C7o Frosinone     20 12 6  2  4  25 20 
+OL,8, B6o Frosinone     23 13 7  2  4  28 20 
+OL,9, C7o Juventus      21 12 6  3  3  19 12 
 OL,10,  8o Bologna       19 13 5  4  4  17 15 
 OL,11, C9o Napoli        18 12 5  3  4  19 14 
-OL,12, 10o Genoa         16 12 5  1  6  13 16 
+OL,12, 10o Genoa         16 13 5  1  7  13 20 
 OL,13,C11o Cagliari      16 12 5  1  6  10 17 
 OL,14, 12o Atalanta      15 12 4  3  5  21 24 
-OL,15,C13o Torino        14 12 4  2  6  15 18 
+OL,15,C13o Torino        14 13 4  2  7  16 20 
 OL,16, 14o Monza         10 12 3  1  8  20 25 
 OL,17,C15o Lecce         10 12 3  1  8  12 25 
 OL,18, 16o Fiorentina    9  12 2  3  7  17 28 
-OL,19,C17o Parma         8  12 2  2  8  10 22 
-OL,20,A18o Sassuolo      8  12 2  2  8  16 31 
+OL,19,C17o Sassuolo      8  12 2  2  8  16 31 
+OL,20,A18o Parma         8  13 2  2  9  10 25 
 OL,21,A19o Venezia       7  13 2  1  10 8  25 
 OL,22,A20o Udinese       6  12 1  3  8  13 26 
 OL,24,AEL TIEMPO BMENU TVCLOTERIASFMARCADORES 
-FL,330,800,301,200,0,100
+FL,100,100,100,100,0,100

@@ -3,48 +3,62 @@ PN,36801
 SC,0001
 PS,C080
 CT,8,T
-OL,0,       G368  RTS 2     28.11.26 12:09:14
-OL,1,C]@SPORT            G]@28.11.26 11:50G,<
+OL,0,       G368  RTS 2     29.11.26 07:40:06
+OL,1,C]@SPORT            G]@28.11.26 13:06G,<
 OL,2,G                                       
 OL,3,                                    1/3 
 OL,4,CFOND: CDM D, Ruka                      
 OL,6,CSprint style classique (28.11)         
+OL,7,  1.GLinn Svahn            SWE    2'58"3
+OL,8,  2.GMaja Dahlqvist        SWE  +    0"5
+OL,9,  3.GJohanna Hagstrom      SWE       2"5
+OL,10,  4.GJasmi Joensuu         FIN       4"1
+OL,11,  5.GIngrid Bergene Aabrek NOR       6"6
+OL,12,  6.GTiia Olkkonen         FIN      14"7
+OL,13,  7.GKristine Skistad      NOR          
+OL,14,  8.GLaura Gimmler         GER          
+OL,15,  9.GHelene Ekrheim Haugen NOR          
+OL,16, 10.GHedda Ostberg Amundse NOR          
+OL,17, 27.BAnja Weber            SUI          
+OL,18, 37.BNadja Kaelin          SUI          
+OL,19, 48.BMarina Kaelin         SUI          
 OL,24,AIndex    BSport     CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
 PN,36802
 SC,0002
 PS,C080
 CT,8,T
-OL,0,       G368  RTS 2     28.11.26 12:09:14
-OL,1,C]@SPORT            G]@28.11.26 11:50G,<
+OL,0,       G368  RTS 2     29.11.26 07:40:06
+OL,1,C]@SPORT            G]@28.11.26 13:07G,<
 OL,2,G                                       
 OL,3,                                    2/3 
-OL,4,CFOND: CDM, g#n#ral D (27.11)           
-OL,6,G  1. Ebba Andersson          SWE    100
-OL,7,G  2. Linn Svahn              SWE     95
-OL,8,G  3. Frida Karlsson          SWE     90
-OL,9,G  4. Natalia Nepryaeva       RUS     85
-OL,10,G  5. Heidi Weng              NOR     80
-OL,11,G  6. Johanna Matintalo       FIN     75
-OL,12,G  7. Moa Ilar                SWE     72
-OL,13,G  8. Kristin Fosnaes         NOR     69
-OL,14,G  9. Lotta Udnes Weng        NOR     66
-OL,15,G 10. Teresa Stadlober        AUT     63
-OL,17,    .BAnja Weber              SUI     38
-OL,18,G 40.BNadja Kaelin            SUI     11
-OL,19,G 50.BMarina Kaelin           SUI      1
+OL,4,CFOND: CDM, g#n#ral D (28.11)           
+OL,6,G  1. Linn Svahn              SWE    210
+OL,7,G  2. Jasmi Joensuu           FIN    157
+OL,8,G  3. Frida Karlsson          SWE    142
+OL,9,G  4. Johanna Matintalo       FIN    139
+OL,10,G  5. Natalia Nepryaeva       RUS    123
+OL,11,G  6. Moa Ilar                SWE    120
+OL,12,G  7. Lotta Udnes Weng        NOR    116
+OL,13,G  8. Caterina Ganz           ITA    110
+OL,14,G  9. Ebba Andersson          SWE    100
+OL,15,G 10. Gina Del Rio            AND     98
+OL,17,G 23.BAnja Weber              SUI     67
+OL,18,G 50.BNadja Kaelin            SUI     25
+OL,19,G 68.BMarina Kaelin           SUI      4
 OL,24,AIndex    BSport     CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
 PN,36803
 SC,0003
 PS,C080
 CT,8,T
-OL,0,       G368  RTS 2     28.11.26 12:09:14
-OL,1,C]@SPORT            G]@27.11.26 15:25G,<
+OL,0,       G368  RTS 2     29.11.26 07:40:06
+OL,1,C]@SPORT            G]@28.11.26 15:25G,<
 OL,2,G                                       
 OL,3,CFOND: calendrier CDM 2026-27     J 3/3 
+OL,4,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 OL,5,   C                         M      D   
-OL,6,C28-29.11GRuka/FIN         FS+20   FS+20
+OL,6,C   29.11GRuka/FIN         F  20   F  20
 OL,7,C04-06.12GTrondheim/NOR F10+S+20 10+S+20
 OL,8,C11-13.12BDavos         F5+S+TS  5+S+TS 
 OL,9,C31-10.01ETour de Ski   F               
@@ -54,9 +68,12 @@ OL,12,C29-31.01GToblach/ITA   F10+S+20 10+S+20
 OL,13,C12-14.03GLahti/FIN     FS+20+10 S+20+10
 OL,14,C                                       
 OL,15,C24-07.03FCM Falun/SWE                  
+OL,16,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 OL,17,C   13.03GOlso/NOR      F50km    50km   
 OL,18,C   16.03GDrammen/NOR   FS       S      
 OL,19,C19-21.03GUlricehamn/SWEF10+S+20 10+S+20
+OL,20,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+OL,21,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 OL,22,FS=sprintFTS=Team sprint                
 OL,23,F                                       
 OL,24,AIndex    BSport     CMeteo    FTV&Radio

@@ -1,9 +1,9 @@
 DE,SWR-RP 634
-PN,63400
-SC,0000
-PS,8208
+PN,63401
+SC,0001
+PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   Sa, 28.11.26G19:14:13
+OL,0,       BSWR RLPC   So, 29.11.26G09:27:52
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
 OL,3,T#########"######################"######
@@ -15,5 +15,20 @@ OL,14,FKreis und Stadt Heilbronn
 OL,16, Es tritt leichter Frost zwischen -2 `C 
 OL,17, und -5 `C auf.                         
 OL,23,D]GQuelle:DWD  Stand:12:32  Hinweise 654
+OL,24,A]berblick  BNachrichten CWetter  FSport
+FL,101,112,151,200,0,100
+PN,63402
+SC,0002
+PS,C200
+CT,15,T
+OL,0,       BSWR RLPC   So, 29.11.26G09:27:52
+OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
+OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
+OL,3,T#########"######################"######
+OL,11,FWARNUNG vor FROST                      
+OL,12, G}ltig: So 12:00 bis So 16:00          
+OL,14,FSchw{bisch Hall                        
+OL,16, Es tritt leichter Frost um -1 `C auf.  
+OL,23,D]GQuelle:DWD  Stand:09:26  Hinweise 654
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100

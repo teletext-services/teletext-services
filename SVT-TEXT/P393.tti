@@ -1,16 +1,40 @@
 DE,SVT-TEXT 393
-PN,39300
-SC,0000
-PS,8108
+PN,39301
+SC,0001
+PS,C100
 CT,15,T
-OL,0,      GSVT Text 393  L|r 28 novC09:06:13
+OL,0,      GSVT Text 393  S|n 29 novC00:08:23
 OL,1,D]G             M]LSERVICE              
-OL,3,BFotboll Bundesliga                15:30
-OL,4,GK|ln            - Elversberg      X - X
-OL,6,BFotboll LaLiga                    16:15
-OL,7,GMalaga          - Bilbao          X - X
-OL,9,GElche           - At Madrid       X - X
-OL,11,GReal Madrid     - Alaves          X - X
+OL,3,BFotboll Bundesliga                     
+OL,4,FK|ln             - Elversberg       5-0
+OL,5,CB lter 8                               
+OL,6,CEl Mala 16                             
+OL,7,CB lter 39                              
+OL,8,CB lter 63                              
+OL,9,CEl Mala 68                             
+OL,11,BFotboll LaLiga                         
+OL,12,FMalaga           - Bilbao           3-4
+OL,13,CCajuste 36         Sancet 27           
+OL,14,CNino 49            Berenguer 34        
+OL,15,CNino 82            N.Williams 38       
+OL,16,                   CRincon 44           
+OL,18,FElche            - At Madrid        2-3
+OL,19,CNeto 26            Grimaldo 5 str      
+OL,20,CSangar` 48         Lee 7               
+OL,21,                   CAlvarez 41          
 OL,23,D]G M}lserviceindex 376 * Resultat 330  
-OL,24,ANyheter   BSport    CV{der    FInneh}ll
+OL,24,ANyheter BSport CV{der FInneh}llG  (1/2)
+FL,100,300,400,700,0,100
+PN,39302
+SC,0002
+PS,C100
+CT,15,T
+OL,0,      GSVT Text 393  S|n 29 novC00:08:23
+OL,1,D]G             M]LSERVICE              
+OL,3,BFotboll LaLiga                         
+OL,4,FReal Madrid      - Alaves           1-2
+OL,5,CMbapp` 69          Martinez 22         
+OL,6,AUtv: Bellingha 88 CP`rez 61            
+OL,23,D]G M}lserviceindex 376 * Resultat 330  
+OL,24,ANyheter BSport CV{der FInneh}llG  (2/2)
 FL,100,300,400,700,0,100

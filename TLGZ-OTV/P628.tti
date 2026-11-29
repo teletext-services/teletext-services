@@ -4,21 +4,21 @@ SC,0001
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP3     628Csob 28 lis  19:05:53
+OL,0,      BTVP3     628Cnie 29 lis  10:33:23
 OL,1,A]  GInformacje Urz`du Wojew_dzkiego    
 OL,2,A]G]   @Informacja o stanie w_d      Q
 OL,3,Q##!   Cwojew_dztwo wielkopolskie   Q"##
-OL,4,E28.11.2026 18:00    GStany:            
+OL,4,E29.11.2026 10:00    GStany:            
 OL,5, Miejscowo|^     wody ostrzeg. alarm.zm.
 OL,7, Rzeka:FBarycz                          
-OL,8,FOdolan_w / Baryc B45   F120    150    =
+OL,8,FOdolan_w / Baryc B42   F120    150    =
 OL,10, Rzeka:FCzarna Struga                   
-OL,11,FTr@bczyn         B96   F180    230    =
+OL,11,FTr@bczyn         B93   F180    230    =
 OL,13, Rzeka:FDrawa                           
 OL,14,FDrawiny          B24   F120    170    =
 OL,16, Rzeka:FGwda                            
-OL,17,FPtusza          B215   F240    290    +
-OL,18, Pi}a            B102   G190    220    -
+OL,17,FPtusza          B183   F240    290    -
+OL,18, Pi}a            B115   G190    220    =
 OL,23,                        ~r_d}o: IMGW-PIB
 FL,627,629,100,100,0,100
 PN,62802
@@ -26,21 +26,21 @@ SC,0002
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP3     628Csob 28 lis  19:05:53
+OL,0,      BTVP3     628Cnie 29 lis  10:33:23
 OL,1,A]  GInformacje Urz`du Wojew_dzkiego    
 OL,2,A]G]   @Informacja o stanie w_d      Q
 OL,3,Q##!   Cwojew_dztwo wielkopolskie   Q"##
-OL,4,E28.11.2026 18:00    GStany:            
+OL,4,E29.11.2026 10:00    GStany:            
 OL,5, Miejscowo|^     wody ostrzeg. alarm.zm.
 OL,7, Rzeka:FKana} Mosi$ski                  
-OL,8,FKo|cian          B52   F180    210    =
+OL,8,FKo|cian          B48   F180    210    =
 OL,9, Mosina           B37   G160    250    =
 OL,11, Rzeka:FKie}baska Du{a                  
 OL,12,FKo|cielec       B135   F240    270    =
 OL,14, Rzeka:FKuroch                          
-OL,15,FOdolan_w / KurocB121   F160    190    =
+OL,15,FOdolan_w / KurocB118   F160    190    =
 OL,17, Rzeka:F]ob{onka                        
-OL,18,FWyrzysk          B40   F160    200    =
+OL,18,FWyrzysk          B30   F160    200    -
 OL,23,                        ~r_d}o: IMGW-PIB
 FL,627,629,100,100,0,100
 PN,62803
@@ -48,23 +48,23 @@ SC,0003
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP3     628Csob 28 lis  19:05:53
+OL,0,      BTVP3     628Cnie 29 lis  10:33:23
 OL,1,A]  GInformacje Urz`du Wojew_dzkiego    
 OL,2,A]G]   @Informacja o stanie w_d      Q
 OL,3,Q##!   Cwojew_dztwo wielkopolskie   Q"##
-OL,4,E28.11.2026 18:00    GStany:            
+OL,4,E29.11.2026 10:00    GStany:            
 OL,5, Miejscowo|^     wody ostrzeg. alarm.zm.
 OL,7, Rzeka:F]u{yca                          
-OL,8,FKraszewice      B171   F240    260    =
+OL,8,FKraszewice      B167   F240    260    =
 OL,10, Rzeka:FNer                             
-OL,11,FD@bie           B140   F250    300    =
+OL,11,FD@bie           B136   F250    300    =
 OL,13, Rzeka:FNote^                           
-OL,14,FBia}o|liwie     B164   F280    330    =
-OL,15, Uj|cie          B183   G310    330    =
-OL,16,FCzarnk_w        B121   F250    300    +
-OL,17, Krzy{           B173   G360    400    +
+OL,14,FBia}o|liwie     B161   F280    330    =
+OL,15, Uj|cie          B177   G310    330    =
+OL,16,FCzarnk_w         B83   F250    300    -
+OL,17, Krzy{           B179   G360    400    =
 OL,19, Rzeka:FO}obok                          
-OL,20,FO}obok           B59   F220    260    +
+OL,20,FO}obok           B56   F220    260    =
 OL,23,                        ~r_d}o: IMGW-PIB
 FL,627,629,100,100,0,100
 PN,62804
@@ -72,21 +72,21 @@ SC,0004
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP3     628Csob 28 lis  19:05:53
+OL,0,      BTVP3     628Cnie 29 lis  10:33:23
 OL,1,A]  GInformacje Urz`du Wojew_dzkiego    
 OL,2,A]G]   @Informacja o stanie w_d      Q
 OL,3,Q##!   Cwojew_dztwo wielkopolskie   Q"##
-OL,4,E28.11.2026 18:00    GStany:            
+OL,4,E29.11.2026 10:00    GStany:            
 OL,5, Miejscowo|^     wody ostrzeg. alarm.zm.
 OL,7, Rzeka:FPolska Woda                     
-OL,8,FBogdaj          B222   F250    300    =
+OL,8,FBogdaj          B214   F250    300    =
 OL,10, Rzeka:FPolski R_w                      
-OL,11,FRydzyna         B118   F200    240    =
+OL,11,FRydzyna         B116   F200    240    =
 OL,13, Rzeka:FPowa                            
-OL,14,FPosoka          B160   F260    300    =
+OL,14,FPosoka          B158   F260    300    =
 OL,16, Rzeka:FProsna                          
 OL,17,FPiwonice         B82   F200    230    =
-OL,18, Bogus}aw         B69   G250    300    -
+OL,18, Bogus}aw         B73   G250    300    +
 OL,23,                        ~r_d}o: IMGW-PIB
 FL,627,629,100,100,0,100
 PN,62805
@@ -94,26 +94,26 @@ SC,0005
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP3     628Csob 28 lis  19:05:53
+OL,0,      BTVP3     628Cnie 29 lis  10:33:23
 OL,1,A]  GInformacje Urz`du Wojew_dzkiego    
 OL,2,A]G]   @Informacja o stanie w_d      Q
 OL,3,Q##!   Cwojew_dztwo wielkopolskie   Q"##
-OL,4,E28.11.2026 18:00    GStany:            
+OL,4,E29.11.2026 10:00    GStany:            
 OL,5, Miejscowo|^     wody ostrzeg. alarm.zm.
 OL,7, Rzeka:FRgilewka                        
 OL,8,FGrzegorzew      B118   F240    280    =
 OL,10, Rzeka:FSw`drnia                        
 OL,11,FD`be            B232   F250    270    =
 OL,13, Rzeka:FWarta                           
-OL,14,FKo}o            B223   F340    390    =
-OL,15, S}awsk          B269   G450    480    =
-OL,16,FL@d             B153   F330    370    =
-OL,17, Pyzdry          B214   G410    450    =
-OL,18,FNowa Wie| Podg_rB186   F430    480    =
-OL,19, \rem            B191   G400    460    =
-OL,20,FPozna$ - Most RoB158   F400    500    =
+OL,14,FKo}o            B222   F340    390    =
+OL,15, S}awsk          B271   G450    480    =
+OL,16,FL@d             B156   F330    370    =
+OL,17, Pyzdry          B217   G410    450    =
+OL,18,FNowa Wie| Podg_rB188   F430    480    +
+OL,19, \rem            B189   G400    460    =
+OL,20,FPozna$ - Most RoB157   F400    500    =
 OL,21, Oborniki        B176   G420    560    =
-OL,22,FWronki          B144   F380    470    =
+OL,22,FWronki          B145   F380    470    =
 OL,23,                        ~r_d}o: IMGW-PIB
 FL,627,629,100,100,0,100
 PN,62806
@@ -121,11 +121,11 @@ SC,0006
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BTVP3     628Csob 28 lis  19:05:53
+OL,0,      BTVP3     628Cnie 29 lis  10:33:23
 OL,1,A]  GInformacje Urz`du Wojew_dzkiego    
 OL,2,A]G]   @Informacja o stanie w_d      Q
 OL,3,Q##!   Cwojew_dztwo wielkopolskie   Q"##
-OL,4,E28.11.2026 18:00    GStany:            
+OL,4,E29.11.2026 10:00    GStany:            
 OL,5, Miejscowo|^     wody ostrzeg. alarm.zm.
 OL,7, Rzeka:FWarta                           
 OL,8,FMi`dzych_d       B96   F380    430    =

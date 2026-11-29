@@ -3,68 +3,60 @@ PN,10101
 SC,0001
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GSa 28 Nov F05:02:24
+OL,0,         GFORUM64   GSo 29 Nov F04:21:41
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,2,EFable64 - C64 Expansion PCB mit fpga   
-OL,3,Eund usb gevibed                        
-OL,5,CAntwort:  Bretinex                     
-OL,6,CComments: B16                          
+OL,2,EC64 Engine (Ein weiterer C64-Game      
+OL,3,EMaker)                                 
+OL,5,CAntwort:  BMontyMole                   
+OL,6,CComments: B3                           
 OL,7,F                                       
-OL,8,F( )                                    
-OL,10,FZ80-Softcore f}r CP/M: ja, das ist auf 
-OL,11,Fder aktuellen Karte machbar, aber noch 
-OL,12,Fnicht gebaut. Ein freier Z80-Kern (z.  
-OL,13,FB. TV80) passt mit ~2000-2500          
-OL,14,FLogikzellen gut in den iCE40HX4K       
-OL,15,F(7680). Als Speicher dient der         
-OL,16,F8-MB-PSRAM der Karte; damit sind ohne  
-OL,18,CErster Beitrag:                        
-OL,20,GHi,                                    
-OL,22,Ghab mit Claude Fable (daher Fable64,   
-OL,23,Gwollte das schon immer machen, habs    
+OL,8,FNachtrag: Ich wei~, mein letzter Post  
+OL,9,Fist keine zwei Stunden alt, aber ich   
+OL,10,Fwollte meine Fortschritte/ Erfahrungen 
+OL,11,Fhier halbwegs aktuell posten.          
+OL,13,FIch habe jetzt ein wenig mit dem       
+OL,14,FScrolling rumprobiert. Was ich sehr    
+OL,15,Fangenehm finde ist es, dass die Game   
+OL,17,CErster Beitrag:                        
+OL,19,GMomentan schie~en die Game Maker       
+OL,20,GProgramme f}r den C64 echt aus dem     
+OL,21,GBoden. Da bin ich heute eher zuf{llig  
+OL,22,Gdr}ber gestolpert, aber zuz Zeit ist   
+OL,23,Gein weiterer Game Maker f}r den C64    
 OL,24,D]FForum64.de RSS feed            (1/3) 
 FL,0,0,0,0,0,100
 PN,10102
 SC,0002
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GSa 28 Nov F05:02:24
+OL,0,         GFORUM64   GSo 29 Nov F04:21:41
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,3,Gdamals Software Defined Cartridge      
-OL,4,Ggenannt) eine Expansion PCB mit fpga   
-OL,5,Gund usb Anbindung erstellen lassen.    
-OL,7,GPlatine war in <2h geprompted, (ging   
-OL,8,Gsich mit 2 mal den 5 Stunden 5.2 fable 
-OL,9,GTockenlimit aus) und war auch gleich   
-OL,10,Gbestellt, hatte schon bange ob sie     
-OL,11,G}berhaupt geht, aber ging einfach auf  
-OL,12,GAnhieb komplett irre....               
-OL,14,Gkleiner Prompt Auszug der mich zum     
-OL,15,GLachen brachte, verwies ihm dann auf   
-OL,16,Geine C64 Expansion Karte auf Github was
-OL,17,Gich schon mal als Vorlage verwendet    
-OL,18,Ggehabt hab: Mechanik: Zungenbreite     
-OL,19,G(57,8 mm), Fingerl{nge und die Lage von
-OL,20,GPin 1 habe ich aus dem Ged{chtnis      
-OL,21,Gangesetzt. Bitte gegen eine echte      
-OL,22,GCartridge messen.                      
+OL,3,Gerschienen bzw. in der Mache. Auf dem  
+OL,4,Gersten Blick sieht das sogar recht     
+OL,5,Gvielversprechend aus. Wirklich         
+OL,6,Gausprobiert habe ich den leider noch   
+OL,7,Gnicht, aber ich wollte den zumindest   
+OL,8,Ghier teilen.                           
+OL,10,GBitte melde Dich an, um dieses         
+OL,11,GMedienelement zu sehen.                
+OL,13,GEs gibt auch eine Amigaversion des     
+OL,14,GProgrammes die zum momentanem Zeitpunkt
+OL,15,Goffenbar weiter fortgeschritten ist.   
+OL,16,GOder das Video ist einfach besser. Aber
+OL,17,Gda kann man sich meiner Ansicht nach   
+OL,18,Gein besseres Bild von dem Programm     
+OL,19,Gmachen bzw. gehe ich davon aus dass die
+OL,20,GVersion f}r den C64 da ziemlich {hnlich
+OL,21,Gsein wird.                             
+OL,23,GBitte melde Dich an, um dieses         
 OL,24,D]FForum64.de RSS feed            (2/3) 
 FL,0,0,0,0,0,100
 PN,10103
 SC,0003
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GSa 28 Nov F05:02:24
+OL,0,         GFORUM64   GSo 29 Nov F04:21:41
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,3,GPCB mit allen Daten und Software ist   
-OL,4,Gverf}gbar unter:                       
-OL,5,Ghttps://gitlab.sandbox64.at/xeniter/fab
-OL,6,Gle64                                   
-OL,8,GKann kompletten Bus mitschneiden oder  
-OL,9,Gauch im Bus eingreifen, jetzt br{uchte 
-OL,10,Gman noch coole Ideen hat auch 2 pmod   
-OL,11,Gf}r Erweiterungen, hab ich noch nicht  
-OL,12,Ggetestetn sollte aber gehen, k|nnte man
-OL,13,Gtaster,                                
+OL,3,GMedienelement zu sehen.                
 OL,24,D]FForum64.de RSS feed            (3/3) 
 FL,0,0,0,0,0,100

@@ -3,167 +3,168 @@ PN,83401
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G834FORF1   GSo 29.11.26 00:34:07
+OL,0,       G834FORF1   GSo 29.11.26 06:22:40
 OL,1,A]G                    Wien Westbahnhof 
 OL,2,A]G\BB  ]A                     Ankunft \
 OL,3,Q#######G                          1/6  
 OL,4,C  Zug   Plan Akt. von                  
-OL,5,REX   51B 110A 120GSt.P|lten Hbf        
-OL,6,REX   51B 607F ** GSt.P|lten Hbf        
-OL,7,REX   51B 707F ** GSt.P|lten Hbf        
-OL,8,REX   51B 807F ** GSt.P|lten Hbf        
-OL,9,REX   51B 837F ** GSt.P|lten Hbf        
-OL,10,EC   342B 900F ** GBudapest-Keleti      
-OL,11,REX   51B 907F ** GSt.P|lten Hbf        
-OL,12,REX   51B 937F ** GSt.P|lten Hbf        
-OL,13,D    346B 956B 956GBucuresti Nord Gara A
-OL,14,D  40749B 956B 956GKyiv Pasazhyrskyi    
-OL,15,D  40007B 956B 956GUzhhorod             
-OL,16,REX   51B1007F ** GSt.P|lten Hbf        
-OL,17,EC   101B1030F ** GKatowice             
-OL,18,REX   51B1037F ** GSt.P|lten Hbf        
-OL,19,REX   51B1107F ** GSt.P|lten Hbf        
+OL,5,REX   51B 707B 707GSt.P|lten Hbf        
+OL,6,REX   51B 807B 807GSt.P|lten Hbf        
+OL,7,REX   51B 837B 837GSt.P|lten Hbf        
+OL,8,EC   342B 900B 900GBudapest-Keleti      
+OL,9,REX   51B 907B 907GSt.P|lten Hbf        
+OL,10,REX   51B 937B 937GSt.P|lten Hbf        
+OL,11,D    346B 956B 956GBucuresti Nord Gara A
+OL,12,D  40749B 956B 956GKyiv Pasazhyrskyi    
+OL,13,D  40007B 956B 956GUzhhorod             
+OL,14,REX   51B1007B1007GSt.P|lten Hbf        
+OL,15,EC   101B1030B1030GKatowice             
+OL,16,REX   51B1037F ** GSt.P|lten Hbf        
+OL,17,REX   51B1107F ** GSt.P|lten Hbf        
+OL,18,REX   51B1137F ** GSt.P|lten Hbf        
+OL,19,EC   140B1200B1200GNyiregyhaza          
 OL,21,F** Derzeit keine Versp{tungen gemeldet 
-OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 00:31h 
+OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 06:20h 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
 PN,83402
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G834FORF1   GSo 29.11.26 00:34:07
+OL,0,       G834FORF1   GSo 29.11.26 06:22:40
 OL,1,A]G                       St.P|lten HBF 
 OL,2,A]G\BB  ]A                     Ankunft \
 OL,3,Q#######G                          2/6  
 OL,4,C  Zug   Plan Akt. von                  
-OL,5,RJ   820B 101B 101GFlughafen Wien Bahnho
-OL,6,RJ   263B 224B 224GSalzburg Hbf         
-OL,7,RJ   821B 500F ** GWels Hbf             
-OL,8,IC   847B 529F ** GLinz/Donau Hbf       
-OL,9,IC   848B 530F ** GWien Hbf (Bahnsteige 
-OL,10,RJX  368B 557F ** GWien Hbf (Bahnsteige 
-OL,11,EN 40467B 558B 558GZ}rich HB            
-OL,12,EC   463B 558F ** GSalzburg Hbf         
-OL,13,EN 50237B 558B 558GStuttgart Hbf        
-OL,14,NJ 19947B 610B 610GBregenz Bahnhof      
-OL,15,EN 40407B 613F ** GWarszawa Wschodnia   
-OL,16,EN 40417B 613F ** GPrzemysl Glowny      
-OL,17,IC   407B 613B 613GWarszawa Wschodnia   
-OL,18,IC   417B 613F ** GPrzemysl Glowny      
-OL,19,RJ   256B 628F ** GLinz/Donau Hbf       
-OL,21,F** Derzeit keine Versp{tungen gemeldet 
-OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 00:31h 
+OL,5,RJ   256B 628B 628GLinz/Donau Hbf       
+OL,6,IC   540B 630B 630GWien Hbf (Bahnsteige 
+OL,7,RJX19960B 657B 657GWien Hbf (Bahnsteige 
+OL,8,RJX  260B 657B 657GWien Hbf (Bahnsteige 
+OL,9,RJX  769B 701A 716GSalzburg Hbf         
+OL,10,NJ 40236B 710B 710GVenezia Santa Lucia  
+OL,11,NJ   467B 710B 710GZ}rich HB            
+OL,12,IC   541B 729B 729GV|cklabruck Bahnhof  
+OL,13,IC   542B 730B 730GFlughafen Wien Bahnho
+OL,14,EC  1218B 744B 744GWien Hbf (Bahnsteige 
+OL,15,RJX19950B 757B 757GFlughafen Wien Bahnho
+OL,16,RJX  160B 757B 757GBratislava hl.st.    
+OL,17,RJX  761B 801B 801GLinz/Donau Hbf       
+OL,18,IC  1118B 812B 812GWien Westbahnhof     
+OL,19,IC   543B 829B 829GSalzburg Hbf         
+OL,20,IC   544B 830B 830GFlughafen Wien Bahnho
+OL,21,BusSV113B 854F ** GSchrambach Bahnhst (B
+OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 06:20h 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
 PN,83403
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G834FORF1   GSo 29.11.26 00:34:07
+OL,0,       G834FORF1   GSo 29.11.26 06:22:40
 OL,1,A]G                      Linz/Donau HBF 
 OL,2,A]G\BB  ]A                     Ankunft \
 OL,3,Q#######G                          3/6  
 OL,4,C  Zug   Plan Akt. von                  
-OL,5,RJ   259B 030A 040GPraha hl.n.          
-OL,6,EC   462B 048A 113GBudapest-Keleti      
-OL,7,RJ   263B 130B 130GSalzburg Hbf         
-OL,8,RJ   820B 157B 157GFlughafen Wien Bahnho
-OL,9,RJ   821B 408B 408GWels Hbf             
-OL,10,NJ 19947B 443B 443GBregenz Bahnhof      
-OL,11,EN 40467B 504B 504GZ}rich HB            
-OL,12,EC   463B 504F ** GSalzburg Hbf         
-OL,13,EN 50237B 504B 504GStuttgart Hbf        
-OL,14,NJ 40236B 558B 558GVenezia Santa Lucia  
-OL,15,NJ   467B 558B 558GZ}rich HB            
-OL,16,RJX  769B 615F ** GSalzburg Hbf         
-OL,17,IC   848B 628F ** GWien Hbf (Bahnsteige 
-OL,18,IC   541B 630F ** GV|cklabruck Bahnhof  
-OL,19,RJX  368B 643F ** GWien Hbf (Bahnsteige 
+OL,5,RJX  769B 615A 630GSalzburg Hbf         
+OL,6,IC   848B 628B 628GWien Hbf (Bahnsteige 
+OL,7,IC   541B 630B 630GV|cklabruck Bahnhof  
+OL,8,RJX  368B 643B 643GWien Hbf (Bahnsteige 
+OL,9,Bus 3005B 700F ** GWels Hbf             
+OL,10,EN 40407B 713B 713GWarszawa Wschodnia   
+OL,11,EN 40417B 713F ** GPrzemysl Glowny      
+OL,12,IC   407B 713B 713GWarszawa Wschodnia   
+OL,13,IC   417B 713F ** GPrzemysl Glowny      
+OL,14,IC   540B 728B 728GWien Hbf (Bahnsteige 
+OL,15,IC   543B 730B 730GSalzburg Hbf         
+OL,16,RJX19960B 743B 743GWien Hbf (Bahnsteige 
+OL,17,RJX  260B 743B 743GWien Hbf (Bahnsteige 
+OL,18,IR   800B 756B 756GSelzthal Bahnhof     
+OL,19,RJX19969B 815B 815GInnsbruck Hbf        
 OL,21,F** Derzeit keine Versp{tungen gemeldet 
-OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 00:31h 
+OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 06:20h 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
 PN,83404
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       G834FORF1   GSo 29.11.26 00:34:07
+OL,0,       G834FORF1   GSo 29.11.26 06:22:40
 OL,1,A]G                        Salzburg HBF 
 OL,2,A]G\BB  ]A                     Ankunft \
 OL,3,Q#######G                          4/6  
 OL,4,C  Zug   Plan Akt. von                  
-OL,5,RJ  1297B 049B 049GM}nchen Hbf          
-OL,6,RJX  768B 059A 109GFlughafen Wien Bahnho
-OL,7,NJ   237B 128A 138GStuttgart Hbf        
-OL,8,EN 40237B 128A 138GStuttgart Hbf        
-OL,9,EN 50237B 128A 138GStuttgart Hbf        
-OL,10,NJ 19946B 149B 149GWien Hbf (ARZ)       
-OL,11,EC   462B 207A 217GBudapest-Keleti      
-OL,12,NJ 19947B 255B 255GBregenz Bahnhof      
-OL,13,NJ   236B 255B 255GVenezia Santa Lucia  
-OL,14,NJ 40236B 255F ** GVenezia Santa Lucia  
-OL,15,EN   414B 257B 257GZagreb Glavni kolodvo
-OL,16,EN 40467B 322B 322GZ}rich HB            
-OL,17,NJ   467B 322B 322GZ}rich HB            
-OL,18,NJ 40421B 646A 751GAmsterdam Centraal   
-OL,19,NJ   493B 646A 751GHamburg-Altona       
+OL,5,NJ 40421B 646A 801GAmsterdam Centraal   
+OL,6,NJ   493B 646A 801GHamburg-Altona       
+OL,7,D    817B 653B 653GSaalfelden Bahnhof   
+OL,8,NJ   294B 658B 658GRoma Tiburtina       
+OL,9,RJX19969B 702B 702GInnsbruck Hbf        
+OL,10,IC   848B 749B 749GWien Hbf (Bahnsteige 
+OL,11,EC   212B 753B 753GKlagenfurt Hbf       
+OL,12,RJX  368B 753B 753GWien Hbf (Bahnsteige 
+OL,13,RJX  265B 758B 758GM}nchen Hbf          
+OL,14,RJX19973B 802B 802GInnsbruck Hbf        
+OL,15,EN 40407B 830B 830GWarszawa Wschodnia   
+OL,16,EN 40417B 830F ** GPrzemysl Glowny      
+OL,17,IC   407B 830B 830GWarszawa Wschodnia   
+OL,18,IC   417B 830F ** GPrzemysl Glowny      
+OL,19,IC   540B 849B 849GWien Hbf (Bahnsteige 
 OL,21,F** Derzeit keine Versp{tungen gemeldet 
-OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 00:31h 
+OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 06:20h 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
 PN,83405
 SC,0005
 PS,C200
 CT,15,T
-OL,0,       G834FORF1   GSo 29.11.26 00:34:07
+OL,0,       G834FORF1   GSo 29.11.26 06:22:40
 OL,1,A]G                       Innsbruck HBF 
 OL,2,A]G\BB  ]A                     Ankunft \
 OL,3,Q#######G                          5/6  
 OL,4,C  Zug   Plan Akt. von                  
-OL,5,NJ 19947B 039B 039GBregenz Bahnhof      
-OL,6,EN 40465B 054F ** GZ}rich HB            
-OL,7,NJ   465B 054B 054GZ}rich HB            
-OL,8,EN 40467B 112B 112GZ}rich HB            
-OL,9,NJ   467B 112B 112GZ}rich HB            
-OL,10,EN 40462B 427B 427GBudapest-Keleti      
-OL,11,NJ   466B 427B 427GWien Hbf (Bahnsteige 
-OL,12,EN 40414B 449B 449GZagreb Glavni kolodvo
-OL,13,NJ   464B 449B 449GGraz Hbf             
-OL,14,NJ 19946B 505B 505GWien Hbf (ARZ)       
-OL,15,RJX19975B 743F ** GBregenz Bahnhof      
-OL,16,IR   614B 748F ** GSaalfelden Bahnhof   
-OL,17,RJX  366B 802F ** GSalzburg Hbf         
-OL,18,RJX19983B 841F ** GBregenz Bahnhof      
-OL,19,NJ 40491B 849B 849GHamburg-Altona       
+OL,5,RJX19975B 743B 743GBregenz Bahnhof      
+OL,6,IR   614B 748B 748GSaalfelden Bahnhof   
+OL,7,RJX  366B 802B 802GSalzburg Hbf         
+OL,8,RJX19983B 841B 841GBregenz Bahnhof      
+OL,9,NJ 40491B 849B 849GHamburg-Altona       
+OL,10,NJ   421B 849B 849GAmsterdam Centraal   
+OL,11,RJ 13478B 904B 904GSalzburg Hbf         
+OL,12,RJ  1281B 918B 918GM}nchen Hbf          
+OL,13,RJX  186B 936B 936GBolzano/Bozen        
+OL,14,RJX  161B 943B 943GZ}rich HB            
+OL,15,IR   612B 948B 948GSchladming Bahnhof   
+OL,16,RJX  368B1002B1002GWien Hbf (Bahnsteige 
+OL,17,RJX19985B1041B1041GBregenz Bahnhof      
+OL,18,RJX19960B1104B1104GWien Hbf (Bahnsteige 
+OL,19,RJ    83B1118F ** GM}nchen Hbf          
 OL,21,F** Derzeit keine Versp{tungen gemeldet 
-OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 00:31h 
+OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 06:20h 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
 PN,83406
 SC,0006
 PS,C200
 CT,15,T
-OL,0,       G834FORF1   GSo 29.11.26 00:34:07
+OL,0,       G834FORF1   GSo 29.11.26 06:22:40
 OL,1,A]G                             Bregenz 
 OL,2,A]G\BB  ]A                     Ankunft \
 OL,3,Q#######G                          6/6  
 OL,4,C  Zug   Plan Akt. von                  
-OL,5,RJX19970B 047B 047GFlughafen Wien Bahnho
-OL,6,NJ 19946B 857B 857GWien Hbf (ARZ)       
-OL,7,EC   198B 858F ** GLindau (Bodensee) Reu
-OL,8,EC    97B 900F ** GZ}rich HB            
-OL,9,RJ 19966B 947F ** GInnsbruck Hbf        
-OL,10,EC   196B1058F ** GLindau (Bodensee) Reu
-OL,11,EC    99B1100F ** GZ}rich HB            
-OL,12,ICE  216B1149F ** GInnsbruck Hbf        
-OL,13,RJ 13478B1151F ** GSalzburg Hbf         
-OL,14,EC   194B1258F ** GLindau (Bodensee) Reu
-OL,15,EC   191B1300F ** GZ}rich HB            
-OL,16,RJX19960B1347F ** GWien Hbf (Bahnsteige 
-OL,17,EC   192B1458F ** GLindau (Bodensee) Reu
-OL,18,EC   193B1500F ** GZ}rich HB            
-OL,19,RJX19962B1547F ** GWien Hbf (Bahnsteige 
+OL,5,NJ 19946B 857B 857GWien Hbf (ARZ)       
+OL,6,EC   198B 858B 858GLindau (Bodensee) Reu
+OL,7,EC    97B 900B 900GZ}rich HB            
+OL,8,RJ 19966B 947B 947GInnsbruck Hbf        
+OL,9,EC   196B1058F ** GLindau (Bodensee) Reu
+OL,10,EC    99B1100F ** GZ}rich HB            
+OL,11,ICE  216B1149B1149GInnsbruck Hbf        
+OL,12,RJ 13478B1151B1151GSalzburg Hbf         
+OL,13,EC   194B1258F ** GLindau (Bodensee) Reu
+OL,14,EC   191B1300F ** GZ}rich HB            
+OL,15,RJX19960B1347B1347GWien Hbf (Bahnsteige 
+OL,16,EC   192B1458F ** GLindau (Bodensee) Reu
+OL,17,EC   193B1500F ** GZ}rich HB            
+OL,18,RJX19962B1547B1547GWien Hbf (Bahnsteige 
+OL,19,ICE  217B1604F ** GDortmund Hbf         
 OL,21,F** Derzeit keine Versp{tungen gemeldet 
-OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 00:31h 
+OL,23,Q,,,,,,,,G\BB-Personenverkehr AG 06:20h 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100

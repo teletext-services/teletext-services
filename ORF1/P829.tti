@@ -3,43 +3,51 @@ PN,82901
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G829FORF1   GSo 29.11.26 00:25:55
+OL,0,       G829FORF1   GSo 29.11.26 06:21:35
 OL,1,A]G                  Flughafen Salzburg 
 OL,2,A]GFLUGHAFEN  ]A               Ankunft \
 OL,3,Q#############G                    1/2  
 OL,4,CFlug     von        Plan aktuell       
-OL,5,CN{chster Tag: 2026-11-29               
-OL,6,FSK 7849  G|teborg   1000               
-OL,7,GLH 1260  Frankfurt  1010               
-OL,23,Q,,F00:25hGFlughafen SalzburgF0662/8580 
+OL,5,FSK 7849  G|teborg   1000               
+OL,6,GLH 1260  Frankfurt  1010               
+OL,7,FSK 7881  Stockholm  1245               
+OL,8,GIV 7860  Pristina   1330               
+OL,9,FLH 1262  Frankfurt  1355               
+OL,10,GEW 4343  Berlin     1510               
+OL,11,FFR 7877  Alicante   1545               
+OL,12,GEW 4393  Hurghada   1620               
+OL,13,FFR 308   London STN 1640               
+OL,14,GEW 4381  Las Palmas 1655               
+OL,23,Q,,F06:20hGFlughafen SalzburgF0662/8580 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
 PN,82902
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G829FORF1   GSo 29.11.26 00:25:55
+OL,0,       G829FORF1   GSo 29.11.26 06:21:35
 OL,1,A]G                  Flughafen Salzburg 
 OL,2,A]GFLUGHAFEN  ]A                Abflug \
 OL,3,Q#############G                    2/2  
 OL,4,CFlug     nach       Plan aktuell       
-OL,5,CN{chster Tag: 2026-11-29               
-OL,6,FLH 1267  Frankfurt  0630               
-OL,7,GEW 4380  Las Palmas 0645               
-OL,8,FEW 4392  Hurghada   0645               
-OL,9,GLH 1261  Frankfurt  1100               
-OL,10,FSK 7850  G|teborg   1100               
-OL,11,GSK 7882  Stockholm  1345               
-OL,12,FIV 7861  Pristina   1430               
-OL,13,GLH 1263  Frankfurt  1445               
-OL,14,FEW 4342  Berlin     1550               
-OL,15,GFR 7878  Alicante   1630               
-OL,16,FFR 309   London STN 1725               
-OL,17,GEW 4354  Hamburg    1730               
-OL,18,FEW 4338  D}sseldorf 1750               
-OL,19,GLH 1265  Frankfurt  1900               
-OL,20,FLY 5194  Tel-Aviv   1905               
-OL,21,GTK 1384  Istanbul   1910               
-OL,23,Q,,F00:25hGFlughafen SalzburgF0662/8580 
+OL,5,FLH 1267  Frankfurt  0630               
+OL,6,GEW 4380  Las Palmas 0645               
+OL,7,FEW 4392  Hurghada   0645               
+OL,8,GLH 1261  Frankfurt  1100               
+OL,9,FSK 7850  G|teborg   1100               
+OL,10,GSK 7882  Stockholm  1345               
+OL,11,FIV 7861  Pristina   1430               
+OL,12,GLH 1263  Frankfurt  1445               
+OL,13,FEW 4342  Berlin     1550               
+OL,14,GFR 7878  Alicante   1630               
+OL,15,FFR 309   London STN 1725               
+OL,16,GEW 4354  Hamburg    1730               
+OL,17,FEW 4338  D}sseldorf 1750               
+OL,18,GLH 1265  Frankfurt  1900               
+OL,19,FLY 5194  Tel-Aviv   1905               
+OL,20,GTK 1384  Istanbul   1910               
+OL,21,CN{chster Tag: 2026-11-30               
+OL,22,FLH 1267  Frankfurt  0605               
+OL,23,Q,,F06:20hGFlughafen SalzburgF0662/8580 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100

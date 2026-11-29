@@ -3,19 +3,23 @@ PN,37301
 SC,0001
 PS,C100
 CT,15,T
-OL,0,      GSVT Text 373  L|r 28 novC00:07:52
+OL,0,      GSVT Text 373  S|n 29 novC07:27:11
 OL,1,D]GBASKET NBA                           
-OL,3,C28/11GNew York  - Miami                
-OL,4,      GToronto   - Brooklyn             
-OL,5,      GIndiana   - Philadelp            
-OL,6,      GDetroit   - Milwaukee            
-OL,7,      GBoston    - Atlanta              
-OL,8,      GMinnesota - Memphis              
-OL,9,      GPhoenix   - Dallas               
-OL,10,      GPortland  - Golden St            
-OL,11,      GSan Anton - LA Lakers            
-OL,12,      GLA Clippe - New Orlea            
-OL,13,      GUtah      - Denver               
+OL,3,C28/11FWashingto - Orlando    91-116    
+OL,4,C29/11FCharlotte - Brooklyn  116-118    
+OL,5,      FChicago   - Indiana   108-107    
+OL,6,      FMilwaukee - Oklahoma  119-111    
+OL,7,      FHouston   - Philadelp 131-93     
+OL,8,      GCleveland - Miami                
+OL,9,      GMemphis   - LA Lakers            
+OL,10,      GSan Anton - Boston               
+OL,11,      GUtah      - Phoenix              
+OL,12,C30/11GDetroit   - Orlando              
+OL,13,      GNew York  - Atlanta              
+OL,14,      GToronto   - Denver               
+OL,15,      GPortland  - New Orlea            
+OL,16,      GGolden St - LA Clippe            
+OL,17,      GSacrament - Minnesota            
 OL,23,D]GTabell Eastern Conference f|ljer >>> 
 OL,24,ANyheter BSport CV{der FInneh}llG  (1/5)
 FL,100,300,400,700,0,100
@@ -23,24 +27,24 @@ PN,37302
 SC,0002
 PS,C100
 CT,15,T
-OL,0,      GSVT Text 373  L|r 28 novC00:07:52
+OL,0,      GSVT Text 373  S|n 29 novC07:27:11
 OL,1,D]GBASKET NBA, Eastern Conference       
 OL,3,            CEastern Conference         
-OL,4, B1 Philadelphia          19 15  4  .789
-OL,5, B2 Boston                18 12  6  .667
-OL,6, B3 New York              18 12  6  .667
-OL,7, B4 Atlanta               17 11  6  .647
-OL,8, B5 Detroit               17 11  6  .647
-OL,9, B6 Miami                 17 10  7  .588
+OL,4, B1 Philadelphia          21 16  5  .762
+OL,5, B2 Atlanta               18 12  6  .667
+OL,6, B3 Detroit               18 12  6  .667
+OL,7, B4 Boston                19 12  7  .632
+OL,8, B5 New York              19 12  7  .632
+OL,9, B6 Miami                 18 11  7  .611
 OL,10, C7 Cleveland             19  9 10  .474
-OL,11, C8 Orlando               17  7 10  .412
-OL,12, C9 Washington            19  7 12  .368
-OL,13,C10 Toronto               17  6 11  .353
-OL,14,G11 Chicago               18  6 12  .333
-OL,15,G12 Indiana               18  6 12  .333
-OL,16,G13 Charlotte             17  4 13  .235
-OL,17,G14 Brooklyn              17  4 13  .235
-OL,18,G15 Milwaukee             19  2 17  .105
+OL,11, C8 Orlando               18  8 10  .444
+OL,12, C9 Toronto               18  7 11  .389
+OL,13,C10 Chicago               19  7 12  .368
+OL,14,G11 Washington            20  7 13  .350
+OL,15,G12 Indiana               20  6 14  .300
+OL,16,G13 Brooklyn              19  5 14  .263
+OL,17,G14 Charlotte             18  4 14  .222
+OL,18,G15 Milwaukee             21  3 18  .143
 OL,23,D]GTabell Western Conference f|ljer >>> 
 OL,24,ANyheter BSport CV{der FInneh}llG  (2/5)
 FL,100,300,400,700,0,100
@@ -48,23 +52,23 @@ PN,37303
 SC,0003
 PS,C100
 CT,15,T
-OL,0,      GSVT Text 373  L|r 28 novC00:07:52
+OL,0,      GSVT Text 373  S|n 29 novC07:27:11
 OL,1,D]GBASKET NBA, Western Conference       
 OL,3,            CWestern Conference         
-OL,4, B1 LA Lakers             18 15  3  .833
-OL,5, B2 San Antonio           19 15  4  .789
-OL,6, B3 Minnesota             19 14  5  .737
-OL,7, B4 Houston               19 14  5  .737
-OL,8, B5 Memphis               19 14  5  .737
-OL,9, B6 Portland              18 12  6  .667
-OL,10, C7 Denver                16 10  6  .625
-OL,11, C8 Dallas                18 11  7  .611
-OL,12, C9 Golden State          18 10  8  .556
-OL,13,C10 Phoenix               17  9  8  .529
-OL,14,G11 Oklahoma              19 10  9  .526
-OL,15,G12 New Orleans           19  5 14  .263
-OL,16,G13 LA Clippers           17  4 13  .235
-OL,17,G14 Utah                  19  3 16  .158
+OL,4, B1 San Antonio           20 16  4  .800
+OL,5, B2 LA Lakers             19 15  4  .789
+OL,6, B3 Houston               20 15  5  .750
+OL,7, B4 Memphis               20 15  5  .750
+OL,8, B5 Minnesota             20 14  6  .700
+OL,9, B6 Portland              19 13  6  .684
+OL,10, C7 Denver                17 11  6  .647
+OL,11, C8 Dallas                19 12  7  .632
+OL,12, C9 Golden State          19 10  9  .526
+OL,13,C10 Oklahoma              20 10 10  .500
+OL,14,G11 Phoenix               18  9  9  .500
+OL,15,G12 New Orleans           20  6 14  .300
+OL,16,G13 LA Clippers           18  4 14  .222
+OL,17,G14 Utah                  20  3 17  .150
 OL,18,G15 Sacramento            18  2 16  .111
 OL,23,D]G    VM-kval herrar, grupp L >>>      
 OL,24,ANyheter BSport CV{der FInneh}llG  (3/5)
@@ -73,7 +77,7 @@ PN,37304
 SC,0004
 PS,C100
 CT,15,T
-OL,0,      GSVT Text 373  L|r 28 novC00:07:52
+OL,0,      GSVT Text 373  S|n 29 novC07:27:11
 OL,1,D]GBASKET VM-kval herrar, grupp L       
 OL,3,C30/8  Sverige  F- Frankrike  69-84     
 OL,4,      FEstland   - Finland    67-96     
@@ -100,7 +104,7 @@ PN,37305
 SC,0005
 PS,C100
 CT,15,T
-OL,0,      GSVT Text 373  L|r 28 novC00:07:52
+OL,0,      GSVT Text 373  S|n 29 novC07:27:11
 OL,1,D]GBASKET EM-kval damer, grupp H        
 OL,3,C12/11FLitauen   - Finland    74-76     
 OL,4,      FBelgien   -CSverige   F93-78     

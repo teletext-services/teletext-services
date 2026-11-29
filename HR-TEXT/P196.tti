@@ -3,25 +3,25 @@ PN,19601
 SC,0001
 PS,C200
 CT,15,T
-OL,0,           Fhr-textGSa 28.11.26F07:33:57
+OL,0,           Fhr-textGSo 29.11.26F04:31:09
 OL,1,Wppppppppppppppppppppppppppppppppppppppp
 OL,2,G]DWETTERAUSSICHTEND] G      Nordhessen 
 OL,3,W#######################################
-OL,4,            Sa.       So.       Tendenz 
-OL,6,BKASSEL    C1  F-3   C2  F-2   C2  F-1  
+OL,4,            So.       Mo.       Tendenz 
+OL,6,BKASSEL    C1  F-3   C2  F-1   C2  F0   
 OL,7, Vormittag  bedeckt   leicht            
 OL,8,                      bew|lkt           
-OL,9, Nachmittag leicht    wolkig            
-OL,10,            bew|lkt                     
-OL,11, Abend      leicht    bedeckt           
-OL,12,            bew|lkt                     
-OL,14,BKORBACH   C0  F-4   C0  F-3   C0  F-2  
+OL,9, Nachmittag leicht    wolkig    bedeckt 
+OL,10,            bew|lkt             od. tr}b
+OL,11, Abend      wolkig    etwas             
+OL,12,                      Regen             
+OL,14,BKORBACH   C0  F-4   C0  F0    C1  F-1  
 OL,15, Vormittag  wolkig    leicht            
 OL,16,                      bew|lkt           
-OL,17, Nachmittag leicht    wolkig            
-OL,18,            bew|lkt                     
-OL,19, Abend      leicht    etwas             
-OL,20,            bew|lkt   Regen             
+OL,17, Nachmittag leicht    bedeckt   bedeckt 
+OL,18,            bew|lkt             od. tr}b
+OL,19, Abend      wolkig    etwas             
+OL,20,                      Regen             
 OL,22,CH|chstwert TagG/FTiefstwert NachtGin `C
 OL,23,G]DNordhessenwetter 192          1/5 -> 
 OL,24,AInhalt A-Z BNachrichten  CWetter FSport
@@ -30,21 +30,25 @@ PN,19602
 SC,0002
 PS,C200
 CT,15,T
-OL,0,           Fhr-textGSa 28.11.26F07:33:57
+OL,0,           Fhr-textGSo 29.11.26F04:31:09
 OL,1,Wppppppppppppppppppppppppppppppppppppppp
 OL,2,G]DWETTERAUSSICHTEND] G       Osthessen 
 OL,3,W#######################################
-OL,4,            Sa.       So.       Tendenz 
-OL,6,BB.HERSFELDC1  F-3   C1  F-3   C1  F-1  
+OL,4,            So.       Mo.       Tendenz 
+OL,6,BB.HERSFELDC1  F-3   C2  F-1   C3  F-1  
 OL,7, Vormittag  wolkig    leicht            
 OL,8,                      bew|lkt           
-OL,9, Nachmittag sonnig    wolkig            
-OL,11, Abend      klar      bedeckt           
-OL,14,BFULDA     C1  F-4   C1  F-3   C1  F-2  
+OL,9, Nachmittag sonnig    wolkig    bedeckt 
+OL,10,                                od. tr}b
+OL,11, Abend      wolkig    etwas             
+OL,12,                      Regen             
+OL,14,BFULDA     C1  F-4   C3  F-2   C2  F-1  
 OL,15, Vormittag  wolkig    leicht            
 OL,16,                      bew|lkt           
-OL,17, Nachmittag sonnig    wolkig            
-OL,19, Abend      klar      bedeckt           
+OL,17, Nachmittag sonnig    wolkig    bedeckt 
+OL,18,                                od. tr}b
+OL,19, Abend      leicht    etwas             
+OL,20,            bew|lkt   Regen             
 OL,22,CH|chstwert TagG/FTiefstwert NachtGin `C
 OL,23,G]DOsthessenwetter 193           2/5 -> 
 OL,24,AInhalt A-Z BNachrichten  CWetter FSport
@@ -53,22 +57,24 @@ PN,19603
 SC,0003
 PS,C200
 CT,15,T
-OL,0,           Fhr-textGSa 28.11.26F07:33:57
+OL,0,           Fhr-textGSo 29.11.26F04:31:09
 OL,1,Wppppppppppppppppppppppppppppppppppppppp
 OL,2,G]DWETTERAUSSICHTEND] G    Mittelhessen 
 OL,3,W#######################################
-OL,4,            Sa.       So.       Tendenz 
-OL,6,BMARBURG   C2  F-3   C2  F-2   C2  F-1  
+OL,4,            So.       Mo.       Tendenz 
+OL,6,BMARBURG   C2  F-3   C1  F0    C3  F0   
 OL,7, Vormittag  wolkig    leicht            
 OL,8,                      bew|lkt           
-OL,9, Nachmittag sonnig    wolkig            
-OL,11, Abend      klar      etwas             
+OL,9, Nachmittag sonnig    wolkig    bedeckt 
+OL,10,                                od. tr}b
+OL,11, Abend      wolkig    etwas             
 OL,12,                      Regen             
-OL,14,BGIESSEN   C2  F-2   C3  F-1   C2  F0   
+OL,14,BGIESSEN   C2  F-2   C2  F0    C3  F0   
 OL,15, Vormittag  wolkig    leicht            
 OL,16,                      bew|lkt           
-OL,17, Nachmittag sonnig    wolkig            
-OL,19, Abend      klar      etwas             
+OL,17, Nachmittag sonnig    bedeckt   bedeckt 
+OL,18,                                od. tr}b
+OL,19, Abend      wolkig    etwas             
 OL,20,                      Regen             
 OL,22,CH|chstwert TagG/FTiefstwert NachtGin `C
 OL,23,G]DMittelhessenwetter 194        3/5 -> 
@@ -78,22 +84,25 @@ PN,19604
 SC,0004
 PS,C200
 CT,15,T
-OL,0,           Fhr-textGSa 28.11.26F07:33:57
+OL,0,           Fhr-textGSo 29.11.26F04:31:09
 OL,1,Wppppppppppppppppppppppppppppppppppppppp
 OL,2,G]DWETTERAUSSICHTEND] G      Rhein-Main 
 OL,3,W#######################################
-OL,4,            Sa.       So.       Tendenz 
-OL,6,BFRANKFURT C3  F-2   C4  F0    C4  F1   
+OL,4,            So.       Mo.       Tendenz 
+OL,6,BFRANKFURT C3  F-2   C3  F0    C4  F1   
 OL,7, Vormittag  leicht    leicht            
 OL,8,            bew|lkt   bew|lkt           
-OL,9, Nachmittag sonnig    wolkig            
-OL,11, Abend      klar      bedeckt           
-OL,14,BWIESBADEN C3  F-1   C3  F0    C4  F1   
+OL,9, Nachmittag sonnig    wolkig    bedeckt 
+OL,10,                                od. tr}b
+OL,11, Abend      leicht    etwas             
+OL,12,            bew|lkt   Regen             
+OL,14,BWIESBADEN C3  F-1   C2  F1    C5  F1   
 OL,15, Vormittag  wolkig    leicht            
 OL,16,                      bew|lkt           
-OL,17, Nachmittag sonnig    wolkig            
-OL,19, Abend      klar      etwas             
-OL,20,                      Regen             
+OL,17, Nachmittag sonnig    bedeckt   bedeckt 
+OL,18,                                od. tr}b
+OL,19, Abend      leicht    etwas             
+OL,20,            bew|lkt   Regen             
 OL,22,CH|chstwert TagG/FTiefstwert NachtGin `C
 OL,23,G]DRhein-Main-Wetter 191         4/5 -> 
 OL,24,AInhalt A-Z BNachrichten  CWetter FSport
@@ -102,21 +111,25 @@ PN,19605
 SC,0005
 PS,C200
 CT,15,T
-OL,0,           Fhr-textGSa 28.11.26F07:33:57
+OL,0,           Fhr-textGSo 29.11.26F04:31:09
 OL,1,Wppppppppppppppppppppppppppppppppppppppp
 OL,2,G]DWETTERAUSSICHTEND] G       S}dhessen 
 OL,3,W#######################################
-OL,4,            Sa.       So.       Tendenz 
-OL,6,BDARMSTADT C2  F-3   C4  F0    C5  F1   
+OL,4,            So.       Mo.       Tendenz 
+OL,6,BDARMSTADT C2  F-3   C4  F0    C4  F1   
 OL,7, Vormittag  wolkig    leicht            
 OL,8,                      bew|lkt           
-OL,9, Nachmittag sonnig    wolkig            
-OL,11, Abend      klar      bedeckt           
-OL,14,BMICHELST. C1  F-4   C3  F-1   C3  F0   
+OL,9, Nachmittag sonnig    wolkig    bedeckt 
+OL,10,                                od. tr}b
+OL,11, Abend      klar      etwas             
+OL,12,                      Regen             
+OL,14,BMICHELST. C1  F-4   C4  F0    C3  F0   
 OL,15, Vormittag  wolkig    leicht            
 OL,16,                      bew|lkt           
-OL,17, Nachmittag sonnig    wolkig            
-OL,19, Abend      klar      bedeckt           
+OL,17, Nachmittag sonnig    wolkig    bedeckt 
+OL,18,                                od. tr}b
+OL,19, Abend      klar      etwas             
+OL,20,                      Regen             
 OL,22,CH|chstwert TagG/FTiefstwert NachtGin `C
 OL,23,G]DS}dhessenwetter 195           5/5 -> 
 OL,24,AInhalt A-Z BNachrichten  CWetter FSport
