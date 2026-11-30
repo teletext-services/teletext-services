@@ -3,27 +3,25 @@ PN,71800
 SC,0000
 PS,8208
 CT,15,T
-OL,0,       G718  SRF info  29.11.26 18:27:12
+OL,0,       G718  SRF info  30.11.26 04:27:28
 OL,1,A]GSRF info G]@Montag, 30. November     
 OL,2,G                                       
-OL,3,G22:15 GMeteo (W)...................C   
-OL,4,       GAbendausgabeCDDCUT              
-OL,5,F22:20 FTelesguard (W)CDDCUT........C   
-OL,6,G22:30 GSRF B|rse (W)CDDCUT.........C   
-OL,7,F22:35 FSportflash (W)..............C   
-OL,8,       FDie Sportnews des TagesCDD      
-OL,9,G22:40 GMeteo (W)...................C   
-OL,10,       GAbendausgabeCDDCUT              
-OL,11,F22:45 F10 vor 10 (W)CDDCUT.........C767
-OL,12,G23:10 GMeteo (W)...................C   
-OL,13,       GSp{tausgabeCDDCUT               
-OL,14,F23:15 FTelesguard (W)CDDCUT........C   
-OL,15,G23:25 GSchweiz aktuell (W)CDDCUT...C765
-OL,16,F23:45 FSportflash (W)..............C   
-OL,17,       FDie Sportnews des TagesCDD      
-OL,18,G23:49 GSRF B|rse (W)CDDCUT.........C   
-OL,19,F23:50 F10 vor 10 (W)CDDCUT.........C   
-OL,20,G00:15 GMeteo (W)...................C   
-OL,21,       GSp{tausgabeCDDCUT               
+OL,3,F22:20 FSchweiz aktuell (W)CDDCUT...C   
+OL,4,G22:40 GMeteo (W)...................C   
+OL,5,       GAbendausgabeCDDCUT              
+OL,6,F22:45 FSRF B|rse (W)CDDCUT.........C   
+OL,7,G22:50 G10 vor 10 (W)CDDCUT.........C   
+OL,8,F23:15 FMeteo (W)...................C   
+OL,9,       FSp{tausgabeCDDCUT               
+OL,10,G23:20 GTelesguard (W)CDDCUT........C   
+OL,11,F23:30 FSchweiz aktuell (W)CDDCUT...C   
+OL,12,G23:50 GSportflash (W)..............C   
+OL,13,       GDie Sportnews des TagesCDD      
+OL,14,F23:55 FSRF B|rse (W)CDDCUT.........C   
+OL,15,G00:00 G10 vor 10 (W)CDDCUT.........C   
+OL,16,F00:20 FMeteo (W)...................C   
+OL,17,       FSp{tausgabeCDDCUT               
+OL,18,G00:22 GSportflash (W)..............C   
+OL,19,       GDie Sportnews des TagesCDD      
 OL,24,AKurz]bersicht  BSport  CMeteo FTV&Radio
 FL,101,180,500,700,0,100

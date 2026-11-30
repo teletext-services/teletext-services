@@ -3,8 +3,8 @@ PN,23501
 SC,0001
 PS,C200
 CT,8,T
-OL,0,       G235  SRF zwei  29.11.26 18:05:28
-OL,1,C]@FUSSBALL         G]@29.11.26 17:44G"=
+OL,0,       G235  SRF zwei  30.11.26 04:05:00
+OL,1,C]@FUSSBALL         G]@29.11.26 19:46G"=
 OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
 OL,3,                                    1/3 
 OL,4,CFreiburg    - RB Leipzig    C 2:2 (2:0)
@@ -20,7 +20,7 @@ OL,16,G(85'Baku),GOrban,GEsteve,GRaum;CEl
 OL,17,CAynaouiG(46'Seiwald),CBanzuziG         
 OL,18,G(66'Baumgartner);CGrudaG(76'Gomis),G   
 OL,19,GNkunkuG(76'Reitz),GNusa;GRomulo.       
-OL,21,FEuropa-Park Stadion                    
+OL,21,FEuropa-Park Stadion: 32600             
 OL,22,GBenjamin BrandG(GER)                   
 OL,24,AKurz]bersicht  BSport  CMeteo FTV&Radio
 FL,101,180,500,700,0,100
@@ -28,20 +28,24 @@ PN,23502
 SC,0002
 PS,C200
 CT,8,T
-OL,0,       G235  SRF zwei  29.11.26 18:05:28
-OL,1,C]@FUSSBALL         G]@29.11.26 17:54G"=
+OL,0,       G235  SRF zwei  30.11.26 04:05:00
+OL,1,C]@FUSSBALL         G]@29.11.26 19:34G"=
 OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
 OL,3,                                    2/3 
-OL,4,CHoffenheim  - Augsburg   A *C 0:2 (.:.)
-OL,5,G12'Keitel,G23'Rieder.                  
+OL,4,CHoffenheim  - Augsburg      C 0:4 (0:4)
+OL,5,G12'Keitel,G23'Rieder,G34'Wolf,G        
+OL,6,G45+7'Bah.                              
 OL,9,FHoffenheim:GBaumann;GCoufal,GMachida,A 
-OL,10,ARots/20',GPrass;GAvdullahu,GDaghim;G   
-OL,11,GConte,GKramaric,GWimmer;GLemperle.     
-OL,15,FAugsburg:GDahmen;CBah,GKeitel,G        
-OL,16,GBrackelmann;GWolf,GFellhauer,GRieder,G 
-OL,17,GBehrens;GKade,GClaude-Maurice;G        
-OL,18,GGregoritsch.                           
-OL,21,FPreZero Arena                          
+OL,10,ARots/20';GConteG(46'Bernardo),GWimmerG 
+OL,11,G(61'Asllani),GAvdullahuG(82'Lenz),G    
+OL,12,GDaghim,GPrass;GLemperleG(61'Hlozek),G  
+OL,13,GKramaricG(72'Moerstedt).               
+OL,15,FAugsburg:GDahmen;CBahG(46'Schnitzer),G 
+OL,16,GKeitel,GBrackelmannG(84'Seol);GWolf,G  
+OL,17,GFellhauer,GRieder,CBehrensG(75'Husic);G
+OL,18,GKade,GClaude-MauriceG(57'Ibrahimovic);G
+OL,19,GGregoritschG(57'Ribeiro).              
+OL,21,FPreZero Arena: 21686                   
 OL,22,GDr. Matthias J|llenbeckG(GER)          
 OL,24,AKurz]bersicht  BSport  CMeteo FTV&Radio
 FL,101,180,500,700,0,100
@@ -49,11 +53,25 @@ PN,23503
 SC,0003
 PS,C200
 CT,8,T
-OL,0,       G235  SRF zwei  29.11.26 18:05:28
-OL,1,C]@FUSSBALL         G]@23.11.26 13:18G"=
+OL,0,       G235  SRF zwei  30.11.26 04:05:00
+OL,1,C]@FUSSBALL         G]@29.11.26 21:41G"=
 OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
 OL,3,                                    3/3 
-OL,4,CB.Dortmund  - Leverkusen CSO 19.30 Uhr 
-OL,21,FSignal Iduna Park                      
+OL,4,CB.Dortmund  - Leverkusen    C 1:2 (1:0)
+OL,5,G8'Nmecha 1:0,G69'Schick 1:1,G          
+OL,6,G80'Fernandez 1:2.                      
+OL,9,FB.Dortmund:GKobel;GGadou,CAntonG       
+OL,10,G(70'Nwaneri),GSchlotterbeck;GSvensson,G
+OL,11,GBellinghamG(70'Chukwuemeka),GVeerman,G 
+OL,12,GBeierG(70'Bensebaini);GKaretsasG       
+OL,13,G(39'Silva),CNmecha;GGuirassyG          
+OL,14,G(62'Ryerson).                          
+OL,15,FLeverkusen:GFlekken;GQuansah,GTapsoba,G
+OL,16,GMedina,GGutierrez;GFernandez,CGarcia;G 
+OL,17,GTellaG(61'Diaby),GMazaG(88'Doue),G     
+OL,18,GMoreiraG(76'Tillman);GSchickG          
+OL,19,G(88'Kofane).                           
+OL,21,FSignal Iduna Park: 81365               
+OL,22,GDaniel SchlagerG(GER)                  
 OL,24,AKurz]bersicht  BSport  CMeteo FTV&Radio
 FL,101,180,500,700,0,100

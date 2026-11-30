@@ -4,7 +4,7 @@ SC,0001
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BSPORT    393Cnie 29 lis  20:59:03
+OL,0,      BSPORT    393Cpon 30 lis  06:59:02
 OL,1,C]DPI]KA NO[NA  ]  GDANIA Superligaen   
 OL,3,                 C29.11                 
 OL,4, Randers FC      - AC Horsens  F1-0(0-0)
@@ -19,7 +19,7 @@ SC,0002
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BSPORT    393Cnie 29 lis  20:59:03
+OL,0,      BSPORT    393Cpon 30 lis  06:59:02
 OL,1,C]DPI]KA NO[NA   ] GDANIA Superligaen   
 OL,5, B1.Midtjylland     16 10  6  0 31-17 36
 OL,6, B2.FC Kopenhaga    16 10  3  3 29-17 33
@@ -42,7 +42,7 @@ SC,0003
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BSPORT    393Cnie 29 lis  20:59:03
+OL,0,      BSPORT    393Cpon 30 lis  06:59:02
 OL,1,C]DPI]KA NO[NA  ] GGRECJA Superleague   
 OL,3,                 C28.11                 
 OL,4, Volos FC        - Asteras AKTOR    F0-0
@@ -52,19 +52,37 @@ OL,8,                 C29.11
 OL,9, Atromitos FC   - PanathinaikosF0-4(0-1)
 OL,10, OFI Crete FC    - Levadiakos  F1-0(0-0)
 OL,11, Aris Saloniki   - Olympiakos  F0-2(0-0)
-OL,12, AEK Ateny       - PAOK Saloniki  E(1-0)
+OL,12, AEK Ateny      - PAOK SalonikiF3-2(1-0)
 FL,392,394,450,450,0,100
 PN,39304
 SC,0004
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BSPORT    393Cnie 29 lis  20:59:03
+OL,0,      BSPORT    393Cpon 30 lis  06:59:03
+OL,1,C]DPI]KA NO[NA  ] GGRECJA Superleague   
+OL,3,                  C5.12                 
+OL,4, Olympiakos      - AEK Ateny      B19:00
+OL,6,                  C6.12                 
+OL,7, Kalamata        - Levadiakos     B14:00
+OL,8, Asteras AKTOR   - Kifisia        B15:00
+OL,9, Panathinaikos   - Aris Saloniki  B16:30
+OL,10, OFI Crete FC    - Iraklis 1908   B17:00
+OL,11, PAOK Saloniki   - Volos FC       B18:30
+OL,13,                  C7.12                 
+OL,14, Panetolikos FC  - Atromitos FC   B18:00
+FL,392,394,450,450,0,100
+PN,39305
+SC,0005
+PS,C000
+RE,1
+CT,15,T
+OL,0,      BSPORT    393Cpon 30 lis  06:59:03
 OL,1,C]DPI]KA NO[NA   ] GGRECJA Superleague  
 OL,5, B1.Panathinaikos   12 11  0  1 28-5  33
 OL,6, B2.Olympiakos      12  9  2  1 24-7  29
-OL,7, B3.AEK Ateny       10  7  2  1 24-6  23
-OL,8, B4.PAOK Saloniki   11  7  1  3 23-13 22
+OL,7, B3.AEK Ateny       11  8  2  1 27-8  26
+OL,8, B4.PAOK Saloniki   12  7  1  4 25-16 22
 OL,9, F5.Aris Saloniki   12  7  1  4 17-19 22
 OL,10, F6.OFI Kreta       12  6  2  4 15-14 20
 OL,11, F7.Kifisia         12  4  3  5 17-21 15

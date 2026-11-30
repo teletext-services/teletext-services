@@ -3,32 +3,63 @@ PN,10701
 SC,0001
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GSo 29 Nov F14:22:09
+OL,0,         GFORUM64   GMo 30 Nov F00:22:14
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,2,EC128 80Terminal                        
-OL,4,CAntwort:  BSkulleateR                  
-OL,5,CComments: B13                          
+OL,2,EProjektvorstellung: C128-Turbokarte    
+OL,4,CAntwort:  Burlaub                      
+OL,5,CComments: B189                         
 OL,6,F                                       
-OL,7,F( )                                    
-OL,9,FFalls du das so verstanden hast, tut es
-OL,10,Fmir leid, sollte nicht so r}berkommen  
-OL,11,F...                                    
-OL,13,F( )                                    
-OL,15,FOk, das ist aber aus den Links und den 
-OL,16,FTexten dort nicht ersichtlich, dort    
-OL,17,Fsteht dass FW 4.0 eine Voraussetzung   
-OL,18,Fist ...                                
-OL,20,CErster Beitrag:                        
-OL,22,GBeta                                   
-OL,23,Ghttps://github.com/LukaszDziwosz/80Term
-OL,24,D]FForum64.de RSS feed            (1/2) 
+OL,7,FEbenfalls gro~es Interesse an einer    
+OL,8,Fbest}ckten Karte. SMD klappt leider    
+OL,9,Fnich.                                  
+OL,11,CErster Beitrag:                        
+OL,13,GDie Karte wurde urspr}nglich als Ersatz
+OL,14,Gf}r die REU1750 entwickelt, mit der    
+OL,15,Gzus{tzlichen M|glichkeit, weitere      
+OL,16,GProjekte flexibel darauf umzusetzen.   
+OL,17,GNachdem REU1750 , GEORAM ,             
+OL,18,GExternal-Kernal (ROMs) , SwiftLink ,   
+OL,19,GThe Final Chesscard und die C64        
+OL,20,GTurbokarte abgeschlossen waren, brachte
+OL,21,Gmich @Ich_bins3 dem ich die Karte in   
+OL,22,Gder REU und C64 Turbo Konfiguration zum
+OL,23,GTesten auf seinen C128 Systemen        
+OL,24,D]FForum64.de RSS feed            (1/3) 
 FL,0,0,0,0,0,100
 PN,10702
 SC,0002
 PS,C200
 CT,15,T
-OL,0,         GFORUM64   GSo 29 Nov F14:22:09
+OL,0,         GFORUM64   GMo 30 Nov F00:22:14
 OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,3,Ginal_C128                              
-OL,24,D]FForum64.de RSS feed            (2/2) 
+OL,3,G}berlassen hatte auf das n{chste       
+OL,4,GProjekt: die C128 Turbokarte .         
+OL,6,G@Ich_bins3 Hat die C128 Turbokarte     
+OL,7,Gunter GEOS128 getestet (GEOWrite/GEOS  
+OL,8,GSpiele), soweit keine Auff{lligkeiten. 
+OL,10,GHier die C128 Specs:                   
+OL,12,GSpeichererweiterung auf 256KiB         
+OL,13,G(Bank2+3) Einschr{nkung VICII kann nur 
+OL,14,Gauf Bank0+1 zugreifen.                 
+OL,16,GCPU 50MHz bei MMU Adress}bersetzungen  
+OL,17,G25MHz                                  
+OL,19,GRAM BANK0 lesen 50MHz, schreiben erste 
+OL,20,G1KiB 50MHz der Rest 1MHz               
+OL,22,GRAM BANK1 lesen 10MHz, schreiben 1MHz  
+OL,24,D]FForum64.de RSS feed            (2/3) 
+FL,0,0,0,0,0,100
+PN,10703
+SC,0003
+PS,C200
+CT,15,T
+OL,0,         GFORUM64   GMo 30 Nov F00:22:14
+OL,1,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,3,GRAM BANK2+3 lesen und schreiben 10MHz  
+OL,5,GBASIC ROM erste 16KiB 50MHz die        
+OL,6,Grestlichen ROMs 10MHz                  
+OL,8,GIO und FarbRAM 1MHz                    
+OL,10,GDie CPU 8502 IO-Ports werden eingelesen
+OL,11,Gund angesteuert.                       
+OL,13,GDie                                    
+OL,24,D]FForum64.de RSS feed            (3/3) 
 FL,0,0,0,0,0,100

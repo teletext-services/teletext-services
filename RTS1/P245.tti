@@ -3,8 +3,8 @@ PN,24501
 SC,0001
 PS,C080
 CT,8,T
-OL,0,       G245  RTS 1     29.11.26 17:25:10
-OL,1,C]@FOOTBALL         G]@29.11.26 17:02G.=
+OL,0,       G245  RTS 1     30.11.26 03:25:09
+OL,1,C]@FOOTBALL         G]@29.11.26 18:45G.=
 OL,2,G                                       
 OL,3,                                    1/4 
 OL,4,CCrystal P.  - Hull City     C 2-3 (0-1)
@@ -22,7 +22,7 @@ OL,16,CEgan,GAjayi,CMendy,GStroud;GBelloumiG
 OL,17,G(84'Cho),GGourna-DouathG(77'Crooks),G  
 OL,18,GSlaterG(87'Mouzakitis),CThomasG        
 OL,19,G(77'Giles);GMcBurnieG(84'Ansah).       
-OL,21,FSelhurst Park                          
+OL,21,FSelhurst Park: 25035                   
 OL,22,GJarred GillettG(AUS)                   
 OL,24,AIndex    BSport     CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
@@ -30,8 +30,8 @@ PN,24502
 SC,0002
 PS,C080
 CT,8,T
-OL,0,       G245  RTS 1     29.11.26 17:25:10
-OL,1,C]@FOOTBALL         G]@29.11.26 17:05G.=
+OL,0,       G245  RTS 1     30.11.26 03:25:09
+OL,1,C]@FOOTBALL         G]@29.11.26 17:53G.=
 OL,2,G                                       
 OL,3,                                    2/4 
 OL,4,CFulham      - Bournemouth   C 1-2 (1-1)
@@ -47,7 +47,7 @@ OL,16,G(77'Diakit#),GHill,GSilva,CTruffert;C
 OL,17,CAdams,GChristieG(60'Scott);GRayanG     
 OL,18,G(77'Brooks),CKroupiA(60'Kluivert/96'),G
 OL,19,GTavernier;GEvanilsonG(85'Rodriguez).   
-OL,21,FCraven Cottage                         
+OL,21,FCraven Cottage: 27331                  
 OL,22,GStuart AttwellG(ENG)                   
 OL,24,AIndex    BSport     CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
@@ -55,7 +55,7 @@ PN,24503
 SC,0003
 PS,C080
 CT,8,T
-OL,0,       G245  RTS 1     29.11.26 17:25:10
+OL,0,       G245  RTS 1     30.11.26 03:25:09
 OL,1,C]@FOOTBALL         G]@29.11.26 17:02G.=
 OL,2,G                                       
 OL,3,                                    3/4 
@@ -79,18 +79,24 @@ PN,24504
 SC,0004
 PS,C080
 CT,8,T
-OL,0,       G245  RTS 1     29.11.26 17:25:10
-OL,1,C]@FOOTBALL         G]@29.11.26 16:43G.=
+OL,0,       G245  RTS 1     30.11.26 03:25:09
+OL,1,C]@FOOTBALL         G]@29.11.26 19:33G.=
 OL,2,G                                       
 OL,3,                                    4/4 
-OL,4,CArsenal     - Manch. CityCDI 17h30     
-OL,9,FArsenal:GRaya;GTimber,GKonsa,GGabriel,G
-OL,10,GCalafiori;GGuimaraes,GMerino;GMadueke,G
-OL,11,GOdegaard,GTzolis;GHavertz.             
-OL,15,FManch. City:GDonnarumma;GNunes,G       
-OL,16,GKhusanov,GGu#hi,GGvardiol;GAnderson,G  
-OL,17,GBouaddi;GNdiaye,GFernandez,GDoku;G     
-OL,18,GHaaland.                               
-OL,21,FEmirates Stadium                       
+OL,4,CArsenal     - Manch. City   C 2-2 (1-1)
+OL,5,G34'Haaland 0-1,G40'Havertz 1-1,G       
+OL,6,G48'Fernandez 1-2,G83'Timber 2-2.       
+OL,9,FArsenal:GRaya;CTimber,GKonsa,GGabriel,C
+OL,10,CCalafioriG(46'Hincapi#);CGuimaraes,C   
+OL,11,CMerinoG(58'Lewis-Skelly);GMaduekeG     
+OL,12,G(80'Dowman),GOdegaardG(58'Gyokeres),G  
+OL,13,GTzolisG(58'Eze);GHavertz.              
+OL,15,FManch. City:CDonnarumma;GNunes,G       
+OL,16,GKhusanov,CGu#hi,GGvardiol;GAnderson,G  
+OL,17,GBouaddi;CNdiayeG(77'Kovacic),CFernandez
+OL,18,G(67'O'Reilly),GDokuG(67'Foden);G       
+OL,19,GHaaland.                               
+OL,21,FEmirates Stadium: 60243                
+OL,22,GJohn BrooksG(ENG)                      
 OL,24,AIndex    BSport     CMeteo    FTV&Radio
 FL,101,180,500,700,0,100

@@ -3,27 +3,27 @@ PN,62501
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G625CORF SPORT+G29.11.26 16:50:34
+OL,0,       G625CORF SPORT+G30.11.26 02:50:06
 OL,1,A]G                         Segelwetter 
 OL,2,A]GWETTER  ]A                 Prognose \
 OL,3,Q##########G                       1/7  
 OL,4,C                     VM in kn  NM in kn
-OL,5,FAchensee ...........           N   0- 3
-OL,6,GMontag ............. S   1- 4  SO  0- 2
-OL,7,GDienstag ........... S   3- 6  SW  2- 5
-OL,8,FAltausseer See .....           NW  4- 7
-OL,9,GMontag ............. O   1- 1  S   1- 1
-OL,10,GDienstag ........... NW  2- 4  NW  3- 5
-OL,11,FAlte Donau .........           SO  6-12
-OL,12,GMontag ............. SO  9-18  SO  8-16
-OL,13,GDienstag ........... SO  8-16  SO  9-18
-OL,14,FAttersee ...........           N   4- 8
-OL,15,GMontag ............. N   4- 5  N   5- 6
-OL,16,GDienstag ........... N   5- 8  N   5- 8
-OL,17,FBodensee ...........           W   2- 5
-OL,18,GMontag ............. S   6-10  NW  2- 4
-OL,19,GDienstag ........... S   2- 4  W   3- 6
-OL,21,F   Prognosen f}r Sonntag, Stand: 16:00h
+OL,5,FAchensee ........... S   1- 5  N   1- 4
+OL,6,GDienstag ........... S   2- 6  SW  2- 4
+OL,7,GMittwoch ...........                   
+OL,8,FAltausseer See ..... NO  1- 1  SW  1- 1
+OL,9,GDienstag ........... NW  2- 4  NW  3- 7
+OL,10,GMittwoch ...........                   
+OL,11,FAlte Donau ......... SO 10-18  SO  9-17
+OL,12,GDienstag ........... SO 11-21  SO 10-20
+OL,13,GMittwoch ...........                   
+OL,14,FAttersee ........... N   3- 4  N   5- 6
+OL,15,GDienstag ........... N   6- 8  N   6- 8
+OL,16,GMittwoch ...........                   
+OL,17,FBodensee ........... SW  3- 5  NW  1- 3
+OL,18,GDienstag ........... S   3- 5  NW  2- 5
+OL,19,GMittwoch ...........                   
+OL,21,F    Prognosen f}r Montag, Stand: 02:00h
 OL,22,C   VM=Vormittag/NM=Nachmittag in Knoten
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
@@ -32,27 +32,27 @@ PN,62502
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G625CORF SPORT+G29.11.26 16:50:34
+OL,0,       G625CORF SPORT+G30.11.26 02:50:06
 OL,1,A]G                         Segelwetter 
 OL,2,A]GWETTER  ]A                 Prognose \
 OL,3,Q##########G                       2/7  
 OL,4,C                     VM in kn  NM in kn
-OL,5,FErlaufsee ..........           SO  7-21
-OL,6,GMontag ............. S   2- 4  S   2- 5
-OL,7,GDienstag ........... S   4- 9  S   4-12
-OL,8,FFaaker See .........           O   3- 6
-OL,9,GMontag ............. O   3- 7  O   4- 9
-OL,10,GDienstag ........... SO  1- 2  O   1- 3
-OL,11,FFuschlsee ..........           NW  1- 4
-OL,12,GMontag ............. O   1- 3  N   1- 2
-OL,13,GDienstag ........... SO  1- 3  SW  0- 2
-OL,14,FGrabensee ..........           NO  3- 7
-OL,15,GMontag ............. W   0- 1  NO  1- 3
-OL,16,GDienstag ........... NO  2- 4  NO  3- 6
-OL,17,FGrundlsee ..........           SO  3- 7
-OL,18,GMontag ............. SW  1- 3  SW  1- 3
-OL,19,GDienstag ........... SO  3- 6  SO  2- 6
-OL,21,F   Prognosen f}r Sonntag, Stand: 16:00h
+OL,5,FErlaufsee .......... SW  2- 5  S   2- 5
+OL,6,GDienstag ........... S   4-12  S   5-14
+OL,7,GMittwoch ...........                   
+OL,8,FFaaker See ......... O   3- 6  O   4- 8
+OL,9,GDienstag ........... SO  1- 3  O   2- 4
+OL,10,GMittwoch ...........                   
+OL,11,FFuschlsee .......... O   1- 3  SO  1- 3
+OL,12,GDienstag ........... SO  1- 3  W   1- 3
+OL,13,GMittwoch ...........                   
+OL,14,FGrabensee .......... SW  1- 2  NO  1- 2
+OL,15,GDienstag ........... NO  2- 3  NO  3- 6
+OL,16,GMittwoch ...........                   
+OL,17,FGrundlsee .......... SW  1- 3  W   1- 3
+OL,18,GDienstag ........... O   2- 5  SO  3- 6
+OL,19,GMittwoch ...........                   
+OL,21,F    Prognosen f}r Montag, Stand: 02:00h
 OL,22,C   VM=Vormittag/NM=Nachmittag in Knoten
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
@@ -61,27 +61,27 @@ PN,62503
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G625CORF SPORT+G29.11.26 16:50:34
+OL,0,       G625CORF SPORT+G30.11.26 02:50:06
 OL,1,A]G                         Segelwetter 
 OL,2,A]GWETTER  ]A                 Prognose \
 OL,3,Q##########G                       3/7  
 OL,4,C                     VM in kn  NM in kn
-OL,5,FHallst{tter See ....           SW  1- 3
-OL,6,GMontag ............. N   0- 2  NW  1- 2
-OL,7,GDienstag ........... S   1- 3  SW  1- 3
-OL,8,FHeiterwanger See ...           SW  1- 2
-OL,9,GMontag ............. N   0- 1  SW  1- 3
-OL,10,GDienstag ........... N   1- 3  S   1- 3
-OL,11,FIrrsee .............           N   1- 5
-OL,12,GMontag ............. O   1- 3  NW  1- 1
-OL,13,GDienstag ........... SO  1- 2  NO  1- 2
-OL,14,FKeutschacher See ...           NO  1- 4
-OL,15,GMontag ............. O   1- 4  N   2- 5
-OL,16,GDienstag ........... SO  1- 2  NO  1- 4
-OL,17,FKlopeiner See ......           NW  2- 5
-OL,18,GMontag ............. NO  1- 3  N   2- 5
-OL,19,GDienstag ........... S   1- 3  N   1- 4
-OL,21,F   Prognosen f}r Sonntag, Stand: 16:00h
+OL,5,FHallst{tter See .... SO  1- 2  NW  1- 2
+OL,6,GDienstag ........... SW  1- 3  SW  1- 3
+OL,7,GMittwoch ...........                   
+OL,8,FHeiterwanger See ... NO  0- 2  S   1- 3
+OL,9,GDienstag ........... NO  1- 3  SW  1- 3
+OL,10,GMittwoch ...........                   
+OL,11,FIrrsee ............. SO  1- 3  SO  1- 4
+OL,12,GDienstag ........... SO  1- 2  N   1- 2
+OL,13,GMittwoch ...........                   
+OL,14,FKeutschacher See ... O   1- 3  N   1- 4
+OL,15,GDienstag ........... S   1- 3  NO  1- 4
+OL,16,GMittwoch ...........                   
+OL,17,FKlopeiner See ...... SO  1- 3  N   2- 4
+OL,18,GDienstag ........... S   1- 3  N   1- 4
+OL,19,GMittwoch ...........                   
+OL,21,F    Prognosen f}r Montag, Stand: 02:00h
 OL,22,C   VM=Vormittag/NM=Nachmittag in Knoten
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
@@ -90,27 +90,27 @@ PN,62504
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       G625CORF SPORT+G29.11.26 16:50:34
+OL,0,       G625CORF SPORT+G30.11.26 02:50:06
 OL,1,A]G                         Segelwetter 
 OL,2,A]GWETTER  ]A                 Prognose \
 OL,3,Q##########G                       4/7  
 OL,4,C                     VM in kn  NM in kn
-OL,5,FL{ngsee ............           SW  2- 5
-OL,6,GMontag ............. SW  1- 3  SW  1- 4
-OL,7,GDienstag ........... NO  1- 3  SW  1- 4
-OL,8,FLunzer See .........           S   0- 5
-OL,9,GMontag ............. SO  1- 2  NO  1- 2
-OL,10,GDienstag ........... SO  1- 2  SO  1- 2
-OL,11,FMattsee ............           NO  3- 7
-OL,12,GMontag ............. N   0- 1  NO  1- 3
-OL,13,GDienstag ........... O   2- 3  NO  3- 7
-OL,14,FMillst{tter See ....           SO  1- 5
-OL,15,GMontag ............. SO  2- 4  O   2- 6
-OL,16,GDienstag ........... SO  1- 3  SO  1- 4
-OL,17,FMondsee ............           SO  2- 3
-OL,18,GMontag ............. SW  1- 2  SO  1- 2
-OL,19,GDienstag ........... S   1- 3  SO  1- 2
-OL,21,F   Prognosen f}r Sonntag, Stand: 16:00h
+OL,5,FL{ngsee ............ SW  1- 3  SW  1- 4
+OL,6,GDienstag ........... O   1- 2  SW  1- 4
+OL,7,GMittwoch ...........                   
+OL,8,FLunzer See ......... SO  1- 2  NO  1- 3
+OL,9,GDienstag ........... SO  1- 2  SO  1- 3
+OL,10,GMittwoch ...........                   
+OL,11,FMattsee ............ SW  1- 2  NO  1- 2
+OL,12,GDienstag ........... NO  2- 3  NO  3- 7
+OL,13,GMittwoch ...........                   
+OL,14,FMillst{tter See .... SO  2- 5  SO  2- 5
+OL,15,GDienstag ........... S   2- 5  SO  1- 4
+OL,16,GMittwoch ...........                   
+OL,17,FMondsee ............ S   1- 2  S   1- 2
+OL,18,GDienstag ........... S   1- 2  SO  1- 2
+OL,19,GMittwoch ...........                   
+OL,21,F    Prognosen f}r Montag, Stand: 02:00h
 OL,22,C   VM=Vormittag/NM=Nachmittag in Knoten
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
@@ -119,27 +119,27 @@ PN,62505
 SC,0005
 PS,C200
 CT,15,T
-OL,0,       G625CORF SPORT+G29.11.26 16:50:34
+OL,0,       G625CORF SPORT+G30.11.26 02:50:06
 OL,1,A]G                         Segelwetter 
 OL,2,A]GWETTER  ]A                 Prognose \
 OL,3,Q##########G                       5/7  
 OL,4,C                     VM in kn  NM in kn
-OL,5,FNeufelder See ......           SO  9-15
-OL,6,GMontag ............. SO 17-26  SO 16-25
-OL,7,GDienstag ........... SO 18-27  SO 17-27
-OL,8,FNeusiedler See .....           SO  7- 9
-OL,9,GMontag ............. S  14-20  SO 15-21
-OL,10,GDienstag ........... SO 13-18  SO 17-23
-OL,11,FObertrumer See .....           N   2- 5
-OL,12,GMontag ............. NW  1- 2  N   1- 3
-OL,13,GDienstag ........... N   1- 3  N   2- 5
-OL,14,FOssiacher See ......           N   1- 3
-OL,15,GMontag ............. NO  4- 8  N   3- 7
-OL,16,GDienstag ........... SO  0- 2  W   0- 3
-OL,17,FOttenst. Stausee ...           O   7-14
-OL,18,GMontag ............. O   4- 8  O   5-10
-OL,19,GDienstag ........... O   3- 7  O   4-10
-OL,21,F   Prognosen f}r Sonntag, Stand: 16:00h
+OL,5,FNeufelder See ...... S  16-25  SO 15-24
+OL,6,GDienstag ........... SO 17-26  SO 18-28
+OL,7,GMittwoch ...........                   
+OL,8,FNeusiedler See ..... SO 14-19  SO 13-19
+OL,9,GDienstag ........... SO 12-17  SO 16-21
+OL,10,GMittwoch ...........                   
+OL,11,FObertrumer See ..... SW  1- 3  N   1- 2
+OL,12,GDienstag ........... N   1- 3  N   2- 5
+OL,13,GMittwoch ...........                   
+OL,14,FOssiacher See ...... NO  3- 8  N   3- 6
+OL,15,GDienstag ........... NO  1- 3  N   0- 3
+OL,16,GMittwoch ...........                   
+OL,17,FOttenst. Stausee ... O   4- 8  O   5-10
+OL,18,GDienstag ........... O   4- 9  O   5-10
+OL,19,GMittwoch ...........                   
+OL,21,F    Prognosen f}r Montag, Stand: 02:00h
 OL,22,C   VM=Vormittag/NM=Nachmittag in Knoten
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
@@ -148,27 +148,27 @@ PN,62506
 SC,0006
 PS,C200
 CT,15,T
-OL,0,       G625CORF SPORT+G29.11.26 16:50:34
+OL,0,       G625CORF SPORT+G30.11.26 02:50:06
 OL,1,A]G                         Segelwetter 
 OL,2,A]GWETTER  ]A                 Prognose \
 OL,3,Q##########G                       6/7  
 OL,4,C                     VM in kn  NM in kn
-OL,5,FPlansee ............           S   1- 4
-OL,6,GMontag ............. N   0- 2  SO  0- 3
-OL,7,GDienstag ........... NO  1- 4  SO  1- 4
-OL,8,FPressegger See .....           O   2- 5
-OL,9,GMontag ............. W   1- 4  N   1- 4
-OL,10,GDienstag ........... S   0- 3  NW  0- 4
-OL,11,FTraunsee ...........           SW  2- 4
-OL,12,GMontag ............. NW  3- 6  N   2- 5
-OL,13,GDienstag ........... N   2- 5  SW  1- 4
-OL,14,FTurnersee ..........           N   2- 6
-OL,15,GMontag ............. O   1- 3  N   2- 6
-OL,16,GDienstag ........... SO  1- 3  S   1- 4
-OL,17,FWalchsee ...........           NO  1- 2
-OL,18,GMontag ............. NO  1- 2  O   0- 1
-OL,19,GDienstag ........... O   1- 2  SW  1- 2
-OL,21,F   Prognosen f}r Sonntag, Stand: 16:00h
+OL,5,FPlansee ............ SW  1- 3  S   1- 4
+OL,6,GDienstag ........... NO  1- 4  SO  1- 4
+OL,7,GMittwoch ...........                   
+OL,8,FPressegger See ..... W   2- 4  NW  1- 4
+OL,9,GDienstag ........... N   0- 2  NO  0- 4
+OL,10,GMittwoch ...........                   
+OL,11,FTraunsee ........... NW  3- 5  N   3- 4
+OL,12,GDienstag ........... N   2- 6  SW  1- 4
+OL,13,GMittwoch ...........                   
+OL,14,FTurnersee .......... SW  1- 3  NO  2- 5
+OL,15,GDienstag ........... S   1- 3  O   1- 4
+OL,16,GMittwoch ...........                   
+OL,17,FWalchsee ........... N   1- 3  O   1- 2
+OL,18,GDienstag ........... SO  1- 3  SW  1- 3
+OL,19,GMittwoch ...........                   
+OL,21,F    Prognosen f}r Montag, Stand: 02:00h
 OL,22,C   VM=Vormittag/NM=Nachmittag in Knoten
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
@@ -177,27 +177,27 @@ PN,62507
 SC,0007
 PS,C200
 CT,15,T
-OL,0,       G625CORF SPORT+G29.11.26 16:50:34
+OL,0,       G625CORF SPORT+G30.11.26 02:50:06
 OL,1,A]G                         Segelwetter 
 OL,2,A]GWETTER  ]A                 Prognose \
 OL,3,Q##########G                       7/7  
 OL,4,C                     VM in kn  NM in kn
-OL,5,FWallersee ..........           N   2- 5
-OL,6,GMontag ............. S   1- 1  SO  1- 2
-OL,7,GDienstag ........... NO  1- 2  NO  2- 4
-OL,8,FWei~ensee ..........           O   1- 3
-OL,9,GMontag ............. O   1- 2  O   2- 4
-OL,10,GDienstag ........... W   1- 2  W   1- 3
-OL,11,FWolfgangsee ........           NW  3- 6
-OL,12,GMontag ............. S   1- 1  NW  1- 2
-OL,13,GDienstag ........... W   2- 3  NW  2- 4
-OL,14,FW|rthersee .........           S   2- 4
-OL,15,GMontag ............. O   1- 3  SO  2- 4
-OL,16,GDienstag ........... SO  1- 2  S   1- 3
-OL,17,FZeller See .........           N   1- 3
-OL,18,GMontag ............. NW  1- 1  SW  1- 1
-OL,19,GDienstag ........... SO  1- 4  W   1- 3
-OL,21,F   Prognosen f}r Sonntag, Stand: 16:00h
+OL,5,FWallersee .......... N   1- 2  W   1- 2
+OL,6,GDienstag ........... NO  2- 3  NO  2- 5
+OL,7,GMittwoch ...........                   
+OL,8,FWei~ensee .......... O   1- 3  NO  1- 3
+OL,9,GDienstag ........... NW  1- 2  NW  1- 3
+OL,10,GMittwoch ...........                   
+OL,11,FWolfgangsee ........ SO  1- 2  NW  1- 2
+OL,12,GDienstag ........... W   1- 2  NW  3- 4
+OL,13,GMittwoch ...........                   
+OL,14,FW|rthersee ......... O   1- 3  SO  1- 3
+OL,15,GDienstag ........... O   2- 4  SO  1- 4
+OL,16,GMittwoch ...........                   
+OL,17,FZeller See ......... O   1- 2  SO  0- 1
+OL,18,GDienstag ........... NO  1- 3  NW  1- 3
+OL,19,GMittwoch ...........                   
+OL,21,F    Prognosen f}r Montag, Stand: 02:00h
 OL,22,C   VM=Vormittag/NM=Nachmittag in Knoten
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter

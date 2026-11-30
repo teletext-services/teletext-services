@@ -3,23 +3,23 @@ PN,61901
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G619FORF IIIGSo 29.11.26 16:44:07
+OL,0,       G619FORF IIIGMo 30.11.26 02:43:52
 OL,1,A]G                           Statistik 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########G                       1/3  
 OL,4,C               Tmax  Tmin  Niederschlag
 OL,5,C              in `C in `C  in mm  in mm
-OL,6,C              (24h) (12h)  (24h)  (12h)
-OL,7,GWien/H. Warte   0,4  -3,3    0,0    0,0
-OL,8,FEisenstadt      0,9  -1,8    0,0    0,0
-OL,9,GSt. P|lten      0,0  -4,5    0,0    0,0
-OL,11,FLinz            1,9  -3,3    0,0    0,0
-OL,12,GSalzburg        3,4  -6,7    0,0    0,0
-OL,13,FInnsbruck/Un.   1,0  -7,7    0,0    0,0
-OL,15,GBregenz         4,4  -4,1    0,0    0,0
-OL,16,FGraz/Stra~ga.   1,3   0,1    0,1    0,1
-OL,17,GKlagenfurt/H.   1,8  -0,1    0,0    0,0
-OL,20,F              Geosphere Austria  07:00h
+OL,6,C              (12h) (24h)  (24h)  (12h)
+OL,7,GWien/H. Warte   1,4  -3,3    0,0    0,0
+OL,8,FEisenstadt      0,6  -1,8    0,0    0,0
+OL,9,GSt. P|lten      1,7  -4,5    0,0    0,0
+OL,11,FLinz            0,8  -3,4    0,0    0,0
+OL,12,GSalzburg        0,7  -7,1    0,0    0,0
+OL,13,FInnsbruck/Un.   2,4  -7,7    0,0    0,0
+OL,15,GBregenz         3,4  -4,2    0,0    0,0
+OL,16,FGraz/Stra~ga.   1,7   0,1    0,1    0,0
+OL,17,GKlagenfurt/H.   2,5  -0,1    0,0    0,0
+OL,20,F              Geosphere Austria  19:00h
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersichtBFernsehenCKultur+Show FWetter
 FL,100,300,400,600,0,100
@@ -27,19 +27,19 @@ PN,61902
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G619FORF IIIGSo 29.11.26 16:44:07
+OL,0,       G619FORF IIIGMo 30.11.26 02:43:52
 OL,1,A]G                           Statistik 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########G                       2/3  
-OL,4,FH|chst-Temperaturen 24h                
-OL,5,GLeoben (STM 547m) ............    5,5`C
-OL,6,GBregenz (VBG 440m) ...........    4,4`C
-OL,7,GBruck/Mur (STM 485m) .........    4,3`C
-OL,8,GLaterns/Gapfohlal. (VBG 1550m)    4,3`C
-OL,9,GKapfenberg-Flugfeld (STM 514m)    4,0`C
-OL,10,GDornbirn (VBG 411m) ..........    4,0`C
-OL,11,GRohrspitz (VBG 398m) .........    3,9`C
-OL,13,FTiefst-Temperaturen 12h                
+OL,4,FH|chst-Temperaturen 12h                
+OL,5,GLaterns/Gapfohlal. (VBG 1550m)    8,2`C
+OL,6,GMooslandl (STM 470m) .........    6,4`C
+OL,7,GLoferer Alm (SBG 1626m) ......    6,4`C
+OL,8,GWindischgarsten (OOE 611m) ...    6,1`C
+OL,9,GSt. Wolfgang (OOE 542m) ......    6,1`C
+OL,10,GSulzberg (VBG 1015m) .........    5,6`C
+OL,11,GSchr|cken (VBG 1260m) ........    5,5`C
+OL,13,FTiefst-Temperaturen 24h                
 OL,14,GSt. Michael/Lungau (SBG 1094m)  -14,1`C
 OL,15,GZell am See (SBG 763m) .......  -12,6`C
 OL,16,GTamsweg (SBG 1022m) ..........  -12,2`C
@@ -47,7 +47,7 @@ OL,17,GRauris (SBG 935m) ............  -12,0`C
 OL,18,GTannheim (TIR 1101m) .........  -11,8`C
 OL,19,GKirchdorf (TIR 637m) .........  -11,1`C
 OL,20,GMariapfarr (SBG 1153m) .......  -11,1`C
-OL,21,F              Geosphere Austria  07:00h
+OL,21,F              Geosphere Austria  19:00h
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersichtBFernsehenCKultur+Show FWetter
 FL,100,300,400,600,0,100
@@ -55,27 +55,27 @@ PN,61903
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G619FORF IIIGSo 29.11.26 16:44:07
+OL,0,       G619FORF IIIGMo 30.11.26 02:43:52
 OL,1,A]G                           Statistik 
 OL,2,A]GWETTER  ]A                          \
 OL,3,Q##########G                       3/3  
 OL,4,FNiederschlag 24h                       
-OL,5,GSchwarzau im Freiw. (NOE 788m)   0,3 mm
-OL,6,GLech/Arlberg (VBG 1445m) .....   0,2 mm
-OL,7,GDeutschlandsberg (STM 356m) ..   0,2 mm
-OL,8,GWagna-Leibnitz (STM 267m) ....   0,2 mm
-OL,9,GSchr|cken (VBG 1260m) ........   0,2 mm
-OL,10,GKatschberg (SBG 1635m) .......   0,2 mm
-OL,11,GWien/Innere Stadt (WIE 178m) .   0,1 mm
+OL,5,GKatschberg (SBG 1635m) .......   0,7 mm
+OL,6,GSt. Michael/Lungau (SBG 1094m)   0,3 mm
+OL,7,GSchwarzau im Freiw. (NOE 788m)   0,3 mm
+OL,8,GDeutschlandsberg (STM 356m) ..   0,2 mm
+OL,9,GWagna-Leibnitz (STM 267m) ....   0,2 mm
+OL,10,GBernstein (BGL 630m) .........   0,1 mm
+OL,11,GK|flach (STM 462m) ...........   0,1 mm
 OL,13,FWindspitzen 24h                        
-OL,14,GEnns (OOE 297m) ..............  51 km/h
-OL,15,GReichersberg (OOE 353m) ......  49 km/h
-OL,16,GWolfsegg am Hausru. (OOE 619m)  48 km/h
-OL,17,GOstermiething (OOE 412m) .....  46 km/h
-OL,18,GLeiser Berge (NOE 458m) ......  46 km/h
-OL,19,GNeudorf/Landsee (BGL 429m) ...  46 km/h
-OL,20,GRechnitz (BGL 309m) ..........  44 km/h
-OL,21,F              Geosphere Austria  07:00h
+OL,14,GWindischgarsten (OOE 611m) ...  67 km/h
+OL,15,GMariazell/St. Seba. (STM 867m)  63 km/h
+OL,16,GSt.Aegyd am Neuwal. (NOE 679m)  61 km/h
+OL,17,GRottenmann (STM 718m) ........  59 km/h
+OL,18,GEnns (OOE 297m) ..............  51 km/h
+OL,19,GReichersberg (OOE 353m) ......  49 km/h
+OL,20,GWolfsegg am Hausru. (OOE 619m)  48 km/h
+OL,21,F              Geosphere Austria  19:00h
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersichtBFernsehenCKultur+Show FWetter
 FL,100,300,400,600,0,100

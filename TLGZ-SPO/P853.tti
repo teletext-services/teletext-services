@@ -4,7 +4,7 @@ SC,0001
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BSPORT    853Cnie 29 lis  21:03:22
+OL,0,      BSPORT    853Cpon 30 lis  07:03:24
 OL,1,C]      MDM U L T I   M U L T I         
 OL,3,Ssssssssssssssssssssssssssssssssssssssss
 OL,4,C]DData losowania:@29.11.2026 r.        
@@ -33,26 +33,26 @@ SC,0002
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BSPORT    853Cnie 29 lis  21:03:22
+OL,0,      BSPORT    853Cpon 30 lis  07:03:24
 OL,1,C]      MDM U L T I   M U L T I         
 OL,3,Ssssssssssssssssssssssssssssssssssssssss
-OL,4,C]DData losowania:@28.11.2026 r.        
+OL,4,C]DData losowania:@29.11.2026 r.        
 OL,5,S
 OL,6,C]DGodzina:@22:00                       
 OL,7,S
 OL,8,C]DWylosowane liczby:                   
-OL,9,C]A12D-@jeden-dwa    A51D-@pi`^-jeden   
-OL,10,C]A24D-@dwa-cztery   A53D-@pi`^-trzy    
-OL,11,C]A27D-@dwa-siedem   A54D-@pi`^-cztery  
-OL,12,C]A37D-@trzy-siedem  A55D-@pi`^-pi`^    
-OL,13,C]A39D-@trzy-dziewi`^A60D-@sze|^-zero   
-OL,14,C]A42D-@cztery-dwa   A61D-@sze|^-jeden  
-OL,15,C]A43D-@cztery-trzy  A67D-@sze|^-siedem 
-OL,16,C]A44D-@cztery-czteryA68D-@sze|^-osiem  
-OL,17,C]A45D-@cztery-pi`^  A74D-@siedem-cztery
-OL,18,C]A47D-@cztery-siedemA79D-@siedem-dziewi
+OL,9,C] A2D-@dwa          A51D-@pi`^-jeden   
+OL,10,C] A3D-@trzy         A54D-@pi`^-cztery  
+OL,11,C]A11D-@jeden-jeden  A55D-@pi`^-pi`^    
+OL,12,C]A17D-@jeden-siedem A59D-@pi`^-dziewi`^
+OL,13,C]A20D-@dwa-zero     A60D-@sze|^-zero   
+OL,14,C]A33D-@trzy-trzy    A61D-@sze|^-jeden  
+OL,15,C]A36D-@trzy-sze|^   A69D-@sze|^-dziewi`
+OL,16,C]A38D-@trzy-osiem   A70D-@siedem-zero  
+OL,17,C]A40D-@cztery-zero  A74D-@siedem-cztery
+OL,18,C]A43D-@cztery-trzy  A80D-@osiem-zero   
 OL,19,S
-OL,20,C]             DPlus A68D-@sze|^-osiem  
+OL,20,C]             DPlus A70D-@siedem-zero  
 OL,21,S///////////////////////////////////////
 OL,22,Q
 OL,23,Q

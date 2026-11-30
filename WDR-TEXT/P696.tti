@@ -3,12 +3,12 @@ PN,69601
 SC,0001
 PS,C200
 CT,15,T
-OL,0,     G696 WDR Text GSo 29.11.26 21:50:24
+OL,0,     G696 WDR Text GMo 30.11.26 07:50:40
 OL,1,]D]        G]               @]  CVERKEHR
 OL,2,]D]GWDR     ]DVERKEHRS-INFO  ]          
 OL,3,]T5                                
 OL,4, f}r A40,A42,A43                        
-OL,5, Stand: 29.11.2026 21:43 Uhr            
+OL,5, Stand: 30.11.2026 07:48 Uhr            
 OL,7, Auf der A40 Venlo - Duisburg ist die   
 OL,8, Anschlussstelle Straelen wegen         
 OL,9, Bauarbeiten bis zum April 2029         
@@ -23,25 +23,58 @@ OL,19, A3 Richtung K|ln wegen Br}ckenarbeiten
 OL,20, voraussichtlich bis Mitte 2027         
 OL,21, gesperrt.                              
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,A]G- 695B]G+ 697  \               G(1/2)
+OL,24,A]G- 695B]G+ 697  \               G(1/3)
 FL,695,697,0,0,0,100
 PN,69602
 SC,0002
 PS,C200
 CT,15,T
-OL,0,     G696 WDR Text GSo 29.11.26 21:50:24
+OL,0,     G696 WDR Text GMo 30.11.26 07:50:40
 OL,1,]D]        G]               @]  CVERKEHR
 OL,2,]D]GWDR     ]DVERKEHRS-INFO  ]          
 OL,3,]T5                                
-OL,4, Auf der A40 Essen Richtung Dortmund ist
-OL,5, die Anschlussstelle Dortmund-Kley bis  
-OL,6, voraussichtlich Mitte Dezember         
-OL,7, gesperrt.                              
-OL,9, Auf der A40 Essen Richtung Duisburg ist
-OL,10, im Kreuz Kaiserberg die Verbindung zur 
-OL,11, A3 Richtung K|ln wegen Br}ckenarbeiten 
-OL,12, voraussichtlich bis Mitte 2027         
-OL,13, gesperrt.                              
+OL,4, A40 Duisburg Richtung Essen zwischen   
+OL,5, M}lheim-D}mpten und Essen-Zentrum etwa 
+OL,6, 10 Minuten plus, 4 km stockender       
+OL,7, Verkehr                                
+OL,9, Auf der A40 Essen Richtung Dortmund ist
+OL,10, die Anschlussstelle Dortmund-Kley bis  
+OL,11, voraussichtlich Mitte Dezember         
+OL,12, gesperrt.                              
+OL,14, A40 Dortmund Richtung Duisburg zwischen
+OL,15, Bochum-Hamme und Dreieck Essen-Ost etwa
+OL,16, 15 Minuten plus, 8 km stockender       
+OL,17, Verkehr                                
+OL,19, A40 Essen Richtung Duisburg zwischen   
+OL,20, Essen-Huttrop und M}lheim-Heimaterde   
+OL,21, etwa 10 Minuten plus, 4 km Stau        
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,A]G- 695B]G+ 697  \               G(2/2)
+OL,24,A]G- 695B]G+ 697  \               G(2/3)
+FL,695,697,0,0,0,100
+PN,69603
+SC,0003
+PS,C200
+CT,15,T
+OL,0,     G696 WDR Text GMo 30.11.26 07:50:40
+OL,1,]D]        G]               @]  CVERKEHR
+OL,2,]D]GWDR     ]DVERKEHRS-INFO  ]          
+OL,3,]T5                                
+OL,4, Auf der A40 Essen Richtung Duisburg ist
+OL,5, im Kreuz Kaiserberg die Verbindung zur 
+OL,6, A3 Richtung K|ln wegen Br}ckenarbeiten 
+OL,7, voraussichtlich bis Mitte 2027         
+OL,8, gesperrt.                              
+OL,10, A42 Dortmund Richtung Kamp-Lintfort    
+OL,11, zwischen Herne-B|rnig und Herne-Crange 
+OL,12, etwa 15 Minuten plus, 5 km Stau        
+OL,14, A42 Dortmund Richtung Kamp-Lintfort    
+OL,15, zwischen Gelsenkirchen-Schalke und     
+OL,16, Kreuz Essen-Nord 3 km stockender       
+OL,17, Verkehr                                
+OL,19, A43 Recklinghausen Richtung Wuppertal  
+OL,20, zwischen Kreuz Recklinghausen und      
+OL,21, Bochum-Riemke etwa 10 Minuten plus, 6  
+OL,22, km stockender Verkehr                  
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,24,A]G- 695B]G+ 697  \               G(3/3)
 FL,695,697,0,0,0,100

@@ -3,54 +3,98 @@ PN,19301
 SC,0001
 PS,C200
 CT,15,T
-OL,0,     G193 WDR Text GSo 29.11.26 21:37:40
+OL,0,     G193 WDR Text GMo 30.11.26 07:37:52
 OL,1,]D]        G]               @]   CWETTER
 OL,2,]D]GWDR     ]DAMTLICHE       ]          
 OL,3,]T5D     UNWETTERWARNUNGEN         
-OL,5, St{dte/KreiseCL-Z  G(29.11., 21:35 Uhr)
-OL,7,BLippe, Kreis      FFrost               
+OL,5, St{dte/KreiseCL-Z  G(30.11., 07:35 Uhr)
+OL,7,BLippe, Kreis      FNebel               
 OL,8, M'gladbach        FGl{tte              
-OL,9,BMettmann, Kreis   FGl{tte              
-OL,10, M{rkischer Kreis  FFrost               
-OL,11, M{rkischer Kreis  CMarkante Gl{tte     
-OL,12,BOberberg. Kreis   FFrost               
-OL,13,BOberberg. Kreis   CMarkante Gl{tte     
-OL,14, Olpe, Kreis       FFrost               
-OL,15, Olpe, Kreis       CMarkante Gl{tte     
-OL,16,BPaderborn, Kreis  FFrost               
-OL,17,BPaderborn, Kreis  CMarkante Gl{tte     
-OL,18, Recklinghausen, KrFGl{tte              
-OL,19,BRemscheid         FGl{tte              
-OL,20, Rhein-Erft-Kreis  FFrost               
-OL,21, Rhein-Erft-Kreis  FGl{tte              
+OL,9,BM.-L}bbecke, KreisFNebel               
+OL,10, Mettmann, Kreis   FGl{tte              
+OL,11, Mettmann, Kreis   FNebel               
+OL,12,BM{rkischer Kreis  FFrost               
+OL,13,BM{rkischer Kreis  FGl{tte              
+OL,14,BM{rkischer Kreis  FNebel               
+OL,15, M}lheim/Ruhr      FNebel               
+OL,16,BM}nster           FNebel               
+OL,17, Oberberg. Kreis   FFrost               
+OL,18, Oberberg. Kreis   FGl{tte              
+OL,19, Oberberg. Kreis   FNebel               
+OL,20,BOberhausen        FNebel               
+OL,21, Olpe, Kreis       FFrost               
 OL,22,C(Quelle: Deutscher Wetterdienst)       
 OL,23,]D180 < ]bersicht      Anleitungen > 194
-OL,24,A]G- 192B]G+ 194  \               G(1/2)
+OL,24,A]G- 192B]G+ 194  \               G(1/4)
 FL,192,194,0,0,0,100
 PN,19302
 SC,0002
 PS,C200
 CT,15,T
-OL,0,     G193 WDR Text GSo 29.11.26 21:37:40
+OL,0,     G193 WDR Text GMo 30.11.26 07:37:52
 OL,1,]D]        G]               @]   CWETTER
 OL,2,]D]GWDR     ]DAMTLICHE       ]          
 OL,3,]T5D     UNWETTERWARNUNGEN         
-OL,5, St{dte/KreiseCL-Z  G(29.11., 21:35 Uhr)
-OL,7,BRhein-Kreis Neuss FGl{tte              
-OL,8, Rhein-Sieg-Kreis  FFrost               
-OL,9, Rhein-Sieg-Kreis  CMarkante Gl{tte     
-OL,10,BRhein.-Berg. KreisFFrost               
-OL,11,BRhein.-Berg. KreisFGl{tte              
-OL,12, Si.-Wittgenst. Kr.FFrost               
-OL,13, Si.-Wittgenst. Kr.CMarkante Gl{tte     
-OL,14,BSoest, Kreis      FFrost               
-OL,15,BSoest, Kreis      CMarkante Gl{tte     
-OL,16, Solingen          FGl{tte              
-OL,17,BUnna, Kreis       FFrost               
-OL,18,BUnna, Kreis       FGl{tte              
-OL,19, Viersen, Kreis    FGl{tte              
-OL,20,BWuppertal         FGl{tte              
+OL,5, St{dte/KreiseCL-Z  G(30.11., 07:35 Uhr)
+OL,7,BOlpe, Kreis       FGl{tte              
+OL,8,BOlpe, Kreis       FNebel               
+OL,9, Paderborn, Kreis  FGl{tte              
+OL,10, Paderborn, Kreis  FNebel               
+OL,11,BRecklinghausen, KrFGl{tte              
+OL,12,BRecklinghausen, KrFNebel               
+OL,13, Remscheid         FGl{tte              
+OL,14, Remscheid         FNebel               
+OL,15,BRhein-Erft-Kreis  FFrost               
+OL,16,BRhein-Erft-Kreis  FGl{tte              
+OL,17, Rhein-Kreis Neuss FGl{tte              
+OL,18,BRhein-Sieg-Kreis  FFrost               
+OL,19,BRhein-Sieg-Kreis  FGl{tte              
+OL,20,BRhein-Sieg-Kreis  FNebel               
+OL,21, Rhein.-Berg. KreisFGl{tte              
 OL,22,C(Quelle: Deutscher Wetterdienst)       
 OL,23,]D180 < ]bersicht      Anleitungen > 194
-OL,24,A]G- 192B]G+ 194  \               G(2/2)
+OL,24,A]G- 192B]G+ 194  \               G(2/4)
+FL,192,194,0,0,0,100
+PN,19303
+SC,0003
+PS,C200
+CT,15,T
+OL,0,     G193 WDR Text GMo 30.11.26 07:37:52
+OL,1,]D]        G]               @]   CWETTER
+OL,2,]D]GWDR     ]DAMTLICHE       ]          
+OL,3,]T5D     UNWETTERWARNUNGEN         
+OL,5, St{dte/KreiseCL-Z  G(30.11., 07:35 Uhr)
+OL,7,BRhein.-Berg. KreisFNebel               
+OL,8, Si.-Wittgenst. Kr.FFrost               
+OL,9, Si.-Wittgenst. Kr.FGl{tte              
+OL,10, Si.-Wittgenst. Kr.FNebel               
+OL,11,BSoest, Kreis      FGl{tte              
+OL,12,BSoest, Kreis      FNebel               
+OL,13, Solingen          FGl{tte              
+OL,14, Solingen          FNebel               
+OL,15,BSteinfurt, Kreis  FNebel               
+OL,16, Unna, Kreis       FGl{tte              
+OL,17, Unna, Kreis       FNebel               
+OL,18,BViersen, Kreis    FGl{tte              
+OL,19,BViersen, Kreis    FNebel               
+OL,20, Warendorf, Kreis  FNebel               
+OL,21,BWesel, Kreis      FNebel               
+OL,22,C(Quelle: Deutscher Wetterdienst)       
+OL,23,]D180 < ]bersicht      Anleitungen > 194
+OL,24,A]G- 192B]G+ 194  \               G(3/4)
+FL,192,194,0,0,0,100
+PN,19304
+SC,0004
+PS,C200
+CT,15,T
+OL,0,     G193 WDR Text GMo 30.11.26 07:37:52
+OL,1,]D]        G]               @]   CWETTER
+OL,2,]D]GWDR     ]DAMTLICHE       ]          
+OL,3,]T5D     UNWETTERWARNUNGEN         
+OL,5, St{dte/KreiseCL-Z  G(30.11., 07:35 Uhr)
+OL,7,BWuppertal         FGl{tte              
+OL,8,BWuppertal         FNebel               
+OL,22,C(Quelle: Deutscher Wetterdienst)       
+OL,23,]D180 < ]bersicht      Anleitungen > 194
+OL,24,A]G- 192B]G+ 194  \               G(4/4)
 FL,192,194,0,0,0,100

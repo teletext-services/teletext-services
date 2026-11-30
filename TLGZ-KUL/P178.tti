@@ -4,20 +4,20 @@ SC,0001
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BKULTURA  178Cnie 29 lis  20:15:40
+OL,0,      BKULTURA  178Cpon 30 lis  06:15:45
 OL,1,D]GPROGNOZA POGODY        ]D29/11/2026  
 OL,2,       T.min.max. zach. wiatr ci|. opady
 OL,3,FAMSTERDAM                       ZV,,,, 
 OL,4, nie.    B2  C6        F18S G1021 ZVp0  
-OL,5, pon.    B4  C8        F18S G1025       
-OL,6, wt.     B6  C8        F21S G1023       
+OL,5, pon.    B5  C8        F18S G1025       
+OL,6, wt.     B6  C8        F25S G1022       
 OL,7,FATENY                           ZV,,,, 
 OL,8, nie.    B7 C17        F50N G1012ZVx||p 
-OL,9, pon.    B7  C8        F50N G1022  ZW`p 
-OL,10, wt.     B5  C7        F43N G1025ZV0 `0 
+OL,9, pon.    B7  C8        F54N G1022   ZW0 
+OL,10, wt.     B6  C7        F43N G1026ZV0    
 OL,11,FBERLIN                          ZV,,,, 
 OL,12, nie.   B-3  C0        F18SEG1030       
-OL,13, pon.   B-1  C1         F7S G1030       
+OL,13, pon.   B-1  C2         F7S G1030       
 OL,14, wt.     B0  C4        F10S G1029       
 FL,177,179,200,200,0,100
 PN,17802
@@ -25,41 +25,41 @@ SC,0002
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BKULTURA  178Cnie 29 lis  20:15:40
+OL,0,      BKULTURA  178Cpon 30 lis  06:15:45
 OL,1,D]GPROGNOZA POGODY        ]D29/11/2026  
 OL,2,       T.min.max. zach. wiatr ci|. opady
 OL,3,FBUDAPESZT                       ZV,,,, 
 OL,4, nie.    B0  C2        F10E G1035       
-OL,5, pon.    B0  C1 Gca}k.  F7E G1037       
-OL,6, wt.    B-1  C0         F3SEG1037       
+OL,5, pon.    B0  C1         F7E G1037       
+OL,6, wt.     B0  C0         F3SEG1037       
 OL,7,FDUBLIN                          ZV,,,, 
 OL,8, nie.    B6  C9        F21SWG1013 ZV`   
-OL,9, pon.   B10 C13        F32S G1008 ZWpp0 
-OL,10, wt.     B7 C15        F21SWG1005 ZV`00 
+OL,9, pon.   B11 C13        F32SWG1007ZW`p0  
+OL,10, wt.     B8 C15        F25SWG1004 ZV`00 
 OL,11,FHELSINKI                        ZV,,,, 
 OL,12, nie.   B-1  C3        F14SWG1035       
-OL,13, pon.    B2  C4        F21SWG1027  ZW`0 
-OL,14, wt.     B4  C6        F14SWG1021 ZV`p0 
+OL,13, pon.    B2  C4        F18SWG1026  ZW`  
+OL,14, wt.     B4  C6        F14SWG1019 ZV`xp 
 FL,177,179,200,200,0,100
 PN,17803
 SC,0003
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BKULTURA  178Cnie 29 lis  20:15:40
+OL,0,      BKULTURA  178Cpon 30 lis  06:15:45
 OL,1,D]GPROGNOZA POGODY        ]D29/11/2026  
 OL,2,       T.min.max. zach. wiatr ci|. opady
 OL,3,FKIJOW                           ZV,,,, 
 OL,4, nie.   B-4 C-2 Gumiar F10NEG1043       
-OL,5, pon.   B-5 C-2 Gumiar  F7E G1043       
-OL,6, wt.    B-4 C-1         F3SWG1040       
+OL,5, pon.   B-5 C-2 Gumiar  F3E G1043       
+OL,6, wt.    B-4 C-1         F7SWG1040       
 OL,7,FKOPENHAGA                       ZV,,,, 
 OL,8, nie.    B1  C3        F28S G1027       
-OL,9, pon.    B2  C5        F14S G1026ZW`    
-OL,10, wt.     B4  C6        F18S G1025       
+OL,9, pon.    B2  C5        F14S G1026       
+OL,10, wt.     B5  C7        F18SWG1023       
 OL,11,FLIZBONA                         ZV,,,, 
 OL,12, nie.   B14 C17         F7NEG1026       
-OL,13, pon.   B12 C15         F7N G1026       
+OL,13, pon.   B12 C14         F3N G1027       
 OL,14, wt.    B11 C14         F3NEG1025       
 FL,177,179,200,200,0,100
 PN,17804
@@ -67,103 +67,103 @@ SC,0004
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BKULTURA  178Cnie 29 lis  20:15:40
+OL,0,      BKULTURA  178Cpon 30 lis  06:15:45
 OL,1,D]GPROGNOZA POGODY        ]D29/11/2026  
 OL,2,       T.min.max. zach. wiatr ci|. opady
 OL,3,FLONDYN                          ZV,,,, 
 OL,4, nie.    B8 C10        F10SWG1019ZV`    
-OL,5, pon.    B7 C12        F14SWG1022       
-OL,6, wt.    B11 C12        F21S G1018ZV0 `0 
+OL,5, pon.    B7 C12        F18SWG1022       
+OL,6, wt.    B11 C12        F21S G1018ZV` p` 
 OL,7,FMADRYT                          ZV,,,, 
 OL,8, nie.    B7 C14         F3NEG1025       
-OL,9, pon.    B7 C13         F7E G1027       
-OL,10, wt.     B6 C12         F3NEG1026       
+OL,9, pon.    B7 C13         F7E G1026       
+OL,10, wt.     B6 C12         F3E G1026       
 OL,11,FMINSK                           ZV,,,, 
 OL,12, nie.   B-5 C-2 Gumiar  F3SWG1044       
-OL,13, pon.   B-5 C-3        F10S G1042       
-OL,14, wt.    B-5 C-2        F14SWG1036       
+OL,13, pon.   B-5 C-3        F14S G1042       
+OL,14, wt.    B-5 C-2        F14SWG1035       
 FL,177,179,200,200,0,100
 PN,17805
 SC,0005
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BKULTURA  178Cnie 29 lis  20:15:40
+OL,0,      BKULTURA  178Cpon 30 lis  06:15:45
 OL,1,D]GPROGNOZA POGODY        ]D29/11/2026  
 OL,2,       T.min.max. zach. wiatr ci|. opady
 OL,3,FMOSKWA                          ZV,,,, 
 OL,4, nie.   B-8 C-3         F7W G1041       
-OL,5, pon.   B-6 C-3        F10W G1038       
-OL,6, wt.    B-4 C-2        F14W G1032       
+OL,5, pon.   B-7 C-3        F10W G1038       
+OL,6, wt.    B-4 C-2        F14W G1031       
 OL,7,FNICEA                           ZV,,,, 
 OL,8, nie.    B7 C11         F7NWG1025       
-OL,9, pon.    B8 C10         F3NEG1025       
-OL,10, wt.     B6 C10         F7NWG1027       
+OL,9, pon.    B8 C10         F3NWG1025 ZW`   
+OL,10, wt.     B6 C11         F7N G1028       
 OL,11,FOSLO                            ZV,,,, 
 OL,12, nie.   B-2  C0         F7SEG1024       
-OL,13, pon.   B-1  C4         F7S G1018   ZW4 
-OL,14, wt.     B2  C5        F10S G1013ZVp0   
+OL,13, pon.   B-2  C4         F7S G1018   ZW` 
+OL,14, wt.     B2  C5         F7S G1011ZV0    
 FL,177,179,200,200,0,100
 PN,17806
 SC,0006
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BKULTURA  178Cnie 29 lis  20:15:40
+OL,0,      BKULTURA  178Cpon 30 lis  06:15:45
 OL,1,D]GPROGNOZA POGODY        ]D29/11/2026  
 OL,2,       T.min.max. zach. wiatr ci|. opady
 OL,3,FPALERMO                         ZV,,,, 
 OL,4, nie.   B14 C15        F25N G1019ZVpt`p 
 OL,5, pon.   B14 C15        F10NEG1023       
-OL,6, wt.    B14 C15         F7SEG1022       
+OL,6, wt.    B14 C15         F7SEG1023ZV`    
 OL,7,FPARY[                           ZV,,,, 
 OL,8, nie.    B5  C8         F7S G1023 ZVh0  
-OL,9, pon.    B4  C9         F7S G1028       
-OL,10, wt.     B4  C8        F10S G1025       
+OL,9, pon.    B4  C8         F7S G1029       
+OL,10, wt.     B5  C8         F7S G1026       
 OL,11,FPRAGA                           ZV,,,, 
 OL,12, nie.   B-5  C0        F10E G1033       
 OL,13, pon.   B-1  C1         F7SEG1033       
-OL,14, wt.    B-3  C0         F7E G1033       
+OL,14, wt.    B-3  C1         F7E G1033       
 FL,177,179,200,200,0,100
 PN,17807
 SC,0007
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BKULTURA  178Cnie 29 lis  20:15:40
+OL,0,      BKULTURA  178Cpon 30 lis  06:15:45
 OL,1,D]GPROGNOZA POGODY        ]D29/11/2026  
 OL,2,       T.min.max. zach. wiatr ci|. opady
 OL,3,FREJKIAWIK                       ZV,,,, 
 OL,4, nie.    B6  C9        F21SWG1013 ZV`   
-OL,5, pon.   B10 C13        F32S G1008 ZWpp0 
-OL,6, wt.     B7 C15        F21SWG1005 ZV`00 
+OL,5, pon.   B11 C13        F32SWG1007ZW`p0  
+OL,6, wt.     B8 C15        F25SWG1004 ZV`00 
 OL,7,FRZYM                            ZV,,,, 
 OL,8, nie.    B6 C12 Gdu{e  F14N G1021       
-OL,9, pon.    B4 C11        F10NEG1023       
-OL,10, wt.     B4 C11        F10NEG1025       
+OL,9, pon.    B5 C12        F10NEG1024       
+OL,10, wt.     B5 C12        F10NEG1026       
 OL,11,FSZTOKHOLM                       ZV,,,, 
 OL,12, nie.    B0  C2        F18S G1031       
-OL,13, pon.    B0  C3        F18SWG1024       
-OL,14, wt.     B2  C6        F18SWG1019 ZVt0  
+OL,13, pon.    B0  C2        F14SWG1023 ZW`   
+OL,14, wt.     B2  C6        F18SWG1017 ZVp`  
 FL,177,179,200,200,0,100
 PN,17808
 SC,0008
 PS,C000
 RE,1
 CT,15,T
-OL,0,      BKULTURA  178Cnie 29 lis  20:15:41
+OL,0,      BKULTURA  178Cpon 30 lis  06:15:45
 OL,1,D]GPROGNOZA POGODY        ]D29/11/2026  
 OL,2,       T.min.max. zach. wiatr ci|. opady
 OL,3,FWIEDEN                          ZV,,,, 
 OL,4, nie.   B-4  C1        F14E G1033       
 OL,5, pon.   B-1  C1        F14SEG1034       
-OL,6, wt.    B-2  C1        F14SEG1033       
+OL,6, wt.    B-2  C1        F14SEG1034       
 OL,7,FZAGRZEB                         ZV,,,, 
 OL,8, nie.    B0  C2         F7NEG1034       
 OL,9, pon.   B-1  C1         F7NEG1036       
-OL,10, wt.    B-2  C1         F7NEG1036       
+OL,10, wt.    B-2  C1         F3NEG1036       
 OL,11,FZURICH                          ZV,,,, 
 OL,12, nie.   B-3  C3         F3SEG1028   ZV` 
-OL,13, pon.    B1  C2         F3NEG1030ZWpp   
-OL,14, wt.     B2  C4         F3E G1029       
+OL,13, pon.    B1  C3         F3NEG1031ZW0    
+OL,14, wt.     B0  C5         F3NEG1030       
 FL,177,179,200,200,0,100

@@ -1,31 +1,61 @@
 DE,TEKSTI-TV 301
-PN,30100
-SC,0000
-PS,8108
+PN,30101
+SC,0001
+PS,C100
 CT,15,T
-OL,0,       G301 YLE TEKSTI-TV 29.03.19:49:01
-OL,1,A]         C]                   A   1/1 
-OL,2,A]CTV1     C]A    Sunnuntai 29.11.      
+OL,0,       G301 YLE TEKSTI-TV 30.03.05:49:15
+OL,1,A]         C]                   A   1/2 
+OL,2,A]CTV1     C]A    Maanantai 30.11.      
 OL,3,Q#########^S############################
-OL,4, 19.45GErikoisryhm{ Kitzb helG(7)BAC>352
-OL,5, 20.29GYle Uutiset 20.30BA              
-OL,6, 20.45GUrheiluruutuFA                   
-OL,7, 21.00GMyrskyluodon MaijaG(7)BAC>352    
-OL,8, 22.25GKuukukkamurhatG(12)BAC>352       
-OL,9, 23.15GUlkolinja: Peitenimi AnnaG(16)BA 
-OL,10,      C>352                             
-OL,11,K                                       
-OL,12,K                                       
-OL,13,K                                       
-OL,14,K                                       
-OL,15,K                                       
-OL,16,K                                       
-OL,17,K                                       
-OL,18,K                                       
-OL,19,K                                       
-OL,20,K                                       
-OL,21,K                                       
+OL,4, 06.25GYlen aamuFAC>399 &356            
+OL,5, 09.30GPuoli seitsem{nETBAC>351         
+OL,6, 10.00GLa Promesa - Salaisuuksien       
+OL,7,      GkartanoG(7)BAC>351               
+OL,8, 11.00GJumalanpalvelusETBA              
+OL,9, 12.00GEgenlandETBAC>351                
+OL,10, 12.30GRikoksen aakkosetG(12)BAC>351    
+OL,11, 13.25GVihre{ kultaG(S)C>357 &351       
+OL,12, 14.50GKadonneet perij{tBAC>351         
+OL,13, 15.50GYle Uutiset SunnuntaiBAC>356     
+OL,14, 16.35GYle Uutiset selkosuomeksiFA      
+OL,15, 16.40GYle OddasatFA                    
+OL,16, 16.45GNovosti YleFA                    
+OL,17, 16.50GYle Uutiset viittomakielell{FA   
+OL,18, 16.55GYle Uutiset alueeltasi           
+OL,19, 17.00GYle Uutiset 17.00FA              
+OL,20, 17.07GRikoksen aakkosetG(12)BAC>351    
+OL,21, 18.00GYle Uutiset 18.00FA              
 OL,22,ET = Tekstitys                          
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan 
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,30102
+SC,0002
+PS,C100
+CT,15,T
+OL,0,       G301 YLE TEKSTI-TV 30.03.05:49:15
+OL,1,A]         C]                   A   2/2 
+OL,2,A]CTV1     C]A    Maanantai 30.11.      
+OL,3,Q#########^S############################
+OL,4, 18.21GPuoli7 t{n{{nET                  
+OL,5, 18.23GYle Uutiset alueeltasi           
+OL,6, 18.30GPuoli seitsem{nFA                
+OL,7, 19.00GVictorian syd{nG(7)BAC>352       
+OL,8, 19.51GRauhoitettuETBAC>352             
+OL,9, 20.00GMOTETBAC>356                     
+OL,10, 20.29GYle Uutiset 20.30FA              
+OL,11, 20.55GUrheiluruutuFA                   
+OL,12, 21.00GA-studioFAC>356                  
+OL,13, 21.36GYle Uutiset Uutis-SuomiFA        
+OL,14, 21.45GYle UutisetFA                    
+OL,15, 21.49GUrheiluruutuFA                   
+OL,16, 21.55GLe bureau, vakoojaverkostoG(12)BA
+OL,17,      C>352                             
+OL,18, 22.50GOddasatFA                        
+OL,19, 23.00GMyrskyluodon MaijaG(7)BAC>352    
+OL,20,K                                       
+OL,21,K                                       
+OL,22,K                                       
+OL,23,C]ATV1 huomennaA310  ylihuomennaA315    
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100

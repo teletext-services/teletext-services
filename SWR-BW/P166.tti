@@ -3,26 +3,26 @@ PN,16601
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G18:45:29
+OL,0,       BSWR BW C   Mo, 30.11.26G04:45:42
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GWetterwerte RLP     P5      
 OL,3,T#########"######################"######
-OL,4, WETTERZUSTAND vom 29.11.2026 18:25     
+OL,4, WETTERZUSTAND vom 30.11.2026 04:25     
 OL,5,CRegion            Zustand         Temp 
 OL,6, C                                   `C 
 OL,7,CEifel                                  
-OL,8, Mayen             Schnee             1 
+OL,8, Mayen             bedeckt            1 
 OL,9,FBitburg           wolkig             0 
-OL,10, Daun              Schnee             0 
-OL,11,FPr}m              Schnee             0 
-OL,12, N}rburg           Schnee             0 
+OL,10, Daun              bedeckt           -1 
+OL,11,FPr}m              wolkig            -1 
+OL,12, N}rburg           bedeckt           -1 
 OL,14,CHunsr}ck                               
-OL,15, Hermeskeil        Schnee             0 
-OL,16,FIdar-Oberstein    Schnee             1 
+OL,15, Hermeskeil        bedeckt            0 
+OL,16,FIdar-Oberstein    bedeckt            1 
 OL,17, Kirn              bedeckt            1 
-OL,18,FMorbach           Schnee             0 
-OL,19, Deuselbach        Schnee             0 
-OL,20,FHahn              Schnee             0 
+OL,18,FMorbach           bedeckt            0 
+OL,19, Deuselbach        bedeckt            0 
+OL,20,FHahn              bedeckt            0 
 OL,23,D]GQuelle: Wetter.com        Ohne Gew{hr
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -30,23 +30,23 @@ PN,16602
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G18:45:29
+OL,0,       BSWR BW C   Mo, 30.11.26G04:45:42
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GWetterwerte RLP     P5      
 OL,3,T#########"######################"######
-OL,4, WETTERZUSTAND vom 29.11.2026 18:25     
+OL,4, WETTERZUSTAND vom 30.11.2026 04:25     
 OL,5,CRegion            Zustand         Temp 
 OL,6, C                                   `C 
 OL,7,CMittelrhein                            
-OL,8, Bendorf           wolkig             2 
-OL,9,FKoblenz           wolkig             2 
-OL,10, Neuwied           wolkig             1 
-OL,11,FBad Neuenahr      Schnee             1 
+OL,8, Bendorf           bedeckt            2 
+OL,9,FKoblenz           bedeckt            2 
+OL,10, Neuwied           bedeckt            1 
+OL,11,FBad Neuenahr      bedeckt            1 
 OL,13,CMosel/Saar                             
-OL,14, Bernkastel-Kues   Schnee             1 
-OL,15,FCochem            Schnee             1 
+OL,14, Bernkastel-Kues   bedeckt            1 
+OL,15,FCochem            bedeckt            1 
 OL,16, Konz              wolkig             2 
-OL,17,FTrier             wolkig             1 
+OL,17,FTrier             bedeckt            2 
 OL,23,D]GQuelle: Wetter.com        Ohne Gew{hr
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -54,11 +54,11 @@ PN,16603
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G18:45:30
+OL,0,       BSWR BW C   Mo, 30.11.26G04:45:42
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GWetterwerte RLP     P5      
 OL,3,T#########"######################"######
-OL,4, WETTERZUSTAND vom 29.11.2026 18:25     
+OL,4, WETTERZUSTAND vom 30.11.2026 04:25     
 OL,5,CRegion            Zustand         Temp 
 OL,6, C                                   `C 
 OL,7,CPf{lzer Bergland                       
@@ -66,15 +66,15 @@ OL,8, Kaiserslautern    bedeckt            1
 OL,9,FKusel             bedeckt            2 
 OL,10, Pirmasens         bedeckt            1 
 OL,11,FRamstein-Miesenb. bedeckt            2 
-OL,12, Weinbiet          Schnee             0 
-OL,13,FZweibr}cken       Regen              2 
+OL,12, Weinbiet          bedeckt            0 
+OL,13,FZweibr}cken       bedeckt            2 
 OL,15,CRheinhessen                            
 OL,16, Alzey             bedeckt            1 
-OL,17,FBad Kreuznach     Regen              2 
-OL,18, Bingen am Rhein   Regen              2 
-OL,19,FIngelheim         bedeckt            2 
-OL,20, Mainz             Regen              2 
-OL,21,FWorms             Regen              2 
+OL,17,FBad Kreuznach     bedeckt            1 
+OL,18, Bingen am Rhein   bedeckt            1 
+OL,19,FIngelheim         bedeckt            1 
+OL,20, Mainz             bedeckt            1 
+OL,21,FWorms             bedeckt            1 
 OL,23,D]GQuelle: Wetter.com        Ohne Gew{hr
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -82,25 +82,25 @@ PN,16604
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G18:45:30
+OL,0,       BSWR BW C   Mo, 30.11.26G04:45:42
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GWetterwerte RLP     P5      
 OL,3,T#########"######################"######
-OL,4, WETTERZUSTAND vom 29.11.2026 18:25     
+OL,4, WETTERZUSTAND vom 30.11.2026 04:25     
 OL,5,CRegion            Zustand         Temp 
 OL,6, C                                   `C 
 OL,7,CTaunus                                 
-OL,8, Kleiner Feldberg  Schnee            -3 
-OL,9,FKatzenelnbogen    Schnee             1 
-OL,10, Nassau a.d. Lahn  wolkig             2 
-OL,11,FNast{tten         Schnee             1 
+OL,8, Kleiner Feldberg  bedeckt            0 
+OL,9,FKatzenelnbogen    bedeckt            0 
+OL,10, Nassau a.d. Lahn  bedeckt            1 
+OL,11,FNast{tten         bedeckt            1 
 OL,13,CWesterwald                             
-OL,14, Altenkirchen      wolkig             1 
-OL,15,FBetzdorf          wolkig             1 
-OL,16, Diez              Regen              2 
-OL,17,FMontabaur         wolkig             1 
-OL,18, Westerburg        Schnee             0 
-OL,19,FBad Marienberg    wolkig            -1 
+OL,14, Altenkirchen      bedeckt            1 
+OL,15,FBetzdorf          bedeckt            1 
+OL,16, Diez              bedeckt            1 
+OL,17,FMontabaur         bedeckt            1 
+OL,18, Westerburg        bedeckt            0 
+OL,19,FBad Marienberg    bedeckt            0 
 OL,23,D]GQuelle: Wetter.com        Ohne Gew{hr
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
@@ -108,19 +108,19 @@ PN,16605
 SC,0005
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G18:45:30
+OL,0,       BSWR BW C   Mo, 30.11.26G04:45:42
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GWetterwerte RLP     P5      
 OL,3,T#########"######################"######
-OL,4, WETTERZUSTAND vom 29.11.2026 18:25     
+OL,4, WETTERZUSTAND vom 30.11.2026 04:25     
 OL,5,CRegion            Zustand         Temp 
 OL,6, C                                   `C 
 OL,7,CVorderpfalz                            
-OL,8, Landau i.d. Pfalz bedeckt            1 
-OL,9,FLudwigshafen      bedeckt            2 
-OL,10, Neustadt          Schnee             1 
-OL,11,FSpeyer            bedeckt            2 
-OL,12, Kandel            bedeckt            1 
+OL,8, Landau i.d. Pfalz bedeckt            2 
+OL,9,FLudwigshafen      bedeckt            1 
+OL,10, Neustadt          bedeckt            1 
+OL,11,FSpeyer            bedeckt            1 
+OL,12, Kandel            bedeckt            2 
 OL,23,D]GQuelle: Wetter.com        Ohne Gew{hr
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100

@@ -3,7 +3,7 @@ PN,73401
 SC,0001
 PS,C300
 CT,8,T
-OL,0,       G734  RSI LA 2  29.11.26 17:14:03
+OL,0,       G734  RSI LA 2  30.11.26 03:14:07
 OL,1,A]GRSI   ]@LA1     DOMENICA 29 novembre 
 OL,2,G                                       
 OL,3, G05:10  GMeteoCST                  1/4 
@@ -31,7 +31,7 @@ PN,73402
 SC,0002
 PS,C300
 CT,8,T
-OL,0,       G734  RSI LA 2  29.11.26 17:14:03
+OL,0,       G734  RSI LA 2  30.11.26 03:14:07
 OL,1,A]GRSI   ]@LA1     DOMENICA 29 novembre 
 OL,2,G                                       
 OL,3, F08:35  FZouk, Stagione 1CST       2/4 
@@ -58,7 +58,7 @@ PN,73403
 SC,0003
 PS,C300
 CT,8,T
-OL,0,       G734  RSI LA 2  29.11.26 17:14:03
+OL,0,       G734  RSI LA 2  30.11.26 03:14:07
 OL,1,A]GRSI   ]@LA1     DOMENICA 29 novembre 
 OL,2,G                                       
 OL,3, F10:00  FSegni                     3/4 
@@ -85,26 +85,26 @@ PN,73404
 SC,0004
 PS,C300
 CT,8,T
-OL,0,       G734  RSI LA 2  29.11.26 17:14:03
+OL,0,       G734  RSI LA 2  30.11.26 03:14:07
 OL,1,A]GRSI   ]@LA1     DOMENICA 29 novembre 
 OL,2,G                                       
 OL,3, F20:35  FMeteoCST                  4/4 
 OL,4, G20:40  GStorieCST                     
-OL,5, F21:50  FGstaad PalaceCSTC1TV......C710
+OL,5, F22:05  FGstaad PalaceCSTC1TV......C710
 OL,6,         FUn albergo tra lusso e        
 OL,7,         Ftradizione                    
-OL,8, G22:55  GTG Notte                      
-OL,9, F23:00  FMeteoCST                      
-OL,10, G23:20  GPlac@e -  Una    CSTCI/IIC1TV 
+OL,8, G23:00  GTG Notte                      
+OL,9, F23:15  FMeteoCST                      
+OL,10, G23:25  GPlac@e -  Una    CSTCI/IIC1TV 
 OL,11,         Gvita rubata                   
 OL,12,         GTerzo episodio                
-OL,13, F00:15  FPlac@e -  Una    CSTCI/IIC1TV 
+OL,13, F00:20  FPlac@e -  Una    CSTCI/IIC1TV 
 OL,14,         Fvita rubata                   
 OL,15,         FQuarto episodio               
-OL,16, G01:00  GQuo vadis, Aida?CST           
+OL,16, G01:05  GQuo vadis, Aida?CST           
 OL,17, F02:40  FTG Notte                      
-OL,18, G02:40  GMeteoCST                      
-OL,19, F02:45  FIl QuotidianoCST              
-OL,20, G03:00  GLo SpecchioCST                
+OL,18, G02:55  GMeteoCST                      
+OL,19, F03:00  FIl QuotidianoCST              
+OL,20, G03:10  GLo SpecchioCST                
 OL,24,AIndice    BSport    CMeteo    FTV&Radio
 FL,101,180,500,700,0,100

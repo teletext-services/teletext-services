@@ -3,27 +3,27 @@ PN,56701
 SC,0001
 PS,C200
 CT,15,T
-OL,0,     G567 WDR Text GSo 29.11.26 21:46:37
+OL,0,     G567 WDR Text GMo 30.11.26 07:46:58
 OL,1,]D]        G]               @]  CSERVICE
 OL,2,]D]GWDR     ]DWEEZE          ]          
 OL,3,]T5D     Abflug                    
-OL,4,                 STAND 21:44            
+OL,4,                 STAND 07:37            
 OL,6,CZEIT  FLUGNR. NACH      ERWARTET BEMERK
-OL,7,B21:05 FR 7605 TENERIFFA-SU 21:17 gestar
-OL,8, 06:05 FR 8612 MALAGA             Morgen
-OL,9,B06:20 FR 5489 PORTO              Morgen
-OL,10, 06:25 FR 6212 ALICANTE           Morgen
-OL,11,B07:15 FR 8332 TIRANA             Morgen
-OL,12, 07:25 FR 6357 NADOR              Morgen
-OL,13,B11:25 FR 7560 MARRAKESCH         Morgen
-OL,14, 11:30 FR 5781 FARO               Morgen
-OL,15,B13:15 FR 9642 FUERTEVENTUR       Morgen
-OL,16, 13:25 FR 6390 BARCELONA          Morgen
-OL,17,B13:40 FR 1820 TANGER             Morgen
-OL,18, 14:05 FR 5885 FES                Morgen
-OL,19,B15:15 FR 1816 RABAT              Morgen
-OL,20, 18:35 FR 2126 ZAGREB             Morgen
-OL,21,B18:50 FR 5688 EDINBURGH          Morgen
+OL,7,B06:05 FR 8612 MALAGA                   
+OL,8, 06:20 FR 5489 PORTO                    
+OL,9,B06:25 FR 6212 ALICANTE     08:40 verspa
+OL,10, 07:15 FR 8332 TIRANA       08:25 verspa
+OL,11,B11:25 FR 7560 MARRAKESCH               
+OL,12, 11:30 FR 5781 FARO                     
+OL,13,B13:10 FR 1820 TANGER                   
+OL,14, 13:15 FR 9642 FUERTEVENTUR             
+OL,15,B13:25 FR 6390 BARCELONA                
+OL,16, 14:05 FR 5885 FES                      
+OL,17,B15:15 FR 1816 RABAT                    
+OL,18, 18:35 FR 2126 ZAGREB                   
+OL,19,B18:50 FR 5688 EDINBURGH                
+OL,20, 21:20 FR 8632 SEVILLA                  
+OL,21,B06:00 FR 8612 MALAGA             Morgen
 OL,23,]D555 < ]bersicht   H|rgesch{digte > 570
 OL,24,A]G- 566B]G+ 569C]DWeeze \        G(1/2)
 FL,566,569,0,0,0,100
@@ -31,13 +31,15 @@ PN,56702
 SC,0002
 PS,C200
 CT,15,T
-OL,0,     G567 WDR Text GSo 29.11.26 21:46:37
+OL,0,     G567 WDR Text GMo 30.11.26 07:46:58
 OL,1,]D]        G]               @]  CSERVICE
 OL,2,]D]GWDR     ]DWEEZE          ]          
 OL,3,]T5D     Abflug                    
-OL,4,                 STAND 21:44            
+OL,4,                 STAND 07:37            
 OL,6,CZEIT  FLUGNR. NACH      ERWARTET BEMERK
-OL,7,B21:20 FR 8632 SEVILLA            Morgen
+OL,7,B06:05 FR 7562 TENERIFFA-SU       Morgen
+OL,8, 07:10 FR 4986 AGADIR             Morgen
+OL,9,B07:40 FR 5489 PORTO              Morgen
 OL,23,]D555 < ]bersicht   H|rgesch{digte > 570
 OL,24,A]G- 566B]G+ 569C]DWeeze \        G(2/2)
 FL,566,569,0,0,0,100

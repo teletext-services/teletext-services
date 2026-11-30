@@ -3,7 +3,7 @@ PN,89901
 SC,0001
 PS,C200
 CT,8,T
-OL,0,       G899  SRF info  29.11.26 18:30:24
+OL,0,       G899  SRF info  30.11.26 04:30:12
 OL,1,G]@TELETEXT MOBILE                      
 OL,2,G                                  J   J
 OL,3,CDer TELETEXT f}r das Smartphone        
@@ -32,7 +32,7 @@ PN,89902
 SC,0002
 PS,C200
 CT,8,T
-OL,0,       G899  SRF info  29.11.26 18:30:24
+OL,0,       G899  SRF info  30.11.26 04:30:12
 OL,1,A]GINLAND                          SRF  
 OL,2,G]@]bersichten 104 - 106                
 OL,3,                                  X16:39
@@ -58,7 +58,7 @@ PN,89903
 SC,0003
 PS,C200
 CT,8,T
-OL,0,       G899  SRF info  29.11.26 18:30:24
+OL,0,       G899  SRF info  30.11.26 04:30:12
 OL,1,A]GINLAND                          SRF  
 OL,2,G]@]bersichten 104 - 106                
 OL,3,                                  X16:35
@@ -77,7 +77,7 @@ PN,89904
 SC,0004
 PS,C200
 CT,8,T
-OL,0,       G899  SRF info  29.11.26 18:30:24
+OL,0,       G899  SRF info  30.11.26 04:30:12
 OL,1,A]GINLAND          G]@ 29.11.26 15:24G $
 OL,2,G                                       
 OL,3,CGesamtresultat                   X15:24
@@ -93,22 +93,24 @@ PN,89905
 SC,0005
 PS,C200
 CT,8,T
-OL,0,       G899  SRF info  29.11.26 18:30:24
+OL,0,       G899  SRF info  30.11.26 04:30:12
 OL,1,A]GSUISSE                          RTS  
 OL,2,G]@Sommaires 104 - 106                  
-OL,3,                                  X16:51
-OL,6,CVOTATIONS CANTONALES:                  
-OL,7,GGE/Seymaz-Sud: d#classement refus#     
-OL,8,GVS/a#roport de Sion: 56,93% de oui     
-OL,9,GVS: salaire minimum rejet#             
-OL,10,G                                       
-OL,11,GAG: imp|t sur le revenu r#duit         
-OL,12,GLU: contre le "num#rique d'abord"      
-OL,13,GBL: abo moins cher pour les jeunes     
-OL,14,G                                       
-OL,15,CELECTIONS CANTONALES FRIBOURGEOISES:   
-OL,16,GL'UDC sortant Ph.Demierre #ject#       
-OL,17,G                                       
+OL,3,                                  X18:51
+OL,5,CVOTATIONS CANTONALES:                  
+OL,6,GGE/Seymaz-Sud: d#classement refus#     
+OL,7,GVS/a#roport de Sion: 56,93% de oui     
+OL,8,GVS: salaire minimum rejet#             
+OL,9,G                                       
+OL,10,GAG: imp|t sur le revenu r#duit         
+OL,11,GLU: contre le "num#rique d'abord"      
+OL,12,GBL: abo moins cher pour les jeunes     
+OL,13,G                                       
+OL,14,CELECTIONS CANTONALES FRIBOURGEOISES:   
+OL,15,GL'UDC sortant Ph.Demierre #ject#       
+OL,16,GPh.Demierre: d#cision populaire        
+OL,17,GPr#fets: la gauche perd la Sarine      
+OL,18,G                                       
 OL,23,A]                                      
 OL,24,AKurz]bersicht  BSport  CMeteo FTV&Radio
 FL,101,180,500,700,0,100
@@ -116,18 +118,21 @@ PN,89906
 SC,0006
 PS,C200
 CT,8,T
-OL,0,       G899  SRF info  29.11.26 18:30:24
+OL,0,       G899  SRF info  30.11.26 04:30:12
 OL,1,A]GSUISSE                          RTS  
 OL,2,G]@Sommaires 104 - 106                  
-OL,3,                                  X16:56
-OL,7,CVOTATIONS COMMUNALES:                  
-OL,8,GBienne et Berne acceptent le budget    
-OL,9,GGE/affichage: Bardonnex dit non        
-OL,10,G                                       
-OL,11,CEN BREF:                               
-OL,12,GElections/Vevey: 2e tour n#cessaire    
-OL,13,GVD/Bex: qualit# de l'eau alt#r#e       
-OL,14,G                                       
+OL,3,                                  X22:42
+OL,6,CVOTATIONS COMMUNALES:                  
+OL,7,GBienne et Berne acceptent le budget    
+OL,8,GGE/affichage: Bardonnex dit non        
+OL,9,G                                       
+OL,10,CSUCCESSION DE GUY PARMELIN:            
+OL,11,GP.A.Schnegg ne se prononce pas         
+OL,12,G                                       
+OL,13,CEN BREF:                               
+OL,14,GElections/Vevey: 2e tour n#cessaire    
+OL,15,G                                       
+OL,16,G                                       
 OL,23,A]                                      
 OL,24,AKurz]bersicht  BSport  CMeteo FTV&Radio
 FL,101,180,500,700,0,100
@@ -135,7 +140,7 @@ PN,89907
 SC,0007
 PS,C200
 CT,8,T
-OL,0,       G899  SRF info  29.11.26 18:30:24
+OL,0,       G899  SRF info  30.11.26 04:30:12
 OL,1,A]GSUISSE          G]@ 29.11.26 15:24G %
 OL,2,G                                       
 OL,3,CTous les r#sultats               X15:24
@@ -151,19 +156,20 @@ PN,89908
 SC,0008
 PS,C200
 CT,8,T
-OL,0,       G899  SRF info  29.11.26 18:30:24
+OL,0,       G899  SRF info  30.11.26 04:30:12
 OL,1,A]GAUSLAND                         SRF  
 OL,2,W]@]bersichten 130 - 132                
-OL,3,                                  X17:08
-OL,7,CANGRIFFE AUF DEUTSCHLAND:              
-OL,8,GSpionage- und Sabotageakte             
+OL,3,                                  X04:14
+OL,6,CPARLAMENTSWAHLEN IN SPANIEN:           
+OL,7,GRechtsb}ndnis gewinnt deutlich         
+OL,8,GRekorde bei der Wahlbeteiligung        
 OL,9,G                                       
-OL,10,CREGIERUNGSBILDUNG IN ISRAEL:           
-OL,11,GNetanjahu trifft Eisenkot              
-OL,12,GAbbas r{umt Koalitionsh}rde aus        
-OL,13,G                                       
-OL,14,CPARLAMENTSWAHLEN IN SPANIEN:           
-OL,15,G40 Mio. Stimmberechtigte w{hlen        
+OL,10,CINTERNATIONALE TRUPPE IN GAZA:         
+OL,11,GIsraels Regierung gibt gr}nes Licht    
+OL,12,G                                       
+OL,13,CREGIERUNGSBILDUNG IN ISRAEL:           
+OL,14,GNetanjahu trifft Eisenkot              
+OL,15,GAbbas r{umt Koalitionsh}rde aus        
 OL,16,G                                       
 OL,23,A]                                      
 OL,24,AKurz]bersicht  BSport  CMeteo FTV&Radio
@@ -172,19 +178,19 @@ PN,89909
 SC,0009
 PS,C200
 CT,8,T
-OL,0,       G899  SRF info  29.11.26 18:30:24
+OL,0,       G899  SRF info  30.11.26 04:30:12
 OL,1,A]GAUSLAND                         SRF  
 OL,2,W]@]bersichten 130 - 132                
-OL,3,                                  X15:35
-OL,7,CLOKALWAHLEN IN TAIWAN:                 
-OL,8,GChina reagiert auf Wahlergebnisse      
-OL,9,GTaipeh bleibt bei Opposition           
-OL,10,G                                       
-OL,11,CKRIEG IM NAHEN OSTEN:                  
-OL,12,GT|dlicher Vorfall im Westjordanland    
-OL,13,G                                       
-OL,14,CEU: CO2-REGEL F]R HYBRIDE:             
-OL,15,GStrengere Vorgaben erst ab 2030        
+OL,3,                                  X04:14
+OL,7,CREGIERUNGSPROTESTE IN ALBANIEN:        
+OL,8,GErneut Verletzte und Festnahmen        
+OL,9,G                                       
+OL,10,CANGRIFFE AUF DEUTSCHLAND:              
+OL,11,GSpionage- und Sabotageakte             
+OL,12,G                                       
+OL,13,CLOKALWAHLEN IN TAIWAN:                 
+OL,14,GChina reagiert auf Wahlergebnisse      
+OL,15,GTaipeh bleibt bei Opposition           
 OL,16,G                                       
 OL,23,A]                                      
 OL,24,AKurz]bersicht  BSport  CMeteo FTV&Radio
@@ -193,12 +199,12 @@ PN,89910
 SC,0010
 PS,C200
 CT,8,T
-OL,0,       G899  SRF info  29.11.26 18:30:24
+OL,0,       G899  SRF info  30.11.26 04:30:12
 OL,1,A]GAUSLAND                         SRF  
 OL,2,W]@]bersichten 130 - 132                
-OL,3,                                  X17:33
-OL,9,CERNEUT PROTESTE IN FRANKREICH:         
-OL,10,GWeniger Menschen auf der Strasse       
+OL,3,                                  X04:16
+OL,9,CKURZMELDUNGEN:                         
+OL,10,GMehr als 6000 Ebola-Tote               
 OL,11,G                                       
 OL,23,A]                                      
 OL,24,AKurz]bersicht  BSport  CMeteo FTV&Radio
@@ -207,18 +213,26 @@ PN,89911
 SC,0011
 PS,C200
 CT,8,T
-OL,0,       G899  SRF info  29.11.26 18:30:24
+OL,0,       G899  SRF info  30.11.26 04:30:12
 OL,1,A]GETRANGER                        RTS  
 OL,2,G]@Sommaires 130 - 132                  
-OL,3,                                  X17:52
-OL,7,CCONFLIT ISRAELO-PALESTINIEN:           
-OL,8,GPremi`re peine de mort demand#e        
-OL,9,GElections palestiniennes de 2027       
-OL,10,GCivil tu# par l'arm#e @ Naplouse       
-OL,11,G                                       
-OL,12,CMANIFESTATION EN TURQUIE:              
-OL,13,GContre la corruption et la pauvret#    
-OL,14,G                                       
+OL,3,                                  X23:03
+OL,5,CELECTIONS LEGISLATIVES EN ESPAGNE:     
+OL,6,GLa victoire de la droite se dessine    
+OL,7,G                                       
+OL,8,CCONFLIT ISRAELO-PALESTINIEN:           
+OL,9,GISR: d#ploiement de l'ISF valid#       
+OL,10,GPremi`re peine de mort demand#e        
+OL,11,GElections palestiniennes de 2027       
+OL,12,GCivil tu# par l'arm#e @ Naplouse       
+OL,13,G                                       
+OL,14,CGOUVERNEMENT SUEDOIS:                  
+OL,15,GU.Kristersson soutenu par le Centre    
+OL,16,G                                       
+OL,17,CGUERRE AU MOYEN-ORIENT:                
+OL,18,GStarlink pas utilis# par l'Iran        
+OL,19,GBateau de p\che iranien touch#         
+OL,20,G                                       
 OL,23,A]@                                     
 OL,24,AKurz]bersicht  BSport  CMeteo FTV&Radio
 FL,101,180,500,700,0,100
@@ -226,19 +240,25 @@ PN,89912
 SC,0012
 PS,C200
 CT,8,T
-OL,0,       G899  SRF info  29.11.26 18:30:24
+OL,0,       G899  SRF info  30.11.26 04:30:12
 OL,1,A]GETRANGER                        RTS  
 OL,2,G]@Sommaires 130 - 132                  
-OL,3,                                  X18:21
-OL,7,CGOUVERNEMENT ISRAELIEN:                
-OL,8,GRencontre de Netanyahu et Eisenkot     
-OL,9,G                                       
-OL,10,CGUERRE AU MOYEN-ORIENT:                
-OL,11,GBateau de p\che iranien touch#         
-OL,12,G                                       
-OL,13,CGUERRE EN UKRAINE:                     
-OL,14,GRUS: plus de 1000 drones intercept#    
-OL,15,G                                       
+OL,3,                                  X23:03
+OL,5,CMANIFESTATIONS EN ALBANIE:             
+OL,6,GDeuxi`me journ#e d'affrontements       
+OL,7,G                                       
+OL,8,CSCANDALE AUTOUR DU PATRON DE NVIDIA:   
+OL,9,GAudition de Jensen Huang au Congr`s    
+OL,10,G                                       
+OL,11,CINVESTITURE DE LULA AU BRESIL:         
+OL,12,G"Aucun int#r\t" pour Javier Milei      
+OL,13,G                                       
+OL,14,CELECTIONS LOCALES EN EQUATEUR:         
+OL,15,G13,8 millions d'#lecteurs aux urnes    
+OL,16,G                                       
+OL,17,CMANIFESTATION EN TURQUIE:              
+OL,18,GContre la corruption et la pauvret#    
+OL,19,G                                       
 OL,23,A]                                      
 OL,24,AKurz]bersicht  BSport  CMeteo FTV&Radio
 FL,101,180,500,700,0,100
@@ -246,13 +266,19 @@ PN,89913
 SC,0013
 PS,C200
 CT,8,T
-OL,0,       G899  SRF info  29.11.26 18:30:24
+OL,0,       G899  SRF info  30.11.26 04:30:12
 OL,1,A]GETRANGER                        RTS  
 OL,2,G]@Sommaires 130 - 132                  
-OL,3,                                  X18:21
-OL,9,CCHILI/GEANT DE TARAPACA:               
-OL,10,GQuatorze Fran~ais arr\t#s              
-OL,11,G                                       
+OL,3,                                  X23:04
+OL,7,CGOUVERNEMENT ISRAELIEN:                
+OL,8,GRencontre de Netanyahu et Eisenkot     
+OL,9,G                                       
+OL,10,CGUERRE EN UKRAINE:                     
+OL,11,GRUS: plus de 1000 drones intercept#    
+OL,12,G                                       
+OL,13,CCHILI/GEANT DE TARAPACA:               
+OL,14,GQuatorze Fran~ais arr\t#s              
+OL,15,G                                       
 OL,23,A]                                      
 OL,24,AKurz]bersicht  BSport  CMeteo FTV&Radio
 FL,101,180,500,700,0,100

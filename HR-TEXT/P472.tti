@@ -3,20 +3,18 @@ PN,47201
 SC,0001
 PS,C200
 CT,15,T
-OL,0,           Fhr-textGSo 29.11.26F14:40:01
+OL,0,           Fhr-textGMo 30.11.26F00:40:34
 OL,1,Qppppppppppppppppppppppppppppppppppppppp
 OL,2,A]GFELDHOCKEYG]A        2.BL S}d M{nner 
 OL,3,Q#######################################
 OL,4,BSamstag, 28. November                  
-OL,5, Frankfurt 80     - N}rnberg HTC.... 7:8
-OL,6, R}sselsheimer RK - Hanauer THC..... 8:9
-OL,7, ASV M}nchen      - Wiesbaden THC... 7:8
-OL,9,BSonntag, 29. November         14.00 Uhr
-OL,10, Wiesbaden THC    - R}sselsheimer RK -:-
-OL,11,B                              15.30 Uhr
-OL,12, ASV M}nchen      - Frankfurt 80.... -:-
-OL,13,B                              16.00 Uhr
-OL,14, N}rnberg HTC     - Hanauer THC..... -:-
+OL,5, Frankfurt 80    - N}rnberg HTC...  7:8 
+OL,6, R}sselsheimer R - Hanauer THC....  8:9 
+OL,7, ASV M}nchen     - Wiesbaden THC..  7:8 
+OL,9,BSonntag, 29. November                  
+OL,10, Wiesbaden THC   - R}sselsheimer R 10:7 
+OL,11, ASV M}nchen     - Frankfurt 80...  4:11
+OL,12, N}rnberg HTC    - Hanauer THC....  7:4 
 OL,23,G]A                          Tabelle -> 
 OL,24,AInhalt A-Z BNachrichten  CWetter FSport
 FL,102,112,170,200,0,100
@@ -24,22 +22,22 @@ PN,47202
 SC,0002
 PS,C200
 CT,15,T
-OL,0,           Fhr-textGSo 29.11.26F14:40:01
+OL,0,           Fhr-textGMo 30.11.26F00:40:34
 OL,1,Qppppppppppppppppppppppppppppppppppppppp
 OL,2,A]GFELDHOCKEYG]A        2.BL S}d M{nner 
 OL,3,Q#######################################
-OL,4,B 1.Hanauer THC..........   1   9:8   3 
-OL,5,  2.N}rnberger HTC.......   1   8:7   3 
-OL,6,  3.Wiesbadener THC......   1   8:7   3 
-OL,7,  4.HC Ludwigsburg.......   0   0:0   0 
-OL,8,  5.Stuttgarter Kickers..   0   0:0   0 
-OL,9,  6.TC BW Berlin.........   0   0:0   0 
-OL,10,  7.TG Frankenthal.......   0   0:0   0 
-OL,11,  8.TuS Lichterfelde.....   0   0:0   0 
-OL,12,  9.Zehlendorfer Wespen..   0   0:0   0 
-OL,13, 10.R}sselsheimer RK.....   1   8:9   0 
-OL,14, 11.ASV M}nchen..........   1   7:8   0 
-OL,15, 12.SC Frankfurt 1880....   1   7:8   0 
+OL,4,B 1.Wiesbadener THC......   2  18:14  6 
+OL,5,  2.N}rnberger HTC.......   2  15:11  6 
+OL,6,  3.SC Frankfurt 1880....   2  18:12  3 
+OL,7,  4.Hanauer THC..........   2  13:15  3 
+OL,8,  5.HC Ludwigsburg.......   0   0:0   0 
+OL,9,  6.Stuttgarter Kickers..   0   0:0   0 
+OL,10,  7.TC BW Berlin.........   0   0:0   0 
+OL,11,  8.TG Frankenthal.......   0   0:0   0 
+OL,12,  9.TuS Lichterfelde.....   0   0:0   0 
+OL,13, 10.Zehlendorfer Wespen..   0   0:0   0 
+OL,14, 11.R}sselsheimer RK.....   2  15:19  0 
+OL,15, 12.ASV M}nchen..........   2  11:19  0 
 OL,23,G]A                      2.BL Frauen -> 
 OL,24,AInhalt A-Z BNachrichten  CWetter FSport
 FL,102,112,170,200,0,100
@@ -47,7 +45,7 @@ PN,47203
 SC,0003
 PS,C200
 CT,15,T
-OL,0,           Fhr-textGSo 29.11.26F14:40:01
+OL,0,           Fhr-textGMo 30.11.26F00:40:35
 OL,1,Qppppppppppppppppppppppppppppppppppppppp
 OL,2,A]GFELDHOCKEYG]A        2.BL S}d Frauen 
 OL,3,Q#######################################
@@ -55,12 +53,10 @@ OL,4,BSamstag, 28. November
 OL,5, Frankfurt 80 - K.Stuttgart........  3:4
 OL,6, Obermenzing  - HG N}rnberg........  3:4
 OL,7, N}rnberg     - Hanauer THC........  4:4
-OL,9,BSonntag, 29. November         13.00 Uhr
-OL,10, K.Stuttgart  - Hanauer THC........  -:-
-OL,11,B                              13.45 Uhr
-OL,12, HG N}rnberg  - Frankfurt 80.......  -:-
-OL,13,B                              14.00 Uhr
-OL,14, Obermenzing  - N}rnberg...........  -:-
+OL,9,BSonntag, 29. November                  
+OL,10, K.Stuttgart  - Hanauer THC........  3:6
+OL,11, HG N}rnberg  - Frankfurt 80.......  5:3
+OL,12, Obermenzing  - N}rnberg...........  4:3
 OL,23,G]A                          Tabelle -> 
 OL,24,AInhalt A-Z BNachrichten  CWetter FSport
 FL,102,112,170,200,0,100
@@ -68,16 +64,16 @@ PN,47204
 SC,0004
 PS,C200
 CT,15,T
-OL,0,           Fhr-textGSo 29.11.26F14:40:01
+OL,0,           Fhr-textGMo 30.11.26F00:40:35
 OL,1,Qppppppppppppppppppppppppppppppppppppppp
 OL,2,A]GFELDHOCKEYG]A        2.BL S}d Frauen 
 OL,3,Q#######################################
-OL,4,B1.HG N}rnberg........    1    4:3    3 
-OL,5, 2.K.Stuttgart........    1    4:3    3 
-OL,6, 3.Hanauer THC........    1    4:4    1 
-OL,7, 4.N}rnberger HTC.....    1    4:4    1 
-OL,8, 5.SC Frankfurt 1880..    1    3:4    0 
-OL,9, 6.TuS Obermenzing....    1    3:4    0 
+OL,4,B1.HG N}rnberg........    2     9:6   6 
+OL,5, 2.Hanauer THC........    2    10:7   4 
+OL,6, 3.TuS Obermenzing....    2     7:7   3 
+OL,7, 4.K.Stuttgart........    2     7:9   3 
+OL,8, 5.N}rnberger HTC.....    2     7:8   1 
+OL,9, 6.SC Frankfurt 1880..    2     6:9   0 
 OL,23,G]A                      2.BL M{nner -> 
 OL,24,AInhalt A-Z BNachrichten  CWetter FSport
 FL,102,112,170,200,0,100

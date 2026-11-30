@@ -3,12 +3,12 @@ PN,69701
 SC,0001
 PS,C200
 CT,15,T
-OL,0,     G697 WDR Text GSo 29.11.26 21:50:00
+OL,0,     G697 WDR Text GMo 30.11.26 07:50:42
 OL,1,]D]        G]               @]  CVERKEHR
 OL,2,]D]GWDR     ]DVERKEHRS-INFO  ]          
 OL,3,]T5                                
 OL,4, f}r A44,A45,A46                        
-OL,5, Stand: 29.11.2026 21:43 Uhr            
+OL,5, Stand: 30.11.2026 07:48 Uhr            
 OL,7, Auf der A44 Kassel Richtung Dortmund   
 OL,8, ist die Anschlussstelle B}ren wegen    
 OL,9, Bauarbeiten f}r mehrere Monate         
@@ -24,27 +24,71 @@ OL,20, Auf der A44 Kassel Richtung Dortmund
 OL,21, ist im Kreuz Dortmund/Unna die         
 OL,22, Verbindung zur A1 Richtung K|ln        
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,A]G- 696B]G+ 698  \               G(1/2)
+OL,24,A]G- 696B]G+ 698  \               G(1/4)
 FL,696,698,0,0,0,100
 PN,69702
 SC,0002
 PS,C200
 CT,15,T
-OL,0,     G697 WDR Text GSo 29.11.26 21:50:00
+OL,0,     G697 WDR Text GMo 30.11.26 07:50:42
 OL,1,]D]        G]               @]  CVERKEHR
 OL,2,]D]GWDR     ]DVERKEHRS-INFO  ]          
 OL,3,]T5                                
 OL,4, voraussichtlich bis zum 7. Dezember    
 OL,5, gesperrt.                              
-OL,7, Auf der A46 D}sseldorf Richtung        
-OL,8, Wuppertal ist die Anschlussstelle      
-OL,9, Wuppertal-Varresbeck wegen Bauarbeiten 
-OL,10, bis Mitte Dezember gesperrt.           
+OL,7, A45 Gie~en Richtung Dortmund zwischen  
+OL,8, Hagen-S}d und Dortmund-S}d etwa 10     
+OL,9, Minuten plus, 6 km stockender Verkehr  
+OL,11, A45 Dortmund Richtung Hagen zwischen   
+OL,12, Kreuz Dortmund-Nordwest und Kreuz      
+OL,13, Dortmund-West etwa 10 Minuten plus, 4  
+OL,14, km stockender Verkehr                  
+OL,16, A46 Heinsberg Richtung D}sseldorf      
+OL,17, zwischen Grevenbroich und Kreuz        
+OL,18, Neuss-West etwa 20 Minuten plus, 10 km 
+OL,19, stockender Verkehr                     
+OL,21, Auf der A46 D}sseldorf Richtung        
+OL,22, Wuppertal ist die Anschlussstelle      
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,24,A]G- 696B]G+ 698  \               G(2/4)
+FL,696,698,0,0,0,100
+PN,69703
+SC,0003
+PS,C200
+CT,15,T
+OL,0,     G697 WDR Text GMo 30.11.26 07:50:42
+OL,1,]D]        G]               @]  CVERKEHR
+OL,2,]D]GWDR     ]DVERKEHRS-INFO  ]          
+OL,3,]T5                                
+OL,4, Wuppertal-Varresbeck wegen Bauarbeiten 
+OL,5, bis Mitte Dezember gesperrt.           
+OL,7, A46 Brilon Richtung Arnsberg-Neheim    
+OL,8, zwischen Arnsberg-Altstadt und         
+OL,9, Neheim-S}d etwa 10 Minuten plus, 3 km  
+OL,10, Stau                                   
 OL,12, Auf der A46 Wuppertal Richtung         
 OL,13, D}sseldorf ist die Anschlussstelle     
 OL,14, Wuppertal-Wichlinghausen               
 OL,15, voraussichtlich bis Herbst 2027        
 OL,16, gesperrt.                              
+OL,18, A46 Wuppertal Richtung D}sseldorf      
+OL,19, zwischen Wuppertal-Cronenberg und      
+OL,20, Hilden etwa 10 Minuten plus, 6 km Stau 
+OL,22, A46 D}sseldorf Richtung Heinsberg      
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,A]G- 696B]G+ 698  \               G(2/2)
+OL,24,A]G- 696B]G+ 698  \               G(3/4)
+FL,696,698,0,0,0,100
+PN,69704
+SC,0004
+PS,C200
+CT,15,T
+OL,0,     G697 WDR Text GMo 30.11.26 07:50:42
+OL,1,]D]        G]               @]  CVERKEHR
+OL,2,]D]GWDR     ]DVERKEHRS-INFO  ]          
+OL,3,]T5                                
+OL,4, zwischen Neuss-Reuschenberg und        
+OL,5, Neuss-Holzheim etwa 15 Minuten plus, 2 
+OL,6, km Stau                                
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,24,A]G- 696B]G+ 698  \               G(4/4)
 FL,696,698,0,0,0,100

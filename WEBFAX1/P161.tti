@@ -1,25 +1,42 @@
 DE,WEBFAX1 161
-PN,16100
-SC,0000
-PS,8008
+PN,16101
+SC,0001
+PS,C000
 CT,20,T
-OL,0,       GCEEFAX 1 161 Sun 29 NovC19:18/04
-OL,1,Wj5hw1~{4k7juhw1{$                  
+OL,0,       GCEEFAX 1 161 Mon 30 NovC05:55/22
+OL,1,Wj5hw1~{4k7juhw1{$             G1/2 
 OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
 OL,3,GUK weather for today and tomorrow      
-OL,5,CThis Evening and Tonight:FA cloudy and 
-OL,6,Fdry night ahead for England and Wales, 
-OL,7,Fwith clear spells and patchy fog       
-OL,8,Ftowards the southeast. In the          
-OL,9,Fnorthwest, a rain band arrives         
-OL,10,Faccompanied by gusty winds, with       
-OL,11,Fcoastal gales at times. Feeling milder 
-OL,12,Fthan Saturday night.                   
-OL,14,CMonday:FA wet and windy day for most,  
-OL,15,Fwith yellow rain warnings in effect    
-OL,16,Ffor the western half of Great Britain. 
-OL,17,FFeeling exceptionally mild for the     
-OL,18,Ftime of year, especially overnight.    
+OL,5,CToday:FPersistent and occasionally     
+OL,6,Fheavy rain spreads eastwards, with     
+OL,7,Flocalised flooding possible. Only the  
+OL,8,Ffar southeast of England will see a    
+OL,9,Fmostly dry day. Strong winds become    
+OL,10,Fmore widespread, although northern     
+OL,11,Fareas will see a slight easing of the  
+OL,12,Fstrongest gusts.                       
+OL,14,CTonight:FA wet and windy night for     
+OL,15,Fall, though the heaviest bursts are    
+OL,16,Fstill most likely in western areas.    
+OL,17,FGales continue around Welsh and        
+OL,18,Fwestern Scottish coasts. A mild night. 
+OL,23,QppppppppppppppppppppGSource: Met Office
+OL,24,ANext Page  BWeather  CReg News  FReg TV
+FL,162,160,301,260,0,100
+PN,16102
+SC,0002
+PS,C000
+CT,20,T
+OL,0,       GCEEFAX 1 161 Mon 30 NovC05:55/22
+OL,1,Wj5hw1~{4k7juhw1{$             G2/2 
+OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
+OL,3,GUK weather for today and tomorrow      
+OL,5,CTuesday:FThe wind and rain continue    
+OL,6,Fmoving across the country, before      
+OL,7,Fstarting to die away across Scotland   
+OL,8,Fand Northern Ireland by mid-afternoon. 
+OL,9,FShowers continue behind the rain in    
+OL,10,Fwestern areas.                         
 OL,23,QppppppppppppppppppppGSource: Met Office
 OL,24,ANext Page  BWeather  CReg News  FReg TV
 FL,162,160,301,260,0,100

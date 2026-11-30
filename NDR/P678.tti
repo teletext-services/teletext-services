@@ -3,7 +3,7 @@ PN,67801
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G678FNDR TEXT GSo 29.11.B15:40:48
+OL,0,       G678FNDR TEXT GMo 30.11.B01:40:25
 OL,1, ]T  5                                  
 OL,2, ]Tthi,0<d                              
 OL,3, ]T5kjp%7iD LUFTG]TEDATEN               
@@ -11,16 +11,16 @@ OL,4,F]T  %D     Hamburg
 OL,5, EINSTUNDENMITTEL F]R OZON UND NO2 UND  
 OL,6, GESTRIGE FEINSTAUB-TAGESMITTEL (PM10)  
 OL,7, in Mikrogramm je Kubikmeter Luft       
-OL,9,FStand: 29. November 2026    15:00 Uhr  
+OL,9,FStand: 30. November 2026    01:00 Uhr  
 OL,10, STATION            OZON    NO2   PM10  
 OL,11, -------------------------------------  
-OL,12,FAltona Elbhang        -     11     18  
-OL,13, Bergstedt            33      8      -  
+OL,12,FAltona Elbhang        -     30     22  
+OL,13, Bergstedt            14     17      -  
 OL,14,FFinkenwerder Airbus   -      9      -  
-OL,15, Finkenwerder West     -      9     16  
-OL,16,FFlughafen            29     18     17  
-OL,17, Habichtstra~e         -     27     21  
-OL,18,FKieler Stra~e         -     22     19  
+OL,15, Finkenwerder West     -     10     20  
+OL,16,FFlughafen            10     24     21  
+OL,17, Habichtstra~e         -     22     25  
+OL,18,FKieler Stra~e         -     29     23  
 OL,23,D]G673<                      BREMEN >679
 OL,24,AInhalt BSport CFernsehen FWetter G(1/2)
 FL,101,200,300,650,0,100
@@ -28,7 +28,7 @@ PN,67802
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G678FNDR TEXT GSo 29.11.B15:40:48
+OL,0,       G678FNDR TEXT GMo 30.11.B01:40:25
 OL,1, ]T  5                                  
 OL,2, ]Tthi,0<d                              
 OL,3, ]T5kjp%7iD LUFTG]TEDATEN               
@@ -36,16 +36,16 @@ OL,4,F]T  %D     Hamburg
 OL,5, EINSTUNDENMITTEL F]R OZON UND NO2 UND  
 OL,6, GESTRIGE FEINSTAUB-TAGESMITTEL (PM10)  
 OL,7, in Mikrogramm je Kubikmeter Luft       
-OL,9,FStand: 29. November 2026    15:00 Uhr  
+OL,9,FStand: 30. November 2026    01:00 Uhr  
 OL,10, STATION            OZON    NO2   PM10  
 OL,11, -------------------------------------  
-OL,12,FMax-Brauer-Allee      -     17     20  
-OL,13, Neugraben            30      8     18  
-OL,14,FNiendorf              -     16     17  
-OL,15, Sternschanze         28     12     19  
-OL,16,FStresemannstra~e      -     20     21  
-OL,17, Veddel                -     18     22  
-OL,18,FWilhelmsburg         29      9     17  
+OL,12,FMax-Brauer-Allee      -     35     25  
+OL,13, Neugraben            24      9     21  
+OL,14,FNiendorf              -     27     21  
+OL,15, Sternschanze          9     22     22  
+OL,16,FStresemannstra~e      -     31     24  
+OL,17, Veddel                -     15     23  
+OL,18,FWilhelmsburg          9     20     20  
 OL,21, Internet:  https://luft.hamburg.de     
 OL,23,D]G673<                      BREMEN >679
 OL,24,AInhalt BSport CFernsehen FWetter G(2/2)

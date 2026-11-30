@@ -3,8 +3,8 @@ PN,47801
 SC,0001
 PS,C100
 CT,15,T
-OL,0,       G478 YLE TEKSTI-TV 29.03.19:53:21
-OL,1,D]G     Lauantaivakio 1 KRS 48     1/8  
+OL,0,       G478 YLE TEKSTI-TV 30.03.05:53:25
+OL,1,D]G     Lauantaivakio 1 KRS 48     1/9  
 OL,2,B        TULOKSET 28.11.2026            
 OL,3,  1 Manchester U - Brentford   B  0-4 2 
 OL,4,  2 Leeds U      - Coventry C  B  3-0 1 
@@ -33,8 +33,8 @@ PN,47802
 SC,0002
 PS,C100
 CT,15,T
-OL,0,       G478 YLE TEKSTI-TV 29.03.19:53:21
-OL,1,D]G     Lauantaivakio 1 KRS 48     2/8  
+OL,0,       G478 YLE TEKSTI-TV 30.03.05:53:25
+OL,1,D]G     Lauantaivakio 1 KRS 48     2/9  
 OL,2,B        TULOKSET 28.11.2026            
 OL,3,K                                       
 OL,4,B   Voitonjako:                         
@@ -63,8 +63,8 @@ PN,47803
 SC,0003
 PS,C100
 CT,15,T
-OL,0,       G478 YLE TEKSTI-TV 29.03.19:53:21
-OL,1,D]G 14.00 Sunnuntaivakio 2 KRS 48  3/8  
+OL,0,       G478 YLE TEKSTI-TV 30.03.05:53:25
+OL,1,D]G 14.00 Sunnuntaivakio 2 KRS 48  3/9  
 OL,2,B        TULOKSET 29.11.2026            
 OL,3,  1 Everton      - Liverpool   B  1-1 X 
 OL,4,  2 Brighton     - Newcastle U B  0-1 2 
@@ -93,8 +93,38 @@ PN,47804
 SC,0004
 PS,C100
 CT,15,T
-OL,0,       G478 YLE TEKSTI-TV 29.03.19:53:21
-OL,1,D]G      Liiga-Vakio 4 KRS 48      4/8  
+OL,0,       G478 YLE TEKSTI-TV 30.03.05:53:25
+OL,1,D]G 18.15 Sunnuntaivakio 3 KRS 48  4/9  
+OL,2,B        TULOKSET 30.11.2026            
+OL,3,  1 Arsenal      - Manchester CB  2-2 X 
+OL,4,  2 Celta        - Villarreal  B  1-2 2 
+OL,5,  3 Real Socieda - Sevilla     B  2-4 2 
+OL,6,B-------------------------------------- 
+OL,7,  4 Roma         - Monza       B  4-0 1 
+OL,8,  5 Como         - Juventus    B  3-0 1 
+OL,9,  6 Hoffenheim   - FC Augsburg B  0-4 2 
+OL,10,B-------------------------------------- 
+OL,11,  7 Bor. Dortmun - Leverkusen  B  1-2 2 
+OL,12,  8 Toulouse     - Rennes      B  3-2 1 
+OL,13,  9 Lyon         - Monaco      B  1-3 2 
+OL,14,B-------------------------------------- 
+OL,15, 10 Union SG     - KAA Gent    B  3-1 1 
+OL,16, 11 N.E.C.       - FC Twente   B  0-1 2 
+OL,17, 12 FC Porto     - Sporting CP B  2-0 1 
+OL,18,FKohteet 1 - 7 Minivakiota              
+OL,19,K                                       
+OL,20,BVoitonjako:G12 oikein  3 055,51 E (7)  
+OL,21,G            11 oikein     81,17 E      
+OL,22,G            10 oikein      6,50 E      
+OL,23,BMinivakio: G7 oikein     162,00 E (28) 
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47805
+SC,0005
+PS,C100
+CT,15,T
+OL,0,       G478 YLE TEKSTI-TV 30.03.05:53:25
+OL,1,D]G      Liiga-Vakio 4 KRS 48      5/9  
 OL,2,B        TULOKSET 28.11.2026            
 OL,3,  1 Ilves        - HIFK        B  3-1 1 
 OL,4,  2 SaiPa        - Jokerit     B  3-3 X 
@@ -119,72 +149,72 @@ OL,22,K
 OL,23,K                                       
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
-PN,47805
-SC,0005
-PS,C100
-CT,15,T
-OL,0,       G478 YLE TEKSTI-TV 29.03.19:53:21
-OL,1,D]G      Futisvakio 9 KRS 48       5/8  
-OL,2,B        TULOKSET 27.11.2026            
-OL,3,  1 SC Braga     - KuPS        B  4-0 1 
-OL,4,  2 SC Freiburg  - FC Twente   B  2-1 1 
-OL,5,  3 Nordsjaellan - PanathinaikoB  3-2 1 
-OL,6,B-------------------------------------- 
-OL,7,  4 Crystal P    - Real SociedaB  2-1 1 
-OL,8,  5 Sunderland   - Jagiellon.B.B  1-1 X 
-OL,9,  6 Juventus     - Omonoia     B  4-1 1 
-OL,10,B-------------------------------------- 
-OL,11,  7 Hoffenheim   - Sturm Graz  B  3-1 1 
-OL,12,  8 N.E.C.       - Rennes      B  3-1 1 
-OL,13,  9 Sparta Praha - AZ          B  2-4 2 
-OL,14,B-------------------------------------- 
-OL,15, 10 SCU Torreens - Celtic      B  1-2 2 
-OL,16, 11 OFI          - RSC AnderlecB  1-3 2 
-OL,17, 12 Ferencvaros  - NK Celje    B  0-0 X 
-OL,18,FKohteet 1 - 7 Minivakiota              
-OL,19,K                                       
-OL,20,BVoitonjako:G12 oikein   426,76 E (28)  
-OL,21,G            11 oikein    21,54 E       
-OL,22,G            10 oikein     2,11 E       
-OL,23,BMinivakio: G7 oikein     13,44 E (214) 
-OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
-FL,100,200,300,400,0,100
 PN,47806
 SC,0006
 PS,C100
 CT,15,T
-OL,0,       G478 YLE TEKSTI-TV 29.03.19:53:21
-OL,1,D]G      L{tk{vakio 10 KRS 48      6/8  
-OL,2,B        TULOKSET 27.11.2026            
-OL,3,  1 HIFK         - SaiPa       B  4-3 1 
-OL,4,  2 Lukko        - Jukurit     B  4-1 1 
-OL,5,  3 Tappara      - K-Espoo     B  2-0 1 
+OL,0,       G478 YLE TEKSTI-TV 30.03.05:53:25
+OL,1,D]G       NFL-Vakio 8 KRS 48       6/9  
+OL,2,B        TULOKSET 01.12.2026            
+OL,3,  1 DET Lions   - CHI Bears  B35-39   2 
+OL,4,  2 DAL Cowboys - PHI Eagles B38-39   2 
+OL,5,  3 BUF Bills   - KC Chiefs  B13-10   1 
 OL,6,B-------------------------------------- 
-OL,7,  4 KalPa        - JYP         B  0-3 2 
-OL,8,  5 KooKoo       - HPK         B  1-4 2 
-OL,9,  6 TUTO Hockey  - JoKP        B  3-5 2 
+OL,7,  4 PIT Steelers - DEN Broncos B 27-5 1 
+OL,8,  5 MIN Vikings - ATL FalconsB28-14   1 
+OL,9,  6 MIA Dolphin - NY Jets    B12-23   2 
 OL,10,B-------------------------------------- 
-OL,11,  7 RoKi         - K-Vantaa    B  4-5 2 
-OL,12,  8 KeuPa HT     - Hermes      B  2-1 1 
-OL,13,  9 Ketter{      - IPK         B  2-1 1 
+OL,11,  7 IND Colts   - NY Giants  B30-34   2 
+OL,12,  8 HOU Texans  - BAL Ravens B23-23   X 
+OL,13,  9 CIN Bengals  - NO Saints   B 19-9 1 
 OL,14,B-------------------------------------- 
-OL,15, 10 LeKi         - S-Kiekko    B  3-4 2 
-OL,16, 11 Laser HT     - Urho        B  4-1 1 
-OL,17, 12 FPS          - Hunters     B  2-4 2 
-OL,18,FKohteet 1 - 7 Minivakiota              
-OL,19,K                                       
-OL,20,BVoitonjako:G12 oikein  7 728,88 E (1)  
-OL,21,G            11 oikein    154,74 E      
-OL,22,G            10 oikein     12,03 E      
-OL,23,BMinivakio: G7 oikein      55,02 E (50) 
+OL,15, 10 JAX Jaguars - TEN Titans B37-20   1 
+OL,16, 11 LA Chargers  - NE Patriots B        
+OL,17, 12 SF 49ers     - SEA SeahawksB        
+OL,18, 13 ARI Cardinal - WSH CommandeB        
+OL,19,B-------------------------------------- 
+OL,20,FKohteet 1 - 7 Minivakiota              
+OL,21,C>>>>>>                                 
+OL,22,K                                       
+OL,23,K                                       
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
 PN,47807
 SC,0007
 PS,C100
 CT,15,T
-OL,0,       G478 YLE TEKSTI-TV 29.03.19:53:21
-OL,1,D]G      Futisvakio 11 KRS 48      7/8  
+OL,0,       G478 YLE TEKSTI-TV 30.03.05:53:25
+OL,1,D]G       NFL-Vakio 8 KRS 48       7/9  
+OL,2,B        TULOKSET 01.12.2026            
+OL,3, 14 CLE Browns   - LV Raiders  B        
+OL,4, 15 TB Buccaneer - CAR PanthersB        
+OL,5,K                                       
+OL,6,K                                       
+OL,7,K                                       
+OL,8,K                                       
+OL,9,K                                       
+OL,10,K                                       
+OL,11,K                                       
+OL,12,K                                       
+OL,13,K                                       
+OL,14,K                                       
+OL,15,K                                       
+OL,16,K                                       
+OL,17,K                                       
+OL,18,K                                       
+OL,19,K                                       
+OL,20,K                                       
+OL,21,K                                       
+OL,22,K                                       
+OL,23,K                                       
+OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
+FL,100,200,300,400,0,100
+PN,47808
+SC,0008
+PS,C100
+CT,15,T
+OL,0,       G478 YLE TEKSTI-TV 30.03.05:53:25
+OL,1,D]G      Futisvakio 11 KRS 48      8/9  
 OL,2,B        TULOKSET 28.11.2026            
 OL,3,  1 Nottingham   - Chelsea     B  3-2 1 
 OL,4,  2 Levante      - Racing Sant.B  1-3 2 
@@ -209,12 +239,12 @@ OL,22,G            10 oikein     206,10 E
 OL,23,BMinivakio: G7 oikein      879,54 E (3) 
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
-PN,47808
-SC,0008
+PN,47809
+SC,0009
 PS,C100
 CT,15,T
-OL,0,       G478 YLE TEKSTI-TV 29.03.19:53:21
-OL,1,D]G   Valioliiga-Vakio 12 KRS 48   8/8  
+OL,0,       G478 YLE TEKSTI-TV 30.03.05:53:25
+OL,1,D]G   Valioliiga-Vakio 12 KRS 48   9/9  
 OL,2,B        TULOKSET 29.11.2026            
 OL,3,  1 Nottingham   - Chelsea     B  3-2 1 
 OL,4,  2 Manchester U - Brentford   B  0-4 2 
@@ -231,9 +261,9 @@ OL,14,B--------------------------------------
 OL,15, 10 Arsenal      - Manchester CB  2-2 X 
 OL,16,FKohteet 1 - 6 Minivakiota              
 OL,17,K                                       
-OL,18,K                                       
-OL,19,K                                       
-OL,20,K                                       
+OL,18,BVoitonjako:G10 oikein           -      
+OL,19,G            9 oikein     287,91 E (21) 
+OL,20,BMinivakio: G6 oikein     128,55 E (8)  
 OL,21,K                                       
 OL,22,K                                       
 OL,23,K                                       

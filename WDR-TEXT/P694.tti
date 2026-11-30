@@ -1,28 +1,53 @@
 DE,WDR-TEXT 694
-PN,69400
-SC,0000
-PS,8208
+PN,69401
+SC,0001
+PS,C200
 CT,15,T
-OL,0,     G694 WDR Text GSo 29.11.26 21:50:20
+OL,0,     G694 WDR Text GMo 30.11.26 07:50:36
 OL,1,]D]        G]               @]  CVERKEHR
 OL,2,]D]GWDR     ]DVERKEHRS-INFO  ]          
 OL,3,]T5                                
 OL,4, f}r A4                                 
-OL,5, Stand: 29.11.2026 21:43 Uhr            
-OL,7, Die A4 K|ln Richtung Olpe ist zwischen 
-OL,8, K|ln-Klettenberg und K|ln-Eifeltor f}r 
-OL,9, den Schwerverkehr }ber 44 Tonnen       
-OL,10, dauerhaft gesperrt. Umleitungen sind   
-OL,11, eingerichtet.                          
-OL,13, Die A4 K|ln Richtung Olpe ist zwischen 
-OL,14, Engelskirchen und Bielstein bis zum 4. 
-OL,15, Dezember gesperrt. Dort werden         
-OL,16, LKW-Schranken aufgebaut. Umleitungen   
-OL,17, sind ausgeschildert.                   
-OL,19, Die A4 Olpe Richtung K|ln ist zwischen 
-OL,20, Reichshof/Bergneustadt und Gummersbach 
-OL,21, bis Mitte Dezember gesperrt.           
-OL,22, Umleitungen sind eingerichtet.         
+OL,5, Stand: 30.11.2026 07:48 Uhr            
+OL,7, A4 K|ln Richtung Heerlen/Aachen        
+OL,8, zwischen Kreuz K|ln-Gremberg und       
+OL,9, K|ln-Poll ist eine ungesicherte        
+OL,10, Unfallstelle                           
+OL,12, A4 Aachen Richtung K|ln zwischen Kreuz 
+OL,13, K|ln-West und K|ln-Klettenberg 4 km    
+OL,14, stockender Verkehr                     
+OL,16, Die A4 K|ln Richtung Olpe ist zwischen 
+OL,17, K|ln-Klettenberg und K|ln-Eifeltor f}r 
+OL,18, den Schwerverkehr }ber 44 Tonnen       
+OL,19, dauerhaft gesperrt. Umleitungen sind   
+OL,20, eingerichtet.                          
+OL,22, Die A4 K|ln Richtung Olpe ist zwischen 
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,A]G- 693B]G+ 695  \                     
+OL,24,A]G- 693B]G+ 695  \               G(1/2)
+FL,693,695,0,0,0,100
+PN,69402
+SC,0002
+PS,C200
+CT,15,T
+OL,0,     G694 WDR Text GMo 30.11.26 07:50:36
+OL,1,]D]        G]               @]  CVERKEHR
+OL,2,]D]GWDR     ]DVERKEHRS-INFO  ]          
+OL,3,]T5                                
+OL,4, Engelskirchen und Bielstein bis zum 4. 
+OL,5, Dezember gesperrt. Dort werden         
+OL,6, LKW-Schranken aufgebaut. Umleitungen   
+OL,7, sind ausgeschildert.                   
+OL,9, Die A4 Olpe Richtung K|ln ist zwischen 
+OL,10, Reichshof/Bergneustadt und Gummersbach 
+OL,11, bis Mitte Dezember gesperrt.           
+OL,12, Umleitungen sind eingerichtet.         
+OL,14, A4 K|ln Richtung Aachen zwischen       
+OL,15, Dreieck Heumar und Kreuz K|ln-S}d etwa 
+OL,16, 20 Minuten plus, 5 km Stau             
+OL,18, A4 K|ln Richtung Aachen zwischen       
+OL,19, Eschweiler-West und Aachen-Laurensberg 
+OL,20, etwa 10 Minuten plus, 6 km stockender  
+OL,21, Verkehr                                
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,24,A]G- 693B]G+ 695  \               G(2/2)
 FL,693,695,0,0,0,100

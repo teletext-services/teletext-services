@@ -3,29 +3,29 @@ PN,48801
 SC,0001
 PS,C100
 CT,15,T
-OL,0,       GDR   S488  son 29 nov   13:58:20
+OL,0,       GDR   S488  son 29 nov   23:48:16
 OL,1,D]G                                     
 OL,2,D]G        AARHUS   INDENRIGS/UDENRIGS  
 OL,3,D]G        AIRPORT             ANKOMST  
 OL,4,T#######################################
 OL,5,CTID  FORV FLY    FRA         BEMARK    
 OL,6,   -------  2026-11-29  -------         
-OL,7, 1520      SM3900 Hurghada              
-OL,8, 1815      SK1259 Kobenhavn             
-OL,9, 1815      AF4574 Kobenhavn             
-OL,10, 1815      KL8436 Kobenhavn             
-OL,11, 2035      FR712  London                
-OL,12, 2255      FR4970 Gdansk                
-OL,13, 2350      SK1273 Kobenhavn             
-OL,14, 2350      AF4573 Kobenhavn             
-OL,15, 2350      KL8488 Kobenhavn             
-OL,16, 2350      TP5518 Kobenhavn             
-OL,17,   -------  2026-11-30  -------         
-OL,18, 0915      SK1243 Kobenhavn             
-OL,19, 0915      EY3932 Kobenhavn             
-OL,20, 0915      SQ2657 Kobenhavn             
-OL,21, 0945      FR712  London                
-OL,22, 1335      SK1257 Kobenhavn             
+OL,7, 2350 2350 SK1273 Kobenhavn     Landed 2
+OL,8, 2350 2350 AF4573 Kobenhavn     Landed 2
+OL,9, 2350 2350 KL8488 Kobenhavn     Landed 2
+OL,10, 2350 2350 TP5518 Kobenhavn     Landed 2
+OL,11,   -------  2026-11-30  -------         
+OL,12, 0915      SK1243 Kobenhavn             
+OL,13, 0915      EY3932 Kobenhavn             
+OL,14, 0915      SQ2657 Kobenhavn             
+OL,15, 0945      FR712  London                
+OL,16, 1335      SK1257 Kobenhavn             
+OL,17, 1335      AF4572 Kobenhavn             
+OL,18, 1335      EY3931 Kobenhavn             
+OL,19, 1335      KL8434 Kobenhavn             
+OL,20, 1335      TP5573 Kobenhavn             
+OL,21, 1620      SK1245 Kobenhavn             
+OL,22, 1620      AF4574 Kobenhavn             
 OL,23, ]A487@AFGANG      P5A480@FLY       1/2 
 OL,24,  ANyheder    BSport    CTV    FVejret  
 FL,110,200,300,400,0,100
@@ -33,27 +33,21 @@ PN,48802
 SC,0002
 PS,C100
 CT,15,T
-OL,0,       GDR   S488  son 29 nov   13:57:50
+OL,0,       GDR   S488  son 29 nov   23:47:46
 OL,1,D]G                                     
 OL,2,D]G        AARHUS   INDENRIGS/UDENRIGS  
 OL,3,D]G        AIRPORT             ANKOMST  
 OL,4,T#######################################
 OL,5,CTID  FORV FLY    FRA         BEMARK    
-OL,6, 1335      AF4572 Kobenhavn             
-OL,7, 1335      EY3931 Kobenhavn             
-OL,8, 1335      KL8434 Kobenhavn             
-OL,9, 1335      TP5573 Kobenhavn             
-OL,10, 1620      SK1245 Kobenhavn             
-OL,11, 1620      AF4574 Kobenhavn             
-OL,12, 1620      KL8440 Kobenhavn             
-OL,13, 1815      SK1259 Kobenhavn             
-OL,14, 1815      AF4574 Kobenhavn             
-OL,15, 1815      KL8436 Kobenhavn             
-OL,16, 2250      FR4970 Gdansk                
-OL,17, 2350      SK1273 Kobenhavn             
-OL,18, 2350      KL8488 Kobenhavn             
-OL,19,   -------  2026-12-01  -------         
-OL,20, 0910      M3188  Bremen                
+OL,6, 1620      KL8440 Kobenhavn             
+OL,7, 1815      SK1259 Kobenhavn             
+OL,8, 1815      AF4574 Kobenhavn             
+OL,9, 1815      KL8436 Kobenhavn             
+OL,10, 2250      FR4970 Gdansk                
+OL,11, 2350      SK1273 Kobenhavn             
+OL,12, 2350      KL8488 Kobenhavn             
+OL,13,   -------  2026-12-01  -------         
+OL,14, 0910      M3188  Bremen                
 OL,22, ]                                      
 OL,23, ]A487@AFGANG      P5A480@FLY       2/2 
 OL,24,  ANyheder    BSport    CTV    FVejret  

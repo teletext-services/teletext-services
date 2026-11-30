@@ -3,24 +3,26 @@ PN,22000
 SC,0000
 PS,8208
 CT,15,T
-OL,0,       G220FNDR TEXT GSo 29.11.B15:28:20
+OL,0,       G220FNDR TEXT GMo 30.11.B01:28:29
 OL,1, ]T  5                                  
 OL,2, ]Tthi,0<d                              
 OL,3, ]T5kjp%7iD Bundesliga                  
 OL,4,F]T  %                                  
-OL,5,FTSG Hoffenheim - FC Augsburg  -:- (-:-)
-OL,7,CSonntag, 17.30 Uhr                     
-OL,9,FVoraussichtliche Aufstellungen         
+OL,5,FTSG Hoffenheim - FC Augsburg  0:4 (0:4)
+OL,7,FTore:G0:1 Keitel (12.), 0:2 Rieder     
+OL,8, (23.), 0:3 Wolf (34.), 0:4 Bah (45.+7) 
+OL,9,FRot:GRots (20./TSG/Halten)             
 OL,11,FHoffenheim:GBaumann - Coufal, Machida, 
-OL,12, Bernardo, Rots - Avdullahu, Burger -   
-OL,13, Wimmer, Daghim - Lemperle, Hlozek      
-OL,14, (Trainer: Ilzer)                       
-OL,16,FAugsburg:GDahmen - Matsima, Bah,       
-OL,17, Schnitzer - Wolf, Fellhauer, Rieder,   
-OL,18, Behrens - Kade, Claude-Maurice -       
-OL,19, Gregoritsch (Interimstrainer: )        
-OL,21,FSchiedsrichter:GJ|llenbeck             
-OL,22,FZuschauer:                             
+OL,12, Rots - B.Conte (46.Bernardo), Avdullahu
+OL,13, (82.Lenz), Daghim - Wimmer             
+OL,14, (61.Asllani), Prass - Lemperle         
+OL,15, (61.Hlozek), Kramaric (71.Moerstedt)   
+OL,17,FAugsburg:GDahmen -CBahG(46.Schnitzer), 
+OL,18, Keitel, Brackelmann (84.Seol) - Wolf,  
+OL,19, Fellhauer, Rieder,CBehrensG(75.Husic) -
+OL,20, Kade, Claude-Maurice (57.Ibrahimovic) -
+OL,21, Gregoritsch (57.Ribeiro)               
+OL,22,FS.:GJ|llenbeckF              Z.:G25.000
 OL,23,D]G200<<  Quelle: ARD Text          >221
 OL,24,AInhalt    BSport   CFernsehen   FWetter
 FL,101,200,300,650,0,100

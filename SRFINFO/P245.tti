@@ -3,19 +3,23 @@ PN,24501
 SC,0001
 PS,C200
 CT,8,T
-OL,0,       G245  SRF info  29.11.26 18:19:37
-OL,1,C]@FUSSBALL         G]@29.11.26 18:13G"=
+OL,0,       G245  SRF info  30.11.26 04:19:41
+OL,1,C]@FUSSBALL         G]@29.11.26 20:13G"=
 OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
 OL,3,                                    1/4 
-OL,4,CAS Roma     - Monza      A *C 1:0 (.:.)
-OL,5,G12'Malen.                              
-OL,9,FAS Roma:GSvilar;GBalerdi,GNdicka,G     
-OL,10,GHermoso;GLulli,GCristante,GKone,G      
-OL,11,GWesley;GSoule,GMora;GMalen.            
-OL,15,FMonza:GThiam;GKouadio,GGoglitschidse,G 
-OL,16,GCarboni;GBirindelli,GColombo,GPessina,G
-OL,17,GMangas;GMota,GRobinson;GVarela.        
-OL,21,FStadio Olimpico                        
+OL,4,CAS Roma     - Monza         C 4:0 (3:0)
+OL,5,G12'Malen,G24'/36'Soule,G90+1'Castro.   
+OL,9,FAS Roma:GSvilar;CBalerdi,GNdicka,G     
+OL,10,GHermosoG(71'Koulierakis);GLulli,G      
+OL,11,GCristante,GKone,GWesleyG(71'Ghilardi);G
+OL,12,GSouleG(58'Dybala),GMoraC(88'Pisilli);G 
+OL,13,GMalenG(46'Castro).                     
+OL,15,FMonza:GThiam;GKouadio,GGoglitschidseG  
+OL,16,G(53'Ziolkowski),CCarboniG(68'Lucchesi);
+OL,17,GBirindelliG(85'Toure),GColomboG(84'Foe 
+OL,18,GOndoa),GPessina,GMangas;GMota,GRobinson
+OL,19,G(69'Zeballos);GVarela.                 
+OL,21,FStadio Olimpico: 62000                 
 OL,22,GGiuseppe ColluG(ITA)                   
 OL,24,AKurz]bersicht  BSport  CMeteo FTV&Radio
 FL,101,180,500,700,0,100
@@ -23,19 +27,31 @@ PN,24502
 SC,0002
 PS,C200
 CT,8,T
-OL,0,       G245  SRF info  29.11.26 18:19:37
-OL,1,C]@FUSSBALL         G]@24.11.26 12:34G"=
+OL,0,       G245  SRF info  30.11.26 04:19:41
+OL,1,C]@FUSSBALL         G]@29.11.26 23:01G"=
 OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
 OL,3,                                    2/4 
-OL,4,CComo        - Juventus   CSO 20.45 Uhr 
-OL,21,FGiuseppe Sinigaglia                    
+OL,4,CComo        - Juventus      C 3:0 (1:0)
+OL,5,G45+1'Paz,G63'/80'Douvikas.             
+OL,9,FComo:GButez;GCouto,GRamon,GChalobahG   
+OL,10,G(70'Kempf),CValleG(36'Kaiki);GMillaG   
+OL,11,G(36'Ricci),GPerrone;GBaturina,GPaz,GDa 
+OL,12,GCunhaG(70'Liberali);GDouvikasG         
+OL,13,G(84'Papaccioli).                       
+OL,15,FJuventus:GVicario;GKaluluG(81'Cabal),G 
+OL,16,GBremer,GLucumi;GCelikG(89'Gatti),G     
+OL,17,GMcKennie,GSarrG(70'Conceicao),G        
+OL,18,GKoopmeiners,GCambiasoG(70'Alajbegovic);
+OL,19,AKolo Muani/5',GWoltemadeG(70'Ekhator). 
+OL,21,FGiuseppe Sinigaglia: 13456             
+OL,22,GMaurizio MarianiG(ITA)                 
 OL,24,AKurz]bersicht  BSport  CMeteo FTV&Radio
 FL,101,180,500,700,0,100
 PN,24503
 SC,0003
 PS,C200
 CT,8,T
-OL,0,       G245  SRF info  29.11.26 18:19:37
+OL,0,       G245  SRF info  30.11.26 04:19:41
 OL,1,C]@FUSSBALL         G]@24.11.26 12:34G"=
 OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
 OL,3,                                    3/4 
@@ -47,7 +63,7 @@ PN,24504
 SC,0004
 PS,C200
 CT,8,T
-OL,0,       G245  SRF info  29.11.26 18:19:37
+OL,0,       G245  SRF info  30.11.26 04:19:41
 OL,1,C]@FUSSBALL         G]@24.11.26 12:34G"=
 OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
 OL,3,                                    4/4 

@@ -3,7 +3,7 @@ PN,65201
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G19:01:58
+OL,0,       BSWR BW C   Mo, 30.11.26G05:01:41
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
 OL,3,T#########"######################"######
@@ -21,7 +21,7 @@ PN,65202
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G19:01:58
+OL,0,       BSWR BW C   Mo, 30.11.26G05:01:41
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
 OL,3,T#########"######################"######
@@ -37,16 +37,15 @@ PN,65203
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       BSWR BW C   So, 29.11.26G19:01:58
+OL,0,       BSWR BW C   Mo, 30.11.26G05:01:41
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
 OL,3,T#########"######################"######
-OL,10,CWARNUNG vor MARKANTER GL[TTE           
-OL,11, G}ltig: So 15:00 bis Mo 00:00          
-OL,13,FNeustadt an der Weinstra~e             
-OL,14,FBad D}rkheim                           
-OL,16, Es besteht erh|hte Gl{ttegefahr durch  
-OL,17, gefrierenden Regen.                    
-OL,23,D]GQuelle:DWD  Stand:10:32  Hinweise 654
+OL,10,FWARNUNG vor NEBEL                      
+OL,11, G}ltig: Mo 03:50 bis Mo 11:00          
+OL,13,FBad D}rkheim                           
+OL,15, Es tritt verbreitet Nebel mit          
+OL,16, Sichtweiten unter 150 Metern auf.      
+OL,23,D]GQuelle:DWD  Stand:03:50  Hinweise 654
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100

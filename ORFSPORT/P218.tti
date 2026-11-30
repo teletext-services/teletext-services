@@ -3,29 +3,23 @@ PN,21801
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G218CORF SPORT+G29.11.26 16:46:28
+OL,0,       G218CORF SPORT+G30.11.26 02:46:24
 OL,1,A]G                             Fu~ball 
 OL,2,A]GSPORT  ]A         Spanien, 14.Runde \
 OL,3,Q#########G                        1/3  
-OL,4,CSonntag                                
-OL,5,FValencia      - Osasuna      F1:1 (0:0)
-OL,6, Duro 74.; R.Garcia 63.                 
-OL,7,C16.15h                                 
-OL,8,FLa Coruna     - Barcelona    A1:2F(-:-)
-OL,9, Aubameyang 9.; Yamal 2., Olmo 20.      
-OL,10,C18.30h                                 
-OL,11,FCelta         - Villarreal   F-:- (-:-)
-OL,12,C21.00h                                 
-OL,13,FR.Sociedad    - Sevilla      F-:- (-:-)
-OL,14,CMontag                                 
-OL,15,GEspanyol      - Getafe       G21.00h   
-OL,16,CSamstag                                
-OL,17,FReal Madrid   - Alaves       F1:2 (0:1)
-OL,18, K.Mbappe 69.; Martinez 22., Perez 61.  
-OL,19, Gelb-Rot: Bellingham 88./R             
-OL,20,FElche         - Atl.Madrid   F2:3 (1:3)
-OL,21, M.Neto 26., Sangare 48.; Grimaldo 5./E,
-OL,22, Lee Kang-In 7., Alvarez 41.            
+OL,4,CMontag, 21.00h                         
+OL,5,FEspanyol      - Getafe       F-:- (-:-)
+OL,7,CSonntag                                
+OL,8,FLa Coruna     - Barcelona    F1:5 (1:2)
+OL,9, Aubameyang 9.; Yamal 2., Olmo 20.,     
+OL,10, Raphinha 50.,83.,91.                   
+OL,11,FR.Sociedad    - Sevilla      F2:4 (0:2)
+OL,12, Luka Sucic 49., Diaz 90.; Correia 2.,  
+OL,13, Vargas 37., Fofana 84., Romero 96.     
+OL,14,FCelta         - Villarreal   F1:2 (1:1)
+OL,15, Jutgla 30.; Mikautadse 3./E,54.        
+OL,16,FValencia      - Osasuna      F1:1 (0:0)
+OL,17, Duro 74.; R.Garcia 63.                 
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
@@ -33,21 +27,27 @@ PN,21802
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G218CORF SPORT+G29.11.26 16:46:28
+OL,0,       G218CORF SPORT+G30.11.26 02:46:24
 OL,1,A]G                             Fu~ball 
 OL,2,A]GSPORT  ]A         Spanien, 14.Runde \
 OL,3,Q#########G                        2/3  
-OL,4,CSamstag (Forts.)                       
-OL,5,FBetis         - R.Vallecano  F0:1 (0:0)
-OL,6, de Frutos 72.                          
-OL,7,FMalaga        - Bilbao       F3:4 (1:4)
-OL,8, Cajuste 36., Nino 49.,82.; Sancet 27., 
-OL,9, Berenguer 34., N.Williams 38.,         
-OL,10, Rincon 44.                             
-OL,12,CFreitag                                
-OL,13,FLevante       - Santander    F1:3 (1:0)
-OL,14, Romero 42.; Pablo Garcia 66.,95.,      
-OL,15, Zabiri 81.                             
+OL,4,CSamstag                                
+OL,5,FReal Madrid   - Alaves       F1:2 (0:1)
+OL,6, K.Mbappe 69.; Martinez 22., Perez 61.  
+OL,7, Gelb-Rot: Bellingham 88./R             
+OL,8,FElche         - Atl.Madrid   F2:3 (1:3)
+OL,9, M.Neto 26., Sangare 48.; Grimaldo 5./E,
+OL,10, Lee Kang-In 7., Alvarez 41.            
+OL,11,FBetis         - R.Vallecano  F0:1 (0:0)
+OL,12, de Frutos 72.                          
+OL,13,FMalaga        - Bilbao       F3:4 (1:4)
+OL,14, Cajuste 36., Nino 49.,82.; Sancet 27., 
+OL,15, Berenguer 34., N.Williams 38.,         
+OL,16, Rincon 44.                             
+OL,18,CFreitag                                
+OL,19,FLevante       - Santander    F1:3 (1:0)
+OL,20, Romero 42.; Pablo Garcia 66.,95.,      
+OL,21, Zabiri 81.                             
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
@@ -55,25 +55,25 @@ PN,21803
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G218CORF SPORT+G29.11.26 16:46:28
+OL,0,       G218CORF SPORT+G30.11.26 02:46:25
 OL,1,A]G                             Fu~ball 
-OL,2,A]GSPORT  ]ELIVE!  A  Spanien, Tabelle \
+OL,2,A]GSPORT  ]A       A  Spanien, Tabelle \
 OL,3,Q#########G                        3/3  
-OL,4,G 1 FC Barcelona    14 13  0  1 53:16 39
+OL,4,G 1 FC Barcelona    14 13  0  1 56:16 39
 OL,5,G 2 Atletico Madrid 14 11  1  2 29:12 34
 OL,6,G 3 Real Madrid     14 11  0  3 34:13 33
 OL,7,G 4 Betis Sevilla   14  8  3  3 21:17 27
-OL,8,F 5 Real Sociedad   13  7  1  5 23:23 22
-OL,9,F 6 Rac.Santander   14  6  2  6 23:33 20
-OL,10,G 7 Athletic Bilbao 13  5  4  4 19:15 19
-OL,11,G 8 Depor.Alaves    14  5  4  5 20:19 19
-OL,12,G 9 Sevilla FC      13  5  4  4 18:20 19
-OL,13,G10 CA Osasuna      14  4  4  6 14:24 16
-OL,14,G11 Villarreal CF   13  4  3  6 19:18 15
+OL,8,F 5 Sevilla FC      14  6  4  4 22:22 22
+OL,9,F 6 Real Sociedad   14  7  1  6 25:27 22
+OL,10,G 7 Rac.Santander   14  6  2  6 23:33 20
+OL,11,G 8 Athletic Bilbao 13  5  4  4 19:15 19
+OL,12,G 9 Depor.Alaves    14  5  4  5 20:19 19
+OL,13,G10 Villarreal CF   14  5  3  6 21:19 18
+OL,14,G11 CA Osasuna      14  4  4  6 14:24 16
 OL,15,G12 Espanyol Barc.  13  4  3  6 14:14 15
-OL,16,G13 Depor.La Coruna 14  3  6  5 17:19 15
+OL,16,G13 Depor.La Coruna 14  3  6  5 17:22 15
 OL,17,G14 Rayo Vallecano  13  4  3  6 16:22 15
-OL,18,G15 Celta de Vigo   13  2  7  4 11:12 13
+OL,18,G15 Celta de Vigo   14  2  7  5 12:14 13
 OL,19,G16 Valencia CF     14  3  4  7 10:21 13
 OL,20,G17 Levante UD      14  2  6  6 18:25 12
 OL,21,F18 Getafe CF       13  3  3  7  8:21 12

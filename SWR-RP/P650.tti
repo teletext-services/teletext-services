@@ -3,7 +3,7 @@ PN,65001
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G19:28:36
+OL,0,       BSWR RLPC   Mo, 30.11.26G05:28:51
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
 OL,3,T#########"######################"######
@@ -20,24 +20,39 @@ PN,65002
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G19:28:37
+OL,0,       BSWR RLPC   Mo, 30.11.26G05:28:51
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
 OL,3,T#########"######################"######
-OL,10,CWARNUNG vor MARKANTER GL[TTE           
-OL,11, G}ltig: So 12:00 bis Mo 09:00          
+OL,10,FWARNUNG vor GL[TTE                     
+OL,11, G}ltig: Mo 00:30 bis Mo 09:00          
 OL,13,FBad Kreuznach                          
 OL,14,FMainz-Bingen und Stadt Mainz           
-OL,16, Es besteht erh|hte Gl{ttegefahr durch  
-OL,17, gefrierenden Regen.                    
-OL,23,D]GQuelle:DWD  Stand:16:02  Hinweise 654
+OL,16, Es besteht Gl{ttegefahr.               
+OL,23,D]GQuelle:DWD  Stand:00:30  Hinweise 654
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
 PN,65003
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G19:28:37
+OL,0,       BSWR RLPC   Mo, 30.11.26G05:28:51
+OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
+OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
+OL,3,T#########"######################"######
+OL,10,FWARNUNG vor NEBEL                      
+OL,11, G}ltig: Mo 03:50 bis Mo 11:00          
+OL,13,FBad Kreuznach                          
+OL,15, Es tritt verbreitet Nebel mit          
+OL,16, Sichtweiten unter 150 Metern auf.      
+OL,23,D]GQuelle:DWD  Stand:03:50  Hinweise 654
+OL,24,A]berblick  BNachrichten CWetter  FSport
+FL,101,112,151,200,0,100
+PN,65004
+SC,0004
+PS,C200
+CT,15,T
+OL,0,       BSWR RLPC   Mo, 30.11.26G05:28:51
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
 OL,3,T#########"######################"######
@@ -49,11 +64,11 @@ OL,16, und -2 `C auf.
 OL,23,D]GQuelle:DWD  Stand:12:32  Hinweise 654
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100
-PN,65004
-SC,0004
+PN,65005
+SC,0005
 PS,C200
 CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G19:28:37
+OL,0,       BSWR RLPC   Mo, 30.11.26G05:28:51
 OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
 OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
 OL,3,T#########"######################"######
@@ -62,21 +77,5 @@ OL,12, G}ltig: Mo 00:00 bis Mo 09:00
 OL,14,FAlzey-Worms                            
 OL,16, Es besteht Gl{ttegefahr.               
 OL,23,D]GQuelle:DWD  Stand:16:02  Hinweise 654
-OL,24,A]berblick  BNachrichten CWetter  FSport
-FL,101,112,151,200,0,100
-PN,65005
-SC,0005
-PS,C200
-CT,15,T
-OL,0,       BSWR RLPC   So, 29.11.26G19:28:37
-OL,1,Tppppppppp`pppppppppppppppppppppp`pppppp
-OL,2,D]GSWR >>P5GUNWETTERWARNUNGEN   P5      
-OL,3,T#########"######################"######
-OL,10,CWARNUNG vor MARKANTER GL[TTE           
-OL,11, G}ltig: So 15:00 bis Mo 00:00          
-OL,13,FAlzey-Worms                            
-OL,15, Es besteht erh|hte Gl{ttegefahr durch  
-OL,16, gefrierenden Regen.                    
-OL,23,D]GQuelle:DWD  Stand:10:32  Hinweise 654
 OL,24,A]berblick  BNachrichten CWetter  FSport
 FL,101,112,151,200,0,100

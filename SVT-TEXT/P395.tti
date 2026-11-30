@@ -1,9 +1,9 @@
 DE,SVT-TEXT 395
-PN,39500
-SC,0000
-PS,8108
+PN,39501
+SC,0001
+PS,C100
 CT,15,T
-OL,0,      GSVT Text 395  S|n 29 novC18:32:07
+OL,0,      GSVT Text 395  M}n 30 novC00:08:28
 OL,1,D]G             M]LSERVICE              
 OL,3,BFotboll LaLiga                         
 OL,4,FValencia         - Osasuna          1-1
@@ -15,10 +15,25 @@ OL,10,                   CRaphinha 50
 OL,11,                   CRaphinha 83         
 OL,12,                   CRaphinha 90+1       
 OL,14,BFotboll Serie A                        
-OL,15,GRoma         - Monza        2 - 0B18:00
+OL,15,FRoma             - Monza            4-0
 OL,16,CMalen 12                               
 OL,17,CSoul` 24                               
-OL,19,GComo         - Juventus     X - XB20:45
+OL,18,CSoul` 36                               
+OL,19,CCastro 90+1                            
 OL,23,D]G M}lserviceindex 376 * Resultat 330  
-OL,24,ANyheter   BSport    CV{der    FInneh}ll
+OL,24,ANyheter BSport CV{der FInneh}llG  (1/2)
+FL,100,300,400,700,0,100
+PN,39502
+SC,0002
+PS,C100
+CT,15,T
+OL,0,      GSVT Text 395  M}n 30 novC00:08:28
+OL,1,D]G             M]LSERVICE              
+OL,3,BFotboll Serie A                        
+OL,4,FComo             - Juventus         3-0
+OL,5,CPaz 45+1          AUtv: Kolo Muan 5    
+OL,6,CDouvikas 64                            
+OL,7,CDouvikas 80                            
+OL,23,D]G M}lserviceindex 376 * Resultat 330  
+OL,24,ANyheter BSport CV{der FInneh}llG  (2/2)
 FL,100,300,400,700,0,100

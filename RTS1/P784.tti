@@ -1,29 +1,42 @@
 DE,RTS1 784
-PN,78400
-SC,0000
-PS,8088
-CT,15,T
-OL,0,       G784  RTS 1     29.11.26 17:32:33
+PN,78401
+SC,0001
+PS,C080
+CT,8,T
+OL,0,       G784  RTS 1     30.11.26 03:32:31
 OL,1,A]GRTS ESPACE 2    G]@demain            
-OL,3,G                                       
+OL,3,G                                   1/2 
 OL,4,C00:03GLes Nuits d'Espace 2             
 OL,5,C06:03GEn douceur                       
 OL,6,C07:06GMusique matin                    
 OL,7,C09:06GLa Petite compagnie              
 OL,8,C13:00GLe 12h30                         
 OL,9,C13:30GLa Vie @ peu pr`s                
-OL,10,      FLouis Jucker 1/5 -  L art de l   
-OL,11,      Fassemblage                       
+OL,10,      FLouis Jucker 2/5 - Les br`ches et
+OL,11,      Fle bruit                         
 OL,12,C14:00GTourn#e romande                  
 OL,13,C16:03GL'Oreille d'abord                
-OL,14,C17:30GBazar                            
-OL,15,C19:30GConcert du soir                  
-OL,16,      FGrandes archives.                
-OL,17,C22:03GLes R#f#rences                   
-OL,18,      FStephen Kovacevich (1/5)         
-OL,19,C23:03GZone bleue                       
-OL,20,      FSamantha Kellerman - Pris and    
-OL,21,      FSebastian                        
+OL,14,      FMetamorphoses                    
+OL,15,C17:30GBazar                            
+OL,16,C19:30GConcert du soir                  
+OL,17,      FMusique ancienne. A Chantar,     
+OL,18,      Fregards f#minins. Concert de     
+OL,19,      Fl'ensemble Antiphona @           
+OL,20,      FRomainm|tier                     
+OL,21,C22:03GLes R#f#rences                   
+OL,22,      FStephen Kovacevich (2/5)         
+OL,23,G]AFr#quences RTS    > 780 sur RTS 2    
+OL,24,AIndex    BSport     CMeteo    FTV&Radio
+FL,101,180,500,700,0,100
+PN,78402
+SC,0002
+PS,C080
+CT,8,T
+OL,0,       G784  RTS 1     30.11.26 03:32:31
+OL,1,A]GRTS ESPACE 2    G]@demain            
+OL,3,G                                   2/2 
+OL,4,C23:03GZone bleue                       
+OL,5,      FSamantha Kellerman - Il Tramonto 
 OL,23,G]AFr#quences RTS    > 780 sur RTS 2    
 OL,24,AIndex    BSport     CMeteo    FTV&Radio
 FL,101,180,500,700,0,100

@@ -3,18 +3,18 @@ PN,27901
 SC,0001
 PS,C100
 CT,15,T
-OL,0,       G279 YLE TEKSTI-TV 29.03.19:48:35
+OL,0,       G279 YLE TEKSTI-TV 30.03.05:48:02
 OL,1,B]DNBA/IT[ (82 OTTELUA)  D]G        1/5 
 OL,2,K                                       
 OL,3,FPhiladelphia       21 16  5  76,2      
-OL,4,FAtlanta            18 12  6  66,7      
-OL,5,FDetroit            18 12  6  66,7      
-OL,6,FBoston             19 12  7  63,2      
-OL,7,FNew York           19 12  7  63,2      
-OL,8,FMiami              18 11  7  61,1      
-OL,9,BCleveland          19  9 10  47,4      
-OL,10,BOrlando            18  8 10  44,4      
-OL,11,BToronto            18  7 11  38,9      
+OL,4,FAtlanta            19 13  6  68,4      
+OL,5,FDetroit            19 12  7  63,2      
+OL,6,FMiami              19 12  7  63,2      
+OL,7,FBoston             20 12  8  60,0      
+OL,8,FNew York           20 12  8  60,0      
+OL,9,BOrlando            19  9 10  47,4      
+OL,10,BCleveland          20  9 11  45,0      
+OL,11,BToronto            19  8 11  42,1      
 OL,12,BChicago            19  7 12  36,8      
 OL,13,GWashington         20  7 13  35,0      
 OL,14,GIndiana            20  6 14  30,0      
@@ -33,24 +33,24 @@ PN,27902
 SC,0002
 PS,C100
 CT,15,T
-OL,0,       G279 YLE TEKSTI-TV 29.03.19:48:35
+OL,0,       G279 YLE TEKSTI-TV 30.03.05:48:02
 OL,1,B]DNBA/L[NSI (82 OTTELUA)D]G        2/5 
 OL,2,K                                       
-OL,3,FSan Antonio        20 16  4  80,0      
-OL,4,FLA Lakers          19 15  4  78,9      
+OL,3,FSan Antonio        21 17  4  81,0      
+OL,4,FLA Lakers          20 16  4  80,0      
 OL,5,FHouston            20 15  5  75,0      
-OL,6,FMemphis            20 15  5  75,0      
-OL,7,FMinnesota          20 14  6  70,0      
-OL,8,FPortland           19 13  6  68,4      
-OL,9,BDenver             17 11  6  64,7      
-OL,10,BDallas             19 12  7  63,2      
-OL,11,BGolden State       19 10  9  52,6      
+OL,6,FMemphis            21 15  6  71,4      
+OL,7,FMinnesota          21 15  6  71,4      
+OL,8,FPortland           20 14  6  70,0      
+OL,9,BDallas             19 12  7  63,2      
+OL,10,BDenver             18 11  7  61,1      
+OL,11,BGolden State       20 11  9  55,0      
 OL,12,BOklahoma           20 10 10  50,0      
-OL,13,GPhoenix            18  9  9  50,0      
-OL,14,GNew Orleans        20  6 14  30,0      
-OL,15,GLA Clippers        18  4 14  22,2      
-OL,16,GUtah               20  3 17  15,0      
-OL,17,GSacramento         18  2 16  11,1      
+OL,13,GPhoenix            19  9 10  47,4      
+OL,14,GNew Orleans        21  6 15  28,6      
+OL,15,GLA Clippers        19  4 15  21,1      
+OL,16,GUtah               21  4 17  19,0      
+OL,17,GSacramento         19  2 17  10,5      
 OL,18,K                                       
 OL,19,K                                       
 OL,20,K                                       
@@ -63,56 +63,56 @@ PN,27903
 SC,0003
 PS,C100
 CT,15,T
-OL,0,       G279 YLE TEKSTI-TV 29.03.19:48:35
+OL,0,       G279 YLE TEKSTI-TV 30.03.05:48:02
 OL,1,B]DNBA-KORIPALLO         D]G        3/5 
 OL,2,K                                       
-OL,3,B29.11.                                 
-OL,4, Cleveland     - Miami         F22.30   
-OL,5, Memphis       - LA Lakers     F23.00   
-OL,6, San Antonio   - Boston        F23.00   
-OL,7,K                                       
-OL,8,B30.11.                                 
-OL,9, Utah          - Phoenix       F00.00   
-OL,10, Detroit       - Orlando       F01.00   
-OL,11, New York      - Atlanta       F01.00   
-OL,12, Toronto       - Denver        F01.00   
-OL,13, Portland      - New Orleans   F01.00   
-OL,14, Golden State  - LA Clippers   F03.30   
-OL,15, Sacramento    - Minnesota     F04.00   
-OL,16,K                                       
-OL,17,B01.12.                                 
-OL,18, Charlotte     - Washington    F02.00   
-OL,19, Detroit       - Denver        F02.00   
-OL,20, Brooklyn      - Oklahoma      F02.30   
-OL,21, Houston       - LA Lakers     F02.30   
-OL,22, Milwaukee     - San Antonio   F03.00   
-OL,23, Dallas        - Boston        F03.00   
+OL,3,B01.12.                                 
+OL,4, Charlotte     - Washington    F02.00   
+OL,5, Detroit       - Denver        F02.00   
+OL,6, Brooklyn      - Oklahoma      F02.30   
+OL,7, Houston       - LA Lakers     F02.30   
+OL,8, Milwaukee     - San Antonio   F03.00   
+OL,9, Dallas        - Boston        F03.00   
+OL,10, Sacramento    - New Orleans   F05.00   
+OL,11,K                                       
+OL,12,B02.12.                                 
+OL,13, Cleveland     - Indiana       F02.00   
+OL,14, Philadelphia  - Memphis       F02.00   
+OL,15, Miami         - Atlanta       F02.30   
+OL,16, Chicago       - New York      F03.00   
+OL,17, Houston       - Toronto       F03.30   
+OL,18, Phoenix       - LA Clippers   F04.00   
+OL,19, Golden State  - Utah          F05.00   
+OL,20, Portland      - Minnesota     F06.00   
+OL,21,K                                       
+OL,22,B03.12.                                 
+OL,23, Philadelphia  - Denver        F02.00   
 OL,24,AEtusviBUrheiluCTV-ohjelmatFSaa ja liike
 FL,100,200,300,400,0,100
 PN,27904
 SC,0004
 PS,C100
 CT,15,T
-OL,0,       G279 YLE TEKSTI-TV 29.03.19:48:35
+OL,0,       G279 YLE TEKSTI-TV 30.03.05:48:02
 OL,1,B]DNBA-KORIPALLO         D]G        4/5 
 OL,2,K                                       
 OL,3,BPISTEKESKIARVOT (min 8 ottelua)        
 OL,4,K                                       
-OL,5,GLuka Doncic               LAL    36,3  
+OL,5,GLuka Doncic               LAL    36,4  
 OL,6,GShai Gilgeous-Alexander   OKC    32,0  
-OL,7,GVictor Wembanyama         SAS    30,4  
-OL,8,GGiannis Antetokounmpo     MIA    28,1  
+OL,7,GVictor Wembanyama         SAS    30,9  
+OL,8,GGiannis Antetokounmpo     MIA    28,5  
 OL,9,GStephen Curry             GSW    27,8  
-OL,10,GJayson Tatum              BOS    26,9  
-OL,11,GJamal Murray              DEN    26,4  
-OL,12,GJalen Brunson             NYK    26,2  
-OL,13,GAnthony Davis             WAS    25,6  
-OL,14,GScottie Barnes            TOR    25,5  
-OL,15,GDonovan Mitchell          CLE    25,0  
-OL,16,GDevin Booker              PHX    24,9  
-OL,17,GDeni Avdija               POR    24,9  
-OL,18,GTyrese Maxey              PHI    24,9  
-OL,19,GCooper Flagg              DAL    24,8  
+OL,10,GJayson Tatum              BOS    26,7  
+OL,11,GScottie Barnes            TOR    26,6  
+OL,12,GJalen Brunson             NYK    25,9  
+OL,13,GJamal Murray              DEN    25,9  
+OL,14,GAnthony Davis             WAS    25,6  
+OL,15,GDonovan Mitchell          CLE    25,1  
+OL,16,GTyrese Maxey              PHI    24,9  
+OL,17,GDevin Booker              PHX    24,8  
+OL,18,GCooper Flagg              DAL    24,8  
+OL,19,GDarius Acuff Jr.          SAC    24,8  
 OL,20,K                                       
 OL,21,FLauri Markkanen           UTA    18,0  
 OL,22,K                                       
@@ -123,26 +123,26 @@ PN,27905
 SC,0005
 PS,C100
 CT,15,T
-OL,0,       G279 YLE TEKSTI-TV 29.03.19:48:35
+OL,0,       G279 YLE TEKSTI-TV 30.03.05:48:02
 OL,1,B]DNBA-KORIPALLO         D]G        5/5 
 OL,2,K                                       
 OL,3,BLEVYPALLOT (min 8 ottelua)             
 OL,4,K                                       
-OL,5,GKarl-Anthony Towns        NYK    13,4  
-OL,6,GGiannis Antetokounmpo     MIA    13,3  
-OL,7,GDomantas Sabonis          SAC    13,3  
-OL,8,GVictor Wembanyama         SAS    12,7  
-OL,9,GDonovan Clingan           POR    11,2  
-OL,10,GIsaiah Hartenstein        OKC    10,9  
-OL,11,GWalker Kessler            LAL    10,9  
-OL,12,GNikola Jokic              DEN    10,8  
-OL,13,GMoussa Diabate            CHA    10,8  
-OL,14,GAnthony Davis             WAS    10,1  
-OL,15,GRudy Gobert               MIN    10,1  
+OL,5,GDomantas Sabonis          SAC    13,6  
+OL,6,GKarl-Anthony Towns        NYK    13,3  
+OL,7,GGiannis Antetokounmpo     MIA    13,1  
+OL,8,GVictor Wembanyama         SAS    12,6  
+OL,9,GDonovan Clingan           POR    11,3  
+OL,10,GWalker Kessler            LAL    11,2  
+OL,11,GIsaiah Hartenstein        OKC    10,9  
+OL,12,GMoussa Diabate            CHA    10,8  
+OL,13,GNikola Jokic              DEN    10,7  
+OL,14,GRudy Gobert               MIN    10,2  
+OL,15,GAnthony Davis             WAS    10,1  
 OL,16,GIvica Zubac               IND    10,0  
-OL,17,GJalen Johnson             ATL     9,3  
-OL,18,GYves Missi                NOP     9,3  
-OL,19,GAlperen Seng n            HOU     9,2  
+OL,17,GJalen Johnson             ATL     9,5  
+OL,18,GAlperen Seng n            HOU     9,2  
+OL,19,GCameron Boozer            MEM     9,2  
 OL,20,K                                       
 OL,21,FLauri Markkanen           UTA     6,9  
 OL,22,K                                       

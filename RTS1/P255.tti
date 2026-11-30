@@ -3,21 +3,24 @@ PN,25501
 SC,0001
 PS,C080
 CT,8,T
-OL,0,       G255  RTS 1     29.11.26 17:25:26
-OL,1,C]@FOOTBALL         G]@29.11.26 17:07G.=
+OL,0,       G255  RTS 1     30.11.26 03:25:22
+OL,1,C]@FOOTBALL         G]@29.11.26 18:13G.=
 OL,2,G                                       
 OL,3,                                    1/4 
-OL,4,CDeportivo   - Barcelona  A *C 1-2 (1-2)
+OL,4,CDeportivo   - Barcelona     C 1-5 (1-2)
 OL,5,G2'Yamal 0-1,G9'Aubameyang 1-1,G20'Olmo 
-OL,6,G1-2.                                   
+OL,6,G1-2,G50'/83'/90+1'Raphinha 1-5.        
 OL,9,FDeportivo:GRoman;GAltimira,GLoureiro,G 
-OL,10,GGimenez;GMella,GAmatucci,GCasado,G     
-OL,11,GHernandez,CQuagliata;GNsongo,G         
-OL,12,GAubameyang.                            
-OL,15,FBarcelona:GGarcia;GGarcia,GCubarsi,G   
-OL,16,GMartin,CCancelo;GDe Jong;GPedri,GOlmo;G
-OL,17,GYamal,GRaphinha,GGordon.               
-OL,21,FAbanca-Riazor                          
+OL,10,GGimenez;GMella,GAmatucciG(71'Villares),
+OL,11,GCasadoG(71'Cruz),GHernandezG           
+OL,12,G(56'Soriano),CQuagliataG(56'Traor#);G  
+OL,13,GNsongoG(81'Eddahchouri),GAubameyang.   
+OL,15,FBarcelona:GGarcia;GGarciaG(65'Kound#),G
+OL,16,GCubarsi,GMartin,CCanceloG(57'Gavi);GDe 
+OL,17,GJongG(65'Christensen);GPedri,GOlmoG    
+OL,18,G(57'Rodri);CYamal,GRaphinha,GGordonG   
+OL,19,G(84'Adeyemi).                          
+OL,21,FAbanca-Riazor: 30793                   
 OL,22,GIsidro Diaz de MeraG(ESP)              
 OL,24,AIndex    BSport     CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
@@ -25,31 +28,58 @@ PN,25502
 SC,0002
 PS,C080
 CT,8,T
-OL,0,       G255  RTS 1     29.11.26 17:25:26
-OL,1,C]@FOOTBALL         G]@24.11.26 10:50G.=
+OL,0,       G255  RTS 1     30.11.26 03:25:22
+OL,1,C]@FOOTBALL         G]@29.11.26 20:28G.=
 OL,2,G                                       
 OL,3,                                    2/4 
-OL,4,CCelta Vigo  - Villarreal CDI 18h30     
-OL,21,FEstadio Abanca-Balaidos                
+OL,4,CCelta Vigo  - Villarreal    C 1-2 (1-1)
+OL,5,G3'Mikautadze(P) 0-1,G30'Jutgla 1-1,G   
+OL,6,G54'Mikautadze 1-2.                     
+OL,9,FCelta Vigo:GRadu;GAlvaro Nunez,G       
+OL,10,GCaceres,CAlonso;GRuedaG(67'Burcio),G   
+OL,11,GMoriba,GAntanonG(71'Aspas),GGalan;G    
+OL,12,GAlvarezG(82'El-Abdellaoui),GJutglaG    
+OL,13,G(67'Duran),GSwedbergG(82'Iglesias).    
+OL,15,FVillarreal:GGulacsi;GFreeman,GCosta,G  
+OL,16,GVeigaC(51'Mourino),GRomero;GBuchananG  
+OL,17,G(86'Moreno),CMacia,CGueye,CComesanaG   
+OL,18,G(74'Cardona);CMikautadzeG(74'Moleiro),G
+OL,19,GOluwaseyiC(86'Perez).                  
+OL,21,FEstadio Abanca-Balaidos: 19404         
+OL,22,GJon Ander Gonzalez EstebanG(ESP)       
 OL,24,AIndex    BSport     CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
 PN,25503
 SC,0003
 PS,C080
 CT,8,T
-OL,0,       G255  RTS 1     29.11.26 17:25:26
-OL,1,C]@FOOTBALL         G]@24.11.26 10:50G.=
+OL,0,       G255  RTS 1     30.11.26 03:25:22
+OL,1,C]@FOOTBALL         G]@29.11.26 23:00G.=
 OL,2,G                                       
 OL,3,                                    3/4 
-OL,4,CR.Sociedad  - Sevilla    CDI 21h00     
-OL,21,FReale Arena                            
+OL,4,CR.Sociedad  - Sevilla       C 2-4 (0-2)
+OL,5,G2'Correia 0-1,G37'Vargas 0-2,G49'Sucic 
+OL,6,G1-2,G84'Fofana 1-3,G90'Diaz 2-3,G      
+OL,7,G90+6'Romero 2-4.                       
+OL,9,FR.Sociedad:GRemiro;CAramburuG(61'Fort),
+OL,10,GSarr,GMartin,GGomez;GGorrotxategiG     
+OL,11,G(82'Turrientes),GSolerG(73'Zkharyan);G 
+OL,12,GKuboG(73'Diaz),GSucic,GGuedes;G        
+OL,13,GOskarssonG(46'Oyarzabal).              
+OL,15,FSevilla:CVlachodimos;GIglesias,C       
+OL,16,CCastrin,CSalas,GSuazo;GAgoume,CFofanaG 
+OL,17,G(92'Sangante);GVargasG(81'Ejuke),G     
+OL,18,GGuridiG(61'Kochorashvili),GCorreiaG    
+OL,19,G(80'Peque);GStassinG(61'Romero).       
+OL,21,FReale Arena: 23811                     
+OL,22,GCarlos Muniz MunozG(ESP)               
 OL,24,AIndex    BSport     CMeteo    FTV&Radio
 FL,101,180,500,700,0,100
 PN,25504
 SC,0004
 PS,C080
 CT,8,T
-OL,0,       G255  RTS 1     29.11.26 17:25:26
+OL,0,       G255  RTS 1     30.11.26 03:25:22
 OL,1,C]@FOOTBALL         G]@24.11.26 10:50G.=
 OL,2,G                                       
 OL,3,                                    4/4 

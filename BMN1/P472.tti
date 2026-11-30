@@ -3,21 +3,79 @@ PN,47201
 SC,0001
 PS,C200
 CT,25,T
-OL,0,          G472BBMN1Gzo 29.11.26 13:49:23
+OL,0,          G472BBMN1Gzo 29.11.26 23:49:23
 OL,1,T]GEINDHOVEN VERTREKKEN/DEPARTURES 1/5  
 OL,2,T]G                                     
-OL,3,V]DBergamo Ryanair E13:29               
-OL,4,T]FIstanbul PegasusE13:31               
-OL,5,V]DPrague TransaviaE13:45               
-OL,6,T]FAmsterdam Nomad AviationE12:53       
-OL,7,V]DKatowice Wizz AirE13:14              
-OL,8,T                                       
-OL,9,V                                       
-OL,10,T                                       
-OL,11,V                                       
-OL,12,T                                       
-OL,13,V                                       
-OL,14,T                                       
+OL,3,V]DSanta Cruz de Tenerife TransaviaE7:0 
+OL,4,T]FLas Palmas de Gran Canaria Transavia 
+OL,5,V]DAlicante TransaviaE7:06              
+OL,6,T]FManises TransaviaE7:16               
+OL,7,V]DMalaga TransaviaE7:45                
+OL,8,T]FMarrakech TransaviaE7:59             
+OL,9,V]DHurghada TUI fly NetherlandsE8:18    
+OL,10,T]FGdansk Wizz Air E9:47                
+OL,11,V]DBucharest Wizz Air MaltaE9:47        
+OL,12,T]FBelgrade Wizz AirE9:51               
+OL,13,V]DTirana Ryanair  E9:59                
+OL,14,T]FTirana BUZZ     E9:59                
+OL,15,V]DBudapest Wizz AirE10:00              
+OL,16,T]FAlicante RyanairE10:51               
+OL,17,V]DFaro Ryanair    E11:10               
+OL,18,T]FMalaga Ryanair  E11:41               
+OL,19,V]DIstanbul Olympic AirE11:43           
+OL,20,T]FLondon Ryanair  E12:19               
+OL,21,V]DSanta Cruz de Tenerife RyanairE12:26 
+OL,22,T]FZagreb Ryanair  E12:30               
+OL,23,V]DPisa Ryanair    E12:52               
+FL,0,0,0,0,0,100
+PN,47202
+SC,0002
+PS,C200
+CT,25,T
+OL,0,          G472BBMN1Gzo 29.11.26 23:49:23
+OL,1,T]GEINDHOVEN VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DAmsterdam Nomad AviationE12:53       
+OL,4,T]FKatowice Wizz AirE13:14              
+OL,5,V]DBergamo Ryanair E13:29               
+OL,6,T]FIstanbul PegasusE13:31               
+OL,7,V]DPrague TransaviaE13:44               
+OL,8,T]FKrakow Ryanair  E14:19               
+OL,9,V]DSofia Wizz Air  E14:22               
+OL,10,T]FWarsaw Wizz Air E14:54               
+OL,11,V]DRome Ryanair    E15:07               
+OL,12,T]FWarsaw Ryanair  E15:15               
+OL,13,V]DWarsaw BUZZ     E15:21               
+OL,14,T]FFaro Transavia  E15:37               
+OL,15,V]DLondon Ryanair  E15:48               
+OL,16,T]FSofia Ryanair   E16:00               
+OL,17,V]DLisbon TransaviaE16:14               
+OL,18,T]FCluj-Napoca Wizz Air MaltaE16:34     
+OL,19,V]DMalaga TransaviaE17:23               
+OL,20,T]FBudapest Wizz AirE17:28              
+OL,21,V]DBrindisi RyanairE17:36               
+OL,22,T]FBarcelona TransaviaE17:48            
+OL,23,V]DVilnius Ryanair E17:50               
+FL,0,0,0,0,0,100
+PN,47203
+SC,0003
+PS,C200
+CT,25,T
+OL,0,          G472BBMN1Gzo 29.11.26 23:49:23
+OL,1,T]GEINDHOVEN VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DVilnius BUZZ    E17:50               
+OL,4,T]FSevilla TransaviaE18:00              
+OL,5,V]DWroclaw Wizz AirE18:09               
+OL,6,T]FPorto Ryanair   E18:50               
+OL,7,V]DKrakow Ryanair  E19:30               
+OL,8,T]FBergamo Ryanair E19:35               
+OL,9,V]DLondon Ryanair  E19:44               
+OL,10,T]FKrakow BUZZ     E19:45               
+OL,11,V]DMalaga Ryanair  E19:46               
+OL,12,T]FSofia BUZZ      E19:55               
+OL,13,V]DLisbon Ryanair  E20:34               
+OL,14,T]FLondon Ryanair  E21:45               
 OL,15,V                                       
 OL,16,T                                       
 OL,17,V                                       
@@ -28,24 +86,82 @@ OL,21,V
 OL,22,T                                       
 OL,23,V                                       
 FL,0,0,0,0,0,100
-PN,47202
-SC,0002
+PN,47204
+SC,0004
 PS,C200
 CT,25,T
-OL,0,          G472BBMN1Gzo 29.11.26 13:49:23
+OL,0,          G472BBMN1Gzo 29.11.26 23:49:23
 OL,1,T]GEINDHOVEN AANKOMSTEN/ARRIVALS   1/5  
 OL,2,T]G                                     
-OL,3,V]DAlicante TransaviaE13:00             
-OL,4,T]FKrakow Ryanair  E13:35               
-OL,5,V                                       
-OL,6,T                                       
-OL,7,V                                       
-OL,8,T                                       
-OL,9,V                                       
-OL,10,T                                       
-OL,11,V                                       
-OL,12,T                                       
-OL,13,V                                       
+OL,3,V]DSanta Cruz de Tenerife RyanairE10:47 
+OL,4,T]FTirana Ryanair  E08:45               
+OL,5,V]DBelgrade Wizz AirE08:28              
+OL,6,T]FFaro Ryanair    E10:45               
+OL,7,V]DSofia Wizz Air  E08:25               
+OL,8,T]FGdansk Wizz Air E08:45               
+OL,9,V]DBucharest Wizz Air MaltaE08:40       
+OL,10,T]FBudapest Wizz AirE08:58              
+OL,11,V]DAlicante RyanairE10:20               
+OL,12,T]FAmsterdam TransaviaE08:12            
+OL,13,V]DMalaga Ryanair  E10:44               
+OL,14,T]FLondon Ryanair  E11:50               
+OL,15,V]DZagreb Ryanair  E12:05               
+OL,16,T]FManises TransaviaE12:50              
+OL,17,V]DPisa Ryanair    E12:00               
+OL,18,T]FIstanbul PegasusE12:10               
+OL,19,V]DAlicante TransaviaE12:49             
+OL,20,T]FBergamo Ryanair E12:35               
+OL,21,V]DIstanbul PegasusE12:04               
+OL,22,T]FKatowice Wizz AirE12:40              
+OL,23,V]DMalaga TransaviaE14:30               
+FL,0,0,0,0,0,100
+PN,47205
+SC,0005
+PS,C200
+CT,25,T
+OL,0,          G472BBMN1Gzo 29.11.26 23:49:23
+OL,1,T]GEINDHOVEN AANKOMSTEN/ARRIVALS   1/5  
+OL,2,T]G                                     
+OL,3,V]DKrakow Ryanair  E13:35               
+OL,4,T]FLas Palmas de Gran Canaria Transavia 
+OL,5,V]DSanta Cruz de Tenerife TransaviaE16: 
+OL,6,T]FMarrakech TransaviaE16:01            
+OL,7,V]DWarsaw Wizz Air E13:58               
+OL,8,T]FRome Ryanair    E14:12               
+OL,9,V]DWarsaw Ryanair  E14:50               
+OL,10,T]FLondon Ryanair  E14:57               
+OL,11,V]DSofia Ryanair   E15:35               
+OL,12,T]FCluj-Napoca Wizz Air MaltaE15:12     
+OL,13,V]DBrindisi RyanairE16:46               
+OL,14,T]FBudapest Wizz AirE16:27              
+OL,15,V]DPorto Ryanair   E17:58               
+OL,16,T]FLisbon Ryanair  E18:55               
+OL,17,V]DHurghada TUI fly NetherlandsE19:54   
+OL,18,T]FPrague TransaviaE16:54               
+OL,19,V]DMalaga Ryanair  E18:25               
+OL,20,T]FWroclaw Wizz AirE17:20               
+OL,21,V]DVilnius Ryanair E17:25               
+OL,22,T]FVilnius BUZZ    E17:37               
+OL,23,V]DAmsterdam TransaviaE17:09            
+FL,0,0,0,0,0,100
+PN,47206
+SC,0006
+PS,C200
+CT,25,T
+OL,0,          G472BBMN1Gzo 29.11.26 23:49:23
+OL,1,T]GEINDHOVEN AANKOMSTEN/ARRIVALS   1/5  
+OL,2,T]G                                     
+OL,3,V]DKrakow Ryanair  E19:05               
+OL,4,T]FKrakow BUZZ     E19:05               
+OL,5,V]DLondon Ryanair  E19:20               
+OL,6,T]FBergamo Ryanair E18:46               
+OL,7,V]DSofia BUZZ      E19:20               
+OL,8,T]FFaro Transavia  E22:25               
+OL,9,V]DLisbon TransaviaE22:55               
+OL,10,T]FLondon Ryanair  E21:20               
+OL,11,V]DSevilla TransaviaE22:15              
+OL,12,T]FMalaga TransaviaE22:30               
+OL,13,V]DBarcelona TransaviaE22:28            
 OL,14,T                                       
 OL,15,V                                       
 OL,16,T                                       

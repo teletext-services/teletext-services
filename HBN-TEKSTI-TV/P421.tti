@@ -3,21 +3,21 @@ PN,42101
 SC,0001
 PS,C100
 CT,25,T
-OL,0,       G421 HBN TEKSTI-TVG29.11.14:26:13
-OL,1,T]G         HELSINKI VANTAA       1/5   
+OL,0,       G421 HBN TEKSTI-TVG30.11.00:27:07
+OL,1,T]G         HELSINKI VANTAA       1/3   
 OL,2,V]D         L[HTEV[T LENNOT             
-OL,4,T]G12:15 SK711  G23B                    
-OL,5,T]GTukholma                             
-OL,7,T]G12:05 KL1252 G16                     
-OL,8,T]GAmsterdam                            
-OL,10,T]G12:00 AY517  G6                      
-OL,11,T]GKemi-Tornio                          
-OL,13,T]G12:00 FI343  G35                     
-OL,14,T]GReykjavik                            
-OL,16,T]G12:00 AY1335 G51B                    
-OL,17,T]GLontoo Heathrow                      
-OL,19,T]G12:00 A3765  G12                     
-OL,20,T]GAteena                               
+OL,4,T]G21:55 AY449  G25                     
+OL,5,T]GOulu                                 
+OL,7,T]G21:55 AY395  G10                     
+OL,8,T]GKokkola-Pietarsaari                  
+OL,10,T]G21:55 AY1035 G34                     
+OL,11,T]GTallinna                             
+OL,13,T]G21:55 AY321  G23B                    
+OL,14,T]GVaasa                                
+OL,16,T]G21:50 AY289  G9                      
+OL,17,T]GJyv{skyl{                            
+OL,19,T]G21:50 AY375  G11                     
+OL,20,T]GKuopio                               
 OL,22,T                                       
 OL,23,T                                       
 FL,0,0,0,0,0,100
@@ -25,21 +25,21 @@ PN,42102
 SC,0002
 PS,C100
 CT,25,T
-OL,0,       G421 HBN TEKSTI-TVG29.11.14:26:13
-OL,1,T]G         HELSINKI VANTAA       2/5   
+OL,0,       G421 HBN TEKSTI-TVG30.11.00:27:07
+OL,1,T]G         HELSINKI VANTAA       2/3   
 OL,2,V]D         L[HTEV[T LENNOT             
-OL,4,T]G11:45 AY545  G30                     
-OL,5,T]GRovaniemi                            
-OL,7,T]G11:40 VL849  G21                     
-OL,8,T]GFrankfurt                            
-OL,10,T]G11:40 AY1021 G10                     
-OL,11,T]GTallinna                             
-OL,13,T]G11:30 AY811  G28                     
-OL,14,T]GTukholma                             
-OL,16,T]G11:25 AY523  G24                     
-OL,17,T]GRovaniemi                            
-OL,19,T]G11:25 D82884 G19                     
-OL,20,T]GMalaga                               
+OL,4,T]G21:50 AY229  G31C                    
+OL,5,T]GTurku                                
+OL,7,T]G21:50 AY269  G6                      
+OL,8,T]GTampere                              
+OL,10,T]G21:50 AY825  G31D                    
+OL,11,T]GTukholma                             
+OL,13,T]G21:40 AY419  G31E                    
+OL,14,T]GKajaani                              
+OL,16,T]G21:40 AY349  G5                      
+OL,17,T]GJoensuu                              
+OL,19,T]G21:35 AY539  G26                     
+OL,20,T]GRovaniemi                            
 OL,22,T                                       
 OL,23,T                                       
 FL,0,0,0,0,0,100
@@ -47,61 +47,17 @@ PN,42103
 SC,0003
 PS,C100
 CT,25,T
-OL,0,       G421 HBN TEKSTI-TVG29.11.14:26:13
-OL,1,T]G         HELSINKI VANTAA       3/5   
+OL,0,       G421 HBN TEKSTI-TVG30.11.00:27:07
+OL,1,T]G         HELSINKI VANTAA       3/3   
 OL,2,V]D         L[HTEV[T LENNOT             
-OL,4,T]G11:00 AY1047 G11                     
-OL,5,T]GTartto                               
-OL,7,T]G10:50 AY365  G9                      
-OL,8,T]GKuopio                               
-OL,10,T]G10:40 DY1197 G16                     
-OL,11,T]GTromssa                              
-OL,13,T]G10:35 LH2461 G21                     
-OL,14,T]GM~nchen                              
-OL,16,T]G10:35 FR2345 G46                     
-OL,17,T]GLontoo Stansted                      
-OL,19,T]G10:30 AY1739 G29                     
-OL,20,T]GLissabon                             
-OL,22,T                                       
-OL,23,T                                       
-FL,0,0,0,0,0,100
-PN,42104
-SC,0004
-PS,C100
-CT,25,T
-OL,0,       G421 HBN TEKSTI-TVG29.11.14:26:13
-OL,1,T]G         HELSINKI VANTAA       4/5   
-OL,2,V]D         L[HTEV[T LENNOT             
-OL,4,T]G10:30 D82524 G35                     
-OL,5,T]GRovaniemi                            
-OL,7,T]G10:30 AY019  G42                     
-OL,8,T]GDallas                               
-OL,10,T]G10:30 AY437  G25                     
+OL,4,T]G21:15 AY963  G16                     
+OL,5,T]GK||penhamina                         
+OL,7,T]G21:00 AY511  G23B                    
+OL,8,T]GKemi-Tornio                          
+OL,10,T]G20:45 AY447  G34                     
 OL,11,T]GOulu                                 
-OL,13,T]G10:25 AY809  G20                     
-OL,14,T]GTukholma                             
-OL,16,T]G10:20 AY1575 G26                     
-OL,17,T]GPariisi Charles de Gaulle            
-OL,19,T]G10:15 TK1762 G44                     
-OL,20,T]GIstanbul                             
-OL,22,T                                       
-OL,23,T                                       
-FL,0,0,0,0,0,100
-PN,42105
-SC,0005
-PS,C100
-CT,25,T
-OL,0,       G421 HBN TEKSTI-TVG29.11.14:26:13
-OL,1,T]G         HELSINKI VANTAA       5/5   
-OL,2,V]D         L[HTEV[T LENNOT             
-OL,4,T]G10:10 AY1073 G10                     
-OL,5,T]GRiika                                
-OL,7,T]G10:00 CAT533 G19                     
-OL,8,T]GM~nchen                              
-OL,10,T]G09:55 AY533  G13                     
-OL,11,T]GRovaniemi                            
-OL,13,T                                       
-OL,14,T                                       
+OL,13,T]G20:45 FR3393 G8                      
+OL,14,T]GMilano Bergamo                       
 OL,16,T                                       
 OL,17,T                                       
 OL,19,T                                       

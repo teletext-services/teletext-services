@@ -3,20 +3,23 @@ PN,50400
 SC,0000
 PS,8088
 CT,15,T
-OL,0,       G504  RTS 1     29.11.26 17:29:10
-OL,1,D]GPREVISIONS JUSQU'A DIMANCHE          
+OL,0,       G504  RTS 1     30.11.26 03:29:38
+OL,1,D]GPREVISIONS JUSQU'A LUNDI             
 OL,2,@]                                      
-OL,3,FDe 11h52                 (nouv.: 18h00)
+OL,3,FDe 17h52                 (nouv.: 06h00)
 OL,5,CR#gion de Gen`veG                      
-OL,6,GAujourd'hui, couvert. Max. 5 C.        
+OL,6,GLundi, temps assez ensoleill#.         
+OL,7,GTemp#rature minimale 3 C, jusqu'@ 8 C  
+OL,8,Gdurant la journ#e. Bise mod#r#e.       
 OL,11,CBassin l#maniqueG                      
-OL,12,GAujourd'hui, tr`s nuageux. Valeur      
-OL,13,Gmaximale moyenne 4 C.                  
+OL,12,GLundi, alternance de nuages et         
+OL,13,Gd'#claircies. 1 C au petit matin,      
+OL,14,Gvaleur maximale 6 C. Bise mod#r#e.     
 OL,17,CPr#alpesG                              
-OL,18,GAujourd'hui, alternance de passages    
-OL,19,Gtr`s nuageux et p#riodes ensoleill#es. 
-OL,20,GTemp#rature s'#levant @ 4 C. A 2000 m  
-OL,21,G4 C.                                   
+OL,18,GLundi matin, alternance de nuages et   
+OL,19,Gd'#claircies. L'apr`s-midi, ensoleill# 
+OL,20,Gavec peu de nuages. 0 C au petit matin,
+OL,21,Gmax. 4 C. Temp#rature @ 2000 m 1 C.    
 OL,23,C                                       
 OL,24,AIndex    BSport     CMeteo    FTV&Radio
 FL,101,180,500,700,0,100

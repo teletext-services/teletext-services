@@ -3,7 +3,7 @@ PN,28201
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G282CORF SPORT+G29.11.26 16:48:23
+OL,0,       G282CORF SPORT+G30.11.26 02:48:14
 OL,1,A]G                                 Bob 
 OL,2,A]GSPORT  ]A                           \
 OL,3,Q#########G                        1/5  
@@ -31,7 +31,7 @@ PN,28202
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G282CORF SPORT+G29.11.26 16:48:23
+OL,0,       G282CORF SPORT+G30.11.26 02:48:14
 OL,1,A]G                                 Bob 
 OL,2,A]GSPORT  ]A                           \
 OL,3,Q#########G                        2/5  
@@ -56,11 +56,11 @@ PN,28203
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G282CORF SPORT+G29.11.26 16:48:23
+OL,0,       G282CORF SPORT+G30.11.26 02:48:14
 OL,1,A]G                                 Bob 
 OL,2,A]GSPORT  ]A                           \
 OL,3,Q#########G                        3/5  
-OL,4,FWeltcup in Altenberg, Samstag          
+OL,4,FWeltcup in Altenberg, Samstag+Sonntag  
 OL,6,FHerren-Zweier, Endstand nach 2 L{ufen  
 OL,7,  1. Francesco Friedrich    GER 1:49,09 
 OL,8,  2. Adam Ammour            GER  + 0,82 
@@ -68,16 +68,21 @@ OL,9,  3. Maximilian Illmann     GER    1,26
 OL,10,Fweiters                                
 OL,11, 11. Markus Treichl         AUT    2,26 
 OL,12, 13. Jakob Mandlbauer       AUT    2,65 
-OL,14,CSonntag                                
-OL,15, Herren-Vierer      15.30h * + 17.00h   
-OL,23,Q,,,,,,,,,,,,,,,,,G* live in ORF Sport+ 
+OL,14,FHerren-Vierer, Endstand nach 2 L{ufen  
+OL,15,  1. Adam Ammour            GER 1:47,86 
+OL,16,  2. Francesco Friedrich    GER  + 0,08 
+OL,17,  3. Maximilian Illmann     GER    0,57 
+OL,18,Fweiters                                
+OL,19,  6. Markus Treichl         AUT    1,43 
+OL,20, 12. Jakob Mandlbauer       AUT    2,38 
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100
 PN,28204
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       G282CORF SPORT+G29.11.26 16:48:23
+OL,0,       G282CORF SPORT+G30.11.26 02:48:14
 OL,1,A]G                                 Bob 
 OL,2,A]GSPORT  ]A                           \
 OL,3,Q#########G                        4/5  
@@ -102,7 +107,7 @@ PN,28205
 SC,0005
 PS,C200
 CT,15,T
-OL,0,       G282CORF SPORT+G29.11.26 16:48:23
+OL,0,       G282CORF SPORT+G30.11.26 02:48:14
 OL,1,A]G                                 Bob 
 OL,2,A]GSPORT  ]A                           \
 OL,3,Q#########G                        5/5  
@@ -114,6 +119,13 @@ OL,9,  3. Maximilian Illmann       GER   200
 OL,10,Fweiters                                
 OL,11, 11. Markus Treichl           AUT   136 
 OL,12, 13. Jakob Mandlbauer         AUT   120 
+OL,14,FHerren-Vierer                          
+OL,15,  1. Adam Ammour              GER   225 
+OL,16,  2. Francesco Friedrich      GER   210 
+OL,17,  3. Maximilian Illmann       GER   200 
+OL,18,Fweiters                                
+OL,19,  6. Markus Treichl           AUT   176 
+OL,20, 12. Jakob Mandlbauer         AUT   128 
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A]bersicht  BSport   CFernsehen  FWetter
 FL,100,200,300,600,0,100

@@ -3,7 +3,7 @@ PN,72501
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G725FORF2   GSo 29.11.26 16:36:08
+OL,0,       G725FORF2   GMo 30.11.26 02:35:49
 OL,1,A]G                           LOTTERIEN 
 OL,2,A]GSPIEL + STERNE  ]A             TOTO \
 OL,3,Q##################G               1/5  
@@ -23,7 +23,7 @@ PN,72502
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G725FORF2   GSo 29.11.26 16:36:08
+OL,0,       G725FORF2   GMo 30.11.26 02:35:49
 OL,1,A]G                           LOTTERIEN 
 OL,2,A]GSPIEL + STERNE  ]A             TOTO \
 OL,3,Q##################G               2/5  
@@ -50,17 +50,17 @@ PN,72503
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G725FORF2   GSo 29.11.26 16:36:09
+OL,0,       G725FORF2   GMo 30.11.26 02:35:49
 OL,1,A]G                           LOTTERIEN 
 OL,2,A]GSPIEL + STERNE  ]A             TOTO \
 OL,3,Q##################G               3/5  
 OL,4,CTOTO-Runde 48B vom 28.11. - 29.11.     
 OL,12,CErgebnisseFFixspiele / Torwette        
-OL,14,F 1 RB Salzburg  - LASK        G     CSo
+OL,14,F 1 RB Salzburg  - LASK        G 1:1 F X
 OL,15,F 2 SV Ried      - TSV HartbergG 0:0 F X
-OL,16,F 3 Dortmund     - Leverkusen  G     CSo
-OL,17,F 4 SC Freiburg  - RB Leipzig  G     CSo
-OL,18,F 5 FC Arsenal   - Man. City   G     CSo
+OL,16,F 3 Dortmund     - Leverkusen  G 1:2 F 2
+OL,17,F 4 SC Freiburg  - RB Leipzig  G 2:2 F X
+OL,18,F 5 FC Arsenal   - Man. City   G 2:2 F X
 OL,21,GWahlspiele >725.4                      
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,Gohne Gew{hr 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
@@ -69,7 +69,7 @@ PN,72504
 SC,0004
 PS,C200
 CT,15,T
-OL,0,       G725FORF2   GSo 29.11.26 16:36:09
+OL,0,       G725FORF2   GMo 30.11.26 02:35:49
 OL,1,A]G                           LOTTERIEN 
 OL,2,A]GSPIEL + STERNE  ]A             TOTO \
 OL,3,Q##################G               4/5  
@@ -80,14 +80,14 @@ OL,9,G 7 SC Paderborn - Schalke 04        G 1
 OL,10,G 8 Osnabr}ck    - Hannover 96       G 2
 OL,11,G 9 Ipswich Town - Aston Villa       G X
 OL,12,G10 Everton      - FC Liverpool      G X
-OL,13,G11 Sunderland   - Tottenham         CSo
-OL,14,G12 FC Fulham    - Bournemouth       CSo
+OL,13,G11 Sunderland   - Tottenham         G 2
+OL,14,G12 FC Fulham    - Bournemouth       G 2
 OL,15,G13 FC Valencia  - CA Osasuna        G X
-OL,16,G14 Celta Vigo   - Villarreal        CSo
-OL,17,G15 R. Sociedad  - FC Sevilla        CSo
-OL,18,G16 Como Calcio  - Juventus          CSo
-OL,19,G17 Ol. Lyon     - AS Monaco         CSo
-OL,20,G18 Feyenoord    - Ajax Amsterd      CSo
+OL,16,G14 Celta Vigo   - Villarreal        G 2
+OL,17,G15 R. Sociedad  - FC Sevilla        G 2
+OL,18,G16 Como Calcio  - Juventus          G 1
+OL,19,G17 Ol. Lyon     - AS Monaco         G 2
+OL,20,G18 Feyenoord    - Ajax Amsterd      G X
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,Gohne Gew{hr 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100
@@ -95,24 +95,24 @@ PN,72505
 SC,0005
 PS,C200
 CT,15,T
-OL,0,       G725FORF2   GSo 29.11.26 16:36:09
+OL,0,       G725FORF2   GMo 30.11.26 02:35:49
 OL,1,A]G                           LOTTERIEN 
 OL,2,A]GSPIEL + STERNE  ]A             TOTO \
 OL,3,Q##################G               5/5  
-OL,4,CTOTO-Runde 48A vom 24.11. - 26.11.     
+OL,4,CTOTO-Runde 48B vom 28.11. - 29.11.     
 OL,6,CRichtige Tipps, Gewinne und Quoten     
-OL,8,F 1 2 X 2 2G2 2 1 1 2 2 1 2 1 X 1 X 2   
-OL,10,GJACKPOT   13 Richtige          7.519,50
-OL,11,GJACKPOT   12 Richtige          4.060,50
-OL,12,G      3 x 11 Richtige            124,80
-OL,13,G     30 x 10 Richtige             24,90
-OL,14,G    109 x 5er Bonus                2,80
+OL,8,F X X 2 X XG1 1 2 X X 2 2 X 2 2 1 2 X   
+OL,10,GJACKPOT   13 Richtige         11.680,00
+OL,11,GJACKPOT   12 Richtige          6.307,20
+OL,12,G      1 x 11 Richtige            499,20
+OL,13,G     21 x 10 Richtige             47,50
+OL,14,G     32 x 5er Bonus               13,00
 OL,15,G          Fixspiele richtig            
-OL,17,CTorwette:F 1:0  0:1  2:2  0:1  2:+     
-OL,19,GJACKPOT   5 Richtige          56.292,20
-OL,20,GJACKPOT   4 Richtige             488,00
-OL,21,G      9 x 3 Richtige              67,70
-OL,22,GJACKPOT   Hattrick           197.737,80
+OL,17,CTorwette:F 1:1  0:0  1:2  2:2  2:2     
+OL,19,GJACKPOT   5 Richtige          57.830,40
+OL,20,GJACKPOT   4 Richtige           1.103,30
+OL,21,G     23 x 3 Richtige              33,40
+OL,22,GJACKPOT   Hattrick           197.891,60
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,Gohne Gew{hr 
 OL,24,A]bersicht BSchlagzeilen CSport  FWetter
 FL,100,111,200,600,0,100

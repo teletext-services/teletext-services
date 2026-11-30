@@ -3,10 +3,26 @@ PN,70600
 SC,0000
 PS,8208
 CT,15,T
-OL,0,       G706  SRF info  29.11.26 18:27:18
+OL,0,       G706  SRF info  30.11.26 04:26:42
 OL,1,A]GSRF info G]@Sonntag, 29. November    
 OL,2,G                                       
-OL,3,F05:05 FSportflash (W)..............C745
-OL,4,       FDie Sportnews des TagesCDD      
+OL,3,G15:15 GMeteo (W)...................C   
+OL,4,       GMittagsausgabeCDDCUT            
+OL,5,F15:20 FRundschau (W)...............C750
+OL,6,       FAtomkraft: Ja gerne oder nein   
+OL,7,       Fdanke?CUT                       
+OL,8,G16:10 GMeteo (W)...................C   
+OL,9,       GMittagsausgabeCDDCUT            
+OL,10,F16:15 FLiteraturclub (W)...........C751
+OL,11,       FWarum Menschen B}cher brauchen  
+OL,12,       CUT                              
+OL,13,G18:00 GTelesguard (W)CDDCUT........C752
+OL,14,F18:10 FTagesschau kompakt (W)......C   
+OL,15,       FVorabendausgabeCDDCUT           
+OL,16,G18:15 GMeteo (W)...................C   
+OL,17,       GVorabendausgabeCDDCUT           
+OL,18,F18:20 FTelesguard (W)CDDCUT........C753
+OL,19,G18:30 GTagesschau kompakt (W)......C   
+OL,20,       GVorabendausgabeCDDCUT           
 OL,24,AKurz]bersicht  BSport  CMeteo FTV&Radio
 FL,101,180,500,700,0,100

@@ -3,158 +3,1376 @@ PN,47101
 SC,0001
 PS,C200
 CT,25,T
-OL,0,          G471BBMN1Gzo 29.11.26 13:49:00
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
 OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
 OL,2,T]G                                     
-OL,3,V]DLuxembourg KLM Royal Dutch AirlinesE 
-OL,4,T]FLuxembourg Delta Air LinesE13:21     
-OL,5,V]DHamburg KLM Royal Dutch AirlinesE13: 
-OL,6,T]FHamburg IndiGo  E13:24               
-OL,7,V]DHamburg AeromexicoE13:24             
-OL,8,T]FHamburg Delta Air LinesE13:24        
-OL,9,V]DHamburg Kenya AirwaysE13:24          
-OL,10,T]FHamburg Air EuropaE13:24             
-OL,11,V]DWashington DC KLM Royal Dutch Airlin 
-OL,12,T]FWashington DC Air FranceE13:24       
-OL,13,V]DWashington DC Delta Air LinesE13:24  
-OL,14,T]FWashington DC Virgin AtlanticE13:24  
-OL,15,V]DLuxembourg Cargolux Airlines Interna 
-OL,16,T]FAtlanta Delta Air LinesE13:28        
-OL,17,V]DAtlanta Air FranceE13:28             
-OL,18,T]FAtlanta KLM Royal Dutch AirlinesE13: 
-OL,19,V]DAtlanta Saudi Arabian AirlinesE13:28 
-OL,20,T]FAtlanta Virgin AtlanticE13:28        
-OL,21,V]DDusseldorf KLM Royal Dutch AirlinesE 
-OL,22,T]FDusseldorf IndiGoE13:29              
-OL,23,V]DDusseldorf Delta Air LinesE13:29     
+OL,3,V]DMarrakech TransaviaE5:10             
+OL,4,T]FMarrakech Delta Air LinesE5:10       
+OL,5,V]DMarrakech KLM Royal Dutch AirlinesE5 
+OL,6,T]FFunchal TransaviaE6:12               
+OL,7,V]DFunchal Delta Air LinesE6:12         
+OL,8,T]FFunchal KLM Royal Dutch AirlinesE6:1 
+OL,9,V]DSanta Cruz de Tenerife TransaviaE6:2 
+OL,10,T]FSanta Cruz de Tenerife KLM Royal Dut 
+OL,11,V]DTromso TransaviaE6:38                
+OL,12,T]FTromso KLM Royal Dutch AirlinesE6:38 
+OL,13,V]DAlicante TransaviaE6:43              
+OL,14,T]FAlicante Delta Air LinesE6:43        
+OL,15,V]DAlicante KLM Royal Dutch AirlinesE6: 
+OL,16,T]FFuerteventura TransaviaE6:45         
+OL,17,V]DMalaga TransaviaE6:46                
+OL,18,T]FMalaga Delta Air LinesE6:46          
+OL,19,V]DMalaga KLM Royal Dutch AirlinesE6:46 
+OL,20,T]FLas Palmas de Gran Canaria Transavia 
+OL,21,V]DLas Palmas de Gran Canaria KLM Royal 
+OL,22,T]FOslo KLM Royal Dutch AirlinesE6:56   
+OL,23,V]DOslo IndiGo     E6:56                
 FL,0,0,0,0,0,100
 PN,47102
 SC,0002
 PS,C200
 CT,25,T
-OL,0,          G471BBMN1Gzo 29.11.26 13:49:00
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
 OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
 OL,2,T]G                                     
-OL,3,V]DDusseldorf GarudaE13:29              
-OL,4,T]FDusseldorf Xiamen AirlinesE13:29     
-OL,5,V]DBucharest KLM Royal Dutch AirlinesE1 
-OL,6,T]FBucharest Delta Air LinesE13:31      
-OL,7,V]DBucharest TAROM E13:31               
-OL,8,T]FBucharest SAS   E13:31               
-OL,9,V]DAlicante KLM Royal Dutch AirlinesE13 
-OL,10,T]FAlicante Delta Air LinesE13:34       
-OL,11,V]DDublin Ryanair  E13:36               
-OL,12,T]FBarcelona Vueling AirlinesE13:36     
-OL,13,V]DBarcelona IberiaE13:36               
-OL,14,T]FBarcelona LEVEL E13:36               
-OL,15,V]DBarcelona Qatar AirwaysE13:36        
-OL,16,T]FBrussels KLM Royal Dutch AirlinesE13 
-OL,17,V]DBrussels IndiGo E13:40               
-OL,18,T]FBrussels AeromexicoE13:40            
-OL,19,V]DBrussels Delta Air LinesE13:40       
-OL,20,T]FBrussels Garuda E13:40               
-OL,21,V]DBrussels Kenya AirwaysE13:40         
-OL,22,T]FBrussels Xiamen AirlinesE13:40       
-OL,23,V]DBrussels Malaysia AirlinesE13:40     
+OL,3,V]DOslo Delta Air LinesE6:56            
+OL,4,T]FOslo Korean Air E6:56                
+OL,5,V]DOslo Xiamen AirlinesE6:56            
+OL,6,T]FOslo SAS        E6:56                
+OL,7,V]DZurich KLM Royal Dutch AirlinesE6:58 
+OL,8,T]FZurich IndiGo   E6:58                
+OL,9,V]DZurich Delta Air LinesE6:58          
+OL,10,T]FZurich Xiamen AirlinesE6:58          
+OL,11,V]DSal Transavia   E6:59                
+OL,12,T]FRome KLM Royal Dutch AirlinesE7:01   
+OL,13,V]DRome Delta Air LinesE7:01            
+OL,14,T]FRome Gulf Air   E7:01                
+OL,15,V]DRome Xiamen AirlinesE7:01            
+OL,16,T]FMalaga easyJet  E7:05                
+OL,17,V]DParis KLM Royal Dutch AirlinesE7:07  
+OL,18,T]FParis IndiGo    E7:07                
+OL,19,V]DParis Air FranceE7:07                
+OL,20,T]FParis Delta Air LinesE7:07           
+OL,21,V]DParis Vietnam AirlinesE7:07          
+OL,22,T]FLondon easyJet  E7:08                
+OL,23,V]DBrussels KLM Royal Dutch AirlinesE7: 
 FL,0,0,0,0,0,100
 PN,47103
 SC,0003
 PS,C200
 CT,25,T
-OL,0,          G471BBMN1Gzo 29.11.26 13:49:00
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
 OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
 OL,2,T]G                                     
-OL,3,V]DBrussels China Eastern AirlinesE13:4 
-OL,4,T]FBrussels Saudi Arabian AirlinesE13:4 
-OL,5,V]DDublin Aer LingusE13:41              
-OL,6,T]FDublin Jetblue AirwaysE13:41         
-OL,7,V]DDublin Qatar AirwaysE13:41           
-OL,8,T]FMadrid KLM Royal Dutch AirlinesE13:4 
-OL,9,V]DMadrid Aerolineas ArgentinasE13:44   
-OL,10,T]FMadrid airBalticE13:44               
-OL,11,V]DMadrid China AirlinesE13:44          
-OL,12,T]FMadrid Delta Air LinesE13:44         
-OL,13,V]DMadrid GOL Linhas Aereas Inteligente 
-OL,14,T]FMadrid Garuda   E13:44               
-OL,15,V]DMadrid Xiamen AirlinesE13:44         
-OL,16,T]FMadrid SAS      E13:44               
-OL,17,V]DPorto KLM Royal Dutch AirlinesE13:46 
-OL,18,T]FPorto Delta Air LinesE13:46          
-OL,19,V]DPorto GOL Linhas Aereas Inteligentes 
-OL,20,T]FPorto SAS       E13:46               
-OL,21,V]DPorto Saudi Arabian AirlinesE13:46   
-OL,22,T]FKayseri SunExpressE13:50             
-OL,23,V]DIstanbul Ajet   E13:51               
+OL,3,V]DBrussels IndiGo E7:10                
+OL,4,T]FBrussels Delta Air LinesE7:10        
+OL,5,V]DBrussels Xiamen AirlinesE7:10        
+OL,6,T]FBarcelona Vueling AirlinesE7:11      
+OL,7,V]DBarcelona IberiaE7:11                
+OL,8,T]FBarcelona LEVEL E7:11                
+OL,9,V]DBarcelona Qatar AirwaysE7:11         
+OL,10,T]FManchester easyJetE7:13              
+OL,11,V]DVienna Austrian E7:15                
+OL,12,T]FVienna All Nippon AirwaysE7:15       
+OL,13,V]DLondon British AirwaysE7:17          
+OL,14,T]FLondon American AirlinesE7:17        
+OL,15,V]DLondon Qatar AirwaysE7:17            
+OL,16,T]FLondon Jetblue AirwaysE7:17          
+OL,17,V]DSevilla TransaviaE7:18               
+OL,18,T]FSevilla KLM Royal Dutch AirlinesE7:1 
+OL,19,V]DSalerno TransaviaE7:19               
+OL,20,T]FZurich Swiss    E7:21                
+OL,21,V]DDusseldorf KLM Royal Dutch AirlinesE 
+OL,22,T]FDusseldorf IndiGoE7:22               
+OL,23,V]DDusseldorf Delta Air LinesE7:22      
 FL,0,0,0,0,0,100
 PN,47104
 SC,0004
 PS,C200
 CT,25,T
-OL,0,          G471BBMN1Gzo 29.11.26 13:49:00
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
 OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
 OL,2,T]G                                     
-OL,3,V]DMunich LufthansaE13:52               
-OL,4,T]FMunich Aegean AirlinesE13:52         
-OL,5,V]DMunich Air CanadaE13:52              
-OL,6,T]FHiguey TUI fly NetherlandsE13:53     
-OL,7,V]DToronto KLM Royal Dutch AirlinesE13: 
-OL,8,T]FToronto Air FranceE13:54             
-OL,9,V]DToronto Delta Air LinesE13:54        
-OL,10,T]FToronto Virgin AtlanticE13:54        
-OL,11,V]DManises KLM Royal Dutch AirlinesE13: 
-OL,12,T]FManises Air FranceE13:56             
-OL,13,V]DManises China AirlinesE13:56         
-OL,14,T]FManises Delta Air LinesE13:56        
-OL,15,V]DManises GOL Linhas Aereas Inteligent 
-OL,16,T]FManises Kenya AirwaysE13:56          
-OL,17,V]DManises China Eastern AirlinesE13:56 
-OL,18,T]FManises SAS     E13:56               
-OL,19,V]DShanghai KLM Royal Dutch AirlinesE14 
-OL,20,T]FShanghai China Eastern AirlinesE14:0 
-OL,21,V]DShanghai Air FranceE14:03            
-OL,22,T]FLisbon TAP PortugalE14:37            
-OL,23,V]DLisbon Air CanadaE14:37              
+OL,3,V]DDusseldorf Xiamen AirlinesE7:22      
+OL,4,T]FDusseldorf China Eastern AirlinesE7: 
+OL,5,V]DBirmingham easyJetE7:24              
+OL,6,T]FPrague easyJet  E7:27                
+OL,7,V]DMadrid Iberia   E7:28                
+OL,8,T]FMadrid LATAM Airlines ChileE7:28     
+OL,9,V]DMadrid American AirlinesE7:28        
+OL,10,T]FManises TransaviaE7:30               
+OL,11,V]DManises Delta Air LinesE7:30         
+OL,12,T]FManises KLM Royal Dutch AirlinesE7:3 
+OL,13,V]DLondon KLM Royal Dutch AirlinesE7:33 
+OL,14,T]FLondon IndiGo   E7:33                
+OL,15,V]DLondon Delta Air LinesE7:33          
+OL,16,T]FLondon Garuda   E7:33                
+OL,17,V]DLondon Xiamen AirlinesE7:33          
+OL,18,T]FLondon Virgin AtlanticE7:33          
+OL,19,V]DDublin KLM Royal Dutch AirlinesE7:34 
+OL,20,T]FDublin IndiGo   E7:34                
+OL,21,V]DDublin Delta Air LinesE7:34          
+OL,22,T]FDublin Garuda   E7:34                
+OL,23,V]DDublin Xiamen AirlinesE7:34          
 FL,0,0,0,0,0,100
 PN,47105
 SC,0005
 PS,C200
 CT,25,T
-OL,0,          G471BBMN1Gzo 29.11.26 13:49:00
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
 OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
 OL,2,T]G                                     
-OL,3,V]DLisbon Azul     E14:37               
-OL,4,T]FLisbon Finnair  E14:37               
-OL,5,V]DLisbon airBalticE14:37               
-OL,6,T]FLisbon IcelandairE14:37              
-OL,7,V]DLisbon EL AL    E14:37               
-OL,8,T]FLisbon Azores AirlinesE14:37         
-OL,9,V]DLisbon United AirlinesE14:37         
-OL,10,T]FShanghai China Southern AirlinesE12: 
-OL,11,V]DSeoul Atlas Air E13:17               
-OL,12,T]FOrlando Delta Air LinesE13:19        
-OL,13,V]DOrlando Air FranceE13:19             
-OL,14,T]FOrlando KLM Royal Dutch AirlinesE13: 
-OL,15,V]DOrlando Saudi Arabian AirlinesE13:19 
-OL,16,T]FOrlando Virgin AtlanticE13:19        
-OL,17,V]DLondon KLM Royal Dutch AirlinesE13:1 
-OL,18,T]FLondon Delta Air LinesE13:19         
-OL,19,V]DLondon Virgin AtlanticE13:19         
-OL,20,T]FCuracao KLM Royal Dutch AirlinesE13: 
-OL,21,V]DNew Philadelphia American AirlinesE1 
-OL,22,T]FNew Philadelphia FinnairE13:19       
-OL,23,V]DNew Philadelphia British AirwaysE13: 
+OL,3,V]DFrankfurt LufthansaE7:37             
+OL,4,T]FFrankfurt Aegean AirlinesE7:37       
+OL,5,V]DFrankfurt Air CanadaE7:37            
+OL,6,T]FFrankfurt Air IndiaE7:37             
+OL,7,V]DFrankfurt All Nippon AirwaysE7:37    
+OL,8,T]FFrankfurt United AirlinesE7:37       
+OL,9,V]DHamburg KLM Royal Dutch AirlinesE7:3 
+OL,10,T]FHamburg IndiGo  E7:38                
+OL,11,V]DHamburg Delta Air LinesE7:38         
+OL,12,T]FHamburg Korean AirE7:38              
+OL,13,V]DHamburg China Eastern AirlinesE7:38  
+OL,14,T]FParis KLM Royal Dutch AirlinesE7:41  
+OL,15,V]DParis Air FranceE7:41                
+OL,16,T]FParis Delta Air LinesE7:41           
+OL,17,V]DParis Garuda    E7:41                
+OL,18,T]FParis Kenya AirwaysE7:41             
+OL,19,V]DParis China Eastern AirlinesE7:41    
+OL,20,T]FParis Vietnam AirlinesE7:41          
+OL,21,V]DParis IndiGo    E7:41                
+OL,22,T]FBoa Vista TUI fly NetherlandsE7:43   
+OL,23,V]DPrague KLM Royal Dutch AirlinesE7:44 
 FL,0,0,0,0,0,100
 PN,47106
 SC,0006
 PS,C200
 CT,25,T
-OL,0,          G471BBMN1Gzo 29.11.26 13:49:00
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
 OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
 OL,2,T]G                                     
-OL,3,V]DNew Philadelphia IberiaE13:19        
-OL,4,T]FAruba KLM Royal Dutch AirlinesE13:20 
-OL,5,V]DAruba Air FranceE13:20               
-OL,6,T]FIzmir SunExpressE13:20               
+OL,3,V]DPrague IndiGo   E7:44                
+OL,4,T]FPrague Delta Air LinesE7:44          
+OL,5,V]DMadrid KLM Royal Dutch AirlinesE7:45 
+OL,6,T]FMadrid airBalticE7:45                
+OL,7,V]DMadrid Delta Air LinesE7:45          
+OL,8,T]FMadrid GOL Linhas Aereas Inteligente 
+OL,9,V]DMadrid Garuda   E7:45                
+OL,10,T]FMadrid Xiamen AirlinesE7:45          
+OL,11,V]DMadrid China Eastern AirlinesE7:45   
+OL,12,T]FMadrid Air EuropaE7:45               
+OL,13,V]DGeneva KLM Royal Dutch AirlinesE7:46 
+OL,14,T]FGeneva IndiGo   E7:46                
+OL,15,V]DGeneva Delta Air LinesE7:46          
+OL,16,T]FGeneva Xiamen AirlinesE7:46          
+OL,17,V]DGeneva China Eastern AirlinesE7:46   
+OL,18,T]FPalma de Mallorca TransaviaE7:46     
+OL,19,V]DPalma de Mallorca Delta Air LinesE7: 
+OL,20,T]FPalma de Mallorca KLM Royal Dutch Ai 
+OL,21,V]DCopenhagen KLM Royal Dutch AirlinesE 
+OL,22,T]FCopenhagen IndiGoE7:47               
+OL,23,V]DCopenhagen Delta Air LinesE7:47      
+FL,0,0,0,0,0,100
+PN,47107
+SC,0007
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DCopenhagen GarudaE7:47               
+OL,4,T]FCopenhagen Korean AirE7:47           
+OL,5,V]DCopenhagen Xiamen AirlinesE7:47      
+OL,6,T]FCopenhagen China Eastern AirlinesE7: 
+OL,7,V]DCopenhagen SAS  E7:47                
+OL,8,T]FEindhoven TransaviaE7:54             
+OL,9,V]DBanjul Corendon Dutch AirlinesE7:56  
+OL,10,T]FThessaloniki TransaviaE7:57          
+OL,11,V]DThessaloniki Delta Air LinesE7:57    
+OL,12,T]FThessaloniki KLM Royal Dutch Airline 
+OL,13,V]DNuremberg GarudaE8:02                
+OL,14,T]FMunich KLM Royal Dutch AirlinesE8:04 
+OL,15,V]DMunich IndiGo   E8:04                
+OL,16,T]FMunich Delta Air LinesE8:04          
+OL,17,V]DMunich Garuda   E8:04                
+OL,18,T]FMunich Korean AirE8:04               
+OL,19,V]DMunich Xiamen AirlinesE8:04          
+OL,20,T]FMunich China Eastern AirlinesE8:04   
+OL,21,V]DStavanger KLM Royal Dutch AirlinesE8 
+OL,22,T]FStavanger Delta Air LinesE8:05       
+OL,23,V]DStavanger Malaysia AirlinesE8:05     
+FL,0,0,0,0,0,100
+PN,47108
+SC,0008
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DLondon easyJet  E8:07                
+OL,4,T]FBerlin KLM Royal Dutch AirlinesE8:08 
+OL,5,V]DBerlin IndiGo   E8:08                
+OL,6,T]FBerlin Delta Air LinesE8:08          
+OL,7,V]DBerlin Garuda   E8:08                
+OL,8,T]FBerlin Korean AirE8:08               
+OL,9,V]DBerlin Xiamen AirlinesE8:08          
+OL,10,T]FBerlin China Eastern AirlinesE8:08   
+OL,11,V]DManchester KLM Royal Dutch AirlinesE 
+OL,12,T]FManchester IndiGoE8:12               
+OL,13,V]DManchester Delta Air LinesE8:12      
+OL,14,T]FManchester GarudaE8:12               
+OL,15,V]DManchester Korean AirE8:12           
+OL,16,T]FManchester Xiamen AirlinesE8:12      
+OL,17,V]DManchester China Eastern AirlinesE8: 
+OL,18,T]FManchester Virgin AtlanticE8:12      
+OL,19,V]DGothenburg KLM Royal Dutch AirlinesE 
+OL,20,T]FGothenburg IndiGoE8:14               
+OL,21,V]DGothenburg Delta Air LinesE8:14      
+OL,22,T]FGothenburg Malaysia AirlinesE8:14    
+OL,23,V]DShanghai China Southern AirlinesE8:1 
+FL,0,0,0,0,0,100
+PN,47109
+SC,0009
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DEdinburgh KLM Royal Dutch AirlinesE8 
+OL,4,T]FEdinburgh IndiGoE8:22                
+OL,5,V]DEdinburgh Delta Air LinesE8:22       
+OL,6,T]FEdinburgh Kenya AirwaysE8:22         
+OL,7,V]DEdinburgh Xiamen AirlinesE8:22       
+OL,8,T]FEdinburgh SAS   E8:22                
+OL,9,V]DEdinburgh Virgin AtlanticE8:22       
+OL,10,T]FMulhouse-Basel KLM Royal Dutch Airli 
+OL,11,V]DMulhouse-Basel Air FranceE8:27       
+OL,12,T]FMulhouse-Basel Delta Air LinesE8:27  
+OL,13,V]DMulhouse-Basel SASE8:27              
+OL,14,T]FMulhouse-Basel GOL Linhas Aereas Int 
+OL,15,V]DParis KLM Royal Dutch AirlinesE8:31  
+OL,16,T]FParis IndiGo    E8:31                
+OL,17,V]DParis Air FranceE8:31                
+OL,18,T]FParis Delta Air LinesE8:31           
+OL,19,V]DParis Garuda    E8:31                
+OL,20,T]FParis Kenya AirwaysE8:31             
+OL,21,V]DParis Air MauritiusE8:31             
+OL,22,T]FParis Vietnam AirlinesE8:31          
+OL,23,V]DNewcastle KLM Royal Dutch AirlinesE8 
+FL,0,0,0,0,0,100
+PN,47110
+SC,0010
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DNewcastle IndiGoE8:34                
+OL,4,T]FNewcastle Delta Air LinesE8:34       
+OL,5,V]DNewcastle Virgin AtlanticE8:34       
+OL,6,T]FBarcelona KLM Royal Dutch AirlinesE8 
+OL,7,V]DBarcelona Delta Air LinesE8:36       
+OL,8,T]FBarcelona GOL Linhas Aereas Intelige 
+OL,9,V]DBarcelona GarudaE8:36                
+OL,10,T]FBarcelona Korean AirE8:36            
+OL,11,V]DBarcelona Xiamen AirlinesE8:36       
+OL,12,T]FBarcelona China Eastern AirlinesE8:3 
+OL,13,V]DBergen KLM Royal Dutch AirlinesE8:37 
+OL,14,T]FBergen Delta Air LinesE8:37          
+OL,15,V]DBergen Kenya AirwaysE8:37            
+OL,16,T]FMilan KLM Royal Dutch AirlinesE8:39  
+OL,17,V]DMilan Delta Air LinesE8:39           
+OL,18,T]FNuremberg KLM Royal Dutch AirlinesE8 
+OL,19,V]DNuremberg IndiGoE8:41                
+OL,20,T]FNuremberg Delta Air LinesE8:41       
+OL,21,V]DNuremberg SAS   E8:41                
+OL,22,T]FAalborg KLM Royal Dutch AirlinesE8:4 
+OL,23,V]DAalborg Delta Air LinesE8:42         
+FL,0,0,0,0,0,100
+PN,47111
+SC,0011
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DBillund KLM Royal Dutch AirlinesE8:4 
+OL,4,T]FBillund Delta Air LinesE8:44         
+OL,5,V]DBillund SAS     E8:44                
+OL,6,T]FFrankfurt KLM Royal Dutch AirlinesE8 
+OL,7,V]DFrankfurt IndiGoE8:45                
+OL,8,T]FFrankfurt Delta Air LinesE8:45       
+OL,9,V]DFrankfurt GarudaE8:45                
+OL,10,T]FFrankfurt Xiamen AirlinesE8:45       
+OL,11,V]DFrankfurt SAS   E8:45                
+OL,12,T]FFrankfurt Vietnam AirlinesE8:45      
+OL,13,V]DParamaribo KLM Royal Dutch AirlinesE 
+OL,14,T]FBelfast KLM Royal Dutch AirlinesE8:4 
+OL,15,V]DBelfast Delta Air LinesE8:48         
+OL,16,T]FBelfast Virgin AtlanticE8:48         
+OL,17,V]DEastleigh near Southampton KLM Royal 
+OL,18,T]FEastleigh near Southampton Delta Air 
+OL,19,V]DEastleigh near Southampton Virgin At 
+OL,20,T]FLisbon KLM Royal Dutch AirlinesE8:52 
+OL,21,V]DLisbon Delta Air LinesE8:52          
+OL,22,T]FLisbon Korean AirE8:52               
+OL,23,V]DLisbon IndiGo   E8:52                
+FL,0,0,0,0,0,100
+PN,47112
+SC,0012
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DStockholm KLM Royal Dutch AirlinesE8 
+OL,4,T]FStockholm IndiGoE8:54                
+OL,5,V]DStockholm Delta Air LinesE8:54       
+OL,6,T]FStockholm GarudaE8:54                
+OL,7,V]DStockholm Korean AirE8:54            
+OL,8,T]FStockholm Xiamen AirlinesE8:54       
+OL,9,V]DStockholm Malaysia AirlinesE8:54     
+OL,10,T]FStockholm SAS   E8:54                
+OL,11,V]DMadrid Ghadames AirE8:55             
+OL,12,T]FFrankfurt Lufthansa CityE8:59        
+OL,13,V]DFrankfurt Aegean AirlinesE8:59       
+OL,14,T]FFrankfurt LufthansaE8:59             
+OL,15,V]DLarnaca TransaviaE9:01               
+OL,16,T]FLarnaca Delta Air LinesE9:01         
+OL,17,V]DLarnaca KLM Royal Dutch AirlinesE9:0 
+OL,18,T]FMunich LufthansaE9:05                
+OL,19,V]DMunich Aegean AirlinesE9:05          
+OL,20,T]FMunich Air CanadaE9:05               
+OL,21,V]DFlorence KLM Royal Dutch AirlinesE9: 
+OL,22,T]FFlorence Delta Air LinesE9:07        
+OL,23,V]DPorto KLM Royal Dutch AirlinesE9:08  
+FL,0,0,0,0,0,100
+PN,47113
+SC,0013
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DPorto Delta Air LinesE9:08           
+OL,4,T]FPorto GOL Linhas Aereas Inteligentes 
+OL,5,V]DPorto SAS       E9:08                
+OL,6,T]FHurghada easyJetE9:10                
+OL,7,V]DCatania KLM Royal Dutch AirlinesE9:1 
+OL,8,T]FCatania Delta Air LinesE9:12         
+OL,9,V]DCatania Kenya AirwaysE9:12           
+OL,10,T]FCatania SAS     E9:12                
+OL,11,V]DKlaipeda-Palanga airBalticE9:15      
+OL,12,T]FKlaipeda-Palanga Delta Air LinesE9:1 
+OL,13,V]DHumberside KLM Royal Dutch AirlinesE 
+OL,14,T]FHumberside Air FranceE9:20           
+OL,15,V]DHumberside Delta Air LinesE9:20      
+OL,16,T]FHumberside Virgin AtlanticE9:20      
+OL,17,V]DBogota KLM Royal Dutch AirlinesE9:20 
+OL,18,T]FNorwich KLM Royal Dutch AirlinesE9:2 
+OL,19,V]DNorwich Delta Air LinesE9:22         
+OL,20,T]FNorwich Virgin AtlanticE9:22         
+OL,21,V]DNew York Delta Air LinesE9:24        
+OL,22,T]FNew York Air FranceE9:24             
+OL,23,V]DNew York KLM Royal Dutch AirlinesE9: 
+FL,0,0,0,0,0,100
+PN,47114
+SC,0014
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DNew York Saudi Arabian AirlinesE9:24 
+OL,4,T]FNew York Virgin AtlanticE9:24        
+OL,5,V]DLiverpool easyJetE9:26               
+OL,6,T]FBilbao KLM Royal Dutch AirlinesE9:29 
+OL,7,V]DBilbao Delta Air LinesE9:29          
+OL,8,T]FBilbao GOL Linhas Aereas Inteligente 
+OL,9,V]DBilbao SAS      E9:29                
+OL,10,T]FLuxembourg Cargolux Airlines Interna 
+OL,11,V]DDublin Aer LingusE9:30               
+OL,12,T]FDublin American AirlinesE9:30        
+OL,13,V]DDublin Jetblue AirwaysE9:30          
+OL,14,T]FDublin Qatar AirwaysE9:30            
+OL,15,V]DKrakow KLM Royal Dutch AirlinesE9:31 
+OL,16,T]FKrakow Air FranceE9:31               
+OL,17,V]DKrakow Delta Air LinesE9:31          
+OL,18,T]FAbu Dhabi EtihadE9:34                
+OL,19,V]DGlasgow KLM Royal Dutch AirlinesE9:3 
+OL,20,T]FGlasgow IndiGo  E9:35                
+OL,21,V]DGlasgow Air FranceE9:35              
+OL,22,T]FGlasgow Delta Air LinesE9:35         
+OL,23,V]DGlasgow Xiamen AirlinesE9:35         
+FL,0,0,0,0,0,100
+PN,47115
+SC,0015
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DGlasgow China Eastern AirlinesE9:35  
+OL,4,T]FGlasgow Virgin AtlanticE9:35         
+OL,5,V]DGlasgow IndiGo  E9:35                
+OL,6,T]FGlasgow Delta Air LinesE9:35         
+OL,7,V]DBucharest KLM Royal Dutch AirlinesE9 
+OL,8,T]FBucharest Delta Air LinesE9:36       
+OL,9,V]DBucharest TAROM E9:36                
+OL,10,T]FBucharest SAS   E9:36                
+OL,11,V]DHannover KLM Royal Dutch AirlinesE9: 
+OL,12,T]FHannover IndiGo E9:37                
+OL,13,V]DHannover Delta Air LinesE9:37        
+OL,14,T]FHannover China Eastern AirlinesE9:37 
+OL,15,V]DHannover SAS    E9:37                
+OL,16,T]FBremen KLM Royal Dutch AirlinesE9:37 
+OL,17,V]DBremen Delta Air LinesE9:37          
+OL,18,T]FBremen SAS      E9:37                
+OL,19,V]DCardiff KLM Royal Dutch AirlinesE9:3 
+OL,20,T]FCardiff IndiGo  E9:39                
+OL,21,V]DCardiff Delta Air LinesE9:39         
+OL,22,T]FCardiff Kenya AirwaysE9:39           
+OL,23,V]DCardiff Virgin AtlanticE9:39         
+FL,0,0,0,0,0,100
+PN,47116
+SC,0016
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DParis Air FranceE9:40                
+OL,4,T]FParis AeromexicoE9:40                
+OL,5,V]DParis China AirlinesE9:40            
+OL,6,T]FParis Delta Air LinesE9:40           
+OL,7,V]DParis GOL Linhas Aereas Inteligentes 
+OL,8,T]FParis Garuda    E9:40                
+OL,9,V]DParis KLM Royal Dutch AirlinesE9:40  
+OL,10,T]FParis Air MauritiusE9:40             
+OL,11,V]DParis China Eastern AirlinesE9:40    
+OL,12,T]FParis Westjet   E9:40                
+OL,13,V]DPorto Transavia E9:41                
+OL,14,T]FBrussels KLM Royal Dutch AirlinesE9: 
+OL,15,V]DBrussels IndiGo E9:43                
+OL,16,T]FBrussels Delta Air LinesE9:43        
+OL,17,V]DBrussels Garuda E9:43                
+OL,18,T]FBrussels Kenya AirwaysE9:43          
+OL,19,V]DBrussels Xiamen AirlinesE9:43        
+OL,20,T]FBrussels Malaysia AirlinesE9:43      
+OL,21,V]DBrussels China Eastern AirlinesE9:43 
+OL,22,T]FGdansk KLM Royal Dutch AirlinesE9:43 
+OL,23,V]DGdansk Air FranceE9:43               
+FL,0,0,0,0,0,100
+PN,47117
+SC,0017
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DGdansk Delta Air LinesE9:43          
+OL,4,T]FAbu Dhabi Atlas AirE9:45             
+OL,5,V]DSalt Lake City Delta Air LinesE9:46  
+OL,6,T]FSalt Lake City Air FranceE9:46       
+OL,7,V]DSalt Lake City KLM Royal Dutch Airli 
+OL,8,T]FSalt Lake City Saudi Arabian Airline 
+OL,9,V]DSalt Lake City Virgin AtlanticE9:46  
+OL,10,T]FMunich KLM Royal Dutch AirlinesE9:47 
+OL,11,V]DMunich IndiGo   E9:47                
+OL,12,T]FMunich Delta Air LinesE9:47          
+OL,13,V]DMunich Garuda   E9:47                
+OL,14,T]FMunich Kenya AirwaysE9:47            
+OL,15,V]DMunich Xiamen AirlinesE9:47          
+OL,16,T]FMunich China Eastern AirlinesE9:47   
+OL,17,V]DMunich SAS      E9:47                
+OL,18,T]FLuxembourg KLM Royal Dutch AirlinesE 
+OL,19,V]DLuxembourg Delta Air LinesE9:48      
+OL,20,T]FLuxembourg Kenya AirwaysE9:48        
+OL,21,V]DIbiza Transavia E9:49                
+OL,22,T]FIbiza Delta Air LinesE9:49           
+OL,23,V]DIbiza KLM Royal Dutch AirlinesE9:49  
+FL,0,0,0,0,0,100
+PN,47118
+SC,0018
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DHouston KLM Royal Dutch AirlinesE9:4 
+OL,4,T]FHouston Air FranceE9:49              
+OL,5,V]DHouston Delta Air LinesE9:49         
+OL,6,T]FHouston Virgin AtlanticE9:49         
+OL,7,V]DGeneva KLM Royal Dutch AirlinesE9:51 
+OL,8,T]FGeneva IndiGo   E9:51                
+OL,9,V]DGeneva Delta Air LinesE9:51          
+OL,10,T]FGeneva Xiamen AirlinesE9:51          
+OL,11,V]DGeneva Malaysia AirlinesE9:51        
+OL,12,T]FGeneva SAS      E9:51                
+OL,13,V]DStavanger KLM Royal Dutch AirlinesE9 
+OL,14,T]FBudapest KLM Royal Dutch AirlinesE9: 
+OL,15,V]DBudapest Delta Air LinesE9:52        
+OL,16,T]FBudapest Garuda E9:52                
+OL,17,V]DBudapest Xiamen AirlinesE9:52        
+OL,18,T]FBudapest SAS    E9:52                
+OL,19,V]DBirmingham KLM Royal Dutch AirlinesE 
+OL,20,T]FBirmingham IndiGoE9:53               
+OL,21,V]DBirmingham Delta Air LinesE9:53      
+OL,22,T]FBirmingham Virgin AtlanticE9:53      
+OL,23,V]DNice KLM Royal Dutch AirlinesE9:53   
+FL,0,0,0,0,0,100
+PN,47119
+SC,0019
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DNice Air France E9:53                
+OL,4,T]FNice Delta Air LinesE9:53            
+OL,5,V]DNice Garuda     E9:53                
+OL,6,T]FNice Kenya AirwaysE9:53              
+OL,7,V]DNice Xiamen AirlinesE9:53            
+OL,8,T]FNice China Eastern AirlinesE9:53     
+OL,9,V]DLeeds KLM Royal Dutch AirlinesE9:55  
+OL,10,T]FLeeds Air FranceE9:55                
+OL,11,V]DLeeds Delta Air LinesE9:55           
+OL,12,T]FLeeds Kenya AirwaysE9:55             
+OL,13,V]DLeeds Virgin AtlanticE9:55           
+OL,14,T]FVienna KLM Royal Dutch AirlinesE9:55 
+OL,15,V]DVienna China AirlinesE9:55           
+OL,16,T]FVienna Delta Air LinesE9:55          
+OL,17,V]DVienna Garuda   E9:55                
+OL,18,T]FVienna Xiamen AirlinesE9:55          
+OL,19,V]DVienna SAS      E9:55                
+OL,20,T]FCuracao KLM Royal Dutch AirlinesE9:5 
+OL,21,V]DCuracao Air FranceE9:55              
+OL,22,T]FRome KLM Royal Dutch AirlinesE9:57   
+OL,23,V]DRome Aerolineas ArgentinasE9:57      
+FL,0,0,0,0,0,100
+PN,47120
+SC,0020
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DRome Delta Air LinesE9:57            
+OL,4,T]FRome Garuda     E9:57                
+OL,5,V]DRome Xiamen AirlinesE9:57            
+OL,6,T]FRome Malaysia AirlinesE9:57          
+OL,7,V]DManchester KLM Royal Dutch AirlinesE 
+OL,8,T]FManchester IndiGoE9:57               
+OL,9,V]DManchester airBalticE9:57            
+OL,10,T]FManchester China AirlinesE9:57       
+OL,11,V]DManchester Delta Air LinesE9:57      
+OL,12,T]FManchester GarudaE9:57               
+OL,13,V]DManchester Kenya AirwaysE9:57        
+OL,14,T]FManchester Xiamen AirlinesE9:57      
+OL,15,V]DManchester China Eastern AirlinesE9: 
+OL,16,T]FManchester Virgin AtlanticE9:57      
+OL,17,V]DPrague KLM Royal Dutch AirlinesE9:59 
+OL,18,T]FPrague IndiGo   E9:59                
+OL,19,V]DPrague China AirlinesE9:59           
+OL,20,T]FPrague Delta Air LinesE9:59          
+OL,21,V]DPrague Garuda   E9:59                
+OL,22,T]FPrague Kenya AirwaysE9:59            
+OL,23,V]DAberdeen KLM Royal Dutch AirlinesE9: 
+FL,0,0,0,0,0,100
+PN,47121
+SC,0021
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DAberdeen IndiGo E9:59                
+OL,4,T]FAberdeen Air FranceE9:59             
+OL,5,V]DAberdeen Delta Air LinesE9:59        
+OL,6,T]FAberdeen Kenya AirwaysE9:59          
+OL,7,V]DAberdeen Virgin AtlanticE9:59        
+OL,8,T]FZurich KLM Royal Dutch AirlinesE10:0 
+OL,9,V]DZurich IndiGo   E10:00               
+OL,10,T]FZurich Delta Air LinesE10:00         
+OL,11,V]DZurich Kenya AirwaysE10:00           
+OL,12,T]FZurich Xiamen AirlinesE10:00         
+OL,13,V]DZurich Malaysia AirlinesE10:00       
+OL,14,T]FZurich China Eastern AirlinesE10:00  
+OL,15,V]DZurich SAS      E10:00               
+OL,16,T]FRotterdam KLM CityhopperE10:00       
+OL,17,V]DLos Angeles KLM Royal Dutch Airlines 
+OL,18,T]FMarseille KLM Royal Dutch AirlinesE1 
+OL,19,V]DMarseille Air FranceE10:03           
+OL,20,T]FMarseille Delta Air LinesE10:03      
+OL,21,V]DMarseille SAS   E10:03               
+OL,22,T]FBelgrade KLM Royal Dutch AirlinesE10 
+OL,23,V]DBelgrade AeromexicoE10:04            
+FL,0,0,0,0,0,100
+PN,47122
+SC,0022
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DBelgrade Delta Air LinesE10:04       
+OL,4,T]FBelgrade Air SerbiaE10:04            
+OL,5,V]DBelgrade SAS    E10:04               
+OL,6,T]FManchester easyJetE10:06             
+OL,7,V]DVantaa KLM Royal Dutch AirlinesE10:0 
+OL,8,T]FNantes KLM Royal Dutch AirlinesE10:0 
+OL,9,V]DNantes Air FranceE10:08              
+OL,10,T]FNantes Delta Air LinesE10:08         
+OL,11,V]DVenice KLM Royal Dutch AirlinesE10:1 
+OL,12,T]FBerlin KLM Royal Dutch AirlinesE10:1 
+OL,13,V]DBerlin IndiGo   E10:12               
+OL,14,T]FBerlin Delta Air LinesE10:12         
+OL,15,V]DBerlin Garuda   E10:12               
+OL,16,T]FBerlin Kenya AirwaysE10:12           
+OL,17,V]DBerlin Xiamen AirlinesE10:12         
+OL,18,T]FBerlin China Eastern AirlinesE10:12  
+OL,19,V]DWroclaw KLM Royal Dutch AirlinesE10: 
+OL,20,T]FSan Francisco KLM Royal Dutch Airlin 
+OL,21,V]DMalaga Ryanair  E10:16               
+OL,22,T]FGothenburg KLM Royal Dutch AirlinesE 
+OL,23,V]DMadrid KLM Royal Dutch AirlinesE10:1 
+FL,0,0,0,0,0,100
+PN,47123
+SC,0023
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DMadrid airBalticE10:18               
+OL,4,T]FMadrid China AirlinesE10:18          
+OL,5,V]DMadrid Delta Air LinesE10:18         
+OL,6,T]FMadrid Garuda   E10:18               
+OL,7,V]DMadrid Kenya AirwaysE10:18           
+OL,8,T]FMadrid Xiamen AirlinesE10:18         
+OL,9,V]DMadrid China Eastern AirlinesE10:18  
+OL,10,T]FMadrid SAS      E10:18               
+OL,11,V]DMadrid Air EuropaE10:18              
+OL,12,T]FCork KLM Royal Dutch AirlinesE10:18  
+OL,13,V]DCork Delta Air LinesE10:18           
+OL,14,T]FCork Delta Air LinesE10:18           
+OL,15,V]DVienna Austrian E10:19               
+OL,16,T]FCopenhagen KLM Royal Dutch AirlinesE 
+OL,17,V]DParamaribo Surinam AirwaysE10:20     
+OL,18,T]FManises Vueling AirlinesE10:21       
+OL,19,V]DRotterdam TransaviaE10:21            
+OL,20,T]FManises Iberia  E10:21               
+OL,21,V]DOslo KLM Royal Dutch AirlinesE10:22  
+OL,22,T]FOslo IndiGo     E10:22               
+OL,23,V]DOslo Delta Air LinesE10:22           
+FL,0,0,0,0,0,100
+PN,47124
+SC,0024
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DOslo Garuda     E10:22               
+OL,4,T]FOslo Kenya AirwaysE10:22             
+OL,5,V]DOslo Xiamen AirlinesE10:22           
+OL,6,T]FOslo Malaysia AirlinesE10:22         
+OL,7,V]DOslo SAS        E10:22               
+OL,8,T]FFrankfurt KLM Royal Dutch AirlinesE1 
+OL,9,V]DFrankfurt Kenya AirwaysE10:22        
+OL,10,T]FFrankfurt GarudaE10:22               
+OL,11,V]DFrankfurt China Eastern AirlinesE10: 
+OL,12,T]FFrankfurt SAS   E10:22               
+OL,13,V]DFrankfurt Xiamen AirlinesE10:22      
+OL,14,T]FFrankfurt Vietnam AirlinesE10:22     
+OL,15,V]DFrankfurt Delta Air LinesE10:22      
+OL,16,T]FFrankfurt IndiGoE10:22               
+OL,17,V]DBarcelona KLM Royal Dutch AirlinesE1 
+OL,18,T]FBarcelona China AirlinesE10:23       
+OL,19,V]DBarcelona Delta Air LinesE10:23      
+OL,20,T]FBarcelona GarudaE10:23               
+OL,21,V]DBarcelona Kenya AirwaysE10:23        
+OL,22,T]FBarcelona Xiamen AirlinesE10:23      
+OL,23,V]DTallinn airBalticE10:25              
+FL,0,0,0,0,0,100
+PN,47125
+SC,0025
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DTallinn Delta Air LinesE10:25        
+OL,4,T]FTallinn EmiratesE10:25               
+OL,5,V]DTallinn KLM Royal Dutch AirlinesE10: 
+OL,6,T]FWarsaw KLM Royal Dutch AirlinesE10:2 
+OL,7,V]DWarsaw Delta Air LinesE10:25         
+OL,8,T]FWarsaw Kenya AirwaysE10:25           
+OL,9,V]DBordeaux KLM Royal Dutch AirlinesE10 
+OL,10,T]FBordeaux Air FranceE10:26            
+OL,11,V]DBordeaux Delta Air LinesE10:26       
+OL,12,T]FBordeaux Kenya AirwaysE10:26         
+OL,13,V]DBordeaux China Eastern AirlinesE10:2 
+OL,14,T]FBordeaux SAS    E10:26               
+OL,15,V]DNewcastle KLM Royal Dutch AirlinesE1 
+OL,16,T]FNewcastle IndiGoE10:26               
+OL,17,V]DNewcastle Delta Air LinesE10:26      
+OL,18,T]FNewcastle China Eastern AirlinesE10: 
+OL,19,V]DNewcastle Virgin AtlanticE10:26      
+OL,20,T]FNewcastle IndiGoE10:26               
+OL,21,V]DSplit KLM Royal Dutch AirlinesE10:27 
+OL,22,T]FSplit Air FranceE10:27               
+OL,23,V]DSplit Delta Air LinesE10:27          
+FL,0,0,0,0,0,100
+PN,47126
+SC,0026
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DToulouse KLM Royal Dutch AirlinesE10 
+OL,4,T]FToulouse Air FranceE10:29            
+OL,5,V]DToulouse Delta Air LinesE10:29       
+OL,6,T]FToulouse China Eastern AirlinesE10:2 
+OL,7,V]DToulouse SAS    E10:29               
+OL,8,T]FZanzibar KLM Royal Dutch AirlinesE10 
+OL,9,V]DZanzibar Air FranceE10:30            
+OL,10,T]FZanzibar Delta Air LinesE10:30       
+OL,11,V]DLondon KLM Royal Dutch AirlinesE10:3 
+OL,12,T]FLondon IndiGo   E10:30               
+OL,13,V]DLondon China AirlinesE10:30          
+OL,14,T]FLondon Delta Air LinesE10:30         
+OL,15,V]DLondon Garuda   E10:30               
+OL,16,T]FLondon Kenya AirwaysE10:30           
+OL,17,V]DLondon Xiamen AirlinesE10:30         
+OL,18,T]FLondon Virgin AtlanticE10:30         
+OL,19,V]DLondon Westjet  E10:30               
+OL,20,T]FShanghai Air ChinaE10:30             
+OL,21,V]DLondon British AirwaysE10:32         
+OL,22,T]FLondon American AirlinesE10:32       
+OL,23,V]DLondon Japan AirlinesE10:32          
+FL,0,0,0,0,0,100
+PN,47127
+SC,0027
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DLondon Qatar AirwaysE10:32           
+OL,4,T]FLondon Jetblue AirwaysE10:32         
+OL,5,V]DLondon Alaska AirlinesE10:32         
+OL,6,T]FLjubljana KLM Royal Dutch AirlinesE1 
+OL,7,V]DLjubljana Air FranceE10:33           
+OL,8,T]FLjubljana Delta Air LinesE10:33      
+OL,9,V]DAtlanta KLM Royal Dutch AirlinesE10: 
+OL,10,T]FAtlanta Air FranceE10:34             
+OL,11,V]DAtlanta Delta Air LinesE10:34        
+OL,12,T]FAtlanta Virgin AtlanticE10:34        
+OL,13,V]DHouston United AirlinesE10:34        
+OL,14,T]FHouston Air CanadaE10:34             
+OL,15,V]DHouston LufthansaE10:34              
+OL,16,T]FHouston Swiss   E10:34               
+OL,17,V]DHouston AustrianE10:34               
+OL,18,T]FMilan KLM Royal Dutch AirlinesE10:35 
+OL,19,V]DMilan Delta Air LinesE10:35          
+OL,20,T]FVilnius airBalticE10:36              
+OL,21,V]DVilnius Delta Air LinesE10:36        
+OL,22,T]FVilnius EmiratesE10:36               
+OL,23,V]DVilnius KLM Royal Dutch AirlinesE10: 
+FL,0,0,0,0,0,100
+PN,47128
+SC,0028
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DIstanbul Turkish AirlinesE10:37      
+OL,4,T]FBristol KLM Royal Dutch AirlinesE10: 
+OL,5,V]DBristol Delta Air LinesE10:38        
+OL,6,T]FBristol Virgin AtlanticE10:38        
+OL,7,V]DDusseldorf KLM Royal Dutch AirlinesE 
+OL,8,T]FDusseldorf IndiGoE10:39              
+OL,9,V]DDusseldorf Delta Air LinesE10:39     
+OL,10,T]FDusseldorf GarudaE10:39              
+OL,11,V]DDusseldorf Kenya AirwaysE10:39       
+OL,12,T]FDusseldorf Xiamen AirlinesE10:39     
+OL,13,V]DDusseldorf China Eastern AirlinesE10 
+OL,14,T]FMinneapolis Delta Air LinesE10:40    
+OL,15,V]DFlorence KLM Royal Dutch AirlinesE10 
+OL,16,T]FFlorence Delta Air LinesE10:41       
+OL,17,V]DFlorence Kenya AirwaysE10:41         
+OL,18,T]FFlorence China Eastern AirlinesE10:4 
+OL,19,V]DSeattle Delta Air LinesE10:42        
+OL,20,T]FSeattle Air FranceE10:42             
+OL,21,V]DSeattle KLM Royal Dutch AirlinesE10: 
+OL,22,T]FSeattle Saudi Arabian AirlinesE10:42 
+OL,23,V]DSeattle Virgin AtlanticE10:42        
+FL,0,0,0,0,0,100
+PN,47129
+SC,0029
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DSingapore Singapore AirlinesE10:43   
+OL,4,T]FSingapore Air New ZealandE10:43      
+OL,5,V]DBillund KLM Royal Dutch AirlinesE10: 
+OL,6,T]FBillund Air FranceE10:44             
+OL,7,V]DBillund Delta Air LinesE10:44        
+OL,8,T]FBillund Kenya AirwaysE10:44          
+OL,9,V]DBillund SAS     E10:44               
+OL,10,T]FTampa Delta Air LinesE10:45          
+OL,11,V]DTampa Air FranceE10:45               
+OL,12,T]FTampa KLM Royal Dutch AirlinesE10:45 
+OL,13,V]DTampa Saudi Arabian AirlinesE10:45   
+OL,14,T]FTampa Virgin AtlanticE10:45          
+OL,15,V]DZurich Swiss    E10:46               
+OL,16,T]FZurich Air CanadaE10:46              
+OL,17,V]DZurich United AirlinesE10:46         
+OL,18,T]FBologna KLM Royal Dutch AirlinesE10: 
+OL,19,V]DBologna Delta Air LinesE10:47        
+OL,20,T]FBologna Kenya AirwaysE10:47          
+OL,21,V]DBologna Xiamen AirlinesE10:47        
+OL,22,T]FBologna China Eastern AirlinesE10:47 
+OL,23,V]DStockholm SAS   E10:48               
+FL,0,0,0,0,0,100
+PN,47130
+SC,0030
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DStockholm Delta Air LinesE10:48      
+OL,4,T]FStockholm KLM Royal Dutch AirlinesE1 
+OL,5,V]DDubai Emirates  E10:49               
+OL,6,T]FDubai Qantas AirwaysE10:49           
+OL,7,V]DCopenhagen SAS  E10:51               
+OL,8,T]FWarsaw LOT - Polish AirlinesE10:52   
+OL,9,V]DWarsaw Air IndiaE10:52               
+OL,10,T]FWarsaw Jetblue AirwaysE10:52         
+OL,11,V]DWarsaw Singapore AirlinesE10:52      
+OL,12,T]FLuxembourg CargoluxE10:53            
+OL,13,V]DLuxembourg Cargolux Airlines Interna 
+OL,14,T]FGuangzhou China Southern AirlinesE10 
+OL,15,V]DPhilipsburg, St. Maarten KLM Royal D 
+OL,16,T]FPhilipsburg, St. Maarten Air FranceE 
+OL,17,V]DStuttgart KLM Royal Dutch AirlinesE1 
+OL,18,T]FStuttgart IndiGoE10:55               
+OL,19,V]DStuttgart Delta Air LinesE10:55      
+OL,20,T]FStuttgart Kenya AirwaysE10:55        
+OL,21,V]DStuttgart SAS   E10:55               
+OL,22,T]FFrankfurt United AirlinesE10:55      
+OL,23,V]DFrankfurt Air CanadaE10:55           
+FL,0,0,0,0,0,100
+PN,47131
+SC,0031
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DFrankfurt Thai Airways International 
+OL,4,T]FSao Paulo KLM Royal Dutch AirlinesE1 
+OL,5,V]DStockholm KLM Royal Dutch AirlinesE1 
+OL,6,T]FStockholm IndiGoE10:56               
+OL,7,V]DStockholm Delta Air LinesE10:56      
+OL,8,T]FStockholm GarudaE10:56               
+OL,9,V]DStockholm Kenya AirwaysE10:56        
+OL,10,T]FStockholm Xiamen AirlinesE10:56      
+OL,11,V]DStockholm Malaysia AirlinesE10:56    
+OL,12,T]FStockholm SAS   E10:56               
+OL,13,V]DStockholm Air EuropaE10:56           
+OL,14,T]FAlicante TransaviaE10:57             
+OL,15,V]DAlicante Delta Air LinesE10:57       
+OL,16,T]FAlicante KLM Royal Dutch AirlinesE10 
+OL,17,V]DQuito KLM Royal Dutch AirlinesE10:58 
+OL,18,T]FQuito Air FranceE10:58               
+OL,19,V]DBudapest KLM Royal Dutch AirlinesE10 
+OL,20,T]FBudapest Delta Air LinesE10:58       
+OL,21,V]DBudapest Xiamen AirlinesE10:58       
+OL,22,T]FCape Town KLM Royal Dutch AirlinesE1 
+OL,23,V]DCape Town Air FranceE11:00           
+FL,0,0,0,0,0,100
+PN,47132
+SC,0032
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DCape Town Delta Air LinesE11:00      
+OL,4,T]FCape Town SAS   E11:00               
+OL,5,V]DGuangzhou China Southern AirlinesE11 
+OL,6,T]FBristol easyJet E11:01               
+OL,7,V]DMunich LufthansaE11:02               
+OL,8,T]FPortland KLM Royal Dutch AirlinesE11 
+OL,9,V]DRhodes Aegean AirlinesE11:07         
+OL,10,T]FJohannesburg KLM Royal Dutch Airline 
+OL,11,V]DJohannesburg Air FranceE11:09        
+OL,12,T]FJohannesburg Delta Air LinesE11:09   
+OL,13,V]DJohannesburg SASE11:09               
+OL,14,T]FMiami KLM Royal Dutch AirlinesE11:10 
+OL,15,V]DLuton easyJet   E11:12               
+OL,16,T]FFrankfurt LufthansaE11:13            
+OL,17,V]DHamburg KLM Royal Dutch AirlinesE11: 
+OL,18,T]FHamburg IndiGo  E11:15               
+OL,19,V]DHamburg Delta Air LinesE11:15        
+OL,20,T]FHamburg Kenya AirwaysE11:15          
+OL,21,V]DHamburg China Eastern AirlinesE11:15 
+OL,22,T]FChengdu Air ChinaE11:16              
+OL,23,V]DEdinburgh easyJetE11:16              
+FL,0,0,0,0,0,100
+PN,47133
+SC,0033
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DRio de Janeiro KLM Royal Dutch Airli 
+OL,4,T]FParis Air FranceE11:20               
+OL,5,V]DParis AeromexicoE11:20               
+OL,6,T]FParis China AirlinesE11:20           
+OL,7,V]DParis Delta Air LinesE11:20          
+OL,8,T]FParis GOL Linhas Aereas Inteligentes 
+OL,9,V]DParis Garuda    E11:20               
+OL,10,T]FParis KLM Royal Dutch AirlinesE11:20 
+OL,11,V]DParis Air MauritiusE11:20            
+OL,12,T]FParis Westjet   E11:20               
+OL,13,V]DAgadir TransaviaE11:22               
+OL,14,T]FFuerteventura TUI fly NetherlandsE11 
+OL,15,V]DSharm el Sheikh easyJetE11:25        
+OL,16,T]FSion Ghadames AirE11:27              
+OL,17,V]DAtlanta Delta Air LinesE11:29        
+OL,18,T]FMumbai KLM Royal Dutch AirlinesE11:3 
+OL,19,V]DErbil Seaborne AirlinesE11:30        
+OL,20,T]FDetroit Delta Air LinesE11:32        
+OL,21,V]DDetroit Air FranceE11:32             
+OL,22,T]FDetroit KLM Royal Dutch AirlinesE11: 
+OL,23,V]DDetroit Saudi Arabian AirlinesE11:32 
+FL,0,0,0,0,0,100
+PN,47134
+SC,0034
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DDetroit Virgin AtlanticE11:32        
+OL,4,T]FBeirut MEA      E11:32               
+OL,5,V]DVantaa Finnair  E11:34               
+OL,6,T]FBangalore KLM Royal Dutch AirlinesE1 
+OL,7,V]DPanama City KLM Royal Dutch Airlines 
+OL,8,T]FPanama City Air FranceE11:36         
+OL,9,V]DPanama City Copa AirlinesE11:36      
+OL,10,T]FCuracao TUI fly NetherlandsE11:38    
+OL,11,V]DMadrid Air EuropaE11:39              
+OL,12,T]FMadrid AeromexicoE11:39              
+OL,13,V]DMadrid China AirlinesE11:39          
+OL,14,T]FMadrid Delta Air LinesE11:39         
+OL,15,V]DMadrid Etihad   E11:39               
+OL,16,T]FMadrid Garuda   E11:39               
+OL,17,V]DMadrid Air SerbiaE11:39              
+OL,18,T]FMadrid KLM Royal Dutch AirlinesE11:3 
+OL,19,V]DMadrid Xiamen AirlinesE11:39         
+OL,20,T]FNewark United AirlinesE11:40         
+OL,21,V]DNewark Air CanadaE11:40              
+OL,22,T]FNewark LufthansaE11:40               
+OL,23,V]DNewark Austrian E11:40               
+FL,0,0,0,0,0,100
+PN,47135
+SC,0035
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DBarcelona TransaviaE11:41            
+OL,4,T]FReykjavik TransaviaE11:43            
+OL,5,V]DZagreb Croatia AirlinesE11:43        
+OL,6,T]FZagreb Air CanadaE11:43              
+OL,7,V]DZagreb Air IndiaE11:43               
+OL,8,T]FZagreb KLM Royal Dutch AirlinesE11:4 
+OL,9,V]DZagreb United AirlinesE11:43         
+OL,10,T]FReykjavik Delta Air LinesE11:43      
+OL,11,V]DReykjavik KLM Royal Dutch AirlinesE1 
+OL,12,T]FHyderabad KLM Royal Dutch AirlinesE1 
+OL,13,V]DOslo Qatar AirwaysE11:44             
+OL,14,T]FLas Palmas de Gran Canaria TUI fly N 
+OL,15,V]DGdansk KLM Royal Dutch AirlinesE11:4 
+OL,16,T]FGdansk Delta Air LinesE11:46         
+OL,17,V]DSanta Cruz de Tenerife TUI fly Nethe 
+OL,18,T]FNew York Delta Air LinesE11:49       
+OL,19,V]DIstanbul KLM Royal Dutch AirlinesE11 
+OL,20,T]FIstanbul AeromexicoE11:50            
+OL,21,V]DIstanbul Delta Air LinesE11:50       
+OL,22,T]FIstanbul Kenya AirwaysE11:50         
+OL,23,V]DIstanbul SAS    E11:50               
+FL,0,0,0,0,0,100
+PN,47136
+SC,0036
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DChicago United AirlinesE11:50        
+OL,4,T]FLima KLM Royal Dutch AirlinesE11:54  
+OL,5,V]DMilan easyJet   E11:54               
+OL,6,T]FGudja KM Malta AirlinesE11:55        
+OL,7,V]DBergen KLM Royal Dutch AirlinesE11:5 
+OL,8,T]FGenova KLM Royal Dutch AirlinesE11:5 
+OL,9,V]DGenova Delta Air LinesE11:55         
+OL,10,T]FGenova SAS      E11:55               
+OL,11,V]DKrakow KLM Royal Dutch AirlinesE12:0 
+OL,12,T]FKrakow Air FranceE12:01              
+OL,13,V]DKrakow Delta Air LinesE12:01         
+OL,14,T]FNairobi KLM Royal Dutch AirlinesE12: 
+OL,15,V]DLondon easyJet  E12:07               
+OL,16,T]FTel Aviv Yafo EL ALE12:09            
+OL,17,V]DMilan ITA AirwaysE12:11              
+OL,18,T]FMilan KM Malta AirlinesE12:11        
+OL,19,V]DAtlanta Delta Air LinesE12:12        
+OL,20,T]FManises easyJet E12:13               
+OL,21,V]DLyon KLM Royal Dutch AirlinesE12:14  
+OL,22,T]FLondon British AirwaysE12:15         
+OL,23,V]DMarrakech easyJetE12:17              
+FL,0,0,0,0,0,100
+PN,47137
+SC,0037
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DGlasgow KLM Royal Dutch AirlinesE12: 
+OL,4,T]FGlasgow IndiGo  E12:19               
+OL,5,V]DGlasgow AeromexicoE12:19             
+OL,6,T]FGlasgow Aerolineas ArgentinasE12:19  
+OL,7,V]DGlasgow airBalticE12:19              
+OL,8,T]FGlasgow Delta Air LinesE12:19        
+OL,9,V]DGlasgow Xiamen AirlinesE12:19        
+OL,10,T]FGlasgow Virgin AtlanticE12:19        
+OL,11,V]DSevilla easyJet E12:19               
+OL,12,T]FGlasgow IndiGo  E12:19               
+OL,13,V]DGlasgow Delta Air LinesE12:19        
+OL,14,T]FChongqing Suparna AirlinesE12:21     
+OL,15,V]DPoznan KLM Royal Dutch AirlinesE12:2 
+OL,16,T]FPoznan Air FranceE12:22              
+OL,17,V]DPoznan Delta Air LinesE12:22         
+OL,18,T]FToronto Air CanadaE12:23             
+OL,19,V]DToronto airBalticE12:23              
+OL,20,T]FToronto LufthansaE12:23              
+OL,21,V]DToronto AustrianE12:23               
+OL,22,T]FToronto Croatia AirlinesE12:23       
+OL,23,V]DToronto United AirlinesE12:23        
+FL,0,0,0,0,0,100
+PN,47138
+SC,0038
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DMunich KLM Royal Dutch AirlinesE12:2 
+OL,4,T]FMunich IndiGo   E12:24               
+OL,5,V]DMunich AeromexicoE12:24              
+OL,6,T]FMunich Delta Air LinesE12:24         
+OL,7,V]DMunich Garuda   E12:24               
+OL,8,T]FMunich Kenya AirwaysE12:24           
+OL,9,V]DMunich Xiamen AirlinesE12:24         
+OL,10,T]FMunich SAS      E12:24               
+OL,11,V]DEdinburgh KLM Royal Dutch AirlinesE1 
+OL,12,T]FEdinburgh IndiGoE12:25               
+OL,13,V]DEdinburgh Aerolineas ArgentinasE12:2 
+OL,14,T]FEdinburgh airBalticE12:25            
+OL,15,V]DEdinburgh Delta Air LinesE12:25      
+OL,16,T]FEdinburgh Kenya AirwaysE12:25        
+OL,17,V]DEdinburgh Xiamen AirlinesE12:25      
+OL,18,T]FEdinburgh TAROM E12:25               
+OL,19,V]DEdinburgh SAS   E12:25               
+OL,20,T]FEdinburgh Virgin AtlanticE12:25      
+OL,21,V]DFaro Transavia  E12:26               
+OL,22,T]FFaro Delta Air LinesE12:26           
+OL,23,V]DFaro KLM Royal Dutch AirlinesE12:26  
+FL,0,0,0,0,0,100
+PN,47139
+SC,0039
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DRovaniemi KLM Royal Dutch AirlinesE1 
+OL,4,T]FRovaniemi Delta Air LinesE12:27      
+OL,5,V]DIstanbul PegasusE12:28               
+OL,6,T]FIstanbul KLM Royal Dutch AirlinesE12 
+OL,7,V]DMadrid Iberia   E12:29               
+OL,8,T]FMadrid LATAM Airlines ChileE12:29    
+OL,9,V]DMadrid Vueling AirlinesE12:29        
+OL,10,T]FMadrid Finnair  E12:29               
+OL,11,V]DMadrid airBalticE12:29               
+OL,12,T]FLeipzig-Halle Skymark AirlinesE12:30 
+OL,13,V]DBucharest TAROM E12:32               
+OL,14,T]FBucharest KLM Royal Dutch AirlinesE1 
+OL,15,V]DBucharest SAS   E12:32               
+OL,16,T]FBucharest Xiamen AirlinesE12:32      
+OL,17,V]DBucharest airBalticE12:32            
+OL,18,T]FMalaga Luxwing  E12:33               
+OL,19,V]DZurich KLM Royal Dutch AirlinesE12:3 
+OL,20,T]FZurich IndiGo   E12:35               
+OL,21,V]DZurich AeromexicoE12:35              
+OL,22,T]FZurich Delta Air LinesE12:35         
+OL,23,V]DZurich Kenya AirwaysE12:35           
+FL,0,0,0,0,0,100
+PN,47140
+SC,0040
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DZurich Xiamen AirlinesE12:35         
+OL,4,T]FZurich Malaysia AirlinesE12:35       
+OL,5,V]DZurich China Eastern AirlinesE12:35  
+OL,6,T]FZurich SAS      E12:35               
+OL,7,V]DBoston Delta Air LinesE12:36         
+OL,8,T]FBoston Air FranceE12:36              
+OL,9,V]DBoston KLM Royal Dutch AirlinesE12:3 
+OL,10,T]FBoston Saudi Arabian AirlinesE12:36  
+OL,11,V]DBoston Virgin AtlanticE12:36         
+OL,12,T]FPrague KLM Royal Dutch AirlinesE12:3 
+OL,13,V]DPrague China AirlinesE12:36          
+OL,14,T]FPrague Delta Air LinesE12:36         
+OL,15,V]DBerlin KLM Royal Dutch AirlinesE12:3 
+OL,16,T]FBerlin IndiGo   E12:38               
+OL,17,V]DBerlin AeromexicoE12:38              
+OL,18,T]FBerlin Delta Air LinesE12:38         
+OL,19,V]DBerlin Xiamen AirlinesE12:38         
+OL,20,T]FBerlin Air EuropaE12:38              
+OL,21,V]DStavanger KLM Royal Dutch AirlinesE1 
+OL,22,T]FAalborg KLM Royal Dutch AirlinesE12: 
+OL,23,V]DRome ITA AirwaysE12:40               
+FL,0,0,0,0,0,100
+PN,47141
+SC,0041
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DRome Aerolineas ArgentinasE12:40     
+OL,4,T]FRome China Southern AirlinesE12:40   
+OL,5,V]DRome Etihad     E12:40               
+OL,6,T]FRome Bulgaria AirE12:40              
+OL,7,V]DRome Saudi Arabian AirlinesE12:40    
+OL,8,T]FRome United AirlinesE12:40           
+OL,9,V]DMuenster-Osnabrueck Royal Brunei Air 
+OL,10,T]FManchester KLM Royal Dutch AirlinesE 
+OL,11,V]DManchester IndiGoE12:44              
+OL,12,T]FManchester AeromexicoE12:44          
+OL,13,V]DManchester airBalticE12:44           
+OL,14,T]FManchester China AirlinesE12:44      
+OL,15,V]DManchester Delta Air LinesE12:44     
+OL,16,T]FManchester Xiamen AirlinesE12:44     
+OL,17,V]DManchester TAROME12:44               
+OL,18,T]FManchester Virgin AtlanticE12:44     
+OL,19,V]DAthens KLM Royal Dutch AirlinesE12:4 
+OL,20,T]FAthens Delta Air LinesE12:45         
+OL,21,V]DAthens Kenya AirwaysE12:45           
+OL,22,T]FAthens Xiamen AirlinesE12:45         
+OL,23,V]DMulhouse-Basel KLM Royal Dutch Airli 
+FL,0,0,0,0,0,100
+PN,47142
+SC,0042
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DMulhouse-Basel Air FranceE12:46      
+OL,4,T]FMulhouse-Basel Delta Air LinesE12:46 
+OL,5,V]DMulhouse-Basel Kenya AirwaysE12:46   
+OL,6,T]FMulhouse-Basel SASE12:46             
+OL,7,V]DMulhouse-Basel Delta Air LinesE12:46 
+OL,8,T]FMulhouse-Basel SASE12:46             
+OL,9,V]DBillund KLM Royal Dutch AirlinesE12: 
+OL,10,T]FBillund Air FranceE12:46             
+OL,11,V]DBillund Delta Air LinesE12:46        
+OL,12,T]FBillund Kenya AirwaysE12:46          
+OL,13,V]DBillund SAS     E12:46               
+OL,14,T]FHong Kong Cathay Pacific AirwaysE12: 
+OL,15,V]DCopenhagen KLM Royal Dutch AirlinesE 
+OL,16,T]FCopenhagen IndiGoE12:49              
+OL,17,V]DCopenhagen AeromexicoE12:49          
+OL,18,T]FCopenhagen Delta Air LinesE12:49     
+OL,19,V]DCopenhagen GarudaE12:49              
+OL,20,T]FCopenhagen Xiamen AirlinesE12:49     
+OL,21,V]DCopenhagen Malaysia AirlinesE12:49   
+OL,22,T]FCopenhagen TAROME12:49               
+OL,23,V]DCopenhagen SAS  E12:49               
+FL,0,0,0,0,0,100
+PN,47143
+SC,0043
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DVienna Austrian E12:50               
+OL,4,T]FVienna Ethiopian AirlinesE12:50      
+OL,5,V]DParis KLM Royal Dutch AirlinesE12:51 
+OL,6,T]FParis IndiGo    E12:51               
+OL,7,V]DParis Air FranceE12:51               
+OL,8,T]FParis China AirlinesE12:51           
+OL,9,V]DParis Delta Air LinesE12:51          
+OL,10,T]FParis Garuda    E12:51               
+OL,11,V]DParis Kenya AirwaysE12:51            
+OL,12,T]FParis Air MauritiusE12:51            
+OL,13,V]DBirmingham KLM Royal Dutch AirlinesE 
+OL,14,T]FBirmingham IndiGoE12:51              
+OL,15,V]DBirmingham airBalticE12:51           
+OL,16,T]FBirmingham Delta Air LinesE12:51     
+OL,17,V]DBirmingham Kenya AirwaysE12:51       
+OL,18,T]FBirmingham China Eastern AirlinesE12 
+OL,19,V]DBirmingham TAROME12:51               
+OL,20,T]FBirmingham Virgin AtlanticE12:51     
+OL,21,V]DPardubice Ghadames AirE12:52         
+OL,22,T]FGeneva KLM Royal Dutch AirlinesE12:5 
+OL,23,V]DGeneva IndiGo   E12:54               
+FL,0,0,0,0,0,100
+PN,47144
+SC,0044
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DGeneva AeromexicoE12:54              
+OL,4,T]FGeneva Delta Air LinesE12:54         
+OL,5,V]DGeneva Xiamen AirlinesE12:54         
+OL,6,T]FGeneva Malaysia AirlinesE12:54       
+OL,7,V]DGeneva China Eastern AirlinesE12:54  
+OL,8,T]FGeneva SAS      E12:54               
+OL,9,V]DNuremberg KLM Royal Dutch AirlinesE1 
+OL,10,T]FNuremberg IndiGoE12:55               
+OL,11,V]DNuremberg AeromexicoE12:55           
+OL,12,T]FNuremberg Delta Air LinesE12:55      
+OL,13,V]DNuremberg SAS   E12:55               
+OL,14,T]FNuremberg IndiGoE12:55               
+OL,15,V]DCalgary, AB KLM Royal Dutch Airlines 
+OL,16,T]FCalgary, AB Air FranceE12:56         
+OL,17,V]DCalgary, AB Delta Air LinesE12:56    
+OL,18,T]FLisbon KLM Royal Dutch AirlinesE12:5 
+OL,19,V]DFrankfurt KLM Royal Dutch AirlinesE1 
+OL,20,T]FFrankfurt Kenya AirwaysE12:59        
+OL,21,V]DFrankfurt SAS   E12:59               
+OL,22,T]FFrankfurt AeromexicoE12:59           
+OL,23,V]DFrankfurt Xiamen AirlinesE12:59      
+FL,0,0,0,0,0,100
+PN,47145
+SC,0045
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DFrankfurt Delta Air LinesE12:59      
+OL,4,T]FFrankfurt GarudaE12:59               
+OL,5,V]DLondon British AirwaysE12:59         
+OL,6,T]FFrankfurt IndiGoE12:59               
+OL,7,V]DSan Jose KLM Royal Dutch AirlinesE13 
+OL,8,T]FChicago KLM Royal Dutch AirlinesE13: 
+OL,9,V]DAthens Aegean AirlinesE13:02         
+OL,10,T]FNew York KLM Royal Dutch AirlinesE13 
+OL,11,V]DIstanbul Turkish AirlinesE13:05      
+OL,12,T]FIstanbul IndiGo E13:05               
+OL,13,V]DIstanbul Pakistan International Airl 
+OL,14,T]FIstanbul Thai Airways InternationalE 
+OL,15,V]DIstanbul United AirlinesE13:05       
+OL,16,T]FIstanbul RwandAirE13:05              
+OL,17,V]DIstanbul flynas E13:05               
+OL,18,T]FNewcastle KLM Royal Dutch AirlinesE1 
+OL,19,V]DNewcastle IndiGoE13:07               
+OL,20,T]FNewcastle Delta Air LinesE13:07      
+OL,21,V]DNewcastle Kenya AirwaysE13:07        
+OL,22,T]FNewcastle Virgin AtlanticE13:07      
+OL,23,V]DMumbai IndiGo   E13:09               
+FL,0,0,0,0,0,100
+PN,47146
+SC,0046
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DMinneapolis Delta Air LinesE13:10    
+OL,4,T]FLondon KLM Royal Dutch AirlinesE13:1 
+OL,5,V]DReykjavik IcelandairE13:14           
+OL,6,T]FReykjavik EmiratesE13:14             
+OL,7,V]DReykjavik Turkish AirlinesE13:14     
+OL,8,T]FOrlando Delta Air LinesE13:19        
+OL,9,V]DMilan easyJet   E13:23               
+OL,10,T]FLuxembourg Cargolux Airlines Interna 
+OL,11,V]DCuracao TUI fly NetherlandsE13:27    
+OL,12,T]FGothenburg KLM Royal Dutch AirlinesE 
+OL,13,V]DGothenburg IndiGoE13:43              
+OL,14,T]FGothenburg Delta Air LinesE13:43     
+OL,15,V]DGothenburg Malaysia AirlinesE13:43   
+OL,16,T]FGothenburg TAROME13:43               
+OL,17,V]DOslo SAS        E13:47               
+OL,18,T]FOslo Delta Air LinesE13:47           
+OL,19,V]DOslo KLM Royal Dutch AirlinesE13:47  
+OL,20,T]FOslo EL AL      E13:47               
+OL,21,V]DOslo TAROM      E13:47               
+OL,22,T]FStuttgart KLM Royal Dutch AirlinesE1 
+OL,23,V]DStuttgart IndiGoE13:53               
+FL,0,0,0,0,0,100
+PN,47147
+SC,0047
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DStuttgart AeromexicoE13:53           
+OL,4,T]FStuttgart Delta Air LinesE13:53      
+OL,5,V]DStuttgart Kenya AirwaysE13:53        
+OL,6,T]FStuttgart SAS   E13:53               
+OL,7,V]DWashington DC United AirlinesE13:57  
+OL,8,T]FWashington DC Air CanadaE13:57       
+OL,9,V]DWashington DC LufthansaE13:57        
+OL,10,T]FWashington DC SwissE13:57            
+OL,11,V]DWashington DC AustrianE13:57         
+OL,12,T]FHong Kong Martinair HollandE13:58    
+OL,13,V]DDublin KLM Royal Dutch AirlinesE14:2 
+OL,14,T]FDublin IndiGo   E14:24               
+OL,15,V]DDublin airBalticE14:24               
+OL,16,T]FDublin Delta Air LinesE14:24         
+OL,17,V]DDublin Garuda   E14:24               
+OL,18,T]FDublin Kenya AirwaysE14:24           
+OL,19,V]DDublin Xiamen AirlinesE14:24         
+OL,20,T]FDublin China Eastern AirlinesE14:24  
+OL,21,V]DDublin TAROM    E14:24               
+OL,22,T]FNew Delhi KLM Royal Dutch AirlinesE1 
+OL,23,V]DSofia Bulgaria AirE16:07             
+FL,0,0,0,0,0,100
+PN,47148
+SC,0048
+PS,C200
+CT,25,T
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
+OL,1,T]G SCHIPHOL VERTREKKEN/DEPARTURES 1/5  
+OL,2,T]G                                     
+OL,3,V]DSofia KLM Royal Dutch AirlinesE16:07 
+OL,4,T]FSofia airBaltic E16:07               
+OL,5,V                                       
+OL,6,T                                       
 OL,7,V                                       
 OL,8,T                                       
 OL,9,V                                       
@@ -173,321 +1391,60 @@ OL,21,V
 OL,22,T                                       
 OL,23,V                                       
 FL,0,0,0,0,0,100
-PN,47107
-SC,0007
+PN,47149
+SC,0049
 PS,C200
 CT,25,T
-OL,0,          G471BBMN1Gzo 29.11.26 13:49:00
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
 OL,1,T]G SCHIPHOL AANKOMSTEN/ARRIVALS   1/5  
 OL,2,T]G                                     
-OL,3,V]DMuenster-Osnabrueck Royal Brunei Air 
-OL,4,T]FChicago Qatar AirwaysE13:40          
-OL,5,V]DKuwait City Kuwait AirwaysE12:31     
-OL,6,T]FDoha Qatar AirwaysE13:03             
-OL,7,V]DDoha SriLankan AirlinesE13:03        
-OL,8,T]FDoha Japan AirlinesE13:03            
-OL,9,V]DDoha RwandAir   E13:03               
-OL,10,T]FDoha Philippine AirlinesE13:03       
-OL,11,V]DDoha Virgin AustraliaE13:03          
-OL,12,T]FDoha Iberia     E13:03               
-OL,13,V]DDoha Malaysia AirlinesE13:03         
-OL,14,T]FSalerno TransaviaE12:40              
-OL,15,V]DDublin Ryanair  E12:29               
-OL,16,T]FAlicante TransaviaE12:43             
-OL,17,V]DAlicante Delta Air LinesE12:43       
-OL,18,T]FAlicante KLM Royal Dutch AirlinesE12 
-OL,19,V]DManises TransaviaE12:48              
-OL,20,T]FManises Delta Air LinesE12:48        
-OL,21,V]DManises KLM Royal Dutch AirlinesE12: 
-OL,22,T]FAthens Sky ExpressE12:59             
-OL,23,V]DMalaga TransaviaE13:14               
+OL,3,V]DMarrakech TransaviaE00:20            
+OL,4,T]FMarrakech KLM Royal Dutch AirlinesE0 
+OL,5,V]DEdinburgh KLM Royal Dutch AirlinesE2 
+OL,6,T]FEdinburgh IndiGoE23:00               
+OL,7,V]DEdinburgh Kenya AirwaysE23:00        
+OL,8,T]FEdinburgh Xiamen AirlinesE23:00      
+OL,9,V]DEdinburgh Virgin AtlanticE23:00      
+OL,10,T]FCatania TransaviaE00:11              
+OL,11,V]DCatania KLM Royal Dutch AirlinesE00: 
+OL,12,T]FBirmingham KLM Royal Dutch AirlinesE 
+OL,13,V]DBirmingham IndiGoE23:00              
+OL,14,T]FBirmingham Virgin AtlanticE23:00     
+OL,15,V]DLisbon TransaviaE01:17               
+OL,16,T]FManchester KLM Royal Dutch AirlinesE 
+OL,17,V]DManchester IndiGoE23:00              
+OL,18,T]FManchester Xiamen AirlinesE23:00     
+OL,19,V]DManchester Virgin AtlanticE23:00     
+OL,20,T]FAthens TransaviaE00:31               
+OL,21,V]DRome KLM Royal Dutch AirlinesE23:00  
+OL,22,T]FRome Aeromexico E23:00               
+OL,23,V]DRome Aerolineas ArgentinasE23:00     
 FL,0,0,0,0,0,100
-PN,47108
-SC,0008
+PN,47150
+SC,0050
 PS,C200
 CT,25,T
-OL,0,          G471BBMN1Gzo 29.11.26 13:49:00
+OL,0,          G471BBMN1Gzo 29.11.26 23:49:21
 OL,1,T]G SCHIPHOL AANKOMSTEN/ARRIVALS   1/5  
 OL,2,T]G                                     
-OL,3,V]DMalaga Delta Air LinesE13:14         
-OL,4,T]FMalaga KLM Royal Dutch AirlinesE13:1 
-OL,5,V]DGlasgow KLM Royal Dutch AirlinesE13: 
-OL,6,T]FGlasgow IndiGo  E13:04               
-OL,7,V]DGlasgow AeromexicoE13:04             
-OL,8,T]FGlasgow Delta Air LinesE13:04        
-OL,9,V]DGlasgow Kenya AirwaysE13:04          
-OL,10,T]FGlasgow Xiamen AirlinesE13:04        
-OL,11,V]DGlasgow China Eastern AirlinesE13:04 
-OL,12,T]FGlasgow Saudi Arabian AirlinesE13:04 
-OL,13,V]DGlasgow Virgin AtlanticE13:04        
-OL,14,T]FGlasgow Delta Air LinesE13:04        
-OL,15,V]DAberdeen KLM Royal Dutch AirlinesE13 
-OL,16,T]FAberdeen IndiGo E13:08               
-OL,17,V]DAberdeen Delta Air LinesE13:08       
-OL,18,T]FAberdeen Kenya AirwaysE13:08         
-OL,19,V]DAberdeen Virgin AtlanticE13:08       
-OL,20,T]FGeneva AllianceJetE12:47             
-OL,21,V]DSevilla TransaviaE13:25              
-OL,22,T]FSevilla KLM Royal Dutch AirlinesE13: 
-OL,23,V]DTromso TransaviaE14:12               
-FL,0,0,0,0,0,100
-PN,47109
-SC,0009
-PS,C200
-CT,25,T
-OL,0,          G471BBMN1Gzo 29.11.26 13:49:00
-OL,1,T]G SCHIPHOL AANKOMSTEN/ARRIVALS   1/5  
-OL,2,T]G                                     
-OL,3,V]DTromso Delta Air LinesE14:12         
-OL,4,T]FTromso KLM Royal Dutch AirlinesE14:1 
-OL,5,V]DMalaga easyJet  E13:38               
-OL,6,T]FPalma de Mallorca TransaviaE13:08    
-OL,7,V]DPalma de Mallorca Delta Air LinesE13 
-OL,8,T]FPalma de Mallorca KLM Royal Dutch Ai 
-OL,9,V]DLondon British AirwaysE12:58         
-OL,10,T]FLondon Qatar AirwaysE12:58           
-OL,11,V]DLondon American AirlinesE12:58       
-OL,12,T]FLondon Jetblue AirwaysE12:58         
-OL,13,V]DLondon Japan AirlinesE12:58          
-OL,14,T]FLuton easyJet   E12:56               
-OL,15,V]DBristol KLM Royal Dutch AirlinesE13: 
-OL,16,T]FBristol Delta Air LinesE13:11        
-OL,17,V]DBristol Virgin AtlanticE13:11        
-OL,18,T]FAlicante Vueling AirlinesE13:36      
-OL,19,V]DAlicante Iberia E13:36               
-OL,20,T]FAlicante Qatar AirwaysE13:36         
-OL,21,V]DCork KLM Royal Dutch AirlinesE13:48  
-OL,22,T]FCork Delta Air LinesE13:48           
-OL,23,V]DCork Delta Air LinesE13:48           
-FL,0,0,0,0,0,100
-PN,47110
-SC,0010
-PS,C200
-CT,25,T
-OL,0,          G471BBMN1Gzo 29.11.26 13:49:00
-OL,1,T]G SCHIPHOL AANKOMSTEN/ARRIVALS   1/5  
-OL,2,T]G                                     
-OL,3,V]DBarcelona KLM Royal Dutch AirlinesE1 
-OL,4,T]FBarcelona AeromexicoE13:16           
-OL,5,V]DBarcelona China AirlinesE13:16       
-OL,6,T]FBarcelona Delta Air LinesE13:16      
-OL,7,V]DBarcelona GOL Linhas Aereas Intelige 
-OL,8,T]FBarcelona Kenya AirwaysE13:16        
-OL,9,V]DBarcelona Xiamen AirlinesE13:16      
-OL,10,T]FBarcelona China Eastern AirlinesE13: 
-OL,11,V]DBarcelona Saudi Arabian AirlinesE13: 
-OL,12,T]FMunich LufthansaE12:46               
-OL,13,V]DMunich Aegean AirlinesE12:46         
-OL,14,T]FMunich Air CanadaE12:46              
-OL,15,V]DIstanbul Turkish AirlinesE12:57      
-OL,16,T]FNewcastle KLM Royal Dutch AirlinesE1 
-OL,17,V]DNewcastle IndiGoE13:31               
-OL,18,T]FNewcastle AeromexicoE13:31           
-OL,19,V]DNewcastle Delta Air LinesE13:31      
-OL,20,T]FNewcastle China Eastern AirlinesE13: 
-OL,21,V]DNewcastle Saudi Arabian AirlinesE13: 
-OL,22,T]FNewcastle Virgin AtlanticE13:31      
-OL,23,V]DNewcastle Delta Air LinesE13:31      
-FL,0,0,0,0,0,100
-PN,47111
-SC,0011
-PS,C200
-CT,25,T
-OL,0,          G471BBMN1Gzo 29.11.26 13:49:00
-OL,1,T]G SCHIPHOL AANKOMSTEN/ARRIVALS   1/5  
-OL,2,T]G                                     
-OL,3,V]DManchester KLM Royal Dutch AirlinesE 
-OL,4,T]FManchester IndiGoE13:28              
-OL,5,V]DManchester AeromexicoE13:28          
-OL,6,T]FManchester airBalticE13:28           
-OL,7,V]DManchester Delta Air LinesE13:28     
-OL,8,T]FManchester Kenya AirwaysE13:28       
-OL,9,V]DManchester Xiamen AirlinesE13:28     
-OL,10,T]FManchester China Eastern AirlinesE13 
-OL,11,V]DManchester Saudi Arabian AirlinesE13 
-OL,12,T]FManchester Virgin AtlanticE13:28     
-OL,13,V]DStavanger KLM Royal Dutch AirlinesE1 
-OL,14,T]FStavanger Delta Air LinesE13:02      
-OL,15,V]DStavanger Kenya AirwaysE13:02        
-OL,16,T]FIstanbul Turkish AirlinesE12:55      
-OL,17,V]DIstanbul IndiGo E12:55               
-OL,18,T]FIstanbul Gulf AirE12:55              
-OL,19,V]DIstanbul Pakistan International Airl 
-OL,20,T]FIstanbul Thai Airways InternationalE 
-OL,21,V]DIstanbul flynas E12:55               
-OL,22,T]FStockholm KLM Royal Dutch AirlinesE1 
-OL,23,V]DStockholm IndiGoE13:44               
-FL,0,0,0,0,0,100
-PN,47112
-SC,0012
-PS,C200
-CT,25,T
-OL,0,          G471BBMN1Gzo 29.11.26 13:49:00
-OL,1,T]G SCHIPHOL AANKOMSTEN/ARRIVALS   1/5  
-OL,2,T]G                                     
-OL,3,V]DStockholm AeromexicoE13:44           
-OL,4,T]FStockholm Delta Air LinesE13:44      
-OL,5,V]DStockholm Kenya AirwaysE13:44        
-OL,6,T]FStockholm Xiamen AirlinesE13:44      
-OL,7,V]DStockholm China Eastern AirlinesE13: 
-OL,8,T]FStockholm SAS   E13:44               
-OL,9,V]DStockholm Saudi Arabian AirlinesE13: 
-OL,10,T]FGdansk KLM Royal Dutch AirlinesE13:2 
-OL,11,V]DGdansk Air FranceE13:29              
-OL,12,T]FGdansk Delta Air LinesE13:29         
-OL,13,V]DGdansk Saudi Arabian AirlinesE13:29  
-OL,14,T]FKrakow KLM Royal Dutch AirlinesE13:4 
-OL,15,V]DKrakow Air FranceE13:42              
-OL,16,T]FKrakow AeromexicoE13:42              
-OL,17,V]DKrakow Delta Air LinesE13:42         
-OL,18,T]FKrakow Saudi Arabian AirlinesE13:42  
-OL,19,V]DRiga airBaltic  E13:05               
-OL,20,T]FRiga Delta Air LinesE13:05           
-OL,21,V]DRiga Emirates   E13:05               
-OL,22,T]FRiga Iberia     E13:05               
-OL,23,V]DRiga KLM Royal Dutch AirlinesE13:05  
-FL,0,0,0,0,0,100
-PN,47113
-SC,0013
-PS,C200
-CT,25,T
-OL,0,          G471BBMN1Gzo 29.11.26 13:49:00
-OL,1,T]G SCHIPHOL AANKOMSTEN/ARRIVALS   1/5  
-OL,2,T]G                                     
-OL,3,V]DRiga TAROM      E13:05               
-OL,4,T]FFrankfurt SAS   E12:53               
-OL,5,V]DFrankfurt KLM Royal Dutch AirlinesE1 
-OL,6,T]FFrankfurt Delta Air LinesE12:53      
-OL,7,V]DFrankfurt Vietnam AirlinesE12:53     
-OL,8,T]FFrankfurt Kenya AirwaysE12:53        
-OL,9,V]DFrankfurt Xiamen AirlinesE12:53      
-OL,10,T]FFrankfurt AeromexicoE12:53           
-OL,11,V]DFrankfurt GarudaE12:53               
-OL,12,T]FFrankfurt IndiGoE12:53               
-OL,13,V]DParis Air FranceE12:52               
-OL,14,T]FParis AeromexicoE12:52               
-OL,15,V]DParis Delta Air LinesE12:52          
-OL,16,T]FParis GOL Linhas Aereas Inteligentes 
-OL,17,V]DParis Garuda    E12:52               
-OL,18,T]FParis KLM Royal Dutch AirlinesE12:52 
-OL,19,V]DParis Kenya AirwaysE12:52            
-OL,20,T]FParis Air MauritiusE12:52            
-OL,21,V]DParis Air ReunionE12:52              
-OL,22,T]FGeneva KLM Royal Dutch AirlinesE13:1 
-OL,23,V]DGeneva IndiGo   E13:10               
-FL,0,0,0,0,0,100
-PN,47114
-SC,0014
-PS,C200
-CT,25,T
-OL,0,          G471BBMN1Gzo 29.11.26 13:49:00
-OL,1,T]G SCHIPHOL AANKOMSTEN/ARRIVALS   1/5  
-OL,2,T]G                                     
-OL,3,V]DGeneva AeromexicoE13:10              
-OL,4,T]FGeneva Delta Air LinesE13:10         
-OL,5,V]DGeneva Kenya AirwaysE13:10           
-OL,6,T]FGeneva Xiamen AirlinesE13:10         
-OL,7,V]DGeneva Malaysia AirlinesE13:10       
-OL,8,T]FGeneva China Eastern AirlinesE13:10  
-OL,9,V]DGeneva SAS      E13:10               
-OL,10,T]FPrague KLM Royal Dutch AirlinesE13:1 
-OL,11,V]DPrague IndiGo   E13:12               
-OL,12,T]FPrague AeromexicoE13:12              
-OL,13,V]DPrague China AirlinesE13:12          
-OL,14,T]FPrague Delta Air LinesE13:12         
-OL,15,V]DPrague Kenya AirwaysE13:12           
-OL,16,T]FPrague Saudi Arabian AirlinesE13:12  
-OL,17,V]DFlorence KLM Royal Dutch AirlinesE13 
-OL,18,T]FFlorence Delta Air LinesE13:54       
-OL,19,V]DFlorence Kenya AirwaysE13:54         
-OL,20,T]FMunich KLM Royal Dutch AirlinesE13:1 
-OL,21,V]DMunich IndiGo   E13:18               
-OL,22,T]FMunich AeromexicoE13:18              
-OL,23,V]DMunich Delta Air LinesE13:18         
-FL,0,0,0,0,0,100
-PN,47115
-SC,0015
-PS,C200
-CT,25,T
-OL,0,          G471BBMN1Gzo 29.11.26 13:49:00
-OL,1,T]G SCHIPHOL AANKOMSTEN/ARRIVALS   1/5  
-OL,2,T]G                                     
-OL,3,V]DMunich Kenya AirwaysE13:18           
-OL,4,T]FMunich Xiamen AirlinesE13:18         
-OL,5,V]DMunich China Eastern AirlinesE13:18  
-OL,6,T]FMunich SAS      E13:18               
-OL,7,V]DWroclaw KLM Royal Dutch AirlinesE13: 
-OL,8,T]FGothenburg KLM Royal Dutch AirlinesE 
-OL,9,V]DBerlin KLM Royal Dutch AirlinesE13:1 
-OL,10,T]FBerlin IndiGo   E13:16               
-OL,11,V]DBerlin AeromexicoE13:16              
-OL,12,T]FBerlin Delta Air LinesE13:16         
-OL,13,V]DBerlin Xiamen AirlinesE13:16         
-OL,14,T]FBerlin China Eastern AirlinesE13:16  
-OL,15,V]DBerlin Saudi Arabian AirlinesE13:16  
-OL,16,T]FBillund KLM Royal Dutch AirlinesE13: 
-OL,17,V]DBillund Delta Air LinesE13:10        
-OL,18,T]FBillund Kenya AirwaysE13:10          
-OL,19,V]DBillund SAS     E13:10               
-OL,20,T]FMadrid KLM Royal Dutch AirlinesE14:1 
-OL,21,V]DMadrid Aerolineas ArgentinasE14:19   
-OL,22,T]FMadrid airBalticE14:19               
-OL,23,V]DMadrid Delta Air LinesE14:19         
-FL,0,0,0,0,0,100
-PN,47116
-SC,0016
-PS,C200
-CT,25,T
-OL,0,          G471BBMN1Gzo 29.11.26 13:49:00
-OL,1,T]G SCHIPHOL AANKOMSTEN/ARRIVALS   1/5  
-OL,2,T]G                                     
-OL,3,V]DMadrid GOL Linhas Aereas Inteligente 
-OL,4,T]FMadrid Kenya AirwaysE14:19           
-OL,5,V]DMadrid Xiamen AirlinesE14:19         
-OL,6,T]FMadrid China Eastern AirlinesE14:19  
-OL,7,V]DMadrid SAS      E14:19               
-OL,8,T]FCopenhagen KLM Royal Dutch AirlinesE 
-OL,9,V]DZurich KLM Royal Dutch AirlinesE13:2 
-OL,10,T]FZurich IndiGo   E13:28               
-OL,11,V]DZurich AeromexicoE13:28              
-OL,12,T]FZurich Delta Air LinesE13:28         
-OL,13,V]DZurich Kenya AirwaysE13:28           
-OL,14,T]FZurich Xiamen AirlinesE13:28         
-OL,15,V]DZurich Malaysia AirlinesE13:28       
-OL,16,T]FZurich China Eastern AirlinesE13:28  
-OL,17,V]DZurich SAS      E13:28               
-OL,18,T]FCopenhagen Norwegian Air Sweden AOCE 
-OL,19,V]DStuttgart KLM Royal Dutch AirlinesE1 
-OL,20,T]FStuttgart IndiGoE13:34               
-OL,21,V]DStuttgart AeromexicoE13:34           
-OL,22,T]FStuttgart Delta Air LinesE13:34      
-OL,23,V]DStuttgart Kenya AirwaysE13:34        
-FL,0,0,0,0,0,100
-PN,47117
-SC,0017
-PS,C200
-CT,25,T
-OL,0,          G471BBMN1Gzo 29.11.26 13:49:00
-OL,1,T]G SCHIPHOL AANKOMSTEN/ARRIVALS   1/5  
-OL,2,T]G                                     
-OL,3,V]DStuttgart China Eastern AirlinesE13: 
-OL,4,T]FStuttgart SAS   E13:34               
-OL,5,V]DNantes KLM Royal Dutch AirlinesE13:4 
-OL,6,T]FNantes Air FranceE13:41              
-OL,7,V]DNantes Delta Air LinesE13:41         
-OL,8,T]FFrankfurt Air IndiaE13:47            
-OL,9,V]DFrankfurt Aegean AirlinesE13:47      
-OL,10,T]FFrankfurt United AirlinesE13:47      
-OL,11,V]DFrankfurt Air CanadaE13:47           
-OL,12,T]FParis Air FranceE13:29               
-OL,13,V]DParis AeromexicoE13:29               
-OL,14,T]FParis Delta Air LinesE13:29          
-OL,15,V]DParis GOL Linhas Aereas Inteligentes 
-OL,16,T]FParis KLM Royal Dutch AirlinesE13:29 
-OL,17,V]DParis Air MauritiusE13:29            
-OL,18,T]FParis Vietjet AirE13:35              
-OL,19,V]DFrankfurt LufthansaE13:34            
-OL,20,T]FEindhoven Nomad AviationE13:17       
+OL,3,V]DRome Xiamen AirlinesE23:00           
+OL,4,T]FRome China Eastern AirlinesE23:00    
+OL,5,V]DBarcelona TransaviaE23:20            
+OL,6,T]FVienna KLM Royal Dutch AirlinesE00:2 
+OL,7,V]DVienna China AirlinesE00:25          
+OL,8,T]FVienna Xiamen AirlinesE00:25         
+OL,9,V]DManises TransaviaE01:00              
+OL,10,T]FManises KLM Royal Dutch AirlinesE01: 
+OL,11,V]DMadrid KLM Royal Dutch AirlinesE00:5 
+OL,12,T]FMadrid Aerolineas ArgentinasE00:54   
+OL,13,V]DMadrid GOL Linhas Aereas Inteligente 
+OL,14,T]FMadrid Xiamen AirlinesE00:54         
+OL,15,V]DMadrid China Eastern AirlinesE00:54  
+OL,16,T]FMadrid Air EuropaE00:54              
+OL,17,V                                       
+OL,18,T                                       
+OL,19,V                                       
+OL,20,T                                       
 OL,21,V                                       
 OL,22,T                                       
 OL,23,V                                       

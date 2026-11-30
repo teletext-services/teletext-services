@@ -3,28 +3,28 @@ PN,66301
 SC,0001
 PS,C200
 CT,15,T
-OL,0,       G663FNDR TEXT GSo 29.11.B15:40:00
+OL,0,       G663FNDR TEXT GMo 30.11.B01:39:50
 OL,1, ]T  5                                  
 OL,2, ]Tthi,0<d                              
 OL,3, ]T5kjp%7iD WETTERWERTE                 
 OL,4,F]T  %D     Deutschland und Europa      
-OL,5, Stand: 29.11.2026             14:00 Uhr
+OL,5, Stand: 30.11.2026             00:00 Uhr
 OL,6,FTmp: Aktuelle Lufttemperatur in `C     
 OL,7,FWetter: Aktueller Wetterzustand        
 OL,8,FNsl: Niederschlag letzte Stunde in l/qm
 OL,10,F             Tmp Wetter             Nsl
-OL,11, Berlin .....  -1 bedeckt .........    0
-OL,12,FDresden ....   0 wolkig ..........    0
+OL,11, Berlin .....  -2 bedeckt .........    0
+OL,12,FDresden ....   0 bedeckt .........    0
 OL,13, Erfurt .....   0 bedeckt .........    0
-OL,14,FFrankfurt/M.   2 bedeckt .........    0
-OL,15, Freiburg ...   2 bedeckt .........    0
-OL,16,FK|ln/Bonn ..   3 bedeckt .........    0
-OL,17, Magdeburg ..   1 bedeckt .........    0
-OL,18,FM}nchen ....  -1 bedeckt .........    0
-OL,19, N}rnberg ...   1 bedeckt .........    0
-OL,20,FSaarbr}cken.   2 stark bew|lkt ...    0
-OL,21, Stuttgart ..   2 stark bew|lkt ...    0
-OL,22,FZugspitze ..  -3 bedeckt .........    -
+OL,14,FFrankfurt/M.   1 nach Nieders. ...    0
+OL,15, Freiburg ...   3 Spr}hregen ......  0,5
+OL,16,FK|ln/Bonn ..   2 nach Nieders. ...    0
+OL,17, Magdeburg ..   0 bedeckt .........    0
+OL,18,FM}nchen ....   0 bedeckt .........    0
+OL,19, N}rnberg ...  -1 fast wolkenlos ..    0
+OL,20,FSaarbr}cken.   2 Nebel ........... <0,1
+OL,21, Stuttgart ..   1 Spr}hregen ......  0,4
+OL,22,FZugspitze ..  -5 Nebel und Reif ..    -
 OL,23,D]G650<                   WEITER >664 >>
 OL,24,AInhalt BSport CFernsehen FWetter G(1/3)
 FL,101,200,300,650,0,100
@@ -32,29 +32,29 @@ PN,66302
 SC,0002
 PS,C200
 CT,15,T
-OL,0,       G663FNDR TEXT GSo 29.11.B15:40:00
+OL,0,       G663FNDR TEXT GMo 30.11.B01:39:50
 OL,1, ]T  5                                  
 OL,2, ]Tthi,0<d                              
 OL,3, ]T5kjp%7iD WETTERWERTE                 
 OL,4,F]T  %D     Deutschland und Europa      
-OL,5, Stand: 29.11.2026             14:00 Uhr
+OL,5, Stand: 30.11.2026             00:00 Uhr
 OL,6,F              Wetter         Temperatur
-OL,7, Amsterdam ..  Regen ...........    2 `C
-OL,8,FAthen ......  Regen ...........   12 `C
-OL,9, Br}ssel ....  leichter Regen ..    3 `C
+OL,7, Amsterdam ..  Nebel ...........    3 `C
+OL,8,FAthen ......  bedeckt .........    9 `C
+OL,9, Br}ssel ....  dunstig .........    3 `C
 OL,10,FBudapest ...  bedeckt .........    0 `C
-OL,11, Dublin .....  fast wolkenlos ..   10 `C
-OL,12,FKopenhagen .  stark bew|lkt ...    1 `C
-OL,13, London .....  wolkenlos .......   12 `C
-OL,14,FMadrid .....  wolkig ..........   10 `C
-OL,15, Oslo .......  Schneeregen .....   -1 `C
-OL,16,FParis ......  nach Nieseln ....    7 `C
+OL,11, Dublin .....  wolkig ..........   11 `C
+OL,12,FKopenhagen .  bedeckt .........    2 `C
+OL,13, London .....  wolkenlos .......    8 `C
+OL,14,FMadrid .....  dunstig .........    5 `C
+OL,15, Oslo .......  Nebel ...........   -1 `C
+OL,16,FParis ......  Nebel ...........    4 `C
 OL,17, Prag .......  bedeckt .........   -3 `C
-OL,18,FRom ........  wolkenlos .......   15 `C
-OL,19, Stockholm ..  wolkig ..........    1 `C
-OL,20,FWarschau ...  fast wolkenlos ..   -1 `C
-OL,21, Wien .......  stark bew|lkt ...    1 `C
-OL,22,FZ}rich .....  leicht bew|lkt ..    1 `C
+OL,18,FRom ........  wolkenlos .......    5 `C
+OL,19, Stockholm ..  bedeckt .........    2 `C
+OL,20,FWarschau ...  wolkenlos .......   -5 `C
+OL,21, Wien .......  bedeckt .........    0 `C
+OL,22,FZ}rich .....  Schneeschauer ...    2 `C
 OL,23,D]G650<                   WEITER >664 >>
 OL,24,AInhalt BSport CFernsehen FWetter G(2/3)
 FL,101,200,300,650,0,100
@@ -62,29 +62,29 @@ PN,66303
 SC,0003
 PS,C200
 CT,15,T
-OL,0,       G663FNDR TEXT GSo 29.11.B15:40:00
+OL,0,       G663FNDR TEXT GMo 30.11.B01:39:50
 OL,1, ]T  5                                  
 OL,2, ]Tthi,0<d                              
 OL,3, ]T5kjp%7iD WETTERWERTE                 
 OL,4,F]T  %D     Deutschland und Europa      
-OL,5, Stand: 29.11.2026             14:00 Uhr
+OL,5, Stand: 30.11.2026             00:00 Uhr
 OL,6,F              Wetter         Temperatur
-OL,7, Algarve ....  leicht bew|lkt ..   19 `C
-OL,8,FAntalya ....  wolkig ..........   21 `C
-OL,9, Djerba .....  leicht bew|lkt ..   19 `C
-OL,10,FGran Canaria  leicht bew|lkt ..   24 `C
-OL,11, Ibiza ......  nicht gemeldet ..   18 `C
-OL,12,FKorfu ......  stark bew|lkt ...   16 `C
-OL,13, Korsika ....  nicht gemeldet ..   14 `C
-OL,14,FKreta ......  stark bew|lkt ...   20 `C
-OL,15, Malaga .....  wolkig ..........   17 `C
-OL,16,FMallorca ...  nicht gemeldet ..   18 `C
-OL,17, Mykonos ....  etwas Niesel ....   17 `C
-OL,18,FNizza ......  leicht bew|lkt ..   15 `C
-OL,19, Rimini .....  stark bew|lkt ...    8 `C
-OL,20,FSardinien ..  leicht bew|lkt ..   15 `C
-OL,21, Teneriffa ..  leicht bew|lkt ..   25 `C
-OL,22,FZypern .....  nach Gewitter ...   20 `C
+OL,7, Algarve ....  leicht bew|lkt ..   15 `C
+OL,8,FAntalya ....  wolkig ..........   15 `C
+OL,9, Djerba .....  wolkig ..........   18 `C
+OL,10,FGran Canaria  Niederschlag ....   20 `C
+OL,11, Ibiza ......  leicht bew|lkt ..   12 `C
+OL,12,FKorfu ......  wolkig ..........   12 `C
+OL,13, Korsika ....  bedeckt .........    6 `C
+OL,14,FKreta ......  bedeckt .........   13 `C
+OL,15, Malaga .....  wolkenlos .......   10 `C
+OL,16,FMallorca ...  stark bew|lkt ...   12 `C
+OL,17, Mykonos ....  nicht gemeldet ..    - `C
+OL,18,FNizza ......  wolkig ..........   10 `C
+OL,19, Rimini .....  leicht bew|lkt ..    6 `C
+OL,20,FSardinien ..  wolkenlos .......    9 `C
+OL,21, Teneriffa ..  nach Nieders. ...   18 `C
+OL,22,FZypern .....  fast wolkenlos ..   16 `C
 OL,23,D]G650<                   WEITER >664 >>
 OL,24,AInhalt BSport CFernsehen FWetter G(3/3)
 FL,101,200,300,650,0,100
